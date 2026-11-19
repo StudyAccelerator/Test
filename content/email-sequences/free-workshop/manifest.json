@@ -96,6 +96,14 @@
    "name": "Workshop 2026-10-31 \u00b7 W5c not good enough (midday story)",
    "send_hint": "Sat 7 Nov 12:00 UK",
    "campaign_id": "203460257243989235"
+  },
+  {
+   "key": "w8",
+   "file": "08-strategy-call.md",
+   "audience": "workshop",
+   "name": "Workshop 2026-10-31 \u00b7 W8 free strategy call",
+   "send_hint": "On Waleed's go; exclude the members group first",
+   "campaign_id": "204593507779740841"
   }
  ],
  "not_loaded": [
