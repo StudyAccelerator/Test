@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Roadmap: December 2026 to March 2027, and the two years after</title>
+<style>
+  @page { size: A4; margin: 15mm 14mm 15mm 14mm; }
+  :root { --purple:#2E2557; --cream:#FBF8F3; --cream-dark:#F3EBD8; --gold:#C9A96E; --text:#1a1535; --muted:#6b6780;
+          --ok-bg:#d1fae5; --ok-fg:#047857; --warn-bg:#fef3c7; --warn-fg:#92400e; --bad-bg:#fee2e2; --bad-fg:#b91c1c; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin:0; font-family: Inter, -apple-system, "Segoe UI", Arial, sans-serif; color:var(--text); font-size:9.1pt; line-height:1.4; background:#fff; }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color:var(--purple); margin:0; }
+  h1 { font-size:25pt; line-height:1.12; }
+  h2 { font-size:15.5pt; margin:0 0 3mm; padding-top:1mm; }
+  h3 { font-size:10.6pt; margin:3.6mm 0 1.4mm; }
+  p { margin:0 0 2.2mm; }
+  .eyebrow { font-family: ui-monospace, Menlo, monospace; font-size:7.4pt; letter-spacing:.14em; text-transform:uppercase; color:#9a7b3f; margin-bottom:1.5mm; }
+  .cover { background:var(--purple); color:var(--cream); border-radius:5mm; padding:7mm 8mm 6.5mm; margin-bottom:4mm; }
+  .cover h1 { color:#fff; }
+  .cover h1 em { color:var(--gold); font-style:italic; }
+  .cover p { color:#ddd8ee; margin:3mm 0 0; font-size:10pt; max-width:150mm; }
+  .cover .eyebrow { color:var(--gold); }
+  .tiles { display:grid; grid-template-columns:repeat(4,1fr); gap:3mm; margin:0 0 5mm; }
+  .tile { background:var(--cream); border:1px solid #ebe3d2; border-radius:3mm; padding:3.2mm 3.4mm; }
+  .tile b { display:block; font-family:Georgia,serif; font-size:16pt; color:var(--purple); line-height:1.1; }
+  .tile span { font-size:8pt; color:var(--muted); }
+  table { width:100%; border-collapse:collapse; margin:0 0 3mm; font-size:8.5pt; }
+  th { text-align:left; background:var(--purple); color:#fff; font-weight:600; padding:1.6mm 2.2mm; font-size:8pt; }
+  td { padding:1.5mm 2.2mm; border-bottom:1px solid #e9e4d8; vertical-align:top; }
+  tr:nth-child(even) td { background:#fcfaf6; }
+  td.k { font-weight:600; color:var(--purple); white-space:nowrap; }
+  td.n, th.n { text-align:right; white-space:nowrap; }
+  .box { border-radius:3mm; padding:3mm 3.8mm; margin:0 0 3mm; break-inside:avoid; }
+  .box p:last-child, .box ul:last-child { margin-bottom:0; }
+  .gold { background:var(--cream); border-left:1.2mm solid var(--gold); }
+  .warn { background:var(--warn-bg); border-left:1.2mm solid #d97706; }
+  .ok { background:var(--ok-bg); border-left:1.2mm solid #059669; }
+  .dark { background:var(--purple); color:#efeaf8; }
+  .dark b, .dark strong { color:#fff; }
+  .box .t { font-weight:700; color:var(--purple); display:block; margin-bottom:1mm; }
+  .dark .t { color:var(--gold); }
+  ul { margin:0 0 2.5mm; padding-left:4.6mm; }
+  li { margin-bottom:1mm; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:4mm; }
+  .cols3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:3mm; }
+  .pill { display:inline-block; border-radius:99px; padding:.3mm 2.2mm; font-size:7.6pt; font-weight:700; }
+  .p-yes { background:var(--ok-bg); color:var(--ok-fg); }
+  .p-mod { background:var(--warn-bg); color:var(--warn-fg); }
+  .p-no { background:var(--bad-bg); color:var(--bad-fg); }
+  section { margin-top:7mm; }
+  section.first { margin-top:0; }
+  h2, h3, .eyebrow { break-after:avoid; }
+  .cols > div { break-inside:avoid; }
+  section.newpage { break-before:page; margin-top:0; }
+  tr, .tile { break-inside:avoid; }
+  .small { font-size:8.2pt; color:var(--muted); }
+  .foot { margin-top:3mm; font-size:7.8pt; color:var(--muted); border-top:1px solid #e9e4d8; padding-top:2mm; }
+</style>
+</head>
+<body>
+
+<section class="first">
+  <div class="cover">
+    <div class="eyebrow">A-Level Accelerators · roadmap · 29 November 2026</div>
+    <h1>From £4,500 to <em>£10,000 a month</em> on 20 hours a week.</h1>
+    <p>The dermatology window (2 December to the end of March), then the two years after. Your ideas, checked against your own numbers, with a verdict on each.</p>
+  </div>
+
+  <div class="tiles">
+    <div class="tile"><b>11</b><span>more mentorship families needed, not 17 or 20</span></div>
+    <div class="tile"><b>3 a month</b><span>new families, December to March</span></div>
+    <div class="tile"><b>14 hours</b><span>delivery a week at 20 families, not 40</span></div>
+    <div class="tile"><b>20</b><span>family cap until a second mentor is trained</span></div>
+  </div>
+
+  <h2>1. The short version</h2>
+  <table>
+    <tr><th style="width:27%">Your question</th><th style="width:11%">Verdict</th><th>What I would do</th></tr>
+    <tr><td class="k">£10k a month by end of March</td><td><span class="pill p-yes">Realistic</span></td><td>You need £5,500 more. That is 11 families at £500, or fewer if the Academy grows. About three new families a month.</td></tr>
+    <tr><td class="k">Fold the Academy into the mentorship</td><td><span class="pill p-yes">Yes, now</span></td><td>It answers "only one hour a fortnight" and costs you no extra time. It is the best idea in your message.</td></tr>
+    <tr><td class="k">£3,000 for six months</td><td><span class="pill p-mod">Yes, with options</span></td><td>Make £3,000 the headline, but give three ways to pay. Upfront only would lose families who can afford £500 a month but not a lump sum.</td></tr>
+    <tr><td class="k">Guarantee: two grades or offer grades</td><td><span class="pill p-mod">Both, merged</span></td><td>The grades for their course, capped at two grades above where they start, with attendance conditions. If missed, they stay in the Academy free. Not open-ended free 1:1.</td></tr>
+    <tr><td class="k">Restart Facebook ads</td><td><span class="pill p-yes">Yes</span></td><td>£30 a day from this week on the proven diagnostic funnel, heavier in January when mock results land. Scale on cost per held call, not cost per lead.</td></tr>
+    <tr><td class="k">Pay for a VSL</td><td><span class="pill p-mod">Editor, not agency</span></td><td>Record it yourself (your Academy video already sold six places). Pay an editor a few hundred pounds. I write the script and build the page.</td></tr>
+    <tr><td class="k">Medic Life</td><td><span class="pill p-yes">Change the deal</span></td><td>Swap the subject accelerator for a referral deal on the mentorship and Academy, launched with a free workshop. You are right that the accelerator maths is poor.</td></tr>
+    <tr><td class="k">Subject classes at £100 a month</td><td><span class="pill p-mod">Pilot one</span></td><td>Profitable only when full. One class in February, and it runs only once six have enrolled.</td></tr>
+    <tr><td class="k">Hiring</td><td><span class="pill p-mod">Setter first</span></td><td>A part-time setter in January (you cannot ring leads from clinic). A second mentor when you reach 20 families.</td></tr>
+    <tr><td class="k">UCAT</td><td><span class="pill p-yes">Plan now, sell May</span></td><td>Read the non-compete wording this month. Refresh your own UCAT in February and March. Launch in May.</td></tr>
+  </table>
+
+  <div class="box warn">
+    <span class="t">Three numbers in your message to correct</span>
+    <ul>
+      <li><b>Hours.</b> 20 families at one review a fortnight is 10 hours a week. Add 4 hours of Academy teaching and delivery is <b>14 hours, not 40</b>. With sales calls and admin, plan for about 20.</li>
+      <li><b>Sales needed.</b> You already have £4,500. You need <b>11 more families</b> at £500 (net of anyone who leaves), not 17 or 20.</li>
+      <li><b>Upfront is not recurring.</b> £3,000 paid today is six months of income arriving early. Count it as £500 a month for six months. If you count it all in the sale month, the dashboard flatters you that month and frightens you the next.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Section 2</div>
+  <h2>2. The offer</h2>
+  <table>
+    <tr><th style="width:18%"></th><th style="width:36%">Top 1% Academy</th><th>Top 1% Mentorship (the main product)</th></tr>
+    <tr><td class="k">Price</td><td>£150 a month</td><td>£3,000 for six months (£500 a month equivalent)</td></tr>
+    <tr><td class="k">What they get</td><td>Wednesday teaching hour and Hot Seat, Sunday Marks Clinic, the community. 4 live hours a week.</td><td>Everything in the Academy, plus a 1:1 review with you every fortnight, a written progress report to parents every month, and the three phase plan.</td></tr>
+    <tr><td class="k">Your time per family</td><td>None extra</td><td>30 minutes a week</td></tr>
+    <tr><td class="k">Its job</td><td>The option on every call for a family who cannot do £500. Also where guarantee students go.</td><td>Where the income comes from.</td></tr>
+  </table>
+  <p class="small">The £300 small group idea from 9 November: drop it. The Academy already is the group, and two products are easier to sell than three.</p>
+
+  <div class="cols">
+    <div>
+      <h3>Three ways to pay</h3>
+      <table>
+        <tr><th>Option</th><th>Terms</th><th class="n">Total</th></tr>
+        <tr><td class="k">In full</td><td>£3,000 once. Switch Klarna on at checkout.</td><td class="n">£3,000</td></tr>
+        <tr><td class="k">Three payments</td><td>£1,000 on day 1, day 30, day 60</td><td class="n">£3,000</td></tr>
+        <tr><td class="k">Monthly</td><td>£550 a month, six month minimum</td><td class="n">£3,300</td></tr>
+      </table>
+      <p>Families who left you went after month one or two. The three payment plan has all the money in by day 60, which covers that risk without a credit check. With Klarna switched on in Stripe you are normally paid in full on day one and Klarna collects from the parent: check the fee in your Stripe settings.</p>
+    </div>
+    <div>
+      <h3>The three phases (your structure)</h3>
+      <table>
+        <tr><th>Phase</th><th>Months</th><th>What the parent sees</th></tr>
+        <tr><td class="k">1 Confidence</td><td>1 to 2</td><td>Baseline report, a weekly plan that is being followed</td></tr>
+        <tr><td class="k">2 Grades</td><td>3 to 4</td><td>Marks moving in timed work and school tests</td></tr>
+        <tr><td class="k">3 Consistency</td><td>5 to 6</td><td>The grade held under exam conditions</td></tr>
+      </table>
+      <p>This maps onto Diagnose, Rebuild, Coach, which is already on the site. The monthly parent report is what makes the phases visible. I can draft each one from your Fathom notes so it costs you five minutes.</p>
+    </div>
+  </div>
+
+  <div class="box warn">
+    <span class="t">The calendar problem with "six months"</span>
+    A-level exams start in mid May. A Year 13 who joins in December finishes in June, which fits. A Year 13 who joins in February would be paying for months after their last exam. So: <b>Year 13 buys "to your final exam"</b> (£500 for each month left, paid upfront). <b>Year 12 buys the full six months</b>, sold on predicted grades, which schools set from the end of Year 12 exams in the summer. From January, the Year 12 parent becomes your main buyer.
+  </div>
+
+  <h3>The guarantee</h3>
+  <div class="cols">
+    <div class="box gold">
+      <span class="t">What I would write</span>
+      <ul>
+        <li><b>Guarantee grades</b> are agreed in writing on day one: the grades their course asks for, <b>never more than two grades above their starting grade</b> in any subject.</li>
+        <li>This fixes both problems: three Bs is never promised three A*s, and a student on Ds aiming at medicine does not trigger it automatically.</li>
+        <li><b>Conditions:</b> attends at least 10 of the 12 reviews, attends or watches three quarters of Academy sessions, sends in the weekly plan.</li>
+        <li><b>Evidence:</b> school grades (mock, report or predicted grade), not your own marking.</li>
+        <li><b>If missed:</b> they stay in the Academy free, with one review a month, until their exams.</li>
+      </ul>
+    </div>
+    <div class="box gold">
+      <span class="t">Refunds and terms</span>
+      <ul>
+        <li>Keep a <b>14 day money-back guarantee</b> next to it. UK law gives parents 14 days to cancel a service bought online anyway, so sell it as yours.</li>
+        <li>After day 14: no refund for a change of mind, a pro rata refund if you cannot deliver. A "no refunds ever" line on a prepaid programme is the kind of term that gets ruled unfair.</li>
+        <li>The contract is always with the parent, never the student.</li>
+        <li>Have a solicitor read the terms before the first £3,000 sale. I can draft them for that review.</li>
+      </ul>
+      <p class="small">The one risk, said once: "we work with you free until you hit the grade" is a promise tied to a result. Wherever it is advertised, the conditions must be visible with it.</p>
+    </div>
+  </div>
+
+  <div class="box ok">
+    <span class="t">Your current families on £300</span>
+    Do not raise their price mid-year. Give them the Academy free from 9 December. It costs you nothing, it removes the complaint that made others leave, and they become your case studies and reviews. Move them to current pricing at a natural break (their exams, or September).
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Section 3</div>
+  <h2>3. The numbers</h2>
+  <h3>A target path to £10,000 (monthly equivalent, net of anyone who leaves)</h3>
+  <table>
+    <tr><th>Month</th><th class="n">New mentorship</th><th class="n">Adds</th><th class="n">New Academy</th><th class="n">Adds</th><th class="n">Month end</th><th>The lever that month</th></tr>
+    <tr><td class="k">December</td><td class="n">2</td><td class="n">£1,000</td><td class="n">2</td><td class="n">£300</td><td class="n"><b>£5,800</b></td><td>Workshop list call email, Academy opens 9 December</td></tr>
+    <tr><td class="k">January</td><td class="n">3</td><td class="n">£1,500</td><td class="n">3</td><td class="n">£450</td><td class="n"><b>£7,750</b></td><td>Mock results, ads at full budget, Medic Life workshop</td></tr>
+    <tr><td class="k">February</td><td class="n">3</td><td class="n">£1,500</td><td class="n">2</td><td class="n">£300</td><td class="n"><b>£9,550</b></td><td>Year 12 predicted grades push, setter working</td></tr>
+    <tr><td class="k">March</td><td class="n">2</td><td class="n">£1,000</td><td class="n">2</td><td class="n">£300</td><td class="n"><b>£10,850</b></td><td>Waiting list opens at 20 families</td></tr>
+  </table>
+  <p class="small">Targets, not forecasts. If half of those ten families pay in full, cash received over the four months is well above these monthly figures: ten families is £30,000 contracted.</p>
+
+  <h3>What that costs in ads, on your own October numbers</h3>
+  <p>Your real figures: <b>£13.40 a lead</b> (3 to 7 October, £401.93 for 30 leads) and about <b>1 lead in 4 reaching a call</b> (5 to 11 October, 37 leads, 9 calls held, mostly because you rang them). What we do not have is your close rate at £500, so here are three cases for three sales a month:</p>
+  <table>
+    <tr><th>If this many calls enrol</th><th class="n">Calls a month</th><th class="n">Leads a month</th><th class="n">Ad spend</th><th class="n">Cost per sale</th><th class="n">Against £3,000</th></tr>
+    <tr><td class="k">1 in 3</td><td class="n">9</td><td class="n">36</td><td class="n">£480</td><td class="n">£160</td><td class="n">19 times back</td></tr>
+    <tr><td class="k">1 in 5</td><td class="n">15</td><td class="n">60</td><td class="n">£800</td><td class="n">£270</td><td class="n">11 times back</td></tr>
+    <tr><td class="k">1 in 8</td><td class="n">24</td><td class="n">96</td><td class="n">£1,290</td><td class="n">£430</td><td class="n">7 times back</td></tr>
+  </table>
+  <div class="box dark">
+    <span class="t">What this tells you</span>
+    Even the worst row pays. Money is not your limit: <b>call slots are</b>. 24 calls a month is six a week, which is about all a full-time doctor can hold. So every improvement that matters now is in the middle of the funnel: who answers the lead, who turns up, and how warm they are when they do. That is why the setter and the video come before a bigger ad budget.
+  </div>
+
+  <div class="cols">
+    <div>
+      <h3>Ads plan</h3>
+      <ul>
+        <li><b>This week:</b> relaunch at £30 a day, parents only, the diagnostic funnel, three angles from the round 4 pack that is already built. Every ad URL tagged so each lead says which ad it came from.</li>
+        <li><b>Before Christmas</b> ads cost more and parents are busy. Hold at £30. <b>2 January to mid February is the main window</b> (mock results). Go to £40 or £50 a day then.</li>
+        <li><b>January test:</b> a second route, ad to video page to booking, against the diagnostic. Judge both on cost per held call.</li>
+        <li><b>Raise</b> by a quarter every few days only while a held call costs under £80 and you still have slots. <b>Switch off</b> any ad at twice the average cost per lead after £40.</li>
+        <li><b>Ceiling:</b> £1,000 to £1,500 a month across the four months.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>The video (VSL)</h3>
+      <ul>
+        <li><b>Do not hire a production agency yet.</b> Your ten minute Academy video sold six places with no promotion week behind it. Your face and your story are the asset.</li>
+        <li><b>Record it yourself</b> over the Christmas break: 8 to 12 minutes, you and slides. I write the script in your voice.</li>
+        <li><b>Pay for:</b> one editor to cut it, caption it and make the thumbnail. A one-off job of a few hundred pounds.</li>
+        <li><b>Use it three times:</b> on the ad landing page, on the booking confirmation ("watch this before our call"), and in the reminder email.</li>
+        <li><b>Free show-up fixes:</b> a WhatsApp reminder the night before and an hour before, the parent on the call, and slots no more than three days ahead.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Section 4</div>
+  <h2>4. Your week, with the gym in it first</h2>
+  <table>
+    <tr><th style="width:11%">Day</th><th style="width:22%">Before or after work</th><th>Evening</th><th class="n" style="width:11%">Hours</th></tr>
+    <tr><td class="k">Monday</td><td></td><td>3 reviews (6:00, 7:00, 8:00)</td><td class="n">3</td></tr>
+    <tr><td class="k">Tuesday</td><td>Gym, 5:30pm</td><td>2 strategy calls (7:30, 8:15)</td><td class="n">1.5</td></tr>
+    <tr><td class="k">Wednesday</td><td></td><td>Academy: teaching hour and Hot Seat, 7pm to 9pm</td><td class="n">2</td></tr>
+    <tr><td class="k">Thursday</td><td></td><td>3 reviews (6:00, 7:00, 8:00)</td><td class="n">3</td></tr>
+    <tr><td class="k">Friday</td><td>Gym, 5:30pm</td><td><b>Off. Always.</b></td><td class="n">0</td></tr>
+    <tr><td class="k">Saturday</td><td>Swimming lesson (from January)</td><td>4 reviews 9am to 1pm, 3 strategy calls 2pm to 4:30pm, <b>evening off</b></td><td class="n">6.5</td></tr>
+    <tr><td class="k">Sunday</td><td>Gym, 8am</td><td>Marks Clinic 10am to 12pm, 2 strategy calls, one hour on the numbers, <b>evening off</b></td><td class="n">4.5</td></tr>
+    <tr><td class="k" colspan="3">Total at the full 20 families (10 reviews, 4 Academy hours, 7 call slots, 1 hour on numbers)</td><td class="n"><b>20.5</b></td></tr>
+  </table>
+  <p class="small">Today you are well under this, because you have fewer than 20 families. The spare review slots are your selling slots until they fill. Reviews are 50 minutes with 10 for notes. Bank holidays are yours.</p>
+
+  <h3 style="break-before:page;margin-top:0">Month by month</h3>
+  <table>
+    <tr><th style="width:10%"></th><th style="width:34%">Business</th><th style="width:22%">Money and admin</th><th style="width:19%">UCAT and partners</th><th>You</th></tr>
+    <tr><td class="k">Dec</td>
+      <td>Lock the offer: page, price card, three payment links, terms. Academy opens 9 December with current families inside. Ads on at £30 a day. Strategy call email to the workshop list (the draft is waiting). Ask every current family for a review. Record the video over Christmas.</td>
+      <td>Business bank account. Accountant meeting with the question list overleaf. Terms to a solicitor.</td>
+      <td>Medic Life: propose the referral deal and a January workshop. Read the non-compete wording.</td>
+      <td>Gym three times a week from week one. Book swimming lessons.</td></tr>
+    <tr><td class="k">Jan</td>
+      <td>Mock results are the biggest buying moment of the year. Ads to £40 or £50 a day. Video page live and tested against the diagnostic. First monthly parent reports go out. Target: 3 families.</td>
+      <td>Setter on a four week trial. Half an hour a month on the books. Start a running 12 month sales total for VAT.</td>
+      <td>Free workshop with Medic Life's audience.</td>
+      <td>Swimming lessons start. Book a tandem skydive for spring.</td></tr>
+    <tr><td class="k">Feb</td>
+      <td>Year 12 push on predicted grades. Pilot one subject class if six enrol. Collect first phase one results as case studies. Target: 3 families.</td>
+      <td>Review the setter. Review ad cost per sale against the table.</td>
+      <td>Sit two official UCAT mocks yourself. Shortlist second mentor candidates.</td>
+      <td>Hold the routine through half term.</td></tr>
+    <tr><td class="k">Mar</td>
+      <td>Reach 20 families, then open a waiting list. Easter revision offer for Year 13 through the Academy. Second mentor shadows your reviews.</td>
+      <td>Plan the A&amp;E half-time weeks. Decide what you pay yourself.</td>
+      <td>UCAT course outline and waiting list page. Non-compete ends around April.</td>
+      <td>Plan the first trip for summer.</td></tr>
+  </table>
+</section>
+
+<section>
+  <div class="eyebrow">Section 5</div>
+  <h2>5. Company, tax and the people you add</h2>
+  <div class="box warn">
+    <span class="t">The one to raise with your accountant this week: VAT</span>
+    Tuition you deliver yourself as a sole trader can be exempt from VAT. A limited company does not get that exemption. The registration threshold is currently £90,000 of sales in any 12 months, and £10,000 a month takes you past it. Once registered, a sixth of every £500 goes to HMRC unless prices rise. Ask how to structure this <b>before</b> all the income moves into the company. I am not a tax adviser, so treat this as the question, not the answer.
+  </div>
+  <div class="cols">
+    <div>
+      <h3>Questions for the accountant</h3>
+      <ul>
+        <li>VAT, as above, and how prepaid £3,000 programmes count toward the threshold.</li>
+        <li>How to record money paid upfront for six months of teaching.</li>
+        <li>Paying yourself on top of an NHS salary: salary, dividends, or leaving profit in the company for a lower income year (half-time A&amp;E, then travel).</li>
+        <li>What counts as an expense: ads, software, tutors, equipment, home office, UCAT materials, training.</li>
+        <li>Paying tutors and a setter as contractors.</li>
+        <li>Tax residence if you spend months abroad.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Your own admin list</h3>
+      <ul>
+        <li>Business bank account, then move Stripe payouts to it.</li>
+        <li>Move Stripe, Zoom, MailerLite and Skool into the company name.</li>
+        <li>Register with the ICO. The site's privacy page still needs the company name and ICO number from you.</li>
+        <li>Insurance for tutoring, a DBS check for you and every tutor, a one page safeguarding policy.</li>
+        <li>Check your trust's policy on declaring outside work.</li>
+        <li>Small point: in the UK it is a limited company (Ltd), not an LLC. Use that wording with parents and in the terms.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="break-before:page;margin-top:0">Who to hire, and when</h3>
+  <table>
+    <tr><th style="width:22%">Trigger</th><th style="width:24%">Hire</th><th>Why then</th></tr>
+    <tr><td class="k">Now</td><td>Video editor, per job</td><td>One-off. Your time is worth more on calls.</td></tr>
+    <tr><td class="k">January, ads running</td><td>Setter, 8 to 10 hours a week</td><td>Leads go cold in the hours you are in clinic. The setter rings within minutes, books the call, chases no-shows. Pay hourly plus a bonus per held call. You only speak to booked parents.</td></tr>
+    <tr><td class="k">15 families</td><td>Start training a second mentor</td><td>A former student now at medical school, or a junior doctor, shadowing your reviews for a month.</td></tr>
+    <tr><td class="k">20 families (the cap)</td><td>Second mentor takes reviews</td><td>A review hour earns £250 (£500 over two reviews). Paying £40 to £50 for it keeps about four fifths. You keep the first call with each family, a check every quarter, and the Academy. The cap lifts to 40.</td></tr>
+    <tr><td class="k">30 to 40 families, £15k to £20k</td><td>Part-time operations lead, subject tutors for the Marks Clinic, a closer on commission</td><td>Only once the video and the call script are proven. Your job becomes teaching the Academy, quality and direction.</td></tr>
+  </table>
+  <p class="small">Hire in the order the business gets stuck: answering leads, then reviews, then sales, then teaching. Keep teaching the Academy yourself for at least the next year: it is the brand. And when a mentor takes reviews, say so in the offer ("your mentor, overseen by Dr Waleed"), so nobody feels they bought you and got someone else.</p>
+
+  <div class="cols">
+    <div>
+      <h3>Subject classes: the maths</h3>
+      <table>
+        <tr><th>Tutor rate</th><th class="n">Cost a month</th><th class="n">Break even</th><th class="n">Profit at 6</th><th class="n">Profit at 10</th></tr>
+        <tr><td class="k">£100 an hour</td><td class="n">£433</td><td class="n">5 students</td><td class="n">£167</td><td class="n">£567</td></tr>
+        <tr><td class="k">£60 an hour</td><td class="n">£260</td><td class="n">3 students</td><td class="n">£340</td><td class="n">£740</td></tr>
+        <tr><td class="k">£40 an hour</td><td class="n">£173</td><td class="n">2 students</td><td class="n">£427</td><td class="n">£827</td></tr>
+      </table>
+      <p>At £100 a month per student. The risk is thin classes: 20 families split by subject, year group and exam board will not fill six classes. So pilot <b>one</b> class in the subject most of your families share, run it only at six enrolled, open it to Academy members and outsiders at £140, cap it at 10, and offer the tutor a steady weekly slot at £40 to £60 an hour.</p>
+    </div>
+    <div>
+      <h3>Medic Life: the two deals</h3>
+      <table>
+        <tr><th style="width:17%"></th><th>Subject accelerator</th><th>Referral deal</th></tr>
+        <tr><td class="k">You earn</td><td>35 students at £450, half to you: £7,875, less £3,000 for three tutors. <b>About £4,900, once.</b></td><td>Five mentorship families is £15,000 contracted. Ten Academy members is £1,500 a month.</td></tr>
+        <tr><td class="k">They earn</td><td>About £7,900</td><td>£300 per mentorship family, £50 per Academy member</td></tr>
+        <tr><td class="k">Your work</td><td>Hiring, timetables, three tutors</td><td>One free workshop</td></tr>
+      </table>
+      <p>Your KCL talk is the proof this works: 350 in the room, 233 signed up for the workshop, and six paid within a week with no follow-up emails. Ask them for a year-round deal: A-levels now, UCAT in May, interviews in November. And the site still says the Subject Accelerator starts 17 January: tell me if that cohort is off and I will change the page.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Section 6</div>
+  <h2>6. After March: the year, UCAT, and the two travel years</h2>
+  <div class="cols">
+    <div>
+      <h3>One customer, three purchases</h3>
+      <table>
+        <tr><th>When</th><th>What you sell</th></tr>
+        <tr><td class="k">September to June</td><td>Mentorship and Academy (the recurring base)</td></tr>
+        <tr><td class="k">January</td><td>Mock results: biggest A-level buying window</td></tr>
+        <tr><td class="k">May to September</td><td>UCAT, premium small group and 1:1</td></tr>
+        <tr><td class="k">August</td><td>Results day, then personal statements</td></tr>
+        <tr><td class="k">November to February</td><td>Medicine interview coaching, premium</td></tr>
+      </table>
+      <p>15 of your 23 recorded sales calls were families aiming at medicine or dentistry. An A-level family can buy from you three times in 18 months. That is how income grows without needing more new families.</p>
+    </div>
+    <div>
+      <h3>UCAT: getting ahead</h3>
+      <table>
+        <tr><th>When</th><th>Step</th></tr>
+        <tr><td class="k">December</td><td>Read the non-compete: the exact end date, and whether it also bars preparing, advertising or approaching their students before then.</td></tr>
+        <tr><td class="k">Feb to March</td><td>Sit official mocks, timed. The test changed in 2025: abstract reasoning has gone, leaving three scored sections plus situational judgement.</td></tr>
+        <tr><td class="k">April</td><td>Course outline in the Academy format. Waiting list. I run a live competitor price check so you price from facts.</td></tr>
+        <tr><td class="k">May</td><td>Free UCAT workshop, founding cohort opens.</td></tr>
+        <tr><td class="k">September</td><td>Build interview coaching, sell in October.</td></tr>
+      </table>
+      <p class="small">Sell access to you and your method. Do not compete with the question banks on price.</p>
+    </div>
+  </div>
+
+  <h3>The next three years on one page</h3>
+  <table>
+    <tr><th style="width:19%">Period</th><th style="width:17%">Medicine</th><th style="width:34%">Business</th><th>Life</th></tr>
+    <tr><td class="k">Dec 2026 to Mar 2027</td><td>Dermatology, 9 to 5</td><td>£4,500 to £10,000. Offer locked. Setter in place.</td><td>Gym habit. Learn to swim.</td></tr>
+    <tr><td class="k">Apr to Aug 2027</td><td>A&amp;E at half time</td><td>Hold £10,000 or more. Second mentor live. First UCAT season.</td><td>Tandem skydive. First scuba course on leave.</td></tr>
+    <tr><td class="k">Sept 2027 to Aug 2028</td><td>Your choice: locum shifts or a break</td><td>£15,000 to £20,000. Mentors run reviews. You teach the Academy and sell.</td><td>Two or three trips of three to six weeks. Skydiving licence course.</td></tr>
+    <tr><td class="k">Sept 2028 to Aug 2029</td><td>Decide: specialty training, or the business full time</td><td>Runs on the team. You give 10 to 14 hours a week.</td><td>The long stays: a base for two or three months at a time.</td></tr>
+  </table>
+
+  <div class="cols">
+    <div class="box warn">
+      <span class="t">The catch with Thailand: the clock</span>
+      7pm in the UK is 2am in Bangkok in winter. Weekday evening teaching from South East Asia means working through the night. Three ways round it:
+      <ul>
+        <li><b>Go in July and August.</b> Students are off school, so sessions can run at 10am UK time, which is 4pm in Bangkok.</li>
+        <li><b>In term time, stay within three hours of the UK:</b> southern Europe, Morocco, Turkey, Dubai, Cape Town.</li>
+        <li><b>From September 2027</b> move your own sessions to UK weekend mornings and let the mentors take weekday evenings.</li>
+      </ul>
+    </div>
+    <div class="box gold">
+      <span class="t">What to do with the two years</span>
+      <ul>
+        <li><b>Swim first.</b> The first scuba course needs a 200 metre swim and a 10 minute float. Start lessons in January.</li>
+        <li><b>Scuba:</b> the open water course is three to four days.</li>
+        <li><b>Skydiving:</b> one tandem jump to see if you love it, then the training course toward a licence.</li>
+        <li><b>Before any long stay:</b> a remote work visa (Thailand, Malaysia and Indonesia each have one), the tax residence question, and your GMC licence kept live if you want to locum. Your marketing says "NHS doctor", so that has to stay true or the wording changes.</li>
+        <li><b>Build what outlasts the trip:</b> a recorded method library and a team, so the business is something you can keep through specialty training.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="box dark">
+    <span class="t">What I need from you to sharpen this</span>
+    <div class="cols" style="gap:6mm">
+      <ul>
+        <li>How the £4,500 splits: mentorship families and at what price, Academy members.</li>
+        <li>Has anyone bought at £500 yet? Roughly how many of your last 20 calls enrolled?</li>
+        <li>Why the families who left gave up after a month or two, in their words.</li>
+        <li>The year groups of your current students.</li>
+      </ul>
+      <ul>
+        <li>The non-compete: who it is with, the end date, the wording.</li>
+        <li>The monthly ad budget you are comfortable with.</li>
+        <li>Is half-time A&amp;E confirmed, and from what date?</li>
+        <li>Is the 17 January Subject Accelerator cohort still running?</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot">Sources: your message of 29 November 2026; Ads Manager, MailerLite and Fathom figures recorded on 7 and 12 October 2026; the KCL workshop record of 31 October to 7 November 2026. Scenario rows are labelled as cases, not forecasts. Tax and legal points are questions for your accountant and a solicitor.</div>
+</section>
+
+</body>
+</html>
