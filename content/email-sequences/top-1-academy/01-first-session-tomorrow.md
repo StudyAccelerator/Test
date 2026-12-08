@@ -19,14 +19,14 @@ The first Top 1% Academy session is live on Zoom tomorrow, Wednesday 9 December,
 
 Hour one is the 80/20 rule: how to find the small slice of each subject that carries most of the marks. Hour two is the Hot Seat, so bring the one problem you most want fixed.
 
-Have your RAG list and a pen ready. Cameras off is completely fine.
+Have your RAG list and a pen ready. Cameras off is fine.
 
 The session is recorded, so if you can't make it live, you won't miss a thing.
 
 **Your community access**
-You'll be given access to the Top 1% Academy community tomorrow as well.
+You'll get your access to the Top 1% Academy community tomorrow too.
 
-If you've already requested access, I'll approve you tomorrow. If you haven't yet, [request it here](https://www.skool.com/top-1-academy-7066/about) with the same email you paid with.
+If you've already asked to join, I'll let you in tomorrow. If you haven't yet, [ask to join here](https://www.skool.com/top-1-academy-7066/about) with the same email you paid with.
 
 Thank you so much for your patience while I got everything ready. I wanted the founding group to start together, and I can't wait to get going with you.
 
