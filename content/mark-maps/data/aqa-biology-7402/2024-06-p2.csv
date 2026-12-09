@@ -1,0 +1,39 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,2,01,01.1,2,2,Knowledge,3.6.2,3.6.2.2,,2xAO1,,labelling neuromuscular junction structures,Y,Home,One of the four labels is an organelle (3.2.1.1); marking is banded so the part is kept whole in 3.6.2.2
+June 2024,2,01,01.2,4,3,Knowledge,3.6.2,3.6.2.2,,4xAO1,,"transmitter crossing junction, binding, membrane depolarisation",,,
+June 2024,2,01,01.2,4,1,Knowledge,3.6.3,,,4xAO1,,calcium release inside muscle fibre,Y,Home,"Last point filed under muscle contraction (3.6.3); rejected 3.6.2.2, the section the question is set in"
+June 2024,2,01,01.3,2,2,Knowledge,3.6.2,3.6.2.2,,2xAO1,,inhibitory synapse and hyperpolarisation,,,
+June 2024,2,02,02.1,2,2,Maths,MS,,3.6.3,2xAO2,"percentage, units, standard form",contracted myofibril length calculation,,,
+June 2024,2,02,02.2,1,1,Knowledge,3.6.3,,,1xAO1,,sarcomere band changes on contraction,,,
+June 2024,2,02,02.3,4,3,Knowledge,3.6.3,,,4xAO2,,fast versus slow fibre properties and respiration type,Y,Home,Points on respiration type and ATP yield also need 3.5.2; kept in 3.6.3 as the main section (rule 5)
+June 2024,2,02,02.3,4,1,Knowledge,3.1.2,,,4xAO2,,glycogen as a glucose store,Y,Home,Glycogen point filed under carbohydrates (3.1.2); rejected 3.6.4.2 (glycogenolysis) and 3.6.3
+June 2024,2,03,03.1,2,2,Data,3.5.1,,,2xAO3,,conclusions from absorption and photosynthesis rate graph,,,
+June 2024,2,03,03.2,2,2,Practical,PS,,3.5.1,2xAO2,variables (control variables),environmental variables to keep constant,Y,Home,"Practical versus topic: answers are the limiting factors of photosynthesis, so Knowledge 3.5.1 was the rejected alternative"
+June 2024,2,03,03.3,3,3,Knowledge,3.5.1,,,3xAO1,,light-independent reaction using light-dependent products,,,
+June 2024,2,04,04.1,2,2,Knowledge,3.7.1,,,2xAO2,,test cross to find genotype,Y,Home,"Main scheme is a genetic cross (3.7.1); the scheme also credits a gene technology route (3.8.4) as an alternative, not used"
+June 2024,2,04,04.2,1,1,Knowledge,3.7.1,,,1xAO2,,reasoning against sex linkage,,,
+June 2024,2,04,04.3,2,2,Maths,MS,,3.7.2,2xAO2,equation Hardy-Weinberg,heterozygote frequency calculation,,,
+June 2024,2,04,04.4,3,3,Knowledge,3.7.1,,,3xAO2,,dihybrid cross with lethal genotype,,,
+June 2024,2,05,05.1,5,5,Knowledge,3.7.4,,,5xAO1,,random quadrat sampling to estimate population size,,,
+June 2024,2,05,05.2,3,3,Knowledge,3.7.4,,,3xAO2,,interspecific competition for light and soil nutrients,Y,Home,Light point also needs 3.5.1 and nutrient point also needs 3.5.4 or 3.1.8; kept in 3.7.4 as the main section (rule 5)
+June 2024,2,05,05.3,2,2,Maths,MS,,3.7.4,2xAO2,"percentage, units",mass of viable seeds calculation,,,
+June 2024,2,06,06.1,5,5,Knowledge,3.6.1,3.6.1.3,,5xAO1,,myogenic heartbeat and coordination of chambers,,,
+June 2024,2,06,06.2,3,3,Maths,MS,,3.6.1.3,3xAO3,statistics P values and significance,interpreting probability values for risk factors,Y,Home,Maths versus Data: conclusions drawn from P values filed as statistics; rejected Data. Context 3.6.1.3 chosen over 3.3.4.1 (risk factor data)
+June 2024,2,07,07.1,2,2,Knowledge,3.8.4,3.8.4.3,,2xAO2,,predicting band pattern after restriction digests,Y,Detail,Subtopic: electrophoresis pattern (3.8.4.3) chosen over restriction enzyme cutting (3.8.4.1); same three-part section
+June 2024,2,07,07.2,2,2,Knowledge,3.8.4,3.8.4.3,,2xAO2,,sizing fragments against known standards,,,
+June 2024,2,07,07.3,1,1,Knowledge,3.8.4,3.8.4.1,,1xAO2,,fragment number from cutting circular DNA,,,
+June 2024,2,07,07.4,2,2,Knowledge,3.8.4,3.8.4.1,,2xAO1,,enzymes used to insert gene into plasmid,,,
+June 2024,2,08,08.1,2,2,Knowledge,3.6.1,3.6.1.1,,2xAO2,,"IAA, wall loosening and cell elongation",Y,Detail,Knowledge versus Data: first point can be earned by describing the graph trend; Data in 3.6.1.1 rejected because marks are AO2 explanation
+June 2024,2,08,08.2,2,2,Maths,MS,,3.6.1.1,2xAO2,"percentage change, graph read, significant figures",percentage increase in growth from graph,,,
+June 2024,2,08,08.3,1,1,Practical,PS,,3.6.1.1,1xAO2,RP3 dilution series,making a hundredfold dilution from stock,,,
+June 2024,2,08,08.4,5,5,Practical,PS,,3.6.1.1,5xAO2,"method design, controls, variables",designing growth factor concentration investigation,,,
+June 2024,2,09,09.1,2,2,Knowledge,3.6.4,3.6.4.2,,2xAO2,,differences between type I and type II diabetes,,,
+June 2024,2,09,09.2,3,3,Practical,PS,,3.6.4.2,3xAO3,"controls, sample size, random selection",design features supporting validity of a trial,Y,Home,Practical versus Data: explaining why design features were used filed as Practical; rejected Data in 3.6.4.2 (marks are AO3)
+June 2024,2,09,09.3,2,2,Maths,MS,,3.6.4.2,2xAO2,percentage,difference in volunteer numbers from percentages,,,
+June 2024,2,09,09.4,4,4,Data,3.6.4,3.6.4.2,,4xAO3,,evaluating trial results on diabetes remission,Y,Detail,"max rule: 9 points for 4 marks; 8 are Data, the one point on lack of a statistical test would be MS but gets no whole mark in proportion"
+June 2024,2,10,10.1,2,2,Knowledge,3.7.3,,,2xAO2,,sources of variation in phenotype,Y,Home,"max rule: 6 points for 2 marks; 5 sit in 3.7.3, the epigenetics point (3.8.2.2) gets no whole mark. Meiosis points could also be 3.4.3"
+June 2024,2,10,10.2,2,2,Knowledge,3.7.3,,,2xAO2,,selective advantage of camouflage,Y,Home,"Two sections fit: 3.7.3 (selective advantage, predation) chosen; rejected 3.4.4 (adaptation)"
+June 2024,2,10,10.3,5,5,Data,3.7.3,,,5xAO3,,evaluating a claim about selection and speciation,Y,Detail,"Knowledge versus Data: AO3 evaluation of a conclusion filed as Data, though most points are applied speciation knowledge; same section either way"
+June 2024,2,10,10.4,3,2,Knowledge,3.4.7,,,3xAO2,,comparing DNA to show genetic distinctness,Y,Home,Two sections fit: comparing base sequences filed in 3.4.7; rejected 3.8.4.3 (banding comparison alternative) and 3.8.3
+June 2024,2,10,10.4,3,1,Knowledge,3.8.3,,,3xAO2,,automation of modern sequencing methods,Y,Home,Point has OR alternatives in other sections; filed by its first alternative (3.8.3); rejected 3.8.4.1 (PCR) and 3.8.4.3
+June 2024,2,10,10.5,3,3,Knowledge,3.7.4,,,"1xAO1,2xAO2",,mark-release-recapture precautions and formula,Y,Home,Maths versus topic: stating the formula kept as Knowledge in 3.7.4 because no calculation is done; rejected MS for that one point

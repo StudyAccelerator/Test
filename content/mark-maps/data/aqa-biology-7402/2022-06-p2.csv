@@ -1,0 +1,44 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,2,01,01.1,2,2,Knowledge,3.5.3,,,2xAO1,,"biomass terms: organic compounds, respiration, carbon, calorimetry",,,
+June 2022,2,01,01.2,6,6,Knowledge,3.5.1,,,6xAO1,,Calvin cycle steps,,,
+June 2022,2,02,02.1,1,1,Knowledge,3.5.3,,,1xAO1,,recall consumer net production equation,Y,Home,"Maths versus topic: only picking the spec equation, no calculation, so kept in 3.5.3; rejected MS"
+June 2022,2,02,02.2,1,1,Maths,MS,,3.5.3,1xAO2,percentage,percentage of a percentage from herd table,,,
+June 2022,2,02,02.3,2,2,Maths,MS,,3.5.3,2xAO2,percentage,change in cow numbers from totals and percentages,,,
+June 2022,2,02,02.4,2,2,Knowledge,3.5.3,,,2xAO2,,energy losses between trophic levels in farming,,,
+June 2022,2,03,03.1,2,2,Practical,PS,,3.5.4,2xAO2,variables: controlled variables for bacterial cultures,naming variables to keep constant,,,
+June 2022,2,03,03.2,3,3,Data,3.5.4,,,3xAO3,,judging inhibition claim from enzyme activity table,Y,Home,Two sections fit: data on a nitrogen-fixation enzyme filed under 3.5.4 where the question is set; rejected 3.1.4.2 (enzyme inhibition)
+June 2022,2,03,03.3,2,2,Knowledge,3.1.6,,,2xAO2,,ATP saved is free for other cell processes,Y,Home,Two sections fit: marks earned with ATP-use ideas so 3.1.6; rejected 3.5.4 (nitrogen fixation setting) and 3.5.2 (one alternative mentions respiration)
+June 2022,2,04,04.1,1,1,Knowledge,3.5.2,,,1xAO1,,step unique to anaerobic respiration,,,
+June 2022,2,04,04.2,3,1,Knowledge,3.5.2,,,3xAO2,,aerobic respiration consumes oxygen,Y,Home,"Practical versus topic: first point is respiration biology (3.5.2), other two are how the respirometer works (PS); alternative rejected was all 3 marks to PS"
+June 2022,2,04,04.2,3,2,Practical,PS,,3.5.2,3xAO2,"apparatus: how a respirometer works (CO2 absorbent, pressure fall)",why respirometer liquid moves,Y,Home,Practical versus topic: see other row for this part; alternative rejected was all 3 marks to PS
+June 2022,2,04,04.3,2,2,Practical,PS,,3.5.2,2xAO2,apparatus: respirometer measurements needed for a volume,measurements needed to get volume of gas,,,
+June 2022,2,04,04.4,3,3,Practical,PS,,3.5.2,3xAO3,method step: modifying respirometer to find CO2 output,adapting respirometer method to measure carbon dioxide,Y,Home,"Practical versus Maths: third point describes taking a difference between two readings; treated as method design, rejected MS"
+June 2022,2,04,04.5,1,1,Maths,MS,,3.5.2,1xAO2,rate,oxygen uptake per gram per hour,,,
+June 2022,2,05,05.1,3,3,Data,3.7.3,,,3xAO3,,reading species ranges from a distribution map,Y,Home,Two sections fit: map sets up the speciation question so 3.7.3; rejected 3.7.4 (distribution of populations)
+June 2022,2,05,05.2,5,5,Knowledge,3.7.3,,,"3xAO1,2xAO2",,allopatric speciation sequence,,,
+June 2022,2,05,05.3,1,1,Knowledge,3.7.4,,,1xAO3,,mark-release-recapture assumption about marking,,,
+June 2022,2,05,05.4,1,1,Maths,MS,,3.7.4,1xAO2,equation: mark-release-recapture (rearranged),rearranging recapture equation for marked recaptures,Y,Home,Maths versus topic: a calculation so MS; rejected 3.7.4 Knowledge (recapture method is taught content there)
+June 2022,2,06,06.1,1,1,Knowledge,3.7.1,,,1xAO2,,ABO genotypes from a pedigree,,,
+June 2022,2,06,06.2,2,2,Knowledge,3.7.1,,,2xAO2,,pedigree evidence for dominance,,,
+June 2022,2,06,06.3,2,2,Knowledge,3.7.1,,,2xAO2,,probability from dihybrid cross including sex,,,
+June 2022,2,06,06.4,1,1,Maths,MS,,3.7.2,1xAO2,equation: Hardy-Weinberg (allele frequencies sum to 1),third allele frequency by subtraction,Y,Home,"Maths versus topic: simple subtraction resting on the allele-frequency idea; filed MS as a calculation, rejected 3.7.2 Knowledge"
+June 2022,2,06,06.5,2,2,Maths,MS,,3.7.2,2xAO2,statistics test: chi-squared and degrees of freedom,choosing statistical test and degrees of freedom,,,
+June 2022,2,06,06.6,2,2,Knowledge,3.7.2,,,2xAO2,,Hardy-Weinberg assumptions not met,,,
+June 2022,2,07,07.1,2,2,Knowledge,3.6.2,3.6.2.2,,2xAO1,,why synapses transmit one way,,,
+June 2022,2,07,07.2,2,2,Knowledge,3.6.2,3.6.2.2,,2xAO2,,temporal summation,,,
+June 2022,2,07,07.3,2,2,Knowledge,3.6.2,3.6.2.2,,2xAO2,,blocked receptors at neuromuscular junction,,,
+June 2022,2,07,07.4,3,3,Knowledge,3.6.2,3.6.2.2,,"1xAO1,2xAO2",,effect of an acetylcholinesterase inhibitor at the junction,,,
+June 2022,2,08,08.1,2,2,Maths,MS,,3.6.4.2,2xAO2,"units, standard form","dose from body mass, in standard form",,,
+June 2022,2,08,08.2,1,1,Practical,PS,,3.6.4.2,1xAO2,method step: dosing per unit body mass,reason for scaling dose to body mass,,,
+June 2022,2,08,08.3,5,2,Maths,MS,,3.6.4.2,5xAO3,statistics SD: overlap of 2xSD ranges and significance,SD overlap and significance of group difference,Y,Home,"max rule: 5 marks from 6 points (2 statistics, 4 data) gives shares of 1.7 and 3.3, so Maths 2, Data 3."
+June 2022,2,08,08.3,5,3,Data,3.6.4,3.6.4.2,,5xAO3,,evaluating rat model of type II diabetes,Y,Home,"max rule: shares of 3.3 and 1.7 give Data 3 of the 5 marks. Also Knowledge versus Data: two points state type II diabetes facts used to judge the claim, kept as Data (evaluation, AO3); rejected Knowledge in the same section."
+June 2022,2,08,08.4,2,2,Knowledge,3.6.4,3.6.4.2,,2xAO3,,features of type II diabetes versus pancreatic damage,Y,Detail,"max rule (2 from 4 points: 3 Knowledge, 1 Data, whole marks go to Knowledge); also Knowledge versus Data: marked AO3 but earned by recalling type II diabetes biology, rejected Data in the same section"
+June 2022,2,09,09.1,1,1,Knowledge,3.6.4,3.6.4.3,,1xAO1,,gland releasing ADH,,,
+June 2022,2,09,09.2,2,2,Knowledge,3.6.4,3.6.4.3,,2xAO2,,consequences of low ADH,,,
+June 2022,2,09,09.3,3,3,Knowledge,3.6.4,3.6.4.3,,3xAO1,,ADH action on collecting duct,,,
+June 2022,2,10,10.1,3,2,Knowledge,3.8.1,,,3xAO2,,mutation alters base sequence and protein structure,Y,Home,Two sections fit: first two points are gene-mutation biology (3.8.1); alternative rejected was all 3 marks to 3.8.2.3; 3.4.3 and 3.1.4.1 also touch the protein-structure point
+June 2022,2,10,10.1,3,1,Knowledge,3.8.2,3.8.2.3,,3xAO2,,faulty tumour suppressor leads to uncontrolled division,Y,Home,Two sections fit: see other row for this part; alternative rejected was all 3 marks here
+June 2022,2,10,10.2,4,4,Knowledge,3.8.4,3.8.4.2,,"3xAO1,1xAO2",,"screening DNA with PCR, electrophoresis and probes",Y,Detail,"Subtopic choice: filed 3.8.4.2 (screening with probes) but points also draw on 3.8.4.1 (PCR, restriction enzymes) and 3.8.4.3 (electrophoresis); all inside 3.8.4"
+June 2022,2,10,10.3,3,3,Knowledge,3.8.2,3.8.2.2,,3xAO2,,oestrogen-like drug blocking receptor and transcription,Y,Detail,Subtopic choice: mechanism is oestrogen and transcription factors (3.8.2.2); rejected 3.8.2.3 (oestrogen and breast cancer); same three-part section
+June 2022,2,10,10.4,2,2,Data,3.8.2,3.8.2.3,,2xAO2,,why a raised blood marker is not conclusive,Y,Home,"Knowledge versus Data: marks come from judging a test result using the passage, not recalled biology, so Data; rejected Knowledge (AO2). Section: cancer passage so 3.8.2.3; rejected 3.8.4.2 (medical diagnosis)"
+June 2022,2,10,10.5,3,3,Knowledge,3.8.2,3.8.2.2,,"1xAO1,2xAO2",,reversing epigenetic changes: methylation and acetylation,Y,Detail,Subtopic choice: epigenetics and treatment sits in 3.8.2.2; two of four points concern methylation of cancer genes (3.8.2.3); same three-part section

@@ -1,0 +1,469 @@
+{
+ "key": "aqa-biology-7402",
+ "board": "AQA",
+ "subject": "Biology",
+ "spec_code": "7402",
+ "title": "AQA A-level Biology",
+ "spec_label": "AQA A-level Biology (7402)",
+ "modules": {
+  "3.1": "Biological molecules",
+  "3.2": "Cells",
+  "3.3": "Organisms exchange substances with their environment",
+  "3.4": "Genetic information, variation and relationships between organisms",
+  "3.5": "Energy transfers in and between organisms",
+  "3.6": "Organisms respond to changes in their internal and external environments",
+  "3.7": "Genetics, populations, evolution and ecosystems",
+  "3.8": "The control of gene expression"
+ },
+ "topics": [
+  {
+   "code": "3.1.1",
+   "name": "Monomers and polymers",
+   "spec": "Monomers and polymers"
+  },
+  {
+   "code": "3.1.2",
+   "name": "Carbohydrates",
+   "spec": "Carbohydrates"
+  },
+  {
+   "code": "3.1.3",
+   "name": "Lipids",
+   "spec": "Lipids"
+  },
+  {
+   "code": "3.1.4",
+   "name": "Proteins and enzymes",
+   "spec": "Proteins",
+   "subs": [
+    {
+     "code": "3.1.4.1",
+     "name": "Proteins",
+     "spec": "General properties of proteins"
+    },
+    {
+     "code": "3.1.4.2",
+     "name": "Enzymes",
+     "spec": "Many proteins are enzymes"
+    }
+   ]
+  },
+  {
+   "code": "3.1.5",
+   "name": "DNA, RNA and DNA replication",
+   "spec": "Nucleic acids are important information-carrying molecules",
+   "subs": [
+    {
+     "code": "3.1.5.1",
+     "name": "DNA and RNA structure",
+     "spec": "Structure of DNA and RNA"
+    },
+    {
+     "code": "3.1.5.2",
+     "name": "DNA replication",
+     "spec": "DNA replication"
+    }
+   ]
+  },
+  {
+   "code": "3.1.6",
+   "name": "ATP",
+   "spec": "ATP"
+  },
+  {
+   "code": "3.1.7",
+   "name": "Water",
+   "spec": "Water"
+  },
+  {
+   "code": "3.1.8",
+   "name": "Inorganic ions",
+   "spec": "Inorganic ions"
+  },
+  {
+   "code": "3.2.1",
+   "name": "Cell structure and microscopy",
+   "spec": "Cell structure",
+   "subs": [
+    {
+     "code": "3.2.1.1",
+     "name": "Eukaryotes",
+     "spec": "Structure of eukaryotic cells"
+    },
+    {
+     "code": "3.2.1.2",
+     "name": "Prokaryotes, viruses",
+     "spec": "Structure of prokaryotic cells and of viruses"
+    },
+    {
+     "code": "3.2.1.3",
+     "name": "Studying cells",
+     "spec": "Methods of studying cells"
+    }
+   ]
+  },
+  {
+   "code": "3.2.2",
+   "name": "Mitosis and the cell cycle",
+   "spec": "All cells arise from other cells"
+  },
+  {
+   "code": "3.2.3",
+   "name": "Transport across cell membranes",
+   "spec": "Transport across cell membranes"
+  },
+  {
+   "code": "3.2.4",
+   "name": "Immune system",
+   "spec": "Cell recognition and the immune system"
+  },
+  {
+   "code": "3.3.1",
+   "name": "Surface area to volume ratio",
+   "spec": "Surface area to volume ratio"
+  },
+  {
+   "code": "3.3.2",
+   "name": "Gas exchange",
+   "spec": "Gas exchange"
+  },
+  {
+   "code": "3.3.3",
+   "name": "Digestion and absorption",
+   "spec": "Digestion and absorption"
+  },
+  {
+   "code": "3.3.4",
+   "name": "Mass transport",
+   "spec": "Mass transport",
+   "subs": [
+    {
+     "code": "3.3.4.1",
+     "name": "In animals",
+     "spec": "Mass transport in animals"
+    },
+    {
+     "code": "3.3.4.2",
+     "name": "In plants",
+     "spec": "Mass transport in plants"
+    }
+   ]
+  },
+  {
+   "code": "3.4.1",
+   "name": "DNA, genes and chromosomes",
+   "spec": "DNA, genes and chromosomes"
+  },
+  {
+   "code": "3.4.2",
+   "name": "DNA and protein synthesis",
+   "spec": "DNA and protein synthesis"
+  },
+  {
+   "code": "3.4.3",
+   "name": "Mutation and meiosis",
+   "spec": "Genetic diversity can arise as a result of mutation or during meiosis"
+  },
+  {
+   "code": "3.4.4",
+   "name": "Natural selection and adaptation",
+   "spec": "Genetic diversity and adaptation"
+  },
+  {
+   "code": "3.4.5",
+   "name": "Species and taxonomy",
+   "spec": "Species and taxonomy"
+  },
+  {
+   "code": "3.4.6",
+   "name": "Biodiversity within a community",
+   "spec": "Biodiversity within a community"
+  },
+  {
+   "code": "3.4.7",
+   "name": "Investigating diversity",
+   "spec": "Investigating diversity"
+  },
+  {
+   "code": "3.5.1",
+   "name": "Photosynthesis",
+   "spec": "Photosynthesis"
+  },
+  {
+   "code": "3.5.2",
+   "name": "Respiration",
+   "spec": "Respiration"
+  },
+  {
+   "code": "3.5.3",
+   "name": "Energy and ecosystems",
+   "spec": "Energy and ecosystems"
+  },
+  {
+   "code": "3.5.4",
+   "name": "Nutrient cycles",
+   "spec": "Nutrient cycles"
+  },
+  {
+   "code": "3.6.1",
+   "name": "Stimuli and response",
+   "spec": "Stimuli, both internal and external, are detected and lead to a response",
+   "subs": [
+    {
+     "code": "3.6.1.1",
+     "name": "Survival and response",
+     "spec": "Survival and response"
+    },
+    {
+     "code": "3.6.1.2",
+     "name": "Receptors",
+     "spec": "Receptors"
+    },
+    {
+     "code": "3.6.1.3",
+     "name": "Control of heart rate",
+     "spec": "Control of heart rate"
+    }
+   ]
+  },
+  {
+   "code": "3.6.2",
+   "name": "Nervous coordination",
+   "spec": "Nervous coordination",
+   "subs": [
+    {
+     "code": "3.6.2.1",
+     "name": "Nerve impulses",
+     "spec": "Nerve impulses"
+    },
+    {
+     "code": "3.6.2.2",
+     "name": "Synapses",
+     "spec": "Synaptic transmission"
+    }
+   ]
+  },
+  {
+   "code": "3.6.3",
+   "name": "Skeletal muscles",
+   "spec": "Skeletal muscles are stimulated to contract by nerves and act as effectors"
+  },
+  {
+   "code": "3.6.4",
+   "name": "Homeostasis",
+   "spec": "Homeostasis is the maintenance of a stable internal environment",
+   "subs": [
+    {
+     "code": "3.6.4.1",
+     "name": "Negative feedback",
+     "spec": "Principles of homeostasis and negative feedback"
+    },
+    {
+     "code": "3.6.4.2",
+     "name": "Blood glucose",
+     "spec": "Control of blood glucose concentration"
+    },
+    {
+     "code": "3.6.4.3",
+     "name": "Kidney and water potential",
+     "spec": "Control of blood water potential"
+    }
+   ]
+  },
+  {
+   "code": "3.7.1",
+   "name": "Inheritance",
+   "spec": "Inheritance"
+  },
+  {
+   "code": "3.7.2",
+   "name": "Populations (Hardy-Weinberg)",
+   "spec": "Populations"
+  },
+  {
+   "code": "3.7.3",
+   "name": "Evolution and speciation",
+   "spec": "Evolution may lead to speciation"
+  },
+  {
+   "code": "3.7.4",
+   "name": "Populations in ecosystems",
+   "spec": "Populations in ecosystems"
+  },
+  {
+   "code": "3.8.1",
+   "name": "Gene mutations",
+   "spec": "Alteration of the sequence of bases in DNA can alter the structure of proteins"
+  },
+  {
+   "code": "3.8.2",
+   "name": "Gene expression",
+   "spec": "Gene expression is controlled by a number of features",
+   "subs": [
+    {
+     "code": "3.8.2.1",
+     "name": "Stem cells",
+     "spec": "Most of a cell's DNA is not translated"
+    },
+    {
+     "code": "3.8.2.2",
+     "name": "Control of transcription",
+     "spec": "Regulation of transcription and translation"
+    },
+    {
+     "code": "3.8.2.3",
+     "name": "Cancer",
+     "spec": "Gene expression and cancer"
+    }
+   ]
+  },
+  {
+   "code": "3.8.3",
+   "name": "Using genome projects",
+   "spec": "Using genome projects"
+  },
+  {
+   "code": "3.8.4",
+   "name": "Gene technologies",
+   "spec": "Gene technologies allow the study and alteration of gene function",
+   "subs": [
+    {
+     "code": "3.8.4.1",
+     "name": "Recombinant DNA",
+     "spec": "Recombinant DNA technology"
+    },
+    {
+     "code": "3.8.4.2",
+     "name": "Medical diagnosis",
+     "spec": "Differences in DNA between individuals of the same species can be exploited for identification and diagnosis of heritable conditions"
+    },
+    {
+     "code": "3.8.4.3",
+     "name": "Genetic fingerprinting",
+     "spec": "Genetic fingerprinting"
+    }
+   ]
+  }
+ ],
+ "paper_types": {
+  "1": {
+   "total": 91,
+   "covers": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4"
+   ],
+   "covers_label": "sections 3.1 to 3.4"
+  },
+  "2": {
+   "total": 91,
+   "covers": [
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8"
+   ],
+   "covers_label": "sections 3.5 to 3.8"
+  },
+  "3": {
+   "total": 78,
+   "covers": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8"
+   ],
+   "covers_label": "the whole specification"
+  }
+ },
+ "papers": [
+  {
+   "file": "2022-06-p1.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "1",
+   "qp": "AQA-74021-QP-JUN22-CR.PDF",
+   "ms": "AQA-74021-MS-JUN22.PDF",
+   "note": "Question paper is AQA's copyright-redacted version"
+  },
+  {
+   "file": "2022-06-p2.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "2",
+   "qp": "AQA-74022-QP-JUN22.PDF",
+   "ms": "AQA-74022-MS-JUN22.PDF",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p3.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "3",
+   "qp": "AQA-74023-QP-JUN22-CR.PDF",
+   "ms": "AQA-74023-MS-JUN22.PDF",
+   "note": "Question paper is AQA's copyright-redacted version"
+  },
+  {
+   "file": "2023-06-p1.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "1",
+   "qp": "AQA-74021-QP-JUN23.PDF",
+   "ms": "AQA-74021-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p2.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "2",
+   "qp": "AQA-74022-QP-JUN23.PDF",
+   "ms": "AQA-74022-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p3.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "3",
+   "qp": "AQA-74023-QP-JUN23.PDF",
+   "ms": "AQA-74023-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p1.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "1",
+   "qp": "AQA-74021-QP-JUN24-CR.PDF",
+   "ms": "AQA-74021-MS-JUN24.PDF",
+   "note": "Question paper is AQA's copyright-redacted version"
+  },
+  {
+   "file": "2024-06-p2.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "2",
+   "qp": "AQA-74022-QP-JUN24.PDF",
+   "ms": "AQA-74022-MS-JUN24.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p3.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "3",
+   "qp": "AQA-74023-QP-JUN24-CR.PDF",
+   "ms": "AQA-74023-MS-JUN24.PDF",
+   "note": "Question paper is AQA's copyright-redacted version"
+  }
+ ],
+ "source_note": "Question papers and mark schemes downloaded from AQA's public assessment resources page for A-level Biology 7402 (aqa.org.uk), December 2026.",
+ "edition": "Pilot"
+}

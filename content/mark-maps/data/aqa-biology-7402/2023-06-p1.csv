@@ -1,0 +1,45 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,1,01,01.1,2,2,Knowledge,3.2.1,3.2.1.2,,2xAO1,,virus particle structural features and one function,,,
+June 2023,1,01,01.2,2,2,Knowledge,3.2.1,3.2.1.2,,2xAO1,,why viruses are acellular and non-living,,,
+June 2023,1,01,01.3,1,1,Knowledge,3.2.4,,,1xAO1,,why antibiotics do not work on viruses,Y,Home,"Two sections fit: spec lists this statement under 3.2.4, so filed there; rejected 3.2.1.2 (the virus-structure question it sits in)."
+June 2023,1,02,02.1,3,3,Knowledge,3.1.2,,,3xAO2,,cellulose structure applied to a similar polysaccharide,,,
+June 2023,1,02,02.2,2,2,Knowledge,3.3.2,,,2xAO1,,tracheole adaptation for insect gas exchange,,,
+June 2023,1,02,02.3,3,3,Knowledge,3.3.4,3.3.4.2,,3xAO1,,cohesion-tension water transport in xylem,Y,Home,One marking point (cohesion from hydrogen bonding between water molecules) also fits 3.1.7; kept in 3.3.4.2 as the section the question is set in.
+June 2023,1,03,03.1,1,1,Knowledge,3.2.1,3.2.1.1,,1xAO1,,identifying a eukaryotic organelle from a cell diagram,,,
+June 2023,1,03,03.2,2,2,Knowledge,3.2.1,3.2.1.1,,2xAO1,,Golgi apparatus functions,,,
+June 2023,1,03,03.3,1,1,Data,3.4.5,,,1xAO3,,reading branching order from a phylogenetic tree,,,
+June 2023,1,03,03.4,1,1,Maths,MS,,none,1xAO2,percentage,percentage of a percentage of disease cases,Y,Detail,"Context uncertain: disease case numbers belong to no spec section, so context set to none; rejected 3.4.4 (the neighbouring part's section)."
+June 2023,1,03,03.5,4,4,Knowledge,3.4.4,,,"2xAO1,2xAO2",,natural selection raising a resistance allele's frequency,,,
+June 2023,1,04,04.1,3,1,Knowledge,3.3.3,,,3xAO2,,lost microvilli reduce absorption in ileum,Y,Home,Two sections fit: the surface area or carrier protein point also fits 3.2.3; kept in 3.3.3 as the section the question is set in. Rejected alternative: all three marks in 3.2.3.
+June 2023,1,04,04.1,3,2,Knowledge,3.2.3,,,3xAO2,,water potential and osmosis across ileum cells,Y,Home,Two sections fit: the osmosis points are 3.2.3 biology inside a 3.3.3 question; rejected filing them under 3.3.3.
+June 2023,1,04,04.2,3,1,Knowledge,3.2.4,,,"1xAO1,2xAO2",,how antibodies act against a toxin,,,
+June 2023,1,04,04.2,3,2,Data,3.2.4,,,"1xAO1,2xAO2",,antibody level graph used to choose patients,Y,Detail,"Knowledge versus Data: these two points come from reading the graph, so Data, although the mark scheme labels them AO2; rejected Knowledge. Same topic home either way."
+June 2023,1,04,04.3,3,3,Knowledge,3.3.3,,,3xAO1,,protein digestion by peptidases,,,
+June 2023,1,05,05.1,3,3,Practical,PS,,3.4.4,3xAO1,RP6 aseptic technique; method step,aseptic transfer and spreading of bacteria,,,
+June 2023,1,05,05.2,2,2,Maths,MS,,3.4.4,2xAO3,volume; rearranging equation,cylinder volume equation rearranged for depth,,,
+June 2023,1,05,05.3,2,2,Practical,PS,,3.4.4,2xAO3,RP6 antimicrobials; controls,what positive and negative controls contain,,,
+June 2023,1,05,05.4,1,1,Maths,MS,,3.4.4,1xAO2,mean; median,median and mean of clear zone diameters,,,
+June 2023,1,05,05.5,2,2,Maths,MS,,3.4.4,2xAO3,statistics SD,mean plus or minus two SD ranges and overlap,,,
+June 2023,1,06,06.1,2,2,Knowledge,3.4.2,,,2xAO1,,definitions of genome and proteome,,,
+June 2023,1,06,06.2,3,2,Data,3.2.1,3.2.1.3,,3xAO3,,optical microscope limits when observing flagella,Y,Home,"max rule: 3 marks from 6 points; 4 points are microscopy limits (3.2.1.3), 2 are classification (3.4.5). Rejected alternative: all 3 marks as Data in 3.4.5, the question's context. Knowledge was also possible for the resolution point."
+June 2023,1,06,06.2,3,1,Data,3.4.5,,,3xAO3,,whether flagella can reliably separate bacterial species,Y,Home,max rule: share of 3 marks from 6 points. The point that some bacteria lack flagella could also be 3.2.1.2; kept in 3.4.5.
+June 2023,1,06,06.3,1,1,Knowledge,3.4.5,,,1xAO1,,newer evidence leading to reclassification of species,Y,Home,Two sections fit: sequencing comparisons also sit in 3.4.7 and the electron microscope alternative in 3.2.1.3; kept in 3.4.5 as the question is about naming and classification.
+June 2023,1,06,06.4,2,2,Maths,MS,,3.2.1.3,2xAO2,magnification; units,magnification from measured image and actual length,,,
+June 2023,1,07,07.1,3,2,Data,3.3.4,3.3.4.1,,"1xAO2,2xAO3",,reading loading and unloading from dissociation curves,Y,Detail,Knowledge versus Data: the two AO3 points are read from the curves (Data); rejected treating the whole part as Knowledge.
+June 2023,1,07,07.1,3,1,Knowledge,3.3.4,3.3.4.1,,"1xAO2,2xAO3",,haemoglobin oxygen affinity explaining curve position,Y,Detail,Knowledge versus Data: the affinity point is the AO2 mark and treated as Knowledge; rejected Data. Same topic home either way.
+June 2023,1,07,07.2,3,3,Data,3.3.4,3.3.4.1,,3xAO3,,evaluating a conclusion from modelled exposure data,Y,Detail,"max rule: 3 marks from 8 points; 7 are Data, 1 (no statistical test) would be MS and gets no whole mark after sharing. Context could also be 3.3.2; kept 3.3.4.1 because the data are about haemoglobin."
+June 2023,1,08,08.1,2,2,Data,3.2.2,,,2xAO3,,identifying blocked cytokinesis from cell drawings,Y,Detail,Knowledge versus Data: the second point applies knowledge of cytokinesis; kept as Data because both marks are AO3 evidence interpretation. Rejected a 1 Data plus 1 Knowledge split.
+June 2023,1,08,08.2,3,3,Knowledge,3.1.4,3.1.4.2,,"1xAO1,2xAO2",,non-competitive inhibition of an enzyme,,,
+June 2023,1,08,08.3,3,3,Knowledge,3.2.2,,,3xAO2,,drug concentration effect on cancer cell numbers explained,Y,Home,"Two sections fit: each point can also be earned through enzyme inhibition (3.1.4.2); kept in 3.2.2 as the question is about cell division in cancer. Also Knowledge versus Data: explanations treated as Knowledge, Data rejected."
+June 2023,1,08,08.4,2,2,Maths,MS,,3.2.2,2xAO2,graph read; units,mass from graph concentrations and a volume,,,
+June 2023,1,09,09.1,2,2,Knowledge,3.2.4,,,2xAO2,,how an ELISA test line forms,Y,Home,One marking point (enzyme acting on substrate to give colour) also fits 3.1.4.2; kept in 3.2.4 because ELISA is taught there.
+June 2023,1,09,09.2,1,1,Knowledge,3.2.4,,,1xAO3,,purpose of the control line in ELISA,Y,Home,"Practical versus topic: this is a control, which is normally PS, but ELISA stays with 3.2.4 under the rulebook; rejected PS with context 3.2.4."
+June 2023,1,09,09.3,2,1,Knowledge,3.2.2,,,2xAO2,,tumour cells dividing without control,Y,Home,"Two sections fit: uncontrolled division is 3.2.2 biology, but the point sits in a monoclonal antibody question; rejected keeping it in 3.2.4."
+June 2023,1,09,09.3,2,1,Knowledge,3.2.4,,,2xAO2,,B cells as the source of antibody,,,
+June 2023,1,09,09.4,1,1,Knowledge,3.2.4,,,1xAO3,,ethics of using animals to make monoclonal antibodies,Y,Home,"Practical versus topic and Knowledge versus Data: ethics of a method is normally PS, but the spec teaches monoclonal antibody ethics in 3.2.4; rejected PS and rejected Data (it is AO3)."
+June 2023,1,09,09.5,3,3,Data,3.2.4,,,3xAO3,,comparing diagnostic tests from a results table,,,
+June 2023,1,09,09.6,2,2,Knowledge,3.3.4,3.3.4.1,,2xAO2,,plasma protein loss and tissue fluid return,,,
+June 2023,1,10,10.1,5,5,Knowledge,3.1.4,3.1.4.1,,5xAO1,,levels of protein structure and their bonds,,,
+June 2023,1,10,10.2,6,4,Knowledge,3.1.5,3.1.5.1,,6xAO1,,DNA nucleotide and double helix structure,Y,Home,"max rule: 6 marks from 7 points; 5 points are DNA structure, 2 are chromosome structure, giving shares of 4.3 and 1.7, so 4 and 2."
+June 2023,1,10,10.2,6,2,Knowledge,3.4.1,,,6xAO1,,chromosome made of DNA with histones,Y,Home,max rule: shares of 4.3 and 1.7 give this home 2 of the 6 marks. The chromatids and centromere point also fits 3.2.2; kept in 3.4.1 as chromosome structure.
+June 2023,1,10,10.3,4,4,Knowledge,3.4.3,,,4xAO1,,meiosis and fertilisation as sources of variation,,,
