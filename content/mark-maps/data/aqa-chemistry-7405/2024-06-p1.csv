@@ -1,0 +1,58 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,1,01,01.1,3,3,Knowledge,3.1.1,3.1.1.1,,3xAO1,,identify atom from old model; modern atomic model,,,
+June 2024,1,01,01.2,3,2,Knowledge,3.1.2,3.1.2.1,,"2xAO1,1xAO3",,definition of relative atomic mass,,,
+June 2024,1,01,01.2,3,1,Knowledge,3.2.1,3.2.1.1,,"2xAO1,1xAO3",,proton number fixes Periodic Table position,Y,Home,"Ordering two elements by proton number: filed under 3.2.1.1 (position in the table set by proton number); rejected 3.1.1.1 (atomic number, outer electrons)."
+June 2024,1,01,01.3,1,1,Knowledge,3.1.1,3.1.1.2,,1xAO1,,electron impact ionisation equation,,,
+June 2024,1,01,01.4,5,5,Calculation,3.1.1,3.1.1.2,,"4xAO2,1xAO3",time of flight,"ion mass, molar mass and mass number from flight data",,,
+June 2024,1,01,01.5,1,1,Knowledge,3.1.1,3.1.1.2,,1xAO1,,kinetic energy of isotope ions after acceleration,,,
+June 2024,1,02,02.1,1,1,Practical,PS,,3.1.2.5,1xAO3,"RP1 volumetric analysis, method step",why solution is left until saturated,Y,Detail,Context code only: used 3.1.2.5 (titration experiment) for 02.1 to 02.4; rejected 3.2.2 (Group 2 hydroxide solubility) as the context.
+June 2024,1,02,02.2,1,1,Practical,PS,,3.1.2.5,1xAO3,"RP1 volumetric analysis, method step",why undissolved solid is filtered off before titrating,,,
+June 2024,1,02,02.3,1,1,Practical,PS,,3.1.2.5,1xAO2,"RP1 volumetric analysis, method step",why the filtrate flask is stoppered,,,
+June 2024,1,02,02.4,1,1,Practical,PS,,3.1.2.5,1xAO3,"RP1 volumetric analysis, apparatus",reading a pipette meniscus at the line,,,
+June 2024,1,02,02.5,6,1,Knowledge,3.1.2,3.1.2.5,,6xAO2,,balanced equation for hydroxide plus acid,Y,Home,"Equation point credited separately from the sum: filed under 3.1.2.5 (balanced equations, same home as the titration); rejected 3.2.2 (Group 2 hydroxide as a base)."
+June 2024,1,02,02.5,6,1,Maths,MS,,3.1.2.5,6xAO2,mean of concordant titres,mean titre from concordant results,Y,Home,"Mean titre has its own answer line and its own point, so MS per the rulebook; rejected Calculation in 3.1.2 as the first step of the titration sum."
+June 2024,1,02,02.5,6,4,Calculation,3.1.2,3.1.2.5,,6xAO2,titration,solubility in g per 100 cm3 from titre,,,
+June 2024,1,03,03.1,2,2,Knowledge,3.2.5,3.2.5.2,,2xAO2,,structure and charge of bidentate ligand complex,Y,Detail,Sub-section only: used 3.2.5.2 (bidentate ligands); rejected 3.2.5.3 (shapes of complexes).
+June 2024,1,03,03.2,2,2,Knowledge,3.2.5,3.2.5.2,,2xAO1,,chelate effect and its entropy explanation,,,
+June 2024,1,03,03.3,6,5,Knowledge,3.2.5,3.2.5.6,,"2xAO1,2xAO2,2xAO3",,homogeneous catalysis by iron(II): explanation and equations,Y,Home,"Levels question: 6 of 8 indicative points here, 2 on the sketch graph. Exact shares 4.5 and 1.5; the tied spare mark went here (more points). Alternative: that mark in 3.1.9."
+June 2024,1,03,03.3,6,1,Knowledge,3.1.9,3.1.9.2,,"2xAO1,2xAO2,2xAO3",,sketch of reactant concentration against time,Y,Home,"Two sketch-graph points filed under 3.1.9.2 (concentration-time graphs), a section outside Paper 1; rejected 3.2.5.6 (the question's own section), 3.1.5 and MS. Share cut from 2 points to 1 mark by largest remainder."
+June 2024,1,03,03.4,1,1,Knowledge,3.2.6,,,1xAO2,,iron(II) aqua ion with ammonia: precipitate formula,,,
+June 2024,1,03,03.5,2,2,Knowledge,3.2.6,,,"1xAO1,1xAO2",,iron(II) aqua ion with carbonate: observation and equation,,,
+June 2024,1,03,03.6,1,1,Knowledge,3.2.6,,,1xAO3,,iron(III) aqua ion with carbonate: equation,,,
+June 2024,1,04,04.1,2,2,Calculation,3.1.10,,,2xAO2,mole fraction,mole fraction at equilibrium,,,
+June 2024,1,04,04.2,1,1,Knowledge,3.1.10,,,1xAO1,,why Kp is unitless here,,,
+June 2024,1,04,04.3,1,1,Knowledge,3.1.10,,,1xAO1,,"temperature rise and equilibrium yield, gas-phase",,,
+June 2024,1,04,04.4,4,1,Knowledge,3.1.10,,,4xAO2,,writing the Kp expression,Y,Detail,Mark type only: the expression is asked for separately so Knowledge; rejected Calculation (first step of the Kp sum). Home 3.1.10 either way.
+June 2024,1,04,04.4,4,3,Calculation,3.1.10,,,4xAO2,Kp,Kp value and units from mole fractions,,,
+June 2024,1,04,04.5,1,1,Knowledge,3.1.10,,,1xAO1,,volume change has no effect on Kp,,,
+June 2024,1,05,05.1,1,1,Knowledge,3.2.3,3.2.3.2,,1xAO1,,chlorine with water equation,,,
+June 2024,1,05,05.2,1,1,Knowledge,3.2.3,3.2.3.2,,1xAO1,,chlorine with cold dilute alkali equation,,,
+June 2024,1,05,05.3,3,3,Knowledge,3.1.7,,,3xAO3,,half-equations combined into overall redox equation,Y,Detail,"Mark type only: writing and combining half-equations taken as Knowledge (equations); rejected Calculation, which the rulebook's table also lists for balancing by half-equations. Home 3.1.7 either way."
+June 2024,1,05,05.4,2,2,Knowledge,3.2.3,3.2.3.1,,"1xAO1,1xAO3",,solid chloride with concentrated acid; halide's role,Y,Home,Second point (halide ion acting as a proton acceptor) needs 3.1.12.1 as well as the Group 7 reaction; kept in 3.2.3 where the part is set. Alternative: 1 mark to 3.1.12.
+June 2024,1,05,05.5,1,1,Knowledge,3.1.3,3.1.3.5,,1xAO2,,shape of a three-atom ion with lone pairs,,,
+June 2024,1,05,05.6,2,2,Knowledge,3.1.3,3.1.3.5,,"1xAO2,1xAO3",,bond angle from electron pair repulsion,,,
+June 2024,1,06,06.1,2,2,Knowledge,3.1.11,3.1.11.1,,2xAO3,,electrode potentials limit how far zinc reduces vanadium,Y,Home,"Both points compare electrode potentials so 3.1.11.1; rejected 3.2.5.5, which names the zinc reduction of vanadium species."
+June 2024,1,06,06.2,1,1,Knowledge,3.1.11,3.1.11.1,,1xAO3,,choosing a reducing agent from electrode potentials,,,
+June 2024,1,06,06.3,3,1,Calculation,3.1.11,3.1.11.1,,"1xAO1,2xAO2",EMF,cell EMF from two electrode potentials,,,
+June 2024,1,06,06.3,3,2,Knowledge,3.1.11,3.1.11.1,,"1xAO1,2xAO2",,cell representation and negative electrode half-equation,,,
+June 2024,1,06,06.4,4,4,Calculation,3.2.5,3.2.5.5,,4xAO2,"redox titration, percentage purity",purity of vanadium salt from manganate(VII) titration,Y,Home,"Fits two table rows: manganate(VII) redox titration (3.2.5) and percentage purity (3.1.2). Filed under 3.2.5, where the vanadium question is set; rejected 3.1.2."
+June 2024,1,07,07.1,3,1,Knowledge,3.1.12,3.1.12.3,,"1xAO1,2xAO2",,writing the Kw expression,Y,Detail,Mark type only: the expression is asked for separately so Knowledge; rejected Calculation (first step of the pH sum). Home 3.1.12 either way.
+June 2024,1,07,07.1,3,2,Calculation,3.1.12,3.1.12.3,,"1xAO1,2xAO2",pH of water from Kw,pH of pure water at a higher temperature,,,
+June 2024,1,07,07.2,5,5,Calculation,3.1.12,3.1.12.3,,5xAO2,pH after mixing,"pH of excess alkali after mixing, using Kw",,,
+June 2024,1,08,08.1,1,1,Knowledge,3.1.8,3.1.8.1,,1xAO1,,meaning of the perfect ionic model,,,
+June 2024,1,08,08.2,2,2,Knowledge,3.1.8,3.1.8.1,,2xAO2,,species on two levels of a Born-Haber cycle,,,
+June 2024,1,08,08.3,2,2,Calculation,3.1.8,3.1.8.1,,2xAO2,Born-Haber,lattice dissociation enthalpy from cycle data,,,
+June 2024,1,08,08.4,1,1,Knowledge,3.1.8,3.1.8.1,,1xAO1,,why a second electron affinity is endothermic,,,
+June 2024,1,08,08.5,2,2,Knowledge,3.1.8,3.1.8.1,,2xAO3,,comparing lattice enthalpies by ion charge and size,,,
+June 2024,1,08,08.6,2,2,Calculation,3.1.8,3.1.8.1,,2xAO2,enthalpy of solution,enthalpy of solution from lattice and hydration values,,,
+June 2024,1,08,08.7,1,1,Knowledge,3.2.4,,,1xAO3,,basic Period 3 oxide reacts with water,Y,Home,"One-mark part earned with Period 3 oxide chemistry, so 3.2.4; rejected 3.1.8.1 (the enthalpy of solution setting of the question)."
+June 2024,1,08,08.8,3,3,Calculation,3.1.8,3.1.8.2,,"1xAO1,2xAO2","free energy, feasibility temperature",temperature at which a decomposition becomes feasible,,,
+June 2024,1,09,09.1,1,1,Knowledge,3.2.2,,,1xAO3,,atomic radius trend down Group 2,,,
+June 2024,1,09,09.2,1,1,Knowledge,3.2.2,,,1xAO3,,magnesium with steam equation,Y,Home,"Filed under 3.2.2 (Group 2 metals with water, question opens on Group 2); rejected 3.2.4, which also lists magnesium with water."
+June 2024,1,09,09.3,3,3,Knowledge,3.2.2,,,"2xAO1,1xAO3",,Group 2 reactivity trend; insoluble sulfate coating,,,
+June 2024,1,09,09.4,6,6,Calculation,3.1.2,3.1.2.3,,"1xAO1,5xAO2","ideal gas, molar mass",metal identified from gas volume on decomposition,,,
+June 2024,1,09,09.5,3,1,Knowledge,3.1.2,3.1.2.5,,"2xAO2,1xAO3",,balancing an unfamiliar equation from given species,Y,Home,Equation for a reaction no section teaches: filed under 3.1.2.5 (balancing unfamiliar equations); rejected 3.1.3 (home of the part's other points) and 3.2.4.
+June 2024,1,09,09.5,3,2,Knowledge,3.1.3,3.1.3.4,,"2xAO2,1xAO3",,high melting point explained by ionic bonding,,,
+June 2024,1,09,09.6,1,1,Knowledge,3.2.4,,,1xAO3,,phosphorus oxoacid fully neutralised by alkali,Y,Home,Filed under 3.2.4 (acid formed from the Period 3 oxide and its reaction with a base); rejected 3.1.2.5 (balanced equations) and 3.1.12 (acid-base).
+June 2024,1,09,09.7,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO1,,lithium cell positive electrode equation,,,
+June 2024,1,09,09.8,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO1,,why a cell is rechargeable,,,

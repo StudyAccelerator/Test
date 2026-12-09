@@ -1,0 +1,53 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,1,01,01.1,2,2,Knowledge,3.2.2,,,"1xAO1,1xAO2",,titanium extraction equation and what magnesium does,Y,Home,The second point (naming the magnesium as the reducing agent) uses the redox terms of 3.1.7; kept with the equation in 3.2.2 because the spec lists this extraction there. Rejected moving 1 mark to 3.1.7.
+June 2025,1,01,01.2,2,2,Knowledge,3.2.2,,,2xAO1,,calcium compounds for farming and flue gas cleaning,,,
+June 2025,1,01,01.3,1,1,Knowledge,3.2.2,,,1xAO3,,low solubility of magnesium hydroxide as an antacid,,,
+June 2025,1,01,01.4,2,2,Knowledge,3.2.2,,,2xAO3,,"Group 2 ion from hydroxide precipitate, ionic equation",,,
+June 2025,1,01,01.5,3,3,Knowledge,3.2.3,3.2.3.1,,"1xAO2,2xAO3",,halide test with silver nitrate and why acid is added,,,
+June 2025,1,01,01.6,1,1,Knowledge,3.2.2,,,1xAO1,,property behind medical use of barium sulfate,,,
+June 2025,1,02,02.1,2,2,Knowledge,3.2.2,,,2xAO1,,first ionisation energy trend in Group 2,Y,Home,"Rulebook sends the ionisation energy trend down Group 2 to 3.2.2, but the spec's 3.2.2 trend runs Mg to Ba and beryllium appears only in 3.1.1.3; rejected 3.1.1 (3.1.1.3)."
+June 2025,1,02,02.2,1,1,Knowledge,3.1.1,3.1.1.3,,1xAO1,,equation for a second ionisation energy,,,
+June 2025,1,02,02.3,1,1,Knowledge,3.1.1,3.1.1.3,,1xAO3,,Period 3 element with lowest second ionisation energy,Y,Home,"Needs the electron configurations of the 1+ ions, and the spec's Period 3 trend in 3.2.1.2 covers first ionisation energy only, so filed under 3.1.1.3; rejected 3.2.1, where the rulebook puts trends across Period 3."
+June 2025,1,02,02.4,3,3,Knowledge,3.1.1,3.1.1.3,,"2xAO1,1xAO2",,element identified from successive ionisation energy jump,,,
+June 2025,1,02,02.5,1,1,Maths,MS,,3.1.1.3,1xAO3,"graph reading (value from a log scale, then antilog)",ionisation energy read from a log-scale plot,Y,Home,"Maths versus topic: the mark is for reading a point off the plot and undoing the log, with no chemistry needed, so MS; rejected 3.1.1 (3.1.1.3) as a Calculation."
+June 2025,1,03,03.1,1,1,Knowledge,3.1.1,3.1.1.3,,1xAO3,,unpaired electrons from a d-block ion's configuration,Y,Home,"One-mark part earned by writing the electron configuration of an ion (3.1.1.3); rejected 3.2.5 (3.2.5.1, incomplete d sub-level), the section the question is set in."
+June 2025,1,03,03.2,1,1,Knowledge,3.2.5,3.2.5.1,,1xAO1,,how a ligand bonds to a metal ion,,,
+June 2025,1,03,03.3,2,2,Knowledge,3.2.6,,,"1xAO1,1xAO2",,"copper(II) aqua ion with carbonate: observation, equation",,,
+June 2025,1,03,03.4,6,6,Knowledge,3.2.5,3.2.5.4,,"2xAO1,2xAO2,2xAO3",,shapes of two complexes and origin of their colours,Y,Detail,"Levels question, 8 indicative points, all in 3.2.5 so one row. Sub-section only: six points are colour (3.2.5.4); the two shape points sit in 3.2.5.3 (shapes) and 3.2.5.2 (larger ligand, lower co-ordination number). Same home either way."
+June 2025,1,03,03.5,2,2,Knowledge,3.2.5,3.2.5.2,,"1xAO1,1xAO2",,"chloro complex to ammine complex: colour change, equation",Y,Home,"Two sections fit: ligand exchange and the incompletely substituted ammine complex are in 3.2.5.2, where the question is set; the colour seen with excess ammonia is also taught as a test-tube reaction in 3.2.6. Rejected 3.2.6 (would move 1 or 2 marks)."
+June 2025,1,03,03.6,1,1,Knowledge,3.2.5,3.2.5.5,,1xAO2,,ionic equation for ethanedioate with manganate(VII),Y,Home,"The spec names this redox reaction in 3.2.5.5 (and 3.2.5.6), so filed there as Knowledge; rejected 3.1.7, where the calculation table puts balancing a redox equation by half-equations."
+June 2025,1,03,03.7,1,1,Maths,MS,,3.2.5.5,1xAO2,mean of concordant titres,mean titre from concordant results,,,
+June 2025,1,03,03.8,7,7,Calculation,3.2.5,3.2.5.5,,"5xAO2,2xAO3","redox titration (moles, scaling, Mr, identity of metal)",Mr of a complex salt from manganate(VII) titration,,,
+June 2025,1,03,03.9,2,2,Knowledge,3.2.5,3.2.5.3,,2xAO3,,drawing stereoisomers of a complex with bidentate ligands,,,
+June 2025,1,04,04.1,1,1,Knowledge,3.1.4,3.1.4.1,,1xAO1,,what standard conditions mean,Y,Home,"The spec defines standard conditions in 3.1.4.1; rejected 3.1.8 (3.1.8.2), the section the question is set in and where standard entropy is taught."
+June 2025,1,04,04.2,5,5,Calculation,3.1.8,3.1.8.2,,"1xAO1,4xAO2",free energy (temperature of feasibility),temperature at which a decomposition becomes feasible,,,
+June 2025,1,04,04.3,3,3,Calculation,3.1.4,3.1.4.4,,3xAO2,mean bond enthalpy,unknown bond enthalpy from a reaction enthalpy,,,
+June 2025,1,04,04.4,1,1,Knowledge,3.2.5,3.2.5.6,,1xAO1,,type of catalyst for a solid metal alloy,,,
+June 2025,1,04,04.5,2,2,Knowledge,3.1.6,3.1.6.1,,"1xAO1,1xAO2",,heating an exothermic equilibrium lowers product share,Y,Home,"Le Chatelier argument on a gas-phase equilibrium; the part speaks of mole fraction but the question has no Kp, so filed under 3.1.6 by the rulebook's 'otherwise' ruling; rejected 3.1.10."
+June 2025,1,05,05.1,2,2,Knowledge,3.2.3,3.2.3.1,,2xAO1,,boiling point difference between two halogens,Y,Home,"Intermolecular forces explaining a boiling point would be 3.1.3 (3.1.3.7), but the spec lists explaining the halogens' boiling point trend in 3.2.3.1, so the 'another section names the explanation' ruling applies; rejected 3.1.3."
+June 2025,1,05,05.2,1,1,Knowledge,3.1.7,,,1xAO3,,oxidation states in an interhalogen compound,,,
+June 2025,1,05,05.3,2,2,Knowledge,3.1.3,3.1.3.5,,"1xAO1,1xAO2",,"shape of a molecule with two lone pairs, reason",,,
+June 2025,1,05,05.4,4,4,Knowledge,3.2.3,3.2.3.1,,4xAO2,,"solid bromide with concentrated sulfuric acid: equations, observations",,,
+June 2025,1,05,05.5,1,1,Knowledge,3.1.7,,,1xAO2,,redox equation for iodide reducing copper(II),Y,Home,"A reaction the spec does not teach, so the mark is for building a balanced redox equation (3.1.7, typed Calculation as in the calculation table; Knowledge was possible); rejected 3.2.3 (3.2.3.1, halide ions as reducing agents), the section the question is set in."
+June 2025,1,06,06.1,2,2,Knowledge,3.1.11,3.1.11.2,,2xAO2,,electrode half-equations in an alkaline fuel cell,,,
+June 2025,1,06,06.2,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO2,,why the fuel cell electrolyte is not used up,,,
+June 2025,1,06,06.3,2,2,Knowledge,3.1.11,3.1.11.2,,2xAO2,,how electrode reactions drive current round a circuit,,,
+June 2025,1,06,06.4,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO3,,gas in air that would attack the alkali,,,
+June 2025,1,06,06.5,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO2,,benefit of storing hydrogen fuel as a liquid,,,
+June 2025,1,06,06.6,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO1,,how fuel cell EMF behaves over time,,,
+June 2025,1,06,06.7,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO1,,why acidic and alkaline fuel cells share an EMF,,,
+June 2025,1,07,07.1,1,1,Knowledge,3.2.1,3.2.1.1,,1xAO1,,Periodic Table block of a transition metal,,,
+June 2025,1,07,07.2,1,1,Knowledge,3.1.3,3.1.3.4,,1xAO1,,why a metal is ductile,Y,Detail,"Sub-section only: filed as a physical property explained by metallic structure (3.1.3.4); rejected 3.1.3.3, metallic bonding. Same home either way."
+June 2025,1,07,07.3,2,2,Knowledge,3.2.5,3.2.5.6,,2xAO1,,two-step catalyst cycle in sulfuric acid manufacture,,,
+June 2025,1,07,07.4,2,2,Knowledge,3.1.11,3.1.11.1,,2xAO3,,predicting a redox product and equation from potentials,Y,Home,"Both points come from comparing electrode potentials to see how far the reduction goes (3.1.11.1); rejected 3.2.5 (3.2.5.5, vanadium oxidation states), the section the question is set in. The equation point could also be 3.1.7."
+June 2025,1,07,07.5,2,2,Knowledge,3.1.3,3.1.3.4,,2xAO1,,high melting point of an ionic solid,,,
+June 2025,1,07,07.6,3,3,Knowledge,3.2.6,,,"1xAO2,2xAO3",,forming a 3+ metal aqua ion and why acidic,,,
+June 2025,1,07,07.7,2,1,Knowledge,3.1.1,3.1.1.2,,"1xAO1,1xAO3",,equation for ionising a molecule by electrospray,,,
+June 2025,1,07,07.7,2,1,Calculation,3.1.1,3.1.1.2,,"1xAO1,1xAO3",m/z of a protonated molecular ion from its formula,mass to charge value of the protonated molecule,Y,Detail,Mark type only: the value is a short sum (relative mass of the molecule plus one proton) so typed Calculation; Knowledge (reading a time-of-flight spectrum) was the alternative. Same home either way.
+June 2025,1,07,07.8,2,2,Calculation,3.1.1,3.1.1.2,,2xAO2,isotope abundance from relative atomic mass,isotope abundance from relative atomic mass,,,
+June 2025,1,08,08.1,2,2,Calculation,3.1.12,3.1.12.2,,"1xAO1,1xAO2",pH strong acid,pH of a strong acid from concentration,,,
+June 2025,1,08,08.2,4,4,Calculation,3.1.12,3.1.12.4,,4xAO2,pH weak acid (concentration from pH and Ka),weak acid concentration from pH and Ka,,,
+June 2025,1,08,08.3,1,1,Knowledge,3.1.12,3.1.12.5,,1xAO2,,acid and alkali strengths from a pH curve,,,
+June 2025,1,08,08.4,1,1,Knowledge,3.1.12,3.1.12.5,,1xAO3,,indicators that suit a given pH curve,,,
+June 2025,1,08,08.5,2,2,Knowledge,3.1.12,3.1.12.6,,2xAO1,,how a buffer copes with added alkali,,,
+June 2025,1,08,08.6,7,7,Calculation,3.1.12,3.1.12.6,,7xAO2,buffer (pH change after adding strong acid),buffer pH change after adding strong acid,,,

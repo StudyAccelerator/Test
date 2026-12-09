@@ -1,0 +1,60 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,3,01,01.1,1,1,Knowledge,3.3.9,3.3.9.1,,,,acid catalyst role in esterification,,,
+June 2023,3,01,01.2,1,1,Practical,PS,,3.3.9.1,,"RP10 preparation of an organic liquid: safety, heating a flammable mixture",safe heat source for flammable liquids,,,
+June 2023,3,01,01.3,4,4,Practical,PS,,3.3.9.1,,RP10 preparation of an organic liquid: reflux apparatus errors,faults in a reflux set-up and their effects,,,
+June 2023,3,01,01.4,2,1,Practical,PS,,3.3.9.1,,"RP10 preparation of an organic liquid: method step, washing with carbonate",purpose of the carbonate wash,,,
+June 2023,3,01,01.4,2,1,Knowledge,3.3.9,3.3.9.1,,,,acid with carbonate releases a gas,Y,Home,Gas from acid plus carbonate is taught content (3.3.9.1) so filed as Knowledge; rejected PS (why pressure is released in the separating funnel step).
+June 2023,3,01,01.5,2,2,Practical,PS,,3.3.9.1,,RP10 preparation of an organic liquid: separating funnel layers,why layers form and which floats,,,
+June 2023,3,01,01.6,1,1,Practical,PS,,3.3.9.1,,"RP10 preparation of an organic liquid: method step, drying agent",purpose of the anhydrous salt,,,
+June 2023,3,01,01.7,5,5,Calculation,3.1.2,3.1.2.5,,,"moles, limiting reagent, percentage yield",limiting reagent then percentage yield of ester,,,
+June 2023,3,01,01.8,1,1,Knowledge,3.1.6,3.1.6.1,,,,yield below 100% because reaction is reversible,Y,Home,"Lead answer is the reversible reaction (3.1.6); rejected PS because practical losses are only accepted alternatives, and 3.3.9 (esterification itself)."
+June 2023,3,02,02.1,1,1,Knowledge,3.3.1,3.3.1.3,,,,position isomer giving one alkene on dehydration,Y,Home,One point needing isomer type (3.3.1.3) and alcohol elimination (3.3.5.3); filed under isomerism as the isomer type is named; rejected 3.3.5.
+June 2023,3,02,02.2,1,1,Knowledge,3.3.1,3.3.1.3,,,,chain isomer giving several alkenes on dehydration,Y,Home,One point needing isomer type (3.3.1.3) and alcohol elimination (3.3.5.3); filed under isomerism as the isomer type is named; rejected 3.3.5.
+June 2023,3,02,02.3,1,1,Knowledge,3.3.1,3.3.1.3,,,,functional group isomer of an alcohol,,,
+June 2023,3,02,02.4,1,1,Knowledge,3.3.5,3.3.5.3,,,,alcohol structure that cannot undergo elimination,Y,Home,No isomer type is named and the deciding idea is the structural need for elimination (3.3.5.3); rejected 3.3.1.3 (drawing an isomer).
+June 2023,3,02,02.5,3,3,Knowledge,3.3.5,3.3.5.3,,,,curly arrows and name for alcohol dehydration,,,
+June 2023,3,02,02.6,1,1,Knowledge,3.3.5,3.3.5.3,,,,alternative alkene from the same elimination,,,
+June 2023,3,03,03.1,2,2,Knowledge,3.3.13,3.3.13.2,,,,completing a peptide chain ending in an amide,,,
+June 2023,3,03,03.2,1,1,Knowledge,3.3.13,3.3.13.2,,,,amino acid structure read from a peptide,,,
+June 2023,3,03,03.3,2,2,Knowledge,3.3.13,3.3.13.2,,,,reagent and conditions for peptide hydrolysis,,,
+June 2023,3,03,03.4,3,3,Practical,PS,,3.3.16,,RP12 thin-layer chromatography: apparatus and method step,why the TLC container must be covered,,,
+June 2023,3,03,03.5,1,1,Knowledge,3.3.16,,,,,principle of separation in chromatography,,,
+June 2023,3,03,03.6,2,2,Knowledge,3.3.13,3.3.13.2,,,,locating colourless amino acid spots,Y,Home,Developing agents for amino acids are stated content in 3.3.13.2; rejected PS (RP12 method step) and 3.3.16 (general chromatography).
+June 2023,3,03,03.7,1,1,Calculation,3.3.16,,,,Rf value,Rf from measured distances on a chromatogram,,,
+June 2023,3,04,04,6,5,Knowledge,3.2.6,,,,,iron(II) and iron(III) aqua ion reactions and acidity,Y,Home,"Levels question shared over 10 indicative points by largest remainder (8 points here). The point identifying both salts also needs the anion tests (3.2.3, 3.2.2); kept in 3.2.6 as the main section."
+June 2023,3,04,04,6,1,Knowledge,3.2.3,3.2.3.1,,,,silver halide and barium sulfate precipitates,Y,Home,"Two indicative points pair the halide test (3.2.3.1) with the sulfate test (3.2.2); largest remainder gives the one mark to 3.2.3 (listed first). Rejected 3.2.2, and 3.2.6 on a literal reading of rule 7."
+June 2023,3,05,05.1,3,3,Calculation,3.1.4,3.1.4.2,,,enthalpy change from energy supplied and moles,molar enthalpy of vaporisation from heater data,Y,Detail,Experimental enthalpy change filed as calorimetry (3.1.4.2) although no q = mc delta T is used; alternative sub-section 3.1.4.1.
+June 2023,3,05,05.2,4,4,Knowledge,3.1.3,3.1.3.6,,,,polarity from electronegativity and molecular shape,Y,Detail,"One of the four points is molecular shape (3.1.3.5); home 3.1.3 either way, sub-section set to the majority."
+June 2023,3,05,05.3,3,3,Knowledge,3.1.3,3.1.3.7,,,,boiling points compared by intermolecular forces,,,
+June 2023,3,06,06.1,2,2,Calculation,3.1.2,3.1.2.5,,,"moles, reacting ratio, excess reagent",showing which reactant is in excess,,,
+June 2023,3,06,06.2,5,5,Calculation,3.1.12,3.1.12.3,,,pH strong base using Kw,pH of saturated hydroxide from solubility,,,
+June 2023,3,07,07,1,1,Calculation,3.1.1,3.1.1.2,,1xAO2,particle numbers,subatomic particle counts in an isotope ion,Y,Detail,Counting particles is listed in the calculation table so marked Calculation; alternative mark type Knowledge. Home unchanged.
+June 2023,3,08,08,1,1,Calculation,3.1.2,3.1.2.1,,1xAO2,relative molecular mass,Mr of an aromatic diacid from its name,Y,Home,Needs the formula worked out from the systematic name (3.3.1.1) before the Mr sum; filed under the quantity found (3.1.2); rejected 3.3.1.
+June 2023,3,09,09,1,1,Knowledge,3.1.3,3.1.3.4,,1xAO1,,which crystal structure has delocalised electrons,,,
+June 2023,3,10,10,1,1,Knowledge,3.1.4,3.1.4.1,,1xAO1,,equation matching enthalpy of formation definition,,,
+June 2023,3,11,11,1,1,Knowledge,3.1.5,3.1.5.2,,1xAO1,,meaning of area under distribution curve,,,
+June 2023,3,12,12,1,1,Knowledge,3.1.5,3.1.5.5,,1xAO1,,how a catalyst raises reaction rate,,,
+June 2023,3,13,13,1,1,Calculation,3.1.6,3.1.6.2,,1xAO2,Kc,equilibrium constant from equilibrium concentrations,Y,Home,"Question asks for an equilibrium constant (Kc, 3.1.6.2) but the system is a weak acid dissociating, so the value is Ka (3.1.12.4); rejected 3.1.12."
+June 2023,3,14,14,1,1,Knowledge,3.1.7,,,1xAO1,,oxidation states in four oxides,,,
+June 2023,3,15,15,1,1,Knowledge,3.1.3,3.1.3.7,,1xAO1,,what is overcome when a liquid boils,Y,Detail,Sub-section could be 3.1.3.4 (energy changes on change of state) instead of 3.1.3.7; home 3.1.3 either way.
+June 2023,3,16,16,1,1,Knowledge,3.1.12,3.1.12.1,,1xAO1,,identifying a proton donor species,,,
+June 2023,3,17,17,1,1,Calculation,3.1.12,3.1.12.3,,1xAO2,pH strong base and pH after mixing,change that takes strong alkali to neutral,,,
+June 2023,3,18,18,1,1,Calculation,3.1.12,3.1.12.4,,1xAO2,Ka from pH weak acid,Ka from weak acid pH and concentration,,,
+June 2023,3,19,19,1,1,Knowledge,3.2.1,3.2.1.2,,1xAO2,,"Period 3 trends in radius, melting, ionisation",,,
+June 2023,3,20,20,1,1,Knowledge,3.1.12,3.1.12.6,,1xAO1,,pair of solutions that makes a buffer,,,
+June 2023,3,21,21,1,1,Knowledge,3.2.2,,,1xAO1,,observations for a Group 2 metal in water,,,
+June 2023,3,22,22,1,1,Knowledge,3.2.3,3.2.3.1,,1xAO1,,reducing power of halogens and halide ions,,,
+June 2023,3,23,23,1,1,Knowledge,3.2.5,3.2.5.3,,1xAO1,,shapes of complex ions,,,
+June 2023,3,24,24,1,1,Knowledge,3.2.5,3.2.5.5,,1xAO1,,ion oxidised by acidified manganate(VII),,,
+June 2023,3,25,25,1,1,Knowledge,3.1.6,3.1.6.2,,1xAO2,,catalyst has no effect on equilibrium constant,,,
+June 2023,3,26,26,1,1,Knowledge,3.3.14,,,1xAO3,,correct reagent and condition in a synthesis scheme,Y,Home,"Multi-step scheme filed under 3.3.14 by the ruling; the steps draw on 3.3.8 (hydroxynitrile), 3.3.5 (dehydration), 3.3.9 (ester) and 3.3.4 (alkene hydrogenation)."
+June 2023,3,27,27,1,1,Knowledge,3.2.5,3.2.5.6,,1xAO1,,spotting the homogeneous catalysis example,Y,Home,"Heterogeneous catalysis and two named processes are 3.2.5.6, but the answer rests on chlorine atoms and ozone (3.3.3.3); rejected 3.3.3 and 3.1.5.5."
+June 2023,3,28,28,1,1,Calculation,3.1.10,,,1xAO2,mole fraction,mole fraction from combustion stoichiometry,,,
+June 2023,3,29,29,1,1,Knowledge,3.3.3,3.3.3.2,,1xAO3,,possible products of a bromoalkane with hydroxide,Y,Detail,Needs both substitution (3.3.3.1) and elimination (3.3.3.2) products; home 3.3.3 either way.
+June 2023,3,30,30,1,1,Knowledge,3.3.3,3.3.3.3,,1xAO1,,why upper atmosphere ozone matters,,,
+June 2023,3,31,31,1,1,Knowledge,3.3.4,3.3.4.2,,1xAO2,,alkene to alcohol via sulfuric acid addition,,,
+June 2023,3,32,32,1,1,Knowledge,3.3.5,3.3.5.2,,1xAO1,,equation for oxidising a secondary alcohol,,,
+June 2023,3,33,33,1,1,Knowledge,3.3.6,3.3.6.3,,1xAO1,,telling isomeric aldehydes apart by infrared,,,
+June 2023,3,34,34,1,1,Knowledge,3.3.11,3.3.11.2,,1xAO1,,relative base strength of amines and ammonia,,,
+June 2023,3,35,35,1,1,Knowledge,3.3.13,3.3.13.3,,1xAO1,,enzyme active site specificity,,,
+June 2023,3,36,36,1,1,Knowledge,3.3.13,3.3.13.5,,1xAO2,,ligands replaced when the platinum drug binds DNA,,,

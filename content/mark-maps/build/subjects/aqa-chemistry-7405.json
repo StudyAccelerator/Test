@@ -5,7 +5,7 @@
  "spec_code": "7405",
  "title": "AQA A-level Chemistry",
  "spec_label": "AQA A-level Chemistry (7405)",
- "edition": "First",
+ "edition": "December 2026",
  "modules": {
   "3.1": "Physical chemistry",
   "3.2": "Inorganic chemistry",
@@ -751,7 +751,8 @@
    "year": 2022,
    "paper": "1",
    "qp": "AQA-74051-QP-JUN22.PDF",
-   "ms": "AQA-74051-MS-JUN22.PDF"
+   "ms": "AQA-74051-MS-JUN22.PDF",
+   "note": ""
   },
   {
    "file": "2022-06-p2.csv",
@@ -759,7 +760,8 @@
    "year": 2022,
    "paper": "2",
    "qp": "AQA-74052-QP-JUN22.PDF",
-   "ms": "AQA-74052-MS-JUN22.PDF"
+   "ms": "AQA-74052-MS-JUN22.PDF",
+   "note": ""
   },
   {
    "file": "2022-06-p3.csv",
@@ -767,7 +769,8 @@
    "year": 2022,
    "paper": "3",
    "qp": "AQA-74053-QP-JUN22.PDF",
-   "ms": "AQA-74053-MS-JUN22.PDF"
+   "ms": "AQA-74053-MS-JUN22.PDF",
+   "note": ""
   },
   {
    "file": "2023-06-p1.csv",
@@ -775,7 +778,8 @@
    "year": 2023,
    "paper": "1",
    "qp": "AQA-74051-QP-JUN23.PDF",
-   "ms": "AQA-74051-MS-JUN23.PDF"
+   "ms": "AQA-74051-MS-JUN23.PDF",
+   "note": ""
   },
   {
    "file": "2023-06-p2.csv",
@@ -783,7 +787,8 @@
    "year": 2023,
    "paper": "2",
    "qp": "AQA-74052-QP-JUN23.PDF",
-   "ms": "AQA-74052-MS-JUN23.PDF"
+   "ms": "AQA-74052-MS-JUN23.PDF",
+   "note": ""
   },
   {
    "file": "2023-06-p3.csv",
@@ -791,7 +796,8 @@
    "year": 2023,
    "paper": "3",
    "qp": "AQA-74053-QP-JUN23.PDF",
-   "ms": "AQA-74053-MS-JUN23.PDF"
+   "ms": "AQA-74053-MS-JUN23.PDF",
+   "note": ""
   },
   {
    "file": "2024-06-p1.csv",
@@ -799,7 +805,8 @@
    "year": 2024,
    "paper": "1",
    "qp": "AQA-74051-QP-JUN24.PDF",
-   "ms": "AQA-74051-MS-JUN24.PDF"
+   "ms": "AQA-74051-MS-JUN24.PDF",
+   "note": ""
   },
   {
    "file": "2024-06-p2.csv",
@@ -807,7 +814,8 @@
    "year": 2024,
    "paper": "2",
    "qp": "AQA-74052-QP-JUN24.PDF",
-   "ms": "AQA-74052-MS-JUN24.PDF"
+   "ms": "AQA-74052-MS-JUN24.PDF",
+   "note": ""
   },
   {
    "file": "2024-06-p3.csv",
@@ -815,7 +823,8 @@
    "year": 2024,
    "paper": "3",
    "qp": "AQA-74053-QP-JUN24.PDF",
-   "ms": "AQA-74053-MS-JUN24.PDF"
+   "ms": "AQA-74053-MS-JUN24.PDF",
+   "note": ""
   },
   {
    "file": "2025-06-p1.csv",
@@ -823,7 +832,8 @@
    "year": 2025,
    "paper": "1",
    "qp": "AQA-74051-QP-JUN25.PDF",
-   "ms": "AQA-74051-MS-JUN25.PDF"
+   "ms": "AQA-74051-MS-JUN25.PDF",
+   "note": ""
   },
   {
    "file": "2025-06-p2.csv",
@@ -831,7 +841,8 @@
    "year": 2025,
    "paper": "2",
    "qp": "AQA-74052-QP-JUN25.PDF",
-   "ms": "AQA-74052-MS-JUN25.PDF"
+   "ms": "AQA-74052-MS-JUN25.PDF",
+   "note": ""
   },
   {
    "file": "2025-06-p3.csv",
@@ -839,7 +850,8 @@
    "year": 2025,
    "paper": "3",
    "qp": "AQA-74053-QP-JUN25.PDF",
-   "ms": "AQA-74053-MS-JUN25.PDF"
+   "ms": "AQA-74053-MS-JUN25.PDF",
+   "note": ""
   }
  ],
  "blocked": [
@@ -898,5 +910,9 @@
   "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is inorganic with part of physical, Paper 2 is organic with part of physical, Paper 3 is everything). Gold bars are skill rows, not topics.",
   "modules_lede": "The same {grand} marks grouped by the {n} branches of the specification, with the two skill rows alongside.",
   "ao_note": "The mark schemes' own split of the {grand} marks: {AO1} for knowing the chemistry (AO1, {p1}), {AO2} for applying it (AO2, {p2}) and {AO3} for analysing and evaluating (AO3, {p3})."
+ },
+ "xlsx_type_col": {
+  "type": "Calculation",
+  "label": "Calculation marks within it"
  }
 }

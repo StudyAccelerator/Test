@@ -1,0 +1,60 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,3,01,01.1,1,1,Knowledge,3.1.8,3.1.8.1,,1xAO1,,equation defining enthalpy of solution,,,
+June 2025,3,01,01.2,5,5,Calculation,3.1.4,3.1.4.2,,"4xAO2,1xAO3",q = mc delta T worked backwards to a volume,water volume from calorimetry data and enthalpy,Y,Home,"Calorimetry sum run in reverse, so filed with q = mc delta T (3.1.4.2). The answer is a volume (3.1.2 row of the table) and the context is enthalpy of solution (3.1.8.1); both rejected."
+June 2025,3,01,01.3,2,2,Calculation,3.1.8,3.1.8.1,,2xAO2,enthalpy of solution cycle,enthalpy of solution from lattice and hydration values,,,
+June 2025,3,01,01.4,1,1,Practical,PS,,3.1.4.2,1xAO3,RP2 enthalpy change: source of error,why experimental and cycle values disagree,Y,Detail,Context code only: the error sits in the calorimetry experiment (3.1.4.2); the question as a whole is on enthalpy of solution (3.1.8.1).
+June 2025,3,02,02.1,3,3,Practical,PS,,3.1.9.2,3xAO3,RP7 rate by initial rate (clock method): control variables,variables to hold constant in a clock reaction,,,
+June 2025,3,02,02.2,3,3,Calculation,3.1.9,3.1.9.2,,3xAO3,orders from concentration and time data,orders for three reactants with reasoning,Y,Detail,Two of the three points are the reasoning behind one order; kept with the order deduction as one Calculation. Alternative mark type Knowledge for those two points. Home unchanged.
+June 2025,3,02,02.3,2,1,Knowledge,3.1.9,3.1.9.2,,2xAO2,,rate equation written from the orders,Y,Detail,Writing the rate equation from known orders marked Knowledge; alternative Calculation in the same section. Home unchanged.
+June 2025,3,02,02.3,2,1,Calculation,3.1.9,3.1.9.1,,2xAO2,units of rate constant,units of the rate constant,,,
+June 2025,3,02,02.4,3,3,Calculation,3.1.9,3.1.9.2,,3xAO2,"initial rate from amount, volume and time",initial rate from thiosulfate amount and clock time,Y,Home,"Rate from amount over clock time is not a row of the calculation table; filed with initial rates (3.1.9.2). Rejected 3.1.2, which owns the moles and concentration steps."
+June 2025,3,02,02.5,1,1,Practical,PS,,3.1.9.2,1xAO3,RP7 rate by initial rate (clock method): source of error,why timing error exceeds the stopwatch resolution,,,
+June 2025,3,02,02.6,1,1,Maths,MS,,3.1.9.2,1xAO3,percentage uncertainty,percentage uncertainty in a recorded time,,,
+June 2025,3,02,02.7,2,2,Practical,PS,,3.1.9.2,2xAO3,RP7 rate by initial rate (clock method): improvement to cut uncertainty,method change that lengthens the measured time,,,
+June 2025,3,03,03.1,3,3,Knowledge,3.1.11,3.1.11.1,,3xAO3,,faults in a standard hydrogen electrode cell,Y,Home,"Standard conditions, salt bridge contents and inert electrode are cell construction taught in 3.1.11.1, so Knowledge. Rejected PS (RP8 setting up a cell)."
+June 2025,3,03,03.2,1,1,Practical,PS,,3.1.11.1,1xAO1,"RP8 EMF of a cell: apparatus choice, voltmeter",voltmeter property needed to read EMF,Y,Home,"The meter's property is a measurement apparatus choice the spec content does not state, so PS. Rejected 3.1.11.1 Knowledge (cell construction)."
+June 2025,3,03,03.3,1,1,Knowledge,3.1.11,3.1.11.1,,1xAO2,,overall cell reaction with the hydrogen electrode,,,
+June 2025,3,03,03.4,6,5,Knowledge,3.1.11,3.1.11.1,,"2xAO2,4xAO3",,"feasibility from electrode potentials, equation, cell notation",Y,Home,"Five points: two name the products seen, one compares potentials, then equation and cell notation. Naming the green ion could be 3.2.6 and the ionic equation 3.1.7; kept in 3.1.11 because each is deduced from the potentials (rule 7)."
+June 2025,3,03,03.4,6,1,Calculation,3.1.11,3.1.11.1,,"2xAO2,4xAO3",EMF,cell EMF from two electrode potentials,,,
+June 2025,3,04,04.1,1,1,Knowledge,3.1.6,3.1.6.2,,1xAO2,,writing a Kc expression,,,
+June 2025,3,04,04.2,2,2,Practical,PS,,3.1.6.2,2xAO3,method step: quenching a sample before titration,why an equilibrium sample is diluted and chilled,Y,Home,"Reason for a step in a described method, so PS. The points themselves are rate (3.1.5) and no shift of equilibrium (3.1.6.1); rejected as Knowledge there."
+June 2025,3,04,04.3,6,6,Calculation,3.1.6,3.1.6.2,,6xAO2,Kc with units,Kc and units from initial and equilibrium amounts,,,
+June 2025,3,05,05.1,6,4,Knowledge,3.3.5,3.3.5.2,,6xAO3,,oxidising two alcohols and testing the carbonyl products,Y,Home,"Levels question, 9 indicative points: 3 oxidation, 3 aldehyde or ketone test, 3 infrared; shares are exact (4 and 2). The test points are filed in 3.3.5.2, which lists the test and is where the question is set; rejected 3.3.8 and 3.3.6.1, which would move 2 marks."
+June 2025,3,05,05.1,6,2,Knowledge,3.3.6,3.3.6.3,,6xAO3,,alcohol absorption and fingerprint matching in infrared,,,
+June 2025,3,05,05.2,3,1,Knowledge,3.3.5,3.3.5.2,,"1xAO1,2xAO3",,condition for full oxidation to the acid,,,
+June 2025,3,05,05.2,3,2,Practical,PS,,3.3.5.2,"1xAO1,2xAO3",RP10 preparation of an organic liquid: reflux apparatus drawn and labelled,drawing and labelling a reflux set-up,,,
+June 2025,3,05,05.3,1,1,Practical,PS,,3.3.5.2,1xAO1,"RP5 distillation of a product: method step, anti-bumping granules",purpose of anti-bumping granules,,,
+June 2025,3,06,06.1,1,1,Knowledge,3.3.1,3.3.1.3,,1xAO1,,stereoisomerism about a carbon-carbon double bond,,,
+June 2025,3,06,06.2,3,2,Knowledge,3.3.1,3.3.1.3,,"1xAO1,2xAO3",,double bond locant and count of stereoisomers,Y,Home,"Two points in 3.3.1: the locant is nomenclature (3.3.1.1), the stereoisomer count is 3.3.1.3; sub-section set to the latter. Rejected 3.3.9 for the locant (naming ruling, since the compound is an ester)."
+June 2025,3,06,06.2,3,1,Knowledge,3.3.9,3.3.9.1,,"1xAO1,2xAO3",,use of methyl esters from vegetable oil,,,
+June 2025,3,06,06.3,2,2,Knowledge,3.3.9,3.3.9.1,,"1xAO1,1xAO2",,salt from alkaline hydrolysis and its use,,,
+June 2025,3,07,07,1,1,Knowledge,3.3.11,3.3.11.3,,1xAO2,,cation from amine with excess halogenoalkane,,,
+June 2025,3,08,08,1,1,Knowledge,3.3.3,3.3.3.1,,1xAO3,,"hydroxide acting as nucleophile, not base",Y,Detail,Sub-section only: the keyed conversion is a substitution (3.3.3.1); the nucleophile versus base role is worded in 3.3.3.2. Home unchanged.
+June 2025,3,09,09,1,1,Knowledge,3.1.5,3.1.5.5,,1xAO1,,what a catalyst does to a reversible reaction,Y,Home,"Keyed statement is about rate, so general catalysis (3.1.5.5). Rejected 3.1.6, where the spec says a catalyst leaves the equilibrium position unchanged."
+June 2025,3,10,10,1,1,Knowledge,3.3.3,3.3.3.2,,1xAO1,,curly arrow step in halogenoalkane elimination,,,
+June 2025,3,11,11,1,1,Knowledge,3.2.4,,,1xAO1,,structure types of Period 3 oxides,,,
+June 2025,3,12,12,1,1,Calculation,3.1.1,3.1.1.2,,1xAO2,isotope abundance from a relative mass,isotope abundance from a mean relative mass,,,
+June 2025,3,13,13,1,1,Knowledge,3.3.4,3.3.4.2,,1xAO2,,alkene to alcohol via sulfuric acid addition,,,
+June 2025,3,14,14,1,1,Knowledge,3.2.2,,,1xAO1,,observations for a Group 2 metal in water,,,
+June 2025,3,15,15,1,1,Knowledge,3.2.1,3.2.1.2,,1xAO1,,trends in properties across Period 3,,,
+June 2025,3,16,16,1,1,Knowledge,3.2.1,3.2.1.2,,1xAO1,,first ionisation energy pattern across Period 3,,,
+June 2025,3,17,17,1,1,Knowledge,3.2.5,3.2.5.3,,1xAO3,,isomerism of a complex with bidentate ligands,,,
+June 2025,3,18,18,1,1,Knowledge,3.3.1,3.3.1.1,,1xAO1,,structural formula from a systematic name,,,
+June 2025,3,19,19,1,1,Knowledge,3.2.4,,,1xAO1,,most acidic solution from Period 3 oxides,,,
+June 2025,3,20,20,1,1,Knowledge,3.2.2,,,1xAO1,,property trend down Group 2,,,
+June 2025,3,21,21,1,1,Knowledge,3.2.5,3.2.5.5,,1xAO1,,electron configuration matching a highest oxidation state,Y,Home,One point needing two sections: reading the configuration (3.1.1.3) and the highest oxidation state of a transition metal (3.2.5.5). Filed under 3.2.5 because the keyed element is a transition metal; rejected 3.1.1.
+June 2025,3,22,22,1,1,Knowledge,3.2.5,3.2.5.3,,1xAO1,,shape and formula of the silver ammine complex,,,
+June 2025,3,23,23,1,1,Knowledge,3.2.5,3.2.5.2,,1xAO1,,reaction giving a six-coordinate complex ion,Y,Home,Keyed reaction is ammonia replacing water on a cobalt ion (3.2.5.2). Two wrong options are carbonate reactions of aqua ions (3.2.6); rejected 3.2.6.
+June 2025,3,24,24,1,1,Knowledge,3.3.5,3.3.5.1,,1xAO1,,conditions and separation in ethanol fermentation,,,
+June 2025,3,25,25,1,1,Knowledge,3.2.1,3.2.1.1,,1xAO1,,classifying an element by block,,,
+June 2025,3,26,26,1,1,Knowledge,3.2.4,,,1xAO2,,reacting ratios of Period 3 oxides,Y,Home,"Answer rests on the balanced equations of Period 3 oxides with water and acid (3.2.4), so Knowledge. Rejected Calculation in 3.1.2 (reacting mole ratios)."
+June 2025,3,27,27,1,1,Knowledge,3.2.5,3.2.5.3,,1xAO2,,picking the tetrahedral species,Y,Home,Keyed answer is a chloride complex of a transition metal (3.2.5.3). The three wrong options need electron pair repulsion shapes (3.1.3.5); rejected 3.1.3.
+June 2025,3,28,28,1,1,Knowledge,3.3.2,3.3.2.2,,1xAO1,,facts about crude oil fractions and cracking,Y,Detail,"Sub-section only: stem is fractional distillation (3.3.2.1), keyed statement is cracking (3.3.2.2). Home unchanged."
+June 2025,3,29,29,1,1,Knowledge,3.3.13,3.3.13.2,,1xAO2,,dipeptide structure from two amino acids,,,
+June 2025,3,30,30,1,1,Knowledge,3.2.4,,,1xAO1,,pH order for Period 3 elements in water,Y,Home,"Two of the three elements (sodium, magnesium with water) are 3.2.4; chlorine with water is 3.2.3.2. Filed under 3.2.4; rejected 3.2.3."
+June 2025,3,31,31,1,1,Knowledge,3.2.4,,,1xAO1,,shapes of acids from two non-metal oxides,Y,Home,"One point needing two sections: the acids formed from the oxides (3.2.4) and their shapes (3.1.3.5). Filed under 3.2.4, where the question is set (rule 7); rejected 3.1.3."
+June 2025,3,32,32,1,1,Knowledge,3.2.5,3.2.5.3,,1xAO1,,trans isomer of a square planar complex,,,
+June 2025,3,33,33,1,1,Knowledge,3.3.13,3.3.13.2,,1xAO2,,bonding types holding protein tertiary structure,,,
+June 2025,3,34,34,1,1,Knowledge,3.3.13,3.3.13.3,,1xAO1,,nature of enzymes,,,
+June 2025,3,35,35,1,1,Knowledge,3.3.11,3.3.11.3,,1xAO1,,identifying a cationic surfactant,,,
+June 2025,3,36,36,1,1,Knowledge,3.3.5,3.3.5.1,,1xAO2,,intermediate ion in acid-catalysed alkene hydration,Y,Home,Mechanism of alkene hydration with an acid catalyst is listed in 3.3.5.1. Choosing the major product by carbocation stability is 3.3.4.2; rejected 3.3.4.

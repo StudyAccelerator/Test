@@ -1,0 +1,60 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,3,01,01.1,2,2,Knowledge,3.3.9,3.3.9.1,,2xAO2,,esterification equation with skeletal ester product,,,
+June 2024,3,01,01.2,1,1,Knowledge,3.3.9,3.3.9.2,,1xAO1,,advantage of acid anhydride over acyl chloride,,,
+June 2024,3,01,01.3,1,1,Knowledge,3.3.9,3.3.9.2,,1xAO1,,naming the acylation mechanism,,,
+June 2024,3,01,01.4,1,1,Knowledge,3.3.9,3.3.9.2,,1xAO3,,job of the strong acid added in drops,Y,Home,"The answer is only that the acid is a catalyst. Filed as a condition of the acylation (3.3.9.2), the way the June 2023 Paper 3 esterification catalyst part was filed. Alternative: 3.1.5 (3.1.5.5, general idea of a catalyst), since the spec does not name this catalyst in 3.3.9."
+June 2024,3,01,01.5,1,1,Practical,PS,,3.3.9.2,1xAO3,"RP10 preparation of an organic solid: apparatus, when reflux is needed",why reflux is unnecessary below the boiling points,,,
+June 2024,3,01,01.6,2,2,Practical,PS,,3.3.9.2,2xAO3,"RP10 preparation of an organic solid: apparatus, filtration under reduced pressure",drawing and labelling reduced pressure filtration apparatus,,,
+June 2024,3,01,01.7,2,2,Practical,PS,,3.3.9.2,2xAO3,"RP10 preparation of an organic solid: method step, what washing removes",substances clinging to the crude solid before washing,Y,Home,"Any two from five substances. Four are simply things put in the flask (two reactants, the catalyst, water), so reading the method is enough; the fifth is the acid by-product, which needs the acylation equation (3.3.9.2). Largest remainder on 4 PS points and 1 topic point gives PS both marks. Alternative: both marks as Knowledge in 3.3.9."
+June 2024,3,01,01.8,6,6,Practical,PS,,3.3.9.2,6xAO1,RP10 preparation of an organic solid: recrystallisation method,steps and apparatus for recrystallising a solid,,,
+June 2024,3,01,01.9,3,3,Practical,PS,,3.3.9.2,3xAO1,RP10 preparation of an organic solid: melting point determination,melting point as purity check; signs of impurity,,,
+June 2024,3,02,02.1,2,2,Practical,PS,,3.1.9.2,2xAO3,"RP7 rate by continuous monitoring: method step, cotton wool plug","why a loose plug, not open or sealed",,,
+June 2024,3,02,02.2,1,1,Practical,PS,,3.1.9.2,1xAO3,"RP7 rate by continuous monitoring: method step, using a large excess of solid",why excess solid leaves only acid concentration changing,,,
+June 2024,3,02,02.3,2,2,Knowledge,3.1.2,3.1.2.5,,2xAO2,,linking mass of gas lost to acid remaining,Y,Home,"Both points are reacting-ratio reasoning (gas made is proportional to acid used up), which is 3.1.2.5 chemistry, so filed there by the one-mark-other-section ruling. Alternatives: 3.1.9 (3.1.9.2, the section the question is set in, as handling continuous monitoring data) or PS (why the method plots this quantity)."
+June 2024,3,02,02.4,3,3,Maths,MS,,3.1.9.2,3xAO2,graph plot,"choosing scales, plotting points, drawing best-fit line",,,
+June 2024,3,02,02.5,1,1,Knowledge,3.1.9,3.1.9.2,,1xAO3,,first order shown by rate-concentration graph shape,Y,Detail,"Order is read from the shape of the graph with no sum, so Knowledge. Alternative: Calculation, because the table lists orders under 3.1.9. Same home."
+June 2024,3,02,02.6,2,2,Practical,PS,,3.1.9.2,2xAO3,"RP7 rate by continuous monitoring: experimental design, what to measure",other quantities that could follow the reaction,,,
+June 2024,3,03,03.1,1,1,Calculation,3.1.9,3.1.9.1,,1xAO2,Arrhenius: reciprocal temperature and ln k,missing reciprocal temperature and log of rate constant,,,
+June 2024,3,03,03.2,2,2,Knowledge,3.1.9,3.1.9.1,,2xAO1,,overall order deduced from rate constant units,Y,Detail,"Spotting the units and stating the order needs no sum, so Knowledge. Alternative: Calculation, because the table lists orders and rate constant units under 3.1.9. Same home."
+June 2024,3,03,03.3,2,2,Maths,MS,,3.1.9.1,2xAO2,graph plot,plotting Arrhenius points and best-fit line,,,
+June 2024,3,03,03.4,3,3,Calculation,3.1.9,3.1.9.1,,3xAO2,Arrhenius,activation energy from gradient of Arrhenius plot,,,
+June 2024,3,03,03.5,2,2,Knowledge,3.3.5,,,2xAO2,,products of an analogous unsaturated alcohol decomposition,Y,Home,"The reaction is not taught in any section; the marks are for carrying a given bond-breaking pattern over to a second molecule. Filed with the alcohol (3.3.5) under the ruling on untaught reactions, as the hydroxyl group is what becomes the carbonyl. Alternatives: split 1 mark to 3.3.4 (alkene product) and 1 to 3.3.8 (carbonyl product), or 3.3.1 (drawing structures)."
+June 2024,3,04,04.1,1,1,Knowledge,3.1.12,3.1.12.4,,1xAO1,,meaning of a weak acid,,,
+June 2024,3,04,04.2,1,1,Practical,PS,,3.1.12.5,1xAO3,"RP9 pH curve: method step, small additions near equivalence",why alkali is added slowly near equivalence,Y,Home,"Asks why a step of the method is done, so Practical. Alternative: Knowledge in 3.1.12 (3.1.12.5), because the answer is the steep part of the pH curve."
+June 2024,3,04,04.3,3,3,Knowledge,3.1.12,3.1.12.4,,3xAO2,,Ka expression; proof that pH equals pKa,Y,Detail,"An algebraic proof with no numbers, so all three points are Knowledge. Alternative: 1 Knowledge (the expression) + 2 Calculation. Same home."
+June 2024,3,04,04.4,2,2,Calculation,3.1.12,3.1.12.4,,2xAO3,Ka from pH at half-neutralisation,Ka from half-neutralisation pH read off curve,,,
+June 2024,3,04,04.5,2,2,Knowledge,3.1.12,3.1.12.6,,2xAO1,,how a buffer resists added alkali,,,
+June 2024,3,04,04.6,2,2,Knowledge,3.1.12,3.1.12.5,,2xAO3,,why two indicators do not suit this titration,,,
+June 2024,3,05,05.1,6,4,Knowledge,3.2.5,3.2.5.4,,6xAO1,,origin of colour and what changes it,,,
+June 2024,3,05,05.1,6,2,Practical,PS,,3.2.5.4,6xAO1,colorimetry: calibration curve method (not a required practical),finding a concentration with a colorimeter,Y,Home,"Levels question, 11 indicative points: 8 on colour (3.2.5.4) and 3 on the colorimetry procedure. The procedure points describe how to run the measurement, and the spec gives that method only in the skills column, so Practical. Shares 4.36 and 1.64; largest remainder gives 4 and 2. Alternative: the 3 points as Knowledge in 3.2.5.4 (the spec content names the colorimeter), making all 6 marks 3.2.5."
+June 2024,3,05,05.2,3,3,Calculation,3.2.5,3.2.5.4,,3xAO3,delta E = hc / wavelength,energy change from peak absorption wavelength,,,
+June 2024,3,06,06,1,1,Calculation,3.1.1,3.1.1.2,,1xAO2,particle numbers,comparing electron totals in pairs of species,Y,Detail,"Counting particles is in the calculation table, so Calculation. Alternative: Knowledge. Same home."
+June 2024,3,07,07,1,1,Knowledge,3.1.1,3.1.1.3,,1xAO1,,which element has largest third ionisation energy,,,
+June 2024,3,08,08,1,1,Calculation,3.1.2,3.1.2.5,,1xAO2,percentage yield,overall yield across two steps,,,
+June 2024,3,09,09,1,1,Knowledge,3.1.3,3.1.3.1,,1xAO1,,building an ionic formula from compound ions,Y,Home,"Constructing formulas from compound ions is 3.1.3.1. Alternative: 3.2.5 (3.2.5.2), the only place the spec meets the ethanedioate ion and its charge."
+June 2024,3,10,10,1,1,Knowledge,3.1.3,3.1.3.2,,1xAO2,,recognising a co-ordinate bond being formed,,,
+June 2024,3,11,11,1,1,Knowledge,3.1.3,3.1.3.5,,1xAO1,,which structure lacks trigonal planar angles,Y,Home,"A bond angle question, so 3.1.3.5. The options also need the planar ring of benzene (3.3.10.1, the alternative home) and the layers of graphite (3.1.3.4)."
+June 2024,3,12,12,1,1,Knowledge,3.1.3,3.1.3.6,,1xAO2,,symmetrical molecule with no overall dipole,,,
+June 2024,3,13,13,1,1,Knowledge,3.1.3,3.1.3.7,,1xAO2,,which liquid has most hydrogen bonding per molecule,,,
+June 2024,3,14,14,1,1,Knowledge,3.1.5,3.1.5.2,,1xAO1,,meaning of area under distribution curve,,,
+June 2024,3,15,15,1,1,Calculation,3.1.9,3.1.9.2,,1xAO2,rate from tangent gradient,rate at a time from gas volume curve,Y,Home,"The table files a rate found from a tangent under 3.1.9, so followed here although the graph is gas volume against time, not concentration. Alternatives: MS (tangent and gradient as graph work, as June 2022 Paper 3 04.2 was filed) or 3.1.5 (AS kinetics, since no rate equation is involved)."
+June 2024,3,16,16,1,1,Knowledge,3.1.5,3.1.5.5,,1xAO1,,how a catalyst raises reaction rate,,,
+June 2024,3,17,17,1,1,Calculation,3.1.11,3.1.11.1,,1xAO2,EMF,unknown electrode potential from cell EMF,,,
+June 2024,3,18,18,1,1,Calculation,3.1.12,3.1.12.3,,1xAO3,Kw,hydroxide concentration in pure water from Kw,Y,Detail,"The correct option is confirmed by a sum, so Calculation. Alternative: Knowledge, as the other options are statements about Kw and temperature. Same home."
+June 2024,3,19,19,1,1,Knowledge,3.2.1,3.2.1.2,,1xAO2,,"Period 3 trends in radius, melting, ionisation",,,
+June 2024,3,20,20,1,1,Knowledge,3.2.3,3.2.3.1,,1xAO1,,trends for hydrogen halides and halides down group,Y,Home,"Question is framed as a Group 7 trend, so 3.2.3.1. The correct option is a boiling point trend caused by intermolecular forces; alternative 3.1.3 (3.1.3.7)."
+June 2024,3,21,21,1,1,Knowledge,3.2.5,3.2.5.3,,1xAO1,,chloride as a ligand giving tetrahedral complex,Y,Home,"Filed by the correct option, the shape of a chloride complex (3.2.5.3). Alternative: 3.2.3 (3.2.3.1), since the stem is about the halide ion and two wrong options are halide tests."
+June 2024,3,22,22,1,1,Knowledge,3.2.6,,,1xAO2,,aluminium aqua ion with carbonate: products,,,
+June 2024,3,23,23,1,1,Knowledge,3.3.1,3.3.1.1,,1xAO2,,structural formula from a systematic name,,,
+June 2024,3,24,24,1,1,Knowledge,3.3.8,,,1xAO1,,spotting the nucleophilic step among four conversions,Y,Home,"Filed by the correct option, nucleophilic addition to an aldehyde (3.3.8). Alternative: 3.3.1 (3.3.1.2), as the task is sorting four reactions from 3.3.2, 3.3.4, 3.3.5 and 3.3.8 by type of attacking species."
+June 2024,3,25,25,1,1,Knowledge,3.3.1,3.3.1.3,,1xAO2,,position isomer of an ester by name,,,
+June 2024,3,26,26,1,1,Knowledge,3.3.1,3.3.1.3,,1xAO2,,which alkene has E-Z forms,,,
+June 2024,3,27,27,1,1,Knowledge,3.3.8,,,1xAO3,,naming the hydroxynitrile from a ketone,,,
+June 2024,3,28,28,1,1,Knowledge,3.3.12,3.3.12.2,,1xAO2,,"facts about a polyamide, including hydrolysis",Y,Detail,Sub-section only: the correct option is hydrolysis (3.3.12.2); the three wrong options are 3.3.12.1. Same home.
+June 2024,3,29,29,1,1,Knowledge,3.1.6,3.1.6.1,,1xAO2,,pressure and yield in a gas equilibrium,Y,Home,"The correct option is a Le Chatelier pressure argument, filed in 3.1.6 because this is not a Kp question. Alternatives: 3.3.5 (3.3.5.1, the industrial hydration the stem is about) or 3.1.10 (gas-phase equilibrium, and one wrong option mentions Kp)."
+June 2024,3,30,30,1,1,Knowledge,3.3.9,3.3.9.1,,1xAO2,,acid formed when an aryl ester hydrolyses,,,
+June 2024,3,31,31,1,1,Knowledge,3.3.12,3.3.12.2,,1xAO1,,which polymer type resists hydrolysis,,,
+June 2024,3,32,32,1,1,Knowledge,3.3.12,3.3.12.1,,1xAO3,,polymer chains held by hydrogen bonds,,,
+June 2024,3,33,33,1,1,Knowledge,3.3.13,3.3.13.1,,1xAO1,,recognising a zwitterion structure,,,
+June 2024,3,34,34,1,1,Knowledge,3.3.16,,,1xAO3,,matching tallest gas chromatography peak to an isomer,Y,Home,"One point needing two sections: retention order on a polar stationary phase (3.3.16, where the question is set) and ranking four isomers by polarity and hydrogen bonding (3.1.3.7, the alternative)."
+June 2024,3,35,35,1,1,Knowledge,3.3.13,3.3.13.1,,1xAO2,,amino acid species in acidic solution,,,

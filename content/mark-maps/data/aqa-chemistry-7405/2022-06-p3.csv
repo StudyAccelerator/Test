@@ -1,0 +1,61 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,3,01,01.1,2,2,Knowledge,3.1.8,3.1.8.1,,2xAO1,,defining lattice dissociation enthalpy,,,
+June 2022,3,01,01.2,3,3,Calculation,3.1.8,3.1.8.1,,3xAO2,enthalpy of solution cycle,lattice enthalpy from solution and hydration cycle,Y,Detail,"First point is for drawing the labelled cycle; kept with the calculation as its working. Alternative: 1 Knowledge + 2 Calculation, same section."
+June 2022,3,01,01.3,3,3,Calculation,3.1.4,3.1.4.2,,3xAO2,calorimetry q = mc delta T,enthalpy of solution from temperature fall,,,
+June 2022,3,01,01.4,1,1,Maths,MS,,3.1.4.2,1xAO2,percentage uncertainty,uncertainty in a temperature difference,,,
+June 2022,3,01,01.5,2,2,Practical,PS,,3.1.4.2,2xAO3,RP2 enthalpy change; error or improvement,method change giving smaller percentage uncertainty,,,
+June 2022,3,01,01.6,1,1,Practical,PS,,3.1.4.2,1xAO3,RP2 enthalpy change; error or improvement,main source of error in calorimetry result,,,
+June 2022,3,01,01.7,4,3,Calculation,3.1.8,3.1.8.2,,"3xAO2,1xAO3",entropy change then free energy,entropy change and Gibbs free energy value,,,
+June 2022,3,01,01.7,4,1,Knowledge,3.1.8,3.1.8.2,,"3xAO2,1xAO3",,what the sign of free energy means,,,
+June 2022,3,01,01.8,2,2,Calculation,3.1.8,3.1.8.2,,2xAO2,feasibility temperature,temperature where decomposition becomes feasible,,,
+June 2022,3,02,02,6,2,Calculation,3.1.2,3.1.2.4,,"2xAO2,4xAO3",empirical formula and water of crystallisation,formula of hydrated salt from percentage composition,Y,Detail,"Levels question: 10 indicative points shared into 6 marks (3 points here, exact share 1.8, rounded up to 2 by largest remainder)."
+June 2022,3,02,02,6,1,Knowledge,3.2.3,,,"2xAO2,4xAO3",,"ammonium ion test with alkali, plus equation",Y,Home,"Ammonium test appears in the spec only in required practical 4, which is printed inside 3.2.3. Alternatives: 3.2.2 (RP4 lists it with Group 2 cations) or PS (RP4). 2 of 10 points, share 1.2, gives 1."
+June 2022,3,02,02,6,1,Knowledge,3.2.2,,,"2xAO2,4xAO3",,"sulfate test with barium ions, plus equation",,,
+June 2022,3,02,02,6,2,Knowledge,3.2.6,,,"2xAO2,4xAO3",,"aluminium ion test with alkali, plus equations",Y,Detail,"Levels question: 3 of 10 indicative points, exact share 1.8, rounded up to 2 by largest remainder."
+June 2022,3,03,03.1,2,2,Knowledge,3.3.3,,,2xAO1,,naming elimination and substitution mechanisms,Y,Detail,"One point sits in 3.3.3.2 and one in 3.3.3.1; same home so one row, sub-section left blank."
+June 2022,3,03,03.2,2,2,Knowledge,3.3.1,3.3.1.3,,2xAO1,,defining stereoisomers,,,
+June 2022,3,03,03.3,2,2,Knowledge,3.3.1,3.3.1.3,,"1xAO1,1xAO3",,naming an alkene isomer; why no E-Z forms,Y,Home,The name point could sit in 3.3.3 (identifying an elimination product) or 3.3.4. Kept in 3.3.1 because it is deduced from the isomerism clues and the other point is E-Z isomerism.
+June 2022,3,03,03.4,3,3,Knowledge,3.3.3,3.3.3.2,,3xAO2,,elimination mechanism with curly arrows,,,
+June 2022,3,03,03.5,2,2,Knowledge,3.3.1,3.3.1.3,,"1xAO1,1xAO3",,naming E-Z pair; origin of E-Z isomerism,,,
+June 2022,3,03,03.6,2,2,Knowledge,3.3.7,,,"1xAO2,1xAO3",,drawing a pair of enantiomers in 3D,,,
+June 2022,3,03,03.7,2,2,Knowledge,3.3.3,3.3.3.1,,2xAO3,,hydrolysis rate order and carbon-halogen bond strength,,,
+June 2022,3,04,04.1,2,2,Knowledge,3.1.5,3.1.5.4,,2xAO1,,concentration and collision frequency at the start,,,
+June 2022,3,04,04.2,2,2,Calculation,3.1.9,3.1.9.2,,2xAO2,tangent and gradient,tangent to concentration-time curve and its gradient,Y,Home,"Rate from a tangent to a concentration-time graph is filed under 3.1.9, which teaches it; rejected MS (drawing a tangent and reading a gradient as graph work)"
+June 2022,3,04,04.3,2,2,Calculation,3.1.2,,,2xAO3,concentration from gas volume ratio,concentration at a time from given expression,Y,Home,"No table row owns this given expression. Filed under 3.1.2 as the quantity found is a concentration. Alternatives: 3.1.9 (the section the question is set in, RP7 data processing), or MS for the graph-reading point."
+June 2022,3,04,04.4,2,2,Maths,MS,,3.1.9.2,"1xAO2,1xAO3",graph plot,plotting rate against concentration with best-fit line,,,
+June 2022,3,04,04.5,2,2,Knowledge,3.1.9,3.1.9.2,,2xAO3,,order from shape of rate-concentration graph,Y,Detail,"Order is read from the graph's shape with no sum, so Knowledge. Alternative: Calculation, because the table lists orders under 3.1.9."
+June 2022,3,05,05.1,2,1,Knowledge,3.3.2,3.3.2.2,,"1xAO1,1xAO2",,equation for cracking a long alkane,,,
+June 2022,3,05,05.1,2,1,Knowledge,3.2.5,3.2.5.6,,"1xAO1,1xAO2",,meaning of a heterogeneous catalyst,Y,Home,"The spec defines heterogeneous only in 3.2.5.6. Alternative: 3.1.5 (general idea of catalysts; the catalyst here is a zeolite, not a transition metal) or 3.3.2 (cracking context)."
+June 2022,3,05,05.2,6,6,Knowledge,3.2.5,3.2.5.6,,6xAO1,,autocatalysis in manganate and ethanedioate reaction,,,
+June 2022,3,05,05.3,3,1,Knowledge,3.2.5,3.2.5.6,,3xAO3,,catalyst ion changing oxidation state and reforming,Y,Home,Part split by point: the cycling-of-oxidation-state point is catalysis. Alternative: whole part in 3.2.5 as the question is set on catalysis.
+June 2022,3,05,05.3,3,2,Knowledge,3.1.11,3.1.11.1,,3xAO3,,electrode potentials justify each redox step,Y,Home,"Two points earned by comparing electrode potentials to predict redox direction. Alternative: 3.2.5 (3.2.5.6), the section the question is set in."
+June 2022,3,06,06,1,1,Knowledge,3.1.1,3.1.1.3,,1xAO2,,unpaired p electron from electron configuration,,,
+June 2022,3,07,07,1,1,Calculation,3.1.2,3.1.2.5,,1xAO3,moles,acid formula from mole ratios,,,
+June 2022,3,08,08,1,1,Knowledge,3.1.3,,,1xAO1,,which substance lacks delocalised electrons,Y,Home,"Options span metallic and graphite bonding (3.1.3), benzene (3.3.10) and an addition polymer (3.3.4). Filed as bonding; alternatives 3.3.10 or 3.3.4."
+June 2022,3,09,09,1,1,Knowledge,3.1.5,3.1.5.2,,1xAO1,,energy distribution curve at higher temperature,,,
+June 2022,3,10,10,1,1,Knowledge,3.1.7,,,1xAO1,,checking oxidation states in four species,,,
+June 2022,3,11,11,1,1,Knowledge,3.1.11,3.1.11.1,,1xAO1,,factors affecting hydrogen electrode potential,,,
+June 2022,3,12,12,1,1,Knowledge,3.1.11,3.1.11.1,,1xAO1,,electron flow and changes in a cell,,,
+June 2022,3,13,13,1,1,Knowledge,3.1.12,3.1.12.1,,1xAO3,,species unable to donate a proton,,,
+June 2022,3,14,14,1,1,Calculation,3.1.12,3.1.12.2,,1xAO2,pH strong acid,pH of a strong diprotic acid,,,
+June 2022,3,15,15,1,1,Knowledge,3.1.12,3.1.12.5,,1xAO3,,which mixture ends up alkaline,Y,Detail,Sub-section only: could be 3.1.12.4 (weak acids) or 3.1.12.6 (one option is a buffer).
+June 2022,3,16,16,1,1,Knowledge,3.2.1,3.2.1.2,,1xAO2,,first ionisation energy comparison with magnesium,Y,Home,"Answer turns on the drop from magnesium to aluminium across Period 3 (3.2.1 by the ruling). Alternative: 3.1.1 (3.1.1.3), as the drop is evidence for sub-shells and other options are successive and Group 2 energies."
+June 2022,3,17,17,1,1,Knowledge,3.1.1,3.1.1.3,,1xAO3,,Group 1 trends; second ionisation energy,Y,Home,"Group 1 has no section of its own. Correct option is an ionisation energy comparison, so 3.1.1. Alternatives: 3.2.2 (down-group trend), 3.1.3 (melting points), 3.1.8 (hydration and atomisation enthalpies)."
+June 2022,3,18,18,1,1,Knowledge,3.2.3,3.2.3.1,,1xAO1,,why silver nitrate test is acidified,,,
+June 2022,3,19,19,1,1,Knowledge,3.2.5,3.2.5.3,,1xAO3,,reagents giving a tetrahedral complex,,,
+June 2022,3,20,20,1,1,Knowledge,3.2.5,3.2.5.2,,1xAO1,,reaction type when chloride replaces water ligands,,,
+June 2022,3,21,21,1,1,Calculation,3.2.5,3.2.5.5,,1xAO2,redox moles and volume,manganate volume to oxidise vanadium ions,Y,Home,"Spec 3.2.5.5 covers calculations for manganate titrations and similar redox reactions. Alternative: 3.1.2 (moles and solution volume), since it is not iron(II) or ethanedioate."
+June 2022,3,22,22,1,1,Knowledge,3.3.2,3.3.2.4,,1xAO2,,mechanism type for halogenation of C-H,Y,Home,"Free-radical substitution is taught in 3.3.2.4. Alternative: 3.3.3, because the starting compound is a halogenoalkane."
+June 2022,3,23,23,1,1,Knowledge,3.3.3,3.3.3.1,,1xAO2,,product of nucleophilic substitution of bromoethane,,,
+June 2022,3,24,24,1,1,Knowledge,3.3.5,3.3.5.2,,1xAO1,,oxidation of primary versus secondary alcohols,,,
+June 2022,3,25,25,1,1,Knowledge,3.3.1,3.3.1.3,,1xAO1,,structural isomer of an ester by name,,,
+June 2022,3,26,26,1,1,Knowledge,3.3.9,3.3.9.2,,1xAO1,,recognising an amide structure,,,
+June 2022,3,27,27,1,1,Knowledge,3.3.12,3.3.12.1,,1xAO2,,monomer partner for a diacyl chloride,,,
+June 2022,3,28,28,1,1,Knowledge,3.3.12,3.3.12.2,,1xAO3,,which polymer resists hydrolysis,,,
+June 2022,3,29,29,1,1,Knowledge,3.3.13,3.3.13.1,,1xAO2,,amino acid species in strong alkali,,,
+June 2022,3,30,30,1,1,Knowledge,3.3.14,,,1xAO3,,reaction types in a three-step sequence,Y,Home,"Multi-step route, so 3.3.14 by the ruling. Steps belong to 3.3.10 (nitration), 3.3.8 (reduction of a ketone) and 3.3.9 (esterification)."
+June 2022,3,31,31,1,1,Knowledge,3.3.9,3.3.9.1,,1xAO2,,alcohol formed on ester hydrolysis,,,
+June 2022,3,32,32,1,1,Knowledge,3.3.13,3.3.13.2,,1xAO1,,bonding holding protein secondary structure,,,
+June 2022,3,33,33,1,1,Knowledge,3.3.13,3.3.13.1,,1xAO1,,properties of a hydroxy amino acid,,,
+June 2022,3,34,34,1,1,Knowledge,3.3.5,3.3.5.3,,1xAO1,,compound that dehydrates to an alkene,,,
+June 2022,3,35,35,1,1,Knowledge,3.3.13,3.3.13.1,,1xAO3,,position of amine group in amino acids,Y,Home,Turns on numbering the amine position. Filed with amino acids; alternative 3.3.1 (3.3.1.1 nomenclature).

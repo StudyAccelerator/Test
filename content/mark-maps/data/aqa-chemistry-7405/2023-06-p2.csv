@@ -1,0 +1,43 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,2,01,01.1,1,1,Practical,PS,,3.1.9.2,1xAO3,"RP7 rate by continuous monitoring, apparatus",flask shape limits spray loss during mass readings,Y,Detail,"Context only: rate measurement sits in 3.1.9.2 (RP7, chosen) but 3.1.5 also fits a general rates experiment. Home is PS either way."
+June 2023,2,01,01.2,3,3,Calculation,3.1.9,3.1.9.2,,3xAO2,tangent and gradient from graph,"rate at a time from tangent, with units",Y,Home,"Rate from a tangent to a concentration-time graph is filed under 3.1.9, which teaches it; rejected MS (drawing a tangent and reading a gradient as graph work)"
+June 2023,2,01,01.3,3,1,Knowledge,3.1.5,3.1.5.4,,3xAO3,,predicted mass-loss curve for a stronger acid,Y,Home,"Point 1 needs two ideas: faster initial rate (kinetics, chosen as the question is set on rates) and same final mass from equal moles. Rejected 3.1.12.4 (acid strength) and 3.1.2."
+June 2023,2,01,01.3,3,2,Knowledge,3.3.9,3.3.9.1,,3xAO3,,why a chloro-substituted carboxylic acid is stronger,Y,Home,Points 2 and 3 (electron-withdrawing group and its effect on the acid group) are not spelled out in any section. Filed with carboxylic acids as weak acids; rejected 3.1.12.4 (weak acids) and 3.1.3.6 (bond polarity).
+June 2023,2,02,02.1,3,3,Calculation,3.1.9,3.1.9.1,,3xAO2,rate equation ratios,missing rates and concentration from a rate equation,,,
+June 2023,2,02,02.2,2,2,Knowledge,3.1.9,3.1.9.2,,2xAO2,,rate-determining step matched to the orders,,,
+June 2023,2,03,03.1,4,4,Knowledge,3.3.9,3.3.9.2,,4xAO1,,"addition-elimination mechanism, acyl chloride with an alcohol",,,
+June 2023,2,03,03.2,4,4,Knowledge,3.3.10,3.3.10.2,,4xAO1,,nitration mechanism of an arene and its name,,,
+June 2023,2,03,03.3,4,4,Knowledge,3.3.8,,,4xAO1,,"hydride attack on a ketone, mechanism and name",,,
+June 2023,2,04,04.1,1,1,Knowledge,3.3.1,3.3.1.1,,1xAO1,,naming a bromo-substituted nitrile,,,
+June 2023,2,04,04.2,6,3,Knowledge,3.3.4,3.3.4.2,,"3xAO1,3xAO3",,electrophilic addition via primary and secondary carbocations,Y,Home,"Levels question, 8 indicative points shared 4 and 4. Point 1a (structure of the position isomer) is filed here as an addition product; rejected 3.3.1.3 structural isomerism, which would move one mark."
+June 2023,2,04,04.2,6,3,Knowledge,3.3.7,,,"3xAO1,3xAO3",,"chiral product, enantiomers from a planar carbocation",Y,Home,"Points 3b and 3c (flat carbocation attacked from either face) are filed as optical isomerism because they explain the pair of enantiomers; rejected 3.3.4.2 (part of the addition mechanism), which would move two marks."
+June 2023,2,04,04.3,2,2,Knowledge,3.3.3,3.3.3.1,,2xAO1,,reagent and solvent for making a nitrile,,,
+June 2023,2,04,04.4,2,2,Knowledge,3.3.11,3.3.11.1,,"1xAO1,1xAO2",,"reducing a dinitrile to a diamine, equation",,,
+June 2023,2,04,04.5,2,2,Knowledge,3.3.12,3.3.12.1,,2xAO1,,repeat units and water count in polyamide formation,,,
+June 2023,2,04,04.6,2,2,Knowledge,3.3.12,3.3.12.1,,2xAO2,,hydrogen bonds drawn between two polyamide chains,Y,Home,"Two sections fit: forces between condensation polymer chains are named in 3.3.12.1 (chosen); rejected 3.1.3.7 hydrogen bonding. The 3.1.3 ruling covers boiling point and solubility explanations, which this is not."
+June 2023,2,05,05.1,1,1,Knowledge,3.3.6,3.3.6.3,,1xAO1,,bond responsible for an infrared absorption,,,
+June 2023,2,05,05.2,1,1,Knowledge,3.3.15,,,1xAO1,,number of carbon environments from carbon-13 spectrum,,,
+June 2023,2,05,05.3,1,1,Knowledge,3.3.15,,,1xAO1,,carbon-13 shift assigned to an ester carbon,,,
+June 2023,2,05,05.4,5,5,Knowledge,3.3.15,,,5xAO2,,proton splitting and shifts identify an ethyl ester group,,,
+June 2023,2,05,05.5,1,1,Knowledge,3.3.15,,,1xAO2,,proton singlet assigned to a methyl ketone group,,,
+June 2023,2,05,05.6,1,1,Knowledge,3.3.15,,,1xAO3,,limits of a low-resolution proton spectrum,,,
+June 2023,2,05,05.7,1,1,Knowledge,3.3.15,,,1xAO2,,final structure from combined spectra,Y,Home,"One mark for the final structure using infrared, carbon-13 and proton data. Filed under NMR as it supplies most of the evidence; rejected 3.3.6 (infrared)."
+June 2023,2,06,06.1,1,1,Knowledge,3.3.6,3.3.6.1,,1xAO1,,acid needed for the dichromate oxidation test,,,
+June 2023,2,06,06.2,2,2,Knowledge,3.3.6,3.3.6.1,,2xAO3,,correct conditions for aldehyde test and carbon dioxide test,Y,Home,"Practical versus topic: the part asks for errors in a written method to be fixed (RP6, PS rejected), but each fix is the taught condition or gas test of a functional group test, which the rulebook keeps as Knowledge."
+June 2023,2,06,06.3,8,8,Knowledge,3.3.6,3.3.6.1,,8xAO3,,"which functional groups react in four tests, observations",,,
+June 2023,2,06,06.4,3,3,Practical,PS,,3.3.6.1,3xAO3,"RP5 distillation, apparatus labels and choice of fractional distillation",labelling column and condenser water flow; why fractional,Y,Home,Point 3 (similar boiling points as the reason for choosing fractional over simple distillation) is kept as a technique choice in PS; rejected Knowledge in 3.3.2.1 (separation by boiling point) or 3.1.3.7. Points 1 and 2 are not in doubt.
+June 2023,2,07,07.1,4,4,Calculation,3.1.2,3.1.2.3,,4xAO2,ideal gas,"gas volume from mass, temperature and pressure",,,
+June 2023,2,07,07.2,2,2,Calculation,3.1.2,3.1.2.3,,2xAO2,ideal gas,volume change on cooling at constant pressure,,,
+June 2023,2,07,07.3,2,2,Maths,MS,,3.1.2.3,2xAO2,percentage uncertainty,balance uncertainty carried through to the volume,Y,Home,"Maths versus topic: point 1 is the percentage uncertainty of a balance reading (MS). Point 2 applies it to the calculated gas volume; kept in MS as one piece of uncertainty work, rejected Calculation in 3.1.2."
+June 2023,2,07,07.4,2,2,Calculation,3.1.2,3.1.2.5,,2xAO2,reacting gas volumes,gas volume left after combustion with excess oxygen,,,
+June 2023,2,08,08.1,2,2,Knowledge,3.3.9,3.3.9.1,,2xAO2,,products of acid hydrolysis of a triester,,,
+June 2023,2,08,08.2,5,5,Calculation,3.1.4,3.1.4.2,,5xAO2,calorimetry q = mc delta T,molar enthalpy of combustion from a temperature rise,,,
+June 2023,2,08,08.3,2,2,Practical,PS,,3.1.4.2,2xAO2,"RP2 enthalpy change, error",direction of error and a cause besides heat loss,Y,Home,"Practical versus topic: both points are about a source of error in the calorimetry experiment, so PS. Rejected Knowledge in 3.3.2.3 for the second point (incomplete combustion) and Knowledge in 3.1.4.2 for the first."
+June 2023,2,08,08.4,3,3,Calculation,3.1.2,3.1.2.4,,"1xAO1,2xAO2",empirical formula,empirical formula from percentage composition by mass,,,
+June 2023,2,08,08.5,2,2,Knowledge,3.3.2,3.3.2.3,,2xAO3,,pollution from burning a sulfur-containing fuel,,,
+June 2023,2,08,08.6,3,3,Calculation,3.1.4,3.1.4.4,,3xAO2,mean bond enthalpies,enthalpy change from bonds broken and formed,,,
+June 2023,2,08,08.7,2,2,Calculation,3.1.4,3.1.4.3,,2xAO2,Hess,enthalpy change from enthalpies of formation,,,
+June 2023,2,09,09.1,1,1,Knowledge,3.3.1,3.3.1.1,,1xAO2,,general formula of an unfamiliar homologous series,,,
+June 2023,2,09,09.2,3,3,Knowledge,3.3.9,3.3.9.2,,3xAO2,,curly arrows for an untaught anhydride decomposition,Y,Home,"The reaction is not taught in any section. Filed with acid anhydrides (3.3.9.2) under the ruling that a mechanism goes to the section of its reaction; rejected 3.3.1.2, as the marks are really for general curly-arrow rules."
+June 2023,2,09,09.3,3,3,Calculation,3.1.9,3.1.9.1,,3xAO2,Arrhenius,temperature from rate constant using Arrhenius equation,,,
+June 2023,2,09,09.4,5,5,Knowledge,3.1.5,3.1.5.2,,5xAO1,,"energy distribution curves at two temperatures, rate explanation",Y,Detail,"Sub-section only: four points are the distribution sketch (3.1.5.2, used); the last point, the explanation of the faster rate, is 3.1.5.3."

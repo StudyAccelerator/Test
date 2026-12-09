@@ -1,0 +1,59 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,1,01,01.1,1,1,Knowledge,3.2.5,3.2.5.1,,1xAO1,,what a transition metal complex is,,,
+June 2023,1,01,01.2,2,2,Knowledge,3.1.3,3.1.3.5,,"1xAO1,1xAO2",,drawing and naming shape of a simple molecule,,,
+June 2023,1,01,01.3,1,1,Knowledge,3.1.7,,,1xAO3,,reasoning for a zero oxidation state in a complex,Y,Home,"Two sections fit: the point is the oxidation state rule applied to charges (3.1.7), but it needs the ligand to be seen as a neutral molecule in a complex; rejected 3.2.5.1, the section the question is set in."
+June 2023,1,01,01.4,1,1,Knowledge,3.1.7,,,1xAO3,,oxidation state of the metal in a complex salt,Y,Home,"Rulebook table files finding an oxidation state under 3.1.7; rejected 3.2.5.1, since the working depends on reading the ligands and counter ion of a complex. Knowledge was also possible as the mark type."
+June 2023,1,01,01.5,1,1,Knowledge,3.1.3,3.1.3.2,,1xAO3,,bond type inside an ammonia molecule,,,
+June 2023,1,01,01.6,3,3,Knowledge,3.2.5,3.2.5.3,,3xAO2,,drawing and naming isomers of an octahedral complex,,,
+June 2023,1,01,01.7,1,1,Knowledge,3.2.5,3.2.5.1,,1xAO3,,formula of a six co-ordinate chromium(III) complex,Y,Detail,"Sub-section in doubt: filed as complex formation and co-ordination number (3.2.5.1); rejected 3.2.5.2, ligands entering a complex. Same home either way."
+June 2023,1,02,02.1,2,2,Knowledge,3.1.11,3.1.11.1,,2xAO1,,job of a salt bridge and a suitable salt,,,
+June 2023,1,02,02.2,1,1,Knowledge,3.1.11,3.1.11.1,,1xAO1,,electrode surface area and cell EMF,,,
+June 2023,1,02,02.3,1,1,Knowledge,3.1.11,3.1.11.1,,1xAO3,,diluting one half-cell and the size of EMF,,,
+June 2023,1,02,02.4,1,1,Knowledge,3.1.11,3.1.11.1,,1xAO3,,overall cell reaction when current flows,,,
+June 2023,1,03,03.1,1,1,Knowledge,3.2.4,,,1xAO1,,equation for phosphorus burning in excess oxygen,,,
+June 2023,1,03,03.2,1,1,Knowledge,3.2.4,,,1xAO1,,equation for an acidic oxide with water,,,
+June 2023,1,03,03.3,1,1,Knowledge,3.2.4,,,1xAO1,,structure of anion from a sulfur oxide in water,,,
+June 2023,1,03,03.4,2,2,Knowledge,3.2.4,,,2xAO1,,magnesium and steam: equation and what is seen,Y,Home,Two sections fit: the spec lists magnesium with water in 3.2.4 and again in 3.2.2 (steam is named beside Group 2); kept in 3.2.4 because the question is on Period 3; rejected 3.2.2.
+June 2023,1,03,03.5,1,1,Knowledge,3.2.4,,,1xAO1,,equation for a basic oxide with phosphoric acid,,,
+June 2023,1,04,04.1,3,3,Calculation,3.1.10,,,3xAO2,Kp (equilibrium moles to mole fractions),mole fractions at equilibrium from starting amount,,,
+June 2023,1,04,04.2,1,1,Calculation,3.1.10,,,1xAO2,Kp (partial pressure),partial pressure from mole fraction and total pressure,,,
+June 2023,1,04,04.3,3,1,Knowledge,3.1.10,,,"1xAO1,2xAO2",,writing the Kp expression for the reaction,Y,Detail,"Mark type in doubt: the expression is asked for on its own line, so Knowledge; rejected counting it as the first step of the Calculation. Same home either way."
+June 2023,1,04,04.3,3,2,Calculation,3.1.10,,,"1xAO1,2xAO2",Kp (rearranged for total pressure),total pressure from Kp and mole fractions,,,
+June 2023,1,04,04.4,2,2,Knowledge,3.1.10,,,"1xAO1,1xAO3",,compression: effect on yield and on Kp,Y,Home,"The yield point is a pressure shift of equilibrium, which the spec lists under 3.1.10 as well as 3.1.6.1; kept with the Kp point in 3.1.10, the section the question is set in; rejected moving 1 mark to 3.1.6.1."
+June 2023,1,04,04.5,2,2,Knowledge,3.1.10,,,2xAO3,,why cooling lowers yield of an endothermic reaction,Y,Home,"Both points are Le Chatelier reasoning on temperature; the spec repeats this under 3.1.10, the section the question is set in; rejected 3.1.6.1."
+June 2023,1,05,05.1,2,2,Calculation,3.1.8,3.1.8.1,,2xAO2,enthalpy of solution cycle,enthalpy of solution from lattice and hydration values,Y,Home,Fits two rows of the calculation table: a Hess-type cycle (3.1.4.3) and the lattice enthalpy cycles of 3.1.8.1; the spec teaches this cycle in 3.1.8.1 and the question is set there; rejected 3.1.4.
+June 2023,1,05,05.2,1,1,Knowledge,3.1.4,3.1.4.1,,1xAO3,,sign of enthalpy change linked to temperature change,Y,Home,"The point is only that an exothermic change warms the solution (3.1.4.1); rejected 3.1.8.1, the section the question is set in."
+June 2023,1,05,05.3,2,2,Knowledge,3.1.8,3.1.8.1,,2xAO1,,ion size and hydration enthalpy of halide ions,,,
+June 2023,1,05,05.4,2,2,Knowledge,3.1.8,3.1.8.1,,2xAO2,,missing species on two Born-Haber cycle levels,,,
+June 2023,1,05,05.5,2,2,Calculation,3.1.8,3.1.8.1,,2xAO2,Born-Haber,unknown ionisation energy from a Born-Haber cycle,,,
+June 2023,1,05,05.6,1,1,Knowledge,3.1.1,3.1.1.3,,1xAO3,,why successive ionisation energies of one element rise,,,
+June 2023,1,05,05.7,6,6,Knowledge,3.1.8,3.1.8.1,,"2xAO1,2xAO2,2xAO3",,"theoretical versus experimental lattice enthalpies, covalent character",Y,Home,"Levels question, 9 indicative points, all filed under 3.1.8.1. Two of them (ion charge and size, strength of ionic attraction) could be ionic bonding, 3.1.3.1; by the largest-remainder rule that would move 1 mark. Rejected the split because both points explain lattice enthalpy values."
+June 2023,1,06,06.1,1,1,Calculation,3.1.2,3.1.2.2,,1xAO2,moles (mass for a given concentration and volume),mass of solute for a standard solution,,,
+June 2023,1,06,06.2,3,3,Practical,PS,,3.1.2.5,3xAO2,RP1 make a volumetric solution: method step,making a solution up to volume in a flask,,,
+June 2023,1,06,06.3,1,1,Practical,PS,,3.1.2.5,1xAO3,RP1 titration: method step (rinsing),reason for rinsing a pipette with its solution,,,
+June 2023,1,06,06.4,1,1,Practical,PS,,3.1.2.5,1xAO1,RP1 titration: method step (source of error),reason for taking the funnel out of a burette,,,
+June 2023,1,06,06.5,3,3,Calculation,3.1.2,3.1.2.5,,3xAO2,titration,acid concentration from a titration with a dibasic alkali,,,
+June 2023,1,06,06.6,1,1,Maths,MS,,3.1.2.5,1xAO2,percentage uncertainty,combined percentage error of pipette and burette,,,
+June 2023,1,07,07.1,1,1,Knowledge,3.1.1,3.1.1.3,,1xAO1,,electron configuration of a Period 3 ion,,,
+June 2023,1,07,07.2,1,1,Knowledge,3.2.6,,,1xAO1,,equation forming the aluminium aqua ion from a salt,,,
+June 2023,1,07,07.3,2,2,Knowledge,3.2.6,,,2xAO1,,why a 3+ metal aqua ion solution is acidic,,,
+June 2023,1,07,07.4,1,1,Knowledge,3.2.5,3.2.5.4,,1xAO3,,colourless ion cannot be measured by colorimetry,Y,Home,"The point is about colour and colorimetry, taught in 3.2.5.4; rejected 3.2.6, the section the question is set in (aluminium aqua ions)."
+June 2023,1,07,07.5,2,2,Knowledge,3.2.6,,,"1xAO1,1xAO2",,"aluminium aqua ion with excess ammonia: equation, observation",,,
+June 2023,1,07,07.6,1,1,Knowledge,3.2.6,,,1xAO3,,aluminium species formed when hydroxide meets excess acid,,,
+June 2023,1,07,07.7,2,2,Knowledge,3.2.5,3.2.5.2,,2xAO1,,donor atoms in a multidentate ligand,Y,Home,"EDTA as a multidentate ligand is taught only in 3.2.5.2; rejected 3.2.6, the section the question is set in. Spotting lone-pair donor atoms could also be dative bonding, 3.1.3.2."
+June 2023,1,07,07.8,7,7,Calculation,3.1.2,3.1.2.5,,7xAO2,"back titration, Mr and water of crystallisation",Mr and water of crystallisation from a back titration,,,
+June 2023,1,08,08.1,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO1,,oxygen electrode half-equation in an acidic fuel cell,Y,Home,"Half-equation built from stated species: writing half-equations is 3.1.7, but fuel cell electrode reactions are 3.1.11.2, where the question is set; rejected 3.1.7."
+June 2023,1,08,08.2,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO2,,fuel electrode half-equation built from given species,Y,Home,"Half-equation built from stated species: writing and balancing half-equations is 3.1.7, but the question is set on fuel cell electrode reactions (3.1.11.2); rejected 3.1.7."
+June 2023,1,08,08.3,1,1,Calculation,3.1.11,3.1.11.2,,1xAO2,EMF,one electrode potential from cell EMF and the other,,,
+June 2023,1,08,08.4,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO1,,why fuel cells need no recharging,,,
+June 2023,1,08,08.5,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO2,,benefit of a liquid fuel over hydrogen in vehicles,,,
+June 2023,1,09,09.1,1,1,Knowledge,3.1.1,3.1.1.2,,1xAO1,,equation for electron impact ionisation,,,
+June 2023,1,09,09.2,5,5,Calculation,3.1.1,3.1.1.2,,"1xAO1,4xAO2",TOF kinetic energy to mass number,mass number of an ion from flight time,,,
+June 2023,1,09,09.3,2,2,Knowledge,3.1.1,3.1.1.2,,2xAO1,,ion detection and abundance measurement in TOF,,,
+June 2023,1,09,09.4,3,3,Calculation,3.1.1,3.1.1.2,,"2xAO2,1xAO3",relative atomic mass from isotope abundances,"isotope abundance from a ratio, then relative atomic mass",,,
+June 2023,1,09,09.5,1,1,Knowledge,3.1.1,3.1.1.2,,1xAO3,,why a gentle ionisation method suits a protein,,,
+June 2023,1,10,10.1,1,1,Knowledge,3.1.12,3.1.12.5,,1xAO3,,indicator choice for weak acid with strong base,,,
+June 2023,1,10,10.2,1,1,Knowledge,3.1.12,3.1.12.4,,1xAO1,,Ka expression for a named weak acid,,,
+June 2023,1,10,10.3,4,4,Calculation,3.1.12,3.1.12.4,,4xAO2,pH weak acid,pH of a weak acid from pKa,,,
+June 2023,1,10,10.4,5,5,Calculation,3.1.12,3.1.12.6,,5xAO2,buffer (pH after partial neutralisation),pH after part-neutralising a weak acid,Y,Detail,"Sub-section in doubt: the mixture is a buffer, so 3.1.12.6; rejected 3.1.12.4 (weak acid and Ka sums) and 3.1.12.5 (a point on a titration curve). Same home either way."
+June 2023,1,10,10.5,2,2,Knowledge,3.1.12,3.1.12.5,,2xAO3,,why no indicator suits weak acid with weak base,,,

@@ -1,0 +1,44 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,2,01,01.1,1,1,Knowledge,3.1.9,3.1.9.2,,1xAO1,,sketching reactant concentration against time,Y,Home,"Two sections fit: concentration-time graphs are used in 3.1.9.2 and the question is set on a rate equation (chosen). Rejected 3.1.5, because the accepted shape needs only the general idea that the rate falls as reactants are used up. Not MS: the mark is for the shape, not for graph technique."
+June 2024,2,01,01.2,5,5,Calculation,3.1.9,3.1.9.1,,5xAO2,"rate equation ratios, rate constant and units","missing table values, rate constant and its units",,,
+June 2024,2,01,01.3,4,4,Knowledge,3.3.8,,,4xAO2,,curly arrows for base-catalysed bromination of a ketone,Y,Home,"A mechanism the spec does not teach, so filed by the ruling with the functional group that reacts (ketone). Rejected 3.3.1.2 (general curly-arrow skill) and 3.1.9.2 (the setting of the question)."
+June 2024,2,01,01.4,1,1,Knowledge,3.1.9,3.1.9.2,,1xAO2,,slow step matched to species in the rate equation,,,
+June 2024,2,02,02.1,2,2,Calculation,3.1.2,3.1.2.5,,2xAO2,"moles from reacting ratio, concentration",starting amount and concentration worked back from equilibrium amounts,Y,Home,"Calculation in one section versus another: the quantities found are a starting amount and a concentration, which 3.1.2 owns (chosen). Rejected 3.1.6, where this change-in-moles working is normally practised; the 3.1.6 row of the table covers equilibrium amounts used to reach Kc, and these answers are not used for the Kc in the next part."
+June 2024,2,02,02.2,4,1,Knowledge,3.1.6,3.1.6.2,,4xAO2,,writing the Kc expression,Y,Detail,"Mark type in doubt: the expression is asked for on its own line, so Knowledge; rejected counting it as the first step of the Calculation. Same home either way."
+June 2024,2,02,02.2,4,3,Calculation,3.1.6,3.1.6.2,,4xAO2,Kc,"Kc value from amounts and total volume, with units",,,
+June 2024,2,02,02.3,2,2,Knowledge,3.1.6,3.1.6.1,,2xAO3,,why dilution moves the equilibrium position,Y,Detail,"Sub-section only: the mark scheme accepts a Le Chatelier argument (3.1.6.1, chosen as it is listed first) or an argument from the Kc expression (3.1.6.2). Home is 3.1.6 either way."
+June 2024,2,03,03.1,2,2,Knowledge,3.3.2,3.3.2.2,,2xAO1,,balancing a cracking equation and naming the catalyst,,,
+June 2024,2,03,03.2,1,1,Knowledge,3.3.15,,,1xAO3,,aromatic isomer identified from a carbon-13 spectrum,,,
+June 2024,2,03,03.3,1,1,Knowledge,3.3.2,3.3.2.2,,1xAO1,,main product type from thermal cracking,,,
+June 2024,2,03,03.4,4,4,Calculation,3.1.2,3.1.2.5,,4xAO2,reacting gas volumes,gas volume left after burning an alkane in air,,,
+June 2024,2,03,03.5,2,2,Knowledge,3.3.2,3.3.2.3,,2xAO1,,harm done by sulfur dioxide and how it is removed,Y,Home,"Point 2 (the compound that removes sulfur dioxide from flue gases) is listed in the spec under both 3.3.2.3 (chosen, the question is set on burning fuels) and 3.2.2 (rejected). One mark would move. Point 1 is not in doubt."
+June 2024,2,04,04.1,2,2,Knowledge,3.3.9,3.3.9.1,,"1xAO1,1xAO2",,esterification equation and name of the ester,,,
+June 2024,2,04,04.2,6,6,Practical,PS,,3.3.9.1,6xAO3,"RP10 preparation of an organic liquid: measuring apparatus, reflux set-up, safety",how to add the reagents and reflux safely,,,
+June 2024,2,04,04.3,3,3,Practical,PS,,3.3.9.1,"1xAO1,2xAO3","RP10 preparation of an organic liquid: method step, safety",why the carbonate wash; releasing pressure in the funnel,,,
+June 2024,2,04,04.4,1,1,Practical,PS,,3.3.9.1,1xAO1,RP10 preparation of an organic liquid: method step,job of the anhydrous salt,,,
+June 2024,2,04,04.5,1,1,Practical,PS,,3.3.9.1,1xAO1,RP10 preparation of an organic liquid: boiling point check during distillation,checking purity by boiling point,,,
+June 2024,2,05,05.1,2,2,Knowledge,3.3.6,3.3.6.1,,2xAO3,,"silver nitrate observations, acyl chloride versus chloroalkane",Y,Home,"Two sections fit: the question is set on test-tube identification, so 3.3.6.1 (chosen). Neither compound is in the 3.3.6.1 list of tested groups, so rejected 3.3.9.2 for point 1 (acyl chloride with water) and 3.3.3.1 for point 2 (slow hydrolysis of a halogenoalkane)."
+June 2024,2,05,05.2,3,3,Knowledge,3.3.6,3.3.6.1,,3xAO3,,"aldehyde test result, then test separating alcohol from ketone",,,
+June 2024,2,06,06.1,1,1,Knowledge,3.3.9,3.3.9.1,,1xAO1,,"carboxylic acid with a hydrogencarbonate, equation",,,
+June 2024,2,06,06.2,1,1,Knowledge,3.3.7,,,1xAO2,,acid isomer that contains a chiral centre,Y,Home,"One point needing two ideas: spotting which chain gives a chiral centre (3.3.7, chosen, as it is the deciding idea) and drawing a structural isomer of an acid. Rejected 3.3.1.3 (structural isomerism) and 3.3.9."
+June 2024,2,06,06.3,2,2,Knowledge,3.3.15,,,2xAO2,,acid isomer and proton ratio from peak count,,,
+June 2024,2,06,06.4,2,2,Knowledge,3.3.15,,,2xAO2,,isomer from proton ratios; why there is no splitting,,,
+June 2024,2,06,06.5,6,6,Knowledge,3.3.15,,,"1xAO1,5xAO3",,fragments and structure from proton data; carbon-13 peak count,,,
+June 2024,2,07,07,4,4,Calculation,3.1.2,3.1.2.4,,4xAO2,molecular formula from combustion products,formula from moles of combustion products and Mr,,,
+June 2024,2,08,08.1,2,2,Knowledge,3.3.4,3.3.4.2,,2xAO1,,"mechanism name and reagent, alkene to bromoalkane",,,
+June 2024,2,08,08.2,2,2,Knowledge,3.3.3,3.3.3.1,,"1xAO1,1xAO2",,alcohol intermediate and conditions for hydrolysing a bromoalkane,,,
+June 2024,2,08,08.3,5,5,Knowledge,3.3.8,,,"1xAO1,4xAO2",,reagent and nucleophilic addition mechanism giving a hydroxynitrile,,,
+June 2024,2,08,08.4,3,3,Knowledge,3.3.8,,,3xAO2,,why addition to a ketone gives both enantiomers equally,Y,Home,"Two sections fit: 3.3.8 lists explaining why cyanide addition gives a mixture of enantiomers (chosen for all three points, as the part is about that step). Rejected 3.3.7, which teaches how racemic mixtures form; it would take at least point 3 (equal amounts of the two enantiomers) and arguably all three marks."
+June 2024,2,09,09.1,2,2,Knowledge,3.3.11,3.3.11.3,,"1xAO1,1xAO2",,amine reacting with a bromoalkane; naming the secondary amine,,,
+June 2024,2,09,09.2,2,2,Knowledge,3.3.11,3.3.11.3,,2xAO2,,products with excess ammonia and with excess halogenoalkane,,,
+June 2024,2,09,09.3,3,2,Knowledge,3.3.3,3.3.3.1,,3xAO2,,bromoalkane and arrows for substitution by cyanide,Y,Home,"Points 1 and 2 are the mechanism of step 1 of a given two-step scheme, so filed with that step's own section. Rejected 3.3.14: the part asks for a two-step route to be completed, which could send all three marks there."
+June 2024,2,09,09.3,3,1,Knowledge,3.3.11,3.3.11.1,,3xAO2,,amine formed by reducing a nitrile,Y,Home,"Point 3 is the product of step 2 of the given scheme (nitrile reduced to a primary amine), so filed with that step's own section. Rejected 3.3.14, as for the other row of this part."
+June 2024,2,09,09.4,2,2,Knowledge,3.3.11,3.3.11.2,,2xAO1,,why a secondary amine is the stronger base,Y,Home,Effect of structure on base strength: filed with amines as the ruling says. Rejected 3.1.12 (acids and bases).
+June 2024,2,10,10.1,5,5,Knowledge,3.3.10,3.3.10.1,,"2xAO1,3xAO3",,"benzene stability, shape and bond lengths from hydrogenation data",,,
+June 2024,2,10,10.2,2,2,Knowledge,3.3.10,3.3.10.2,,"1xAO1,1xAO2",,nitrating mixture and equation forming the electrophile,,,
+June 2024,2,10,10.3,3,3,Knowledge,3.3.10,3.3.10.2,,3xAO1,,nitration mechanism of a substituted benzene,,,
+June 2024,2,10,10.4,1,1,Knowledge,3.3.11,3.3.11.1,,1xAO1,,reagent reducing a nitro group to an amine,,,
+June 2024,2,10,10.5,1,1,Knowledge,3.3.11,3.3.11.1,,1xAO1,,a use of aromatic amines,,,
+June 2024,2,11,11.1,4,4,Calculation,3.1.4,3.1.4.2,,"1xAO1,3xAO2",calorimetry q = mc delta T,molar enthalpy of combustion from a temperature rise,,,
+June 2024,2,11,11.2,5,3,Practical,PS,,3.1.4.2,5xAO3,"RP2 enthalpy change, sources of error",why the calorimetry value falls short,Y,Home,"5 max from 6 points. Points 1 to 4 (direction of the calorimetry error, heat loss, incomplete burning, fuel evaporating) are PS; points 5 and 6 are 3.1.4. Shares 3.33 and 1.67, so PS 3 and 3.1.4 2. Point 1 only states which way the experimental value is out: kept in PS as part of the error analysis, rejected Knowledge in 3.1.4.2. If it moved, the split would be PS 2, 3.1.4 3. Also rejected 3.3.2.3 for incomplete combustion."
+June 2024,2,11,11.2,5,2,Knowledge,3.1.4,3.1.4.4,,5xAO3,,why a mean bond enthalpy value differs from standard,Y,Home,"5 max from 6 points: points 5 and 6 (averaged bond values, states not being gaseous) are 3.1.4.4; their exact share of 1.67 rounds up to 2 by largest remainder. See the other row of this part for the doubt over point 1, which could move one more mark here."

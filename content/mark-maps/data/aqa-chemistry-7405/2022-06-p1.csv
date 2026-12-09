@@ -1,0 +1,52 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,1,01,01.1,2,2,Knowledge,3.1.6,3.1.6.1,,2xAO1,,what dynamic equilibrium means,,,
+June 2022,1,01,01.2,1,1,Knowledge,3.1.6,3.1.6.1,,1xAO3,,pressure effect used to infer gas mole balance,Y,Home,"Two sections fit: pressure effect on position of equilibrium is Le Chatelier (3.1.6.1) and is also listed under 3.1.10 for gas equilibria, where the rest of the question sits; rejected 3.1.10"
+June 2022,1,01,01.3,3,3,Calculation,3.1.10,,,3xAO2,"Kp: equilibrium moles, mole fraction, partial pressure",equilibrium amount then partial pressure of one gas,,,
+June 2022,1,01,01.4,1,1,Knowledge,3.1.10,,,1xAO1,,writing a Kp expression,,,
+June 2022,1,01,01.5,3,3,Calculation,3.1.10,,,3xAO2,Kp: rearranged for a partial pressure,partial pressure found from Kp and other pressures,,,
+June 2022,1,01,01.6,2,2,Calculation,3.1.10,,,2xAO2,Kp: reverse reaction value and units,Kp and units for the reversed equation,,,
+June 2022,1,02,02.1,2,2,Knowledge,3.1.2,3.1.2.1,,2xAO1,,definition of relative atomic mass,,,
+June 2022,1,02,02.2,2,2,Calculation,3.1.1,3.1.1.2,,2xAO2,relative atomic mass from isotope abundances (worked backwards),unknown isotope mass from Ar and abundances,,,
+June 2022,1,02,02.3,1,1,Knowledge,3.1.1,3.1.1.2,,1xAO1,,why isotopes react in the same way,Y,Detail,"Sub-section only: filed with isotopes (3.1.1.2); the answer itself is about electron arrangement, so 3.1.1.3 was the alternative"
+June 2022,1,02,02.4,5,5,Calculation,3.1.1,3.1.1.2,,"AO1,AO2","time of flight: ion mass, speed from kinetic energy, time",flight time of an ion in a TOF spectrometer,Y,Home,"Calculation table has no time-of-flight row; filed whole under 3.1.1.2 where the spec teaches TOF; rejected 3.1.2 for the first step (mass of one ion from the Avogadro constant), since one calculation is not split"
+June 2022,1,02,02.5,2,2,Knowledge,3.1.1,3.1.1.2,,2xAO1,,how a TOF detector measures abundance,,,
+June 2022,1,03,03.1,5,1,Knowledge,3.1.7,,,5xAO2,,overall ionic equation for manganate(VII) with peroxide,Y,Home,"Equation point filed under 3.1.7 because the calculation table puts balancing a redox equation by half-equations there; rejected 3.2.5 (3.2.5.5), which teaches the manganate(VII) half-equation and is where the titration sits. Mark type Knowledge was the alternative to Calculation"
+June 2022,1,03,03.1,5,4,Calculation,3.2.5,3.2.5.5,,5xAO2,"redox titration with manganate(VII), including dilution factor",peroxide concentration from a manganate(VII) titration,Y,Home,Table row for redox titrations names only iron(II) and ethanedioate; treated peroxide with manganate(VII) as the same kind of titration (spec 3.2.5.5 includes similar redox reactions); rejected 3.1.2 (titration and concentration)
+June 2022,1,03,03.2,1,1,Knowledge,3.2.5,3.2.5.5,,1xAO1,,manganate(VII) acting as its own indicator,Y,Home,"Practical versus topic: filed as chemistry of the manganate(VII) colour change (3.2.5.5); rejected PS (titration technique, context 3.2.5.5)"
+June 2022,1,03,03.3,1,1,Knowledge,3.1.7,,,1xAO2,,oxidation state of oxygen in a peroxide,,,
+June 2022,1,03,03.4,5,1,Knowledge,3.1.2,3.1.2.5,,"AO1,AO2",,balanced equation for peroxide decomposition,,,
+June 2022,1,03,03.4,5,4,Calculation,3.1.2,3.1.2.3,,"AO1,AO2","ideal gas, then mole ratio","moles of gas from pV = nRT, scaled to reactant",,,
+June 2022,1,03,03.5,5,2,Knowledge,3.1.4,3.1.4.4,,"AO1,AO2",,definition of mean bond enthalpy,,,
+June 2022,1,03,03.5,5,3,Calculation,3.1.4,3.1.4.4,,"AO1,AO2",mean bond enthalpies,unknown bond enthalpy from a reaction enthalpy,,,
+June 2022,1,04,04.1,3,3,Calculation,3.1.12,3.1.12.4,,3xAO2,pH weak acid,pH of a weak acid from Ka,,,
+June 2022,1,04,04.2,3,3,Calculation,3.1.12,3.1.12.3,,3xAO2,pH strong base using Kw,pH of a strong base at another temperature,,,
+June 2022,1,04,04.3,2,2,Knowledge,3.1.12,3.1.12.3,,2xAO3,,temperature changes pH but not alkali amount,Y,Home,Filed under acids and bases (pH falls because Kw changes with temperature while hydroxide amount does not); rejected 3.1.2 (neutralisation amounts in a titration)
+June 2022,1,04,04.4,3,3,Knowledge,3.1.12,3.1.12.6,,3xAO3,,making an acidic buffer and how it works,,,
+June 2022,1,04,04.5,5,5,Calculation,3.1.12,3.1.12.6,,5xAO2,buffer,buffer pH from solid alkali added to weak acid,,,
+June 2022,1,05,05.1,1,1,Knowledge,3.2.4,,,1xAO1,,spotting the false claim about magnesium hydroxide,Y,Home,"Two sections fit: the alkalinity of magnesium hydroxide in water is in 3.2.4 (pH of oxide solutions), where the question is set; its sparing solubility and medical use are in 3.2.2, the rejected alternative"
+June 2022,1,05,05.2,1,1,Knowledge,3.2.4,,,1xAO2,,equation for aluminium oxide with an acid,,,
+June 2022,1,05,05.3,3,3,Knowledge,3.2.4,,,3xAO3,,test telling apart solutions of two sulfur oxides,,,
+June 2022,1,05,05.4,2,2,Knowledge,3.1.1,3.1.1.2,,2xAO3,,species behind a peak in an element's mass spectrum,Y,Home,"Filed as interpreting a mass spectrum of an element (3.1.1.2); rejected 3.2.1 (3.2.1.2), where phosphorus existing as four-atom molecules belongs and which matches the Period 3 setting"
+June 2022,1,05,05.5,1,1,Knowledge,3.2.4,,,1xAO1,,equation for phosphorus(V) oxide with alkali,,,
+June 2022,1,05,05.6,1,1,Knowledge,3.2.4,,,1xAO2,,structure of the acid from phosphorus(V) oxide,,,
+June 2022,1,05,05.7,6,6,Knowledge,3.1.3,3.1.3.4,,"AO1,AO3",,"melting points from structure, bonding and intermolecular forces",Y,Detail,Sub-section only: all eight indicative points are 3.1.3; filed under 3.1.3.4 (structure type and physical properties) though about half the points are intermolecular forces (3.1.3.7)
+June 2022,1,06,06.1,1,1,Knowledge,3.2.3,3.2.3.2,,1xAO1,,why chlorine dose in water is limited,,,
+June 2022,1,06,06.2,2,2,Knowledge,3.2.3,3.2.3.2,,2xAO1,,chlorine with water and why it is redox,Y,Home,Second point (redox shown by electron gain and loss) needs 3.1.7 as well as the chlorine products; kept in 3.2.3 where the part is set; rejected 3.1.7 for that one mark
+June 2022,1,06,06.3,2,2,Knowledge,3.2.3,3.2.3.1,,"1xAO1,1xAO2",,chlorine displacing iodide: observation and equation,,,
+June 2022,1,06,06.4,3,3,Knowledge,3.2.3,3.2.3.1,,3xAO1,,iodide reducing concentrated sulfuric acid,,,
+June 2022,1,06,06.5,3,3,Knowledge,3.2.3,3.2.3.1,,"AO1,AO3",,silver nitrate test with a carbonate impurity,Y,Home,"Gas identity and its equation are carbonate chemistry, kept in 3.2.3.1 as the reason silver nitrate is acidified; rejected PS (RP4 anion tests, context 3.2.3.1) for those two marks"
+June 2022,1,06,06.6,3,3,Knowledge,3.1.3,3.1.3.5,,"1xAO1,1xAO2,1xAO3",,shape and bond angle of an interhalogen ion,,,
+June 2022,1,06,06.7,1,1,Knowledge,3.2.2,,,1xAO2,,equation for magnesium in titanium extraction,,,
+June 2022,1,07,07.1,2,2,Knowledge,3.2.5,3.2.5.4,,2xAO2,,why a complex ion solution looks coloured,,,
+June 2022,1,07,07.2,2,2,Calculation,3.2.5,3.2.5.4,,2xAO2,delta E = hf,frequency of absorbed light from energy gap,,,
+June 2022,1,07,07.3,3,3,Knowledge,3.2.5,3.2.5.4,,3xAO1,,factors that change a complex's colour,,,
+June 2022,1,07,07.4,1,1,Knowledge,3.2.5,3.2.5.3,,1xAO3,,shape of a four-chloride complex,,,
+June 2022,1,07,07.5,1,1,Knowledge,3.2.5,3.2.5.2,,1xAO3,,ligand exchange equation: chloride replaced by water,,,
+June 2022,1,07,07.6,2,2,Knowledge,3.2.5,3.2.5.2,,2xAO3,,ammonia substitution: product colour and equation,Y,Home,Colour of the copper ammine solution is also taught in 3.2.6 (aqua ions with ammonia); kept with the substitution equation in 3.2.5.2 where the question is set; rejected 3.2.6 for the colour mark
+June 2022,1,07,07.7,1,1,Knowledge,3.2.5,3.2.5.2,,1xAO3,,complex formed with a multidentate ligand,,,
+June 2022,1,08,08.1,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO2,,oxidising agent picked from electrode potentials,,,
+June 2022,1,08,08.2,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO1,,job of the separator in a commercial cell,Y,Detail,Sub-section only: set in a commercial cell (3.1.11.2) but the idea is the salt bridge role from 3.1.11.1
+June 2022,1,08,08.3,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO3,,overall reaction when a cell recharges,,,
+June 2022,1,08,08.4,2,1,Knowledge,3.1.11,3.1.11.2,,"1xAO1,1xAO2",,oxygen electrode half-equation in alkaline fuel cell,,,
+June 2022,1,08,08.4,2,1,Calculation,3.1.11,3.1.11.2,,"1xAO1,1xAO2",EMF,electrode potential worked back from cell EMF,,,
+June 2022,1,08,08.5,1,1,Knowledge,3.1.11,3.1.11.2,,1xAO2,,why both fuel cell types give one EMF,,,

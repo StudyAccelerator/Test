@@ -1,0 +1,51 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,2,01,01.1,2,2,Knowledge,3.3.1,3.3.1.1,,2xAO1,,displayed formula and IUPAC name of iodoketone,,,
+June 2022,2,01,01.2,3,3,Calculation,3.1.9,3.1.9.1,,3xAO1,rate constant,rate constant and units from rate equation,,,
+June 2022,2,01,01.3,1,1,Calculation,3.1.9,3.1.9.1,,1xAO1,rate equation,new initial rate after halving concentrations,,,
+June 2022,2,01,01.4,1,1,Practical,PS,,3.1.5.3,1xAO3,RP3 rate and temperature: judging the end point,colour change showing iodine used up,Y,Home,"Filed as Practical (how a rate is timed). Rejected: Knowledge in 3.1.9, the section the question opens in. Context could also be 3.1.9.2 (RP7)."
+June 2022,2,01,01.5,3,3,Knowledge,3.1.5,3.1.5.3,,"2xAO1,1xAO2",,rate against temperature curve described and explained,Y,Home,"All three points filed under effect of temperature on rate. Rejected: 3.1.9.1 (Arrhenius), where the exponential-rise point could sit and which the question is mainly set in."
+June 2022,2,01,01.6,1,1,Maths,MS,,3.1.5.3,1xAO2,graph reading,time from reciprocal read off graph,Y,Home,"Value read off the graph then inverted, no chemistry needed, so MS. Rejected: Calculation in 3.1.5 (or 3.1.9)."
+June 2022,2,01,01.7,5,5,Calculation,3.1.9,3.1.9.1,,5xAO2,Arrhenius,activation energy from two rate constants,,,
+June 2022,2,01,01.8,5,5,Knowledge,3.3.8,,,"1xAO1,4xAO2",,ketone with cyanide: mechanism name and outline,,,
+June 2022,2,02,02.1,2,2,Calculation,3.1.6,3.1.6.2,,2xAO2,Kc,equilibrium amounts of two products,,,
+June 2022,2,02,02.2,1,1,Knowledge,3.1.6,3.1.6.2,,1xAO2,,writing the Kc expression,,,
+June 2022,2,02,02.3,3,3,Calculation,3.1.6,3.1.6.2,,3xAO2,Kc,Kc value with units,,,
+June 2022,2,02,02.4,3,3,Knowledge,3.1.6,3.1.6.1,,3xAO2,,temperature rise and yield of endothermic reaction,,,
+June 2022,2,02,02.5,2,2,Knowledge,3.3.3,3.3.3.3,,2xAO1,,ozone damage by chlorine-containing refrigerant,,,
+June 2022,2,03,03.1,5,5,Knowledge,3.3.4,3.3.4.2,,"1xAO1,4xAO2",,alkene with sulfuric acid: mechanism name and outline,,,
+June 2022,2,03,03.2,3,3,Knowledge,3.3.4,3.3.4.2,,3xAO2,,minor product and carbocation stability,,,
+June 2022,2,03,03.3,1,1,Knowledge,3.3.1,3.3.1.3,,1xAO1,,skeletal functional group isomer of an alkene,,,
+June 2022,2,03,03.4,2,2,Knowledge,3.3.4,3.3.4.3,,"1xAO1,1xAO2",,addition polymer type and repeating unit,,,
+June 2022,2,04,04.1,1,1,Knowledge,3.3.13,3.3.13.2,,1xAO1,,level of protein structure from sequence,,,
+June 2022,2,04,04.2,2,2,Knowledge,3.3.13,3.3.13.2,,2xAO2,,drawing a two-residue peptide section,,,
+June 2022,2,04,04.3,1,1,Knowledge,3.3.13,3.3.13.2,,1xAO1,,small molecule released in peptide formation,,,
+June 2022,2,04,04.4,4,4,Knowledge,3.3.13,3.3.13.2,,"2xAO1,2xAO3",,sulfur bridge versus hydrogen bond between R groups,Y,Home,Kept whole in proteins (rule 4.7). Two of the four points compare covalent and hydrogen bond strength; rejected home for those two: 3.1.3 Bonding.
+June 2022,2,04,04.5,1,1,Knowledge,3.3.13,3.3.13.2,,1xAO3,,interaction between acidic and basic R groups,,,
+June 2022,2,05,05.1,2,2,Practical,PS,,3.3.5.1,2xAO3,RP10 preparation of an organic liquid: safety,extra safety precaution with its reason,Y,Detail,Context only: 3.3.5.1 (alcohol made by hydrating an alkene) chosen over 3.3.4.2 (addition to alkenes). Applies to every PS row in question 05.
+June 2022,2,05,05.2,1,1,Practical,PS,,3.3.5.1,1xAO2,"RP10 preparation of an organic liquid: method step, washing in separating funnel",purpose of water wash,,,
+June 2022,2,05,05.3,1,1,Practical,PS,,3.3.5.1,1xAO2,"RP10 preparation of an organic liquid: method step, drying agent",purpose of anhydrous salt,,,
+June 2022,2,05,05.4,2,2,Practical,PS,,3.3.5.1,2xAO2,"RP10 preparation of an organic liquid: apparatus, filtration under reduced pressure",drawing reduced pressure filtration apparatus,,,
+June 2022,2,05,05.5,2,1,Knowledge,3.3.4,3.3.4.2,,2xAO2,,isomeric alcohol from the other addition direction,Y,Home,"Impurity point needs major and minor addition products, so 3.3.4. Rejected: 3.3.5 (the section the question is set in) and PS."
+June 2022,2,05,05.5,2,1,Practical,PS,,3.3.5.1,2xAO2,RP10 preparation of an organic liquid: limitation of distillation,why distillation struggles to separate impurity,Y,Home,"Filed as Practical (limit of the purification step). Rejected: Knowledge in 3.3.4 with the impurity point, or 3.1.3 for boiling points."
+June 2022,2,05,05.6,4,4,Calculation,3.1.2,3.1.2.5,,4xAO2,percentage yield,"product mass from volume, density and yield",,,
+June 2022,2,06,06,6,1,Knowledge,3.3.6,3.3.6.3,,"3xAO1,3xAO3",,infrared evidence for two functional groups,,,
+June 2022,2,06,06,6,5,Knowledge,3.3.15,,,"3xAO1,3xAO3",,"proton and carbon NMR evidence, final structure",Y,Detail,"Levels question: 12 indicative points, 2 infrared and 10 NMR including the final-structure point, filed with NMR as the main evidence. Moving that point to 3.3.6 still gives 1 and 5."
+June 2022,2,07,07.1,3,3,Knowledge,3.3.9,3.3.9.1,,3xAO3,,curly arrows for alkaline ester hydrolysis,,,
+June 2022,2,07,07.2,1,1,Knowledge,3.3.9,3.3.9.1,,1xAO1,,naming the reaction type for ester,,,
+June 2022,2,07,07.3,1,1,Knowledge,3.3.9,3.3.9.1,,1xAO1,,alkoxide ion acting as proton acceptor,Y,Home,One point needing two sections: kept in the ester question (rule 4.7). Rejected: 3.1.12.1 Bronsted-Lowry bases.
+June 2022,2,07,07.4,1,1,Knowledge,3.3.9,3.3.9.1,,1xAO1,,use of product from fat hydrolysis,,,
+June 2022,2,08,08.1,2,2,Knowledge,3.3.10,3.3.10.2,,2xAO2,,acylation of benzene: equation and product name,,,
+June 2022,2,08,08.2,2,2,Knowledge,3.3.10,3.3.10.2,,"1xAO1,1xAO2",,catalyst and equation generating the electrophile,,,
+June 2022,2,08,08.3,3,3,Knowledge,3.3.10,3.3.10.2,,3xAO2,,electrophilic substitution mechanism outline,,,
+June 2022,2,09,09.1,2,1,Practical,PS,,3.1.2.5,2xAO3,"RP1 make a volumetric solution and titrate: error, titre size",why a small titre is poor,Y,Home,"Qualitative reason for a method choice, so PS. Rejected: MS (percentage uncertainty). Context for question 09 PS rows could also be 3.3.4.2."
+June 2022,2,09,09.1,2,1,Calculation,3.1.2,3.1.2.2,,2xAO3,moles,moles of bromine from concentration and volume,,,
+June 2022,2,09,09.2,5,5,Calculation,3.1.2,3.1.2.5,,"3xAO2,2xAO3","moles, titration, percentage purity",sample mass needed for target titre,,,
+June 2022,2,09,09.3,2,2,Practical,PS,,3.1.2.5,2xAO3,"RP1 make a volumetric solution and titrate: improvement, weighing by difference or rinsing",extra step so transferred mass is known,,,
+June 2022,2,09,09.4,1,1,Practical,PS,,3.1.2.5,1xAO3,"RP1 make a volumetric solution and titrate: method step, mixing",why the flask is inverted,,,
+June 2022,2,09,09.5,2,2,Calculation,3.1.2,3.1.2.4,,2xAO2,molecular formula,molecular formula from ion mass and empirical formula,Y,Home,"Fits more than one table row; filed under empirical and molecular formula. Rejected: 3.1.1 (3.1.1.2, electrospray ion carries an extra hydrogen) and 3.3.6.2."
+June 2022,2,10,10.1,3,2,Knowledge,3.3.10,3.3.10.2,,3xAO1,,reagents for nitrating an arene,Y,Home,"Scheme is given and the part asks for single steps, so each point goes to its own section. Rejected: 3.3.14 Organic synthesis."
+June 2022,2,10,10.1,3,1,Knowledge,3.3.11,3.3.11.1,,3xAO1,,reagents reducing nitro group to amine,Y,Home,"Scheme is given and the part asks for single steps, so each point goes to its own section. Rejected: 3.3.14 Organic synthesis."
+June 2022,2,10,10.2,1,1,Knowledge,3.3.11,3.3.11.3,,1xAO1,,mechanism name for acylating an amine,Y,Home,"Reaction is taught in two sections; kept in amines, where the question is set. Rejected: 3.3.9.2 Acylation (also 3.3.14)."
+June 2022,2,10,10.3,2,2,Knowledge,3.3.2,3.3.2.4,,2xAO1,,reagent and condition for side-chain chlorination,Y,Home,"Free-radical substitution of an alkyl group, so 3.3.2. Rejected: 3.3.14 Organic synthesis and 3.3.10 (aromatic starting compound)."
+June 2022,2,10,10.4,2,2,Knowledge,3.3.11,3.3.11.1,,2xAO3,,lower yield because of further substitution,Y,Detail,Sub-section only: 3.3.11.1 (preparation routes compared) chosen over 3.3.11.3 (substitution by amines).
+June 2022,2,10,10.5,2,2,Knowledge,3.3.11,3.3.11.2,,2xAO2,,base strength of alkyl versus aryl amine,,,

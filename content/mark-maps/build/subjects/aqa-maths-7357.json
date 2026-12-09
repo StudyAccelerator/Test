@@ -1,0 +1,809 @@
+{
+ "key": "aqa-maths-7357",
+ "board": "AQA",
+ "subject": "Maths",
+ "spec_code": "7357",
+ "title": "AQA A-level Maths",
+ "spec_label": "AQA A-level Mathematics (7357)",
+ "edition": "December 2026",
+ "modules": {
+  "Pure": "Pure mathematics (sections A to J)",
+  "Stats": "Statistics (sections K to O)",
+  "Mech": "Mechanics (sections P to S)"
+ },
+ "topics": [
+  {
+   "code": "A",
+   "name": "Proof",
+   "spec": "Proof",
+   "module": "Pure",
+   "subs": [
+    {
+     "code": "A1",
+     "name": "Proof",
+     "spec": "Proof"
+    }
+   ]
+  },
+  {
+   "code": "B",
+   "name": "Algebra and functions",
+   "spec": "Algebra and functions",
+   "module": "Pure",
+   "subs": [
+    {
+     "code": "B1",
+     "name": "Indices",
+     "spec": "Indices"
+    },
+    {
+     "code": "B2",
+     "name": "Surds",
+     "spec": "Surds"
+    },
+    {
+     "code": "B3",
+     "name": "Quadratics",
+     "spec": "Quadratics"
+    },
+    {
+     "code": "B4",
+     "name": "Simultaneous equations",
+     "spec": "Simultaneous equations"
+    },
+    {
+     "code": "B5",
+     "name": "Inequalities",
+     "spec": "Inequalities"
+    },
+    {
+     "code": "B6",
+     "name": "Polynomials and the factor theorem",
+     "spec": "Polynomials and the factor theorem"
+    },
+    {
+     "code": "B7",
+     "name": "Graphs, modulus and proportion",
+     "spec": "Graphs, modulus and proportion"
+    },
+    {
+     "code": "B8",
+     "name": "Composite and inverse functions",
+     "spec": "Composite and inverse functions"
+    },
+    {
+     "code": "B9",
+     "name": "Transformations of graphs",
+     "spec": "Transformations of graphs"
+    },
+    {
+     "code": "B10",
+     "name": "Partial fractions",
+     "spec": "Partial fractions"
+    },
+    {
+     "code": "B11",
+     "name": "Functions in modelling",
+     "spec": "Functions in modelling"
+    }
+   ]
+  },
+  {
+   "code": "C",
+   "name": "Coordinate geometry",
+   "spec": "Coordinate geometry",
+   "module": "Pure",
+   "subs": [
+    {
+     "code": "C1",
+     "name": "Straight lines",
+     "spec": "Straight lines"
+    },
+    {
+     "code": "C2",
+     "name": "Circles",
+     "spec": "Circles"
+    },
+    {
+     "code": "C3",
+     "name": "Parametric equations",
+     "spec": "Parametric equations"
+    },
+    {
+     "code": "C4",
+     "name": "Parametric modelling",
+     "spec": "Parametric modelling"
+    }
+   ]
+  },
+  {
+   "code": "D",
+   "name": "Sequences and series",
+   "spec": "Sequences and series",
+   "module": "Pure",
+   "subs": [
+    {
+     "code": "D1",
+     "name": "Binomial expansion",
+     "spec": "Binomial expansion"
+    },
+    {
+     "code": "D2",
+     "name": "Sequences and recurrence",
+     "spec": "Sequences and recurrence"
+    },
+    {
+     "code": "D3",
+     "name": "Sigma notation",
+     "spec": "Sigma notation"
+    },
+    {
+     "code": "D4",
+     "name": "Arithmetic series",
+     "spec": "Arithmetic series"
+    },
+    {
+     "code": "D5",
+     "name": "Geometric series",
+     "spec": "Geometric series"
+    },
+    {
+     "code": "D6",
+     "name": "Series in modelling",
+     "spec": "Series in modelling"
+    }
+   ]
+  },
+  {
+   "code": "E",
+   "name": "Trigonometry",
+   "spec": "Trigonometry",
+   "module": "Pure",
+   "subs": [
+    {
+     "code": "E1",
+     "name": "Sine and cosine rules, radians, arcs, sectors",
+     "spec": "Sine and cosine rules, radians, arcs, sectors"
+    },
+    {
+     "code": "E2",
+     "name": "Small angle approximations",
+     "spec": "Small angle approximations"
+    },
+    {
+     "code": "E3",
+     "name": "Trig graphs and exact values",
+     "spec": "Trig graphs and exact values"
+    },
+    {
+     "code": "E4",
+     "name": "Sec, cosec, cot and inverse trig",
+     "spec": "Sec, cosec, cot and inverse trig"
+    },
+    {
+     "code": "E5",
+     "name": "Basic identities",
+     "spec": "Basic identities"
+    },
+    {
+     "code": "E6",
+     "name": "Compound and double angles, R cos form",
+     "spec": "Compound and double angles, R cos form"
+    },
+    {
+     "code": "E7",
+     "name": "Trig equations",
+     "spec": "Trig equations"
+    },
+    {
+     "code": "E8",
+     "name": "Trig proofs",
+     "spec": "Trig proofs"
+    },
+    {
+     "code": "E9",
+     "name": "Trig in context",
+     "spec": "Trig in context"
+    }
+   ]
+  },
+  {
+   "code": "F",
+   "name": "Exponentials and logarithms",
+   "spec": "Exponentials and logarithms",
+   "module": "Pure",
+   "subs": [
+    {
+     "code": "F1",
+     "name": "Exponential functions and graphs",
+     "spec": "Exponential functions and graphs"
+    },
+    {
+     "code": "F2",
+     "name": "Gradient of e to the kx",
+     "spec": "Gradient of e to the kx"
+    },
+    {
+     "code": "F3",
+     "name": "Logarithms as inverses",
+     "spec": "Logarithms as inverses"
+    },
+    {
+     "code": "F4",
+     "name": "Laws of logarithms",
+     "spec": "Laws of logarithms"
+    },
+    {
+     "code": "F5",
+     "name": "Solving exponential equations",
+     "spec": "Solving exponential equations"
+    },
+    {
+     "code": "F6",
+     "name": "Log graphs for parameters",
+     "spec": "Log graphs for parameters"
+    },
+    {
+     "code": "F7",
+     "name": "Growth and decay models",
+     "spec": "Growth and decay models"
+    }
+   ]
+  },
+  {
+   "code": "G",
+   "name": "Differentiation",
+   "spec": "Differentiation",
+   "module": "Pure",
+   "subs": [
+    {
+     "code": "G1",
+     "name": "First principles, second derivative, shape of curves",
+     "spec": "First principles, second derivative, shape of curves"
+    },
+    {
+     "code": "G2",
+     "name": "Standard derivatives",
+     "spec": "Standard derivatives"
+    },
+    {
+     "code": "G3",
+     "name": "Tangents, normals, stationary points",
+     "spec": "Tangents, normals, stationary points"
+    },
+    {
+     "code": "G4",
+     "name": "Product, quotient and chain rules, rates of change",
+     "spec": "Product, quotient and chain rules, rates of change"
+    },
+    {
+     "code": "G5",
+     "name": "Implicit and parametric differentiation",
+     "spec": "Implicit and parametric differentiation"
+    },
+    {
+     "code": "G6",
+     "name": "Forming differential equations",
+     "spec": "Forming differential equations"
+    }
+   ]
+  },
+  {
+   "code": "H",
+   "name": "Integration",
+   "spec": "Integration",
+   "module": "Pure",
+   "subs": [
+    {
+     "code": "H1",
+     "name": "Fundamental theorem",
+     "spec": "Fundamental theorem"
+    },
+    {
+     "code": "H2",
+     "name": "Standard integrals",
+     "spec": "Standard integrals"
+    },
+    {
+     "code": "H3",
+     "name": "Definite integrals and areas",
+     "spec": "Definite integrals and areas"
+    },
+    {
+     "code": "H4",
+     "name": "Limit of a sum",
+     "spec": "Limit of a sum"
+    },
+    {
+     "code": "H5",
+     "name": "Substitution and parts",
+     "spec": "Substitution and parts"
+    },
+    {
+     "code": "H6",
+     "name": "Integration with partial fractions",
+     "spec": "Integration with partial fractions"
+    },
+    {
+     "code": "H7",
+     "name": "Solving differential equations",
+     "spec": "Solving differential equations"
+    },
+    {
+     "code": "H8",
+     "name": "Interpreting differential equations",
+     "spec": "Interpreting differential equations"
+    }
+   ]
+  },
+  {
+   "code": "I",
+   "name": "Numerical methods",
+   "spec": "Numerical methods",
+   "module": "Pure",
+   "subs": [
+    {
+     "code": "I1",
+     "name": "Change of sign",
+     "spec": "Change of sign"
+    },
+    {
+     "code": "I2",
+     "name": "Iteration and Newton-Raphson",
+     "spec": "Iteration and Newton-Raphson"
+    },
+    {
+     "code": "I3",
+     "name": "Trapezium rule",
+     "spec": "Trapezium rule"
+    },
+    {
+     "code": "I4",
+     "name": "Numerical methods in context",
+     "spec": "Numerical methods in context"
+    }
+   ]
+  },
+  {
+   "code": "J",
+   "name": "Vectors",
+   "spec": "Vectors",
+   "module": "Pure",
+   "subs": [
+    {
+     "code": "J1",
+     "name": "Vectors in 2D and 3D",
+     "spec": "Vectors in 2D and 3D"
+    },
+    {
+     "code": "J2",
+     "name": "Magnitude and direction",
+     "spec": "Magnitude and direction"
+    },
+    {
+     "code": "J3",
+     "name": "Vector arithmetic",
+     "spec": "Vector arithmetic"
+    },
+    {
+     "code": "J4",
+     "name": "Position vectors and distance",
+     "spec": "Position vectors and distance"
+    },
+    {
+     "code": "J5",
+     "name": "Vector problems",
+     "spec": "Vector problems"
+    }
+   ]
+  },
+  {
+   "code": "K",
+   "name": "Statistical sampling",
+   "spec": "Statistical sampling",
+   "module": "Stats",
+   "subs": [
+    {
+     "code": "K1",
+     "name": "Sampling",
+     "spec": "Sampling"
+    }
+   ]
+  },
+  {
+   "code": "L",
+   "name": "Data presentation and interpretation",
+   "spec": "Data presentation and interpretation",
+   "module": "Stats",
+   "subs": [
+    {
+     "code": "L1",
+     "name": "Diagrams for one variable",
+     "spec": "Diagrams for one variable"
+    },
+    {
+     "code": "L2",
+     "name": "Scatter diagrams and regression",
+     "spec": "Scatter diagrams and regression"
+    },
+    {
+     "code": "L3",
+     "name": "Averages and spread",
+     "spec": "Averages and spread"
+    },
+    {
+     "code": "L4",
+     "name": "Outliers and cleaning data",
+     "spec": "Outliers and cleaning data"
+    }
+   ]
+  },
+  {
+   "code": "M",
+   "name": "Probability",
+   "spec": "Probability",
+   "module": "Stats",
+   "subs": [
+    {
+     "code": "M1",
+     "name": "Independent and mutually exclusive events",
+     "spec": "Independent and mutually exclusive events"
+    },
+    {
+     "code": "M2",
+     "name": "Conditional probability",
+     "spec": "Conditional probability"
+    },
+    {
+     "code": "M3",
+     "name": "Modelling with probability",
+     "spec": "Modelling with probability"
+    }
+   ]
+  },
+  {
+   "code": "N",
+   "name": "Statistical distributions",
+   "spec": "Statistical distributions",
+   "module": "Stats",
+   "subs": [
+    {
+     "code": "N1",
+     "name": "Discrete and binomial distributions",
+     "spec": "Discrete and binomial distributions"
+    },
+    {
+     "code": "N2",
+     "name": "Normal distribution",
+     "spec": "Normal distribution"
+    },
+    {
+     "code": "N3",
+     "name": "Choosing a distribution",
+     "spec": "Choosing a distribution"
+    }
+   ]
+  },
+  {
+   "code": "O",
+   "name": "Statistical hypothesis testing",
+   "spec": "Statistical hypothesis testing",
+   "module": "Stats",
+   "subs": [
+    {
+     "code": "O1",
+     "name": "Language of testing and correlation",
+     "spec": "Language of testing and correlation"
+    },
+    {
+     "code": "O2",
+     "name": "Binomial test",
+     "spec": "Binomial test"
+    },
+    {
+     "code": "O3",
+     "name": "Normal mean test",
+     "spec": "Normal mean test"
+    }
+   ]
+  },
+  {
+   "code": "P",
+   "name": "Quantities and units in mechanics",
+   "spec": "Quantities and units in mechanics",
+   "module": "Mech",
+   "subs": [
+    {
+     "code": "P1",
+     "name": "Quantities and units",
+     "spec": "Quantities and units"
+    }
+   ]
+  },
+  {
+   "code": "Q",
+   "name": "Kinematics",
+   "spec": "Kinematics",
+   "module": "Mech",
+   "subs": [
+    {
+     "code": "Q1",
+     "name": "Language of kinematics",
+     "spec": "Language of kinematics"
+    },
+    {
+     "code": "Q2",
+     "name": "Kinematics graphs",
+     "spec": "Kinematics graphs"
+    },
+    {
+     "code": "Q3",
+     "name": "Constant acceleration",
+     "spec": "Constant acceleration"
+    },
+    {
+     "code": "Q4",
+     "name": "Calculus in kinematics",
+     "spec": "Calculus in kinematics"
+    },
+    {
+     "code": "Q5",
+     "name": "Projectiles",
+     "spec": "Projectiles"
+    }
+   ]
+  },
+  {
+   "code": "R",
+   "name": "Forces and Newton's laws",
+   "spec": "Forces and Newton's laws",
+   "module": "Mech",
+   "subs": [
+    {
+     "code": "R1",
+     "name": "Forces and Newton's first law",
+     "spec": "Forces and Newton's first law"
+    },
+    {
+     "code": "R2",
+     "name": "Newton's second law",
+     "spec": "Newton's second law"
+    },
+    {
+     "code": "R3",
+     "name": "Weight and gravity",
+     "spec": "Weight and gravity"
+    },
+    {
+     "code": "R4",
+     "name": "Newton's third law, equilibrium, connected particles",
+     "spec": "Newton's third law, equilibrium, connected particles"
+    },
+    {
+     "code": "R5",
+     "name": "Resultant forces and motion in a plane",
+     "spec": "Resultant forces and motion in a plane"
+    },
+    {
+     "code": "R6",
+     "name": "Friction",
+     "spec": "Friction"
+    }
+   ]
+  },
+  {
+   "code": "S",
+   "name": "Moments",
+   "spec": "Moments",
+   "module": "Mech",
+   "subs": [
+    {
+     "code": "S1",
+     "name": "Moments",
+     "spec": "Moments"
+    }
+   ]
+  }
+ ],
+ "special": [],
+ "topic_mark_types": [
+  "Content"
+ ],
+ "aos": [
+  "AO1",
+  "AO2",
+  "AO3"
+ ],
+ "sub_ranking": {
+  "title": "One level down: the skills that carried the most marks",
+  "lede": "Each section of the specification is a list of numbered statements (B10 is partial fractions). These are the same {grand} marks ranked one level down.",
+  "top": 30
+ },
+ "paper_types": {
+  "1": {
+   "total": 100,
+   "covers": [
+    "Pure"
+   ],
+   "covers_label": "pure: sections A to J"
+  },
+  "2": {
+   "total": 100,
+   "covers": [
+    "Pure",
+    "Mech"
+   ],
+   "covers_label": "pure and mechanics: sections A to J and P to S"
+  },
+  "3": {
+   "total": 100,
+   "covers": [
+    "Pure",
+    "Stats"
+   ],
+   "covers_label": "pure and statistics: sections A to O"
+  }
+ },
+ "papers": [
+  {
+   "file": "2022-06-p1.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "1",
+   "qp": "AQA-73571-QP-JUN22.PDF",
+   "ms": "AQA-73571-MS-JUN22.PDF",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p2.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "2",
+   "qp": "AQA-73572-QP-JUN22.PDF",
+   "ms": "AQA-73572-MS-JUN22.PDF",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p3.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "3",
+   "qp": "AQA-73573-QP-JUN22.PDF",
+   "ms": "AQA-73573-MS-JUN22.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p1.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "1",
+   "qp": "AQA-73571-QP-JUN23.PDF",
+   "ms": "AQA-73571-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p2.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "2",
+   "qp": "AQA-73572-QP-JUN23.PDF",
+   "ms": "AQA-73572-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p3.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "3",
+   "qp": "AQA-73573-QP-JUN23.PDF",
+   "ms": "AQA-73573-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p1.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "1",
+   "qp": "AQA-73571-QP-JUN24.PDF",
+   "ms": "AQA-73571-MS-JUN24.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p2.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "2",
+   "qp": "AQA-73572-QP-JUN24.PDF",
+   "ms": "AQA-73572-MS-JUN24.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p3.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "3",
+   "qp": "AQA-73573-QP-JUN24.PDF",
+   "ms": "AQA-73573-MS-JUN24.PDF",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p1.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "1",
+   "qp": "AQA-73571-QP-JUN25.PDF",
+   "ms": "AQA-73571-MS-JUN25.PDF",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p2.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "2",
+   "qp": "AQA-73572-QP-JUN25.PDF",
+   "ms": "AQA-73572-MS-JUN25.PDF",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p3.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "3",
+   "qp": "AQA-73573-QP-JUN25.PDF",
+   "ms": "AQA-73573-MS-JUN25.PDF",
+   "note": ""
+  }
+ ],
+ "blocked": [
+  {
+   "series": "June 2026",
+   "paper": "1, 2, 3",
+   "reason": "Not on AQA's public assessment resources page when this map was made (December 2026). To be added when AQA publishes the papers and mark schemes."
+  }
+ ],
+ "source_note": "Question papers and mark schemes downloaded from AQA's public assessment resources page for A-level Mathematics 7357 (aqa.org.uk), December 2026.",
+ "method_rules": [
+  [
+   "Only papers we could open",
+   "Every paper and mark scheme here was downloaded from {board}'s own website. A paper we could not open is not in the map. Nothing is estimated."
+  ],
+  [
+   "One home per mark",
+   "Every mark on a paper is given exactly one home, so each map adds up to the paper total. Check it: the bars on any paper's map add up to 100."
+  ],
+  [
+   "The home is a spec section",
+   "A mark goes to the specification section whose skill earns it, using the board's own lettering (G is differentiation, H is integration). The numbered statement inside the section is recorded too (G4 is the product, quotient and chain rules)."
+  ],
+  [
+   "Marks are split one by one",
+   "The mark scheme awards each mark separately, so a question that differentiates, then solves a trig equation, has its marks split between differentiation and trigonometry. An accuracy mark goes with the method mark it depends on."
+  ],
+  [
+   "Routine algebra stays with its topic",
+   "Rearranging, solving a linear or quadratic equation, or tidying indices on the way to an answer is counted with the topic being worked on. Algebra gets the mark when the question is an algebra question, or when a named technique such as partial fractions or the factor theorem earns its own mark."
+  ],
+  [
+   "Mechanics and statistics keep their own marks",
+   "Calculus used on motion is counted under kinematics, and trigonometry used to resolve a force is counted under forces, because the specification lists those skills there."
+  ],
+  [
+   "Multiple choice counts too",
+   "Each multiple-choice question is one mark, filed under the section it tests."
+  ],
+  [
+   "Our own tallies only",
+   "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."
+  ]
+ ],
+ "texts": {
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a section of the specification (A to S).",
+  "xlsx_mark_type": "Mark type: Content for every row in this subject. The numbered statement is in the Sub-section column.",
+  "xlsx_mark_type_note": "",
+  "ao_tile": "The mark scheme's own split: routine methods, reasoning and proof, problem solving and modelling.",
+  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is pure, Paper 2 is pure and mechanics, Paper 3 is pure and statistics).",
+  "modules_lede": "The same {grand} marks grouped by the {n} parts of the course.",
+  "ao_note": "The mark schemes' own split of the {grand} marks: {AO1} for routine methods (AO1, {p1}), {AO2} for reasoning, proof and interpretation (AO2, {p2}) and {AO3} for problem solving and modelling (AO3, {p3})."
+ },
+ "xlsx_type_col": null
+}

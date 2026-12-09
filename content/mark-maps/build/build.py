@@ -377,8 +377,9 @@ def write_xlsx(cfg, topics, subs, rows, agg, missing, out):
     # --- Summary
     wsu = wb.create_sheet("Summary")
     years = agg["years"]
+    tcol = cfg.get("xlsx_type_col", {"type": "Data", "label": "Data marks within it (rough guide)"})
     hdr = ["Rank (at build)", "Code", "Home", "Total marks", "% of all marks", "Papers appeared in",
-           "Papers it could appear in"] + [f"{y} marks" for y in years] + ["Years appeared", "Data marks within it (rough guide)"]
+           "Papers it could appear in"] + [f"{y} marks" for y in years] + ["Years appeared"] + ([tcol["label"]] if tcol else [])
     wsu.append(hdr)
     ranked = sorted(agg["summary"], key=lambda s: (-s["total"], s["code"]))
     npap = len(papers)
@@ -398,15 +399,38 @@ def write_xlsx(cfg, topics, subs, rows, agg, missing, out):
         y0 = 8
         yl = get_column_letter(y0 + len(years) - 1)
         row.append(f"=COUNTIF({get_column_letter(y0)}{x}:{yl}{x},\">0\")")
-        row.append(f"=SUMIFS({R('I')},{R('K')},$B{x},{R('J')},\"Data\")")
+        if tcol:
+            row.append(f"=SUMIFS({R('I')},{R('K')},$B{x},{R('J')},\"{tcol['type']}\")")
         wsu.append(row)
         wsu.cell(row=x, column=2).number_format = "@"
         wsu.cell(row=x, column=5).number_format = "0.0%"
     style_header(wsu, len(hdr))
-    widths(wsu, [9, 9, 40, 9, 9, 11, 11] + [9] * len(years) + [10, 11])
+    widths(wsu, [9, 9, 40, 9, 9, 11, 11] + [9] * len(years) + [10] + ([11] if tcol else []))
     wsu.freeze_panes = "D2"
     note_row = len(ranked) + 3
     wsu.cell(row=note_row, column=3, value="Ranked by total marks when the file was built. If you edit Raw tally, re-sort on Total marks. A record of past papers, not a prediction.").font = Font(italic=True, color="6B6685")
+
+    # --- Sub-sections (one level down)
+    sub_defs = [(sd, t) for t in topics.values() for sd in t.get("subs", [])]
+    if sub_defs:
+        wss = wb.create_sheet("Sub-sections")
+        hdr2 = ["Rank (at build)", "Code", "Name", "Section", "Total marks", "% of all marks"] + [f"{y} marks" for y in years]
+        wss.append(hdr2)
+        tot_of = lambda sc: sum(agg["sub_paper"][p["id"]][sc] for p in papers)
+        for i, (sd, t) in enumerate(sorted(sub_defs, key=lambda z: -tot_of(z[0]["code"])), start=1):
+            x = i + 1
+            row = [i, sd["code"], sd["name"], f'{t["code"]} {t["name"]}',
+                   f"=SUMIFS({R('I')},{R('M')},$B{x})", f"=IF(SUM({R('I')})=0,0,E{x}/SUM({R('I')}))"]
+            for y in years:
+                series = [p["series"] for p in papers if p["year"] == y][0]
+                row.append(f"=SUMIFS({R('I')},{R('M')},$B{x},{R('D')},\"{series}\")")
+            wss.append(row)
+            wss.cell(row=x, column=2).number_format = "@"
+            wss.cell(row=x, column=6).number_format = "0.0%"
+        style_header(wss, len(hdr2))
+        widths(wss, [9, 10, 44, 40, 9, 9] + [9] * len(years))
+        wss.freeze_panes = "C2"
+        wss.cell(row=len(sub_defs) + 3, column=3, value="Marks whose row names a sub-section. A section's own total can be higher, because some rows are recorded at section level only.").font = Font(italic=True, color="6B6685")
 
     # --- Flags
     wf = wb.create_sheet("Flags")
@@ -536,6 +560,8 @@ p{font-size:9.6pt;line-height:1.5;margin:0 0 2.4mm}
 .tiles.n4 .tile b{font-size:18pt}
 .tiles.n4 .tile p{font-size:7.4pt}
 .tiles.n2{grid-template-columns:repeat(2,1fr)}
+table.subrank td.nm{white-space:nowrap}
+table.subrank .par{color:var(--muted);font-size:6.8pt;margin-left:2mm}
 .tile{border-top:.4mm solid var(--gold);padding-top:3mm}
 .tile b{font-family:Lora,serif;font-size:21pt;font-weight:700;display:block;line-height:1}
 .tile span{display:block;font-size:6.6pt;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-top:2mm}
@@ -643,6 +669,9 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
 <div class="banner">A map tells you where marks <em>have been</em>. It cannot tell you what will come up next summer, and a topic with few marks here is still on your specification. Use it to decide where to <em>start</em>, not what to skip.</div>
 {foot()}</section>''')
 
+    # the AO tile is shown only when every paper of the subject has a complete AO split
+    ao_ok = all(sum(agg["ao_paper"][p["id"]].values()) == p["total"] for p in papers)
+
     # ---- per-paper maps
     def paper_page(p):
         pid = p["id"]
@@ -663,7 +692,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
             cls = "bar-row" + (" top" if h in top_codes else "") + (" skill" if h in SPECIAL else "")
             tagword = "skill" if (h in SPECIAL and SPECIAL_CFG[h].get("skill")) else (SPECIAL_CFG[h].get("tag", "") if h in SPECIAL else "")
             sub = ""
-            if h in topics and topics[h].get("subs"):
+            if rh >= 8.0 and h in topics and topics[h].get("subs"):
                 bits = [f"{s['name']} {agg['sub_paper'][pid][s['code']]}" for s in topics[h]["subs"] if agg["sub_paper"][pid][s["code"]] > 0]
                 if bits:
                     sub = f"<small>{esc(' · '.join(bits))}</small>"
@@ -697,11 +726,12 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
         else:
             tile2 = f'<div class="tile"><b>{ntop} of {len(covered)}</b><span>Sections with marks</span><p>How many of the sections this paper is set on carried at least one mark.</p></div>'
         aos = cfg.get("aos", ["AO1", "AO2", "AO3"])
-        if sum(ao.values()) == p["total"]:
+        if ao_ok:
             tile3 = (f'<div class="tile"><b>{" · ".join(str(ao[a]) for a in aos)}</b><span>{" · ".join(aos)}</span>'
                      f'<p>{esc(T["ao_tile"])}</p></div>')
         else:
             tile3 = ""
+        skill_legend = '<span><i style="background:var(--gold)"></i>Skill rows, not topics</span>' if skill_codes else ""
         tile4 = ""
         tt = cfg.get("type_tile")
         if tt:
@@ -713,7 +743,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
 <h1>{esc(p["series"])}, {esc(plabel(cfg, p["paper"]))}: <em>where {p["total"]} marks went</em></h1>
 <div class="bars" style="--rh:{rh:.2f}mm;--bh:{bh:.2f}mm">{"".join(out)}</div>
 {essay_html}
-<div class="legend"><span><i style="background:var(--navy)"></i>Top five lines</span><span><i style="background:var(--lav)"></i>Other topics</span><span><i style="background:var(--gold)"></i>Skill rows, not topics</span><span>Percentages are of the whole paper.</span></div>
+<div class="legend"><span><i style="background:var(--navy)"></i>Top five lines</span><span><i style="background:var(--lav)"></i>Other topics</span>{skill_legend}<span>Percentages are of the whole paper.</span></div>
 <div class="tiles n{ntiles}">
 <div class="tile"><b>{top_sum} / {denom}</b><span>Top five lines</span><p>{esc(", ".join(agg["name"](h) for h in top_codes))}.</p></div>
 {tile2}
@@ -757,6 +787,39 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
 <h1>The rest of the <em>ranking</em></h1>
 <p class="lede">Lower totals are not safe to skip. One long question can move a topic ten places in a single summer.</p>
 <table style="--th:9mm">{thead}{rank_rows(ranked[half:], half + 1)}</table>
+{foot()}</section>''')
+
+    # ---- optional: ranking one level down (content statements or sub-sections)
+    sr = cfg.get("sub_ranking")
+    if sr:
+        subrows = []
+        for t in topics.values():
+            for sdef in t.get("subs", []):
+                sc = sdef["code"]
+                tot = sum(agg["sub_paper"][p["id"]][sc] for p in papers)
+                poss = [p for p in papers if agg["can_appear"](t["code"], p)]
+                app = [p for p in papers if agg["sub_paper"][p["id"]][sc] > 0]
+                yrs = {y: sum(agg["sub_paper"][p["id"]][sc] for p in papers if p["year"] == y) for y in years}
+                subrows.append(dict(code=sc, name=sdef["name"], parent=t["name"], total=tot, yrs=yrs, app=len(app), poss=len(poss)))
+        subrows.sort(key=lambda x: -x["total"])
+        topn = sr.get("top", 30)
+        shown = subrows[:topn]
+        smax = shown[0]["total"] or 1
+        covered_marks = sum(x["total"] for x in shown)
+        body = []
+        for i, x in enumerate(shown, start=1):
+            ycells = "".join(f'<td class="num">{x["yrs"][y] or "·"}</td>' for y in years)
+            body.append(f'<tr class="{"top" if i <= 5 else ""}"><td class="rank">{i}</td><td class="code">{x["code"]}</td>'
+                        f'<td class="nm">{esc(x["name"])}<span class="par">{esc(x["parent"])}</span></td>'
+                        f'<td style="width:30mm"><span class="mini" style="width:{max(0.5, 28.0 * x["total"] / smax):.1f}mm"></span></td>'
+                        f'<td class="num tot">{x["total"]}</td><td class="num">{100.0 * x["total"] / grand:.1f}%</td>{ycells}'
+                        f'<td class="c">{x["app"]} of {x["poss"]}</td></tr>')
+        shead = f'<tr><th></th><th>{esc(sr.get("code_label", "Statement"))}</th><th>Skill</th><th></th><th class="num">Marks</th><th class="num">% of all</th>{yhead}<th class="c">Papers</th></tr>'
+        th = max(5.4, min(9.0, 196.0 / len(shown)))
+        P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "One level down")}
+<h1>{esc(sr["title"].split(":")[0])}{(": <em>" + esc(sr["title"].split(":", 1)[1].strip()) + "</em>") if ":" in sr["title"] else ""}</h1>
+<p class="lede">{esc(sr["lede"].format(grand=grand))} The top {len(shown)} of {len(subrows)} are shown and they carry {covered_marks} of the {grand} marks ({100.0 * covered_marks / grand:.0f}%). The full list is in the spreadsheet.</p>
+<table class="subrank" style="--th:{th:.2f}mm">{shead}{"".join(body)}</table>
 {foot()}</section>''')
 
     # ---- summary: frequency grid
