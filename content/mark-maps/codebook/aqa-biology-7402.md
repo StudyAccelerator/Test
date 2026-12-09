@@ -107,6 +107,12 @@ It is NOT practical when the technique is taught as content in a numbered sectio
 - A respirometer used with larger organisms has no required practical number. Leave the RP number out.
 - A question discounted by the board (every candidate given the mark) is filed by the content it was written to test. Flag it.
 - A section outside the ones a paper is set on (for example 3.1.6 on Paper 2) is allowed when the marking point really is that biology. The build flags these automatically.
+- A graph whose plotted values have to be worked out from biology first: the marks for building the graph (axes, scales, plotting, line) are `MS`; the marks for getting the values right are `Knowledge` in the topic.
+- Judging a study or trial that the question describes (who was tested, sample size, no control group, side effects, how far the result can be trusted) is `Data` in the topic the study is about. Designing, changing or improving a method yourself is `PS`.
+- Keeping conditions comparable inside a technique that a numbered section teaches (for example repeating mark-release-recapture the same way each year) stays with that section, not `PS`.
+- ATP: a point about ATP being used in a process stays with that process's section (active transport in 3.2.3, muscle contraction in 3.6.3). A point about what ATP is, or that respiration supplies it, is 3.1.6. A point about how ATP is made (oxidative phosphorylation, chemiosmosis) is 3.5.1 or 3.5.2.
+- A practical on a paper that does not examine its required practical: give the RP number only when the method really is that practical; otherwise describe it in words.
+- In the essay row, separate the section codes in `basis` with spaces.
 
 ## 5. The essay
 

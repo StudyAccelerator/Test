@@ -24,12 +24,37 @@ ROOT = HERE.parent
 COLS = ["series", "paper", "question", "part", "part_marks", "alloc_marks", "mark_type",
         "topic_code", "subtopic_code", "context_code", "ao", "skill_note", "basis",
         "flag", "flag_level", "flag_reason"]
-SPECIAL = OrderedDict([
-    ("MS", "Maths skills"),
-    ("PS", "Practical skills"),
-    ("ESSAY", "Synoptic essay"),
-])
-TYPE_FOR_SPECIAL = {"MS": "Maths", "PS": "Practical", "ESSAY": "Essay"}
+# Homes that are not specification sections (skill rows, essays). Filled from the
+# subject config by configure(): code -> name, and code -> full settings.
+SPECIAL = OrderedDict()
+SPECIAL_CFG = {}
+TOPIC_MOD = {}
+
+
+def configure(cfg):
+    SPECIAL.clear(); SPECIAL_CFG.clear(); TOPIC_MOD.clear()
+    for sp in cfg.get("special", []):
+        SPECIAL[sp["code"]] = sp["name"]
+        SPECIAL_CFG[sp["code"]] = sp
+    for t in cfg["topics"]:
+        TOPIC_MOD[t["code"]] = t.get("module", t["code"][:3])
+
+
+def mod_of(code):
+    return TOPIC_MOD[code]
+
+
+def in_cover(code, covers):
+    """A paper type's covers list may name whole modules or single sections."""
+    return mod_of(code) in covers or code in covers
+
+
+def pnum(x):
+    return int(x) if str(x).isdigit() else x
+
+
+def plabel(cfg, paper):
+    return cfg["paper_types"][paper].get("label", f"Paper {paper}")
 NUM_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
              "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen",
              "seventeen", "eighteen", "nineteen", "twenty"]
@@ -53,6 +78,7 @@ def load(cfg):
         for s in t.get("subs", []):
             subs[s["code"]] = dict(s, parent=t["code"])
     rows, errors, warnings, missing = [], [], [], []
+    topic_types = cfg.get("topic_mark_types", ["Knowledge", "Data"])
     data_dir = ROOT / "data" / cfg["key"]
     for p in cfg["papers"]:
         f = data_dir / p["file"]
@@ -80,20 +106,18 @@ def load(cfg):
                 r["paper_id"] = f"{p['year']} P{p['paper']}"
                 tc, sc, cc, mt = r["topic_code"], r["subtopic_code"], r["context_code"], r["mark_type"]
                 if tc in SPECIAL:
-                    if mt != TYPE_FOR_SPECIAL[tc]:
-                        errors.append(f"{where}: {tc} must have mark_type {TYPE_FOR_SPECIAL[tc]}, has {mt}")
-                    if tc in ("MS", "PS") and not cc:
+                    if mt != SPECIAL_CFG[tc]["type"]:
+                        errors.append(f"{where}: {tc} must have mark_type {SPECIAL_CFG[tc]['type']}, has {mt}")
+                    if SPECIAL_CFG[tc].get("context") and not cc:
                         errors.append(f"{where}: {tc} row needs a context_code")
-                    if cc and cc != "none":
-                        base = ".".join(cc.split(".")[:3])
-                        if base not in topics or (cc != base and cc not in subs):
-                            errors.append(f"{where}: unknown context_code {cc}")
+                    if cc and cc != "none" and cc not in topics and cc not in subs:
+                        errors.append(f"{where}: unknown context_code {cc}")
                 elif tc in topics:
-                    if mt not in ("Knowledge", "Data"):
-                        errors.append(f"{where}: section {tc} must be Knowledge or Data, has {mt}")
+                    if mt not in topic_types:
+                        errors.append(f"{where}: section {tc} must be one of {topic_types}, has {mt}")
                     if sc and (sc not in subs or subs[sc]["parent"] != tc):
                         errors.append(f"{where}: sub-section {sc} does not belong to {tc}")
-                    if tc[:3] not in covers:
+                    if not in_cover(tc, covers):
                         warnings.append(f"{where}: {tc} is outside the sections Paper {p['paper']} covers")
                         if not r["flag"]:
                             r["flag"] = "Y"
@@ -151,7 +175,19 @@ def aggregate(cfg, topics, subs, rows):
         if r["mark_type"] == "Data":
             data_paper[r["paper_id"]] += r["alloc_marks"]
     grand = sum(r["alloc_marks"] for r in rows)
+
+    def can_appear(h, p):
+        """Could this home carry marks on this paper?"""
+        if h in SPECIAL:
+            if SPECIAL_CFG[h].get("where_present"):
+                return any(by_paper[q["id"]][h] > 0 for q in papers if q["paper"] == p["paper"])
+            return True
+        return in_cover(h, cfg["paper_types"][p["paper"]]["covers"])
+
     # the mark scheme's own assessment-objective split, counted once per part
+    type_paper = {p["id"]: defaultdict(int) for p in papers}
+    for r in rows:
+        type_paper[r["paper_id"]][r["mark_type"]] += r["alloc_marks"]
     ao_paper = {p["id"]: defaultdict(int) for p in papers}
     seen = set()
     for r in rows:
@@ -164,10 +200,7 @@ def aggregate(cfg, topics, subs, rows):
     summary = []
     for h in homes:
         tot = sum(by_paper[p["id"]][h] for p in papers)
-        if h in SPECIAL:
-            possible = [p for p in papers if h != "ESSAY" or by_paper[p["id"]]["ESSAY"] > 0]
-        else:
-            possible = [p for p in papers if h[:3] in cfg["paper_types"][p["paper"]]["covers"]]
+        possible = [p for p in papers if can_appear(h, p)]
         appeared = [p for p in papers if by_paper[p["id"]][h] > 0]
         yrs = {y: sum(by_paper[p["id"]][h] for p in papers if p["year"] == y) for y in years}
         subtot = {}
@@ -179,7 +212,28 @@ def aggregate(cfg, topics, subs, rows):
                             years_appeared=sum(1 for y in years if yrs[y] > 0), by_year=yrs, subs=subtot,
                             data=sum(r["alloc_marks"] for r in rows if r["topic_code"] == h and r["mark_type"] == "Data")))
     return dict(papers=papers, years=years, homes=homes, by_paper=by_paper, sub_paper=sub_paper,
-                data_paper=data_paper, ao_paper=ao_paper, grand=grand, summary=summary, name=name)
+                data_paper=data_paper, ao_paper=ao_paper, type_paper=type_paper, can_appear=can_appear, grand=grand, summary=summary, name=name)
+
+
+DEFAULT_TEXTS = {
+    "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home from the Topic list tab.",
+    "xlsx_mark_type": "Mark type: the kind of mark it is. See the codebook for the definitions.",
+    "xlsx_mark_type_note": "Mark type never changes a mark's home, so the maps do not depend on it.",
+    "strip": "These marks have no single topic.",
+    "skill_tile_label": "Skill marks",
+    "skill_tile_note": "No topic revision earns these on its own.",
+    "ao_tile": "The mark scheme's own split by assessment objective.",
+    "skill_step": "They are not topics, so no amount of content revision covers them. Rate them Red, Amber or Green like anything else and practise them with real questions.",
+    "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on. Gold bars are skill rows, not topics.",
+    "modules_lede": "The same {grand} marks grouped by the {n} sections of the specification.",
+    "ao_note": "The mark schemes' own split of the {grand} marks: {AO1} at AO1 ({p1}), {AO2} at AO2 ({p2}) and {AO3} at AO3 ({p3}).",
+}
+
+
+def texts(cfg):
+    t = dict(DEFAULT_TEXTS)
+    t.update(cfg.get("texts", {}))
+    return t
 
 
 # ---------------------------------------------------------------- xlsx
@@ -207,6 +261,7 @@ def write_xlsx(cfg, topics, subs, rows, agg, missing, out):
             ws.column_dimensions[get_column_letter(i)].width = w
 
     wb = Workbook()
+    T = texts(cfg)
 
     # --- Read me
     ws = wb.active
@@ -216,21 +271,21 @@ def write_xlsx(cfg, topics, subs, rows, agg, missing, out):
         ("A record of past papers, not a prediction.", "gold"),
         ("", None),
         ("What this file is", "h"),
-        ("Every mark on every paper listed in the Papers tab, given one home: a specification section, Maths skills, Practical skills or the essay.", None),
+        (T["xlsx_homes"], None),
         ("The Raw tally tab has one row per question part (more than one row when a part's marks are split between homes).", None),
         ("The Summary and By paper tabs are formulas that read the Raw tally tab. Change a home in Raw tally and they update.", None),
         ("", None),
         ("How to correct a row", "h"),
         ("1. Go to Raw tally and find the row (filter by Series, Paper and Part).", None),
-        ("2. Change the Home code (column K) to another code from the Topic list tab, or MS, PS or ESSAY.", None),
+        ("2. Change the Home code (column K) to another code from the Topic list tab.", None),
         ("3. To split a part differently, change the Marks (column I) on its rows. The rows of one part must still add up to its Part marks (column H).", None),
         ("4. Check the By paper tab: the Check row under each paper should still say OK.", None),
         ("5. Send the file back and the PDF will be rebuilt from it.", None),
         ("", None),
         ("Columns worth knowing", "h"),
-        ("Mark type: Knowledge (recall, explain or apply biology), Data (reading or judging data, filed under the topic the data is about), Maths, Practical, Essay.", None),
-        ("Knowledge versus Data is the softest call in the file. It never changes a mark's home, so the maps are not affected, but treat the Data counts as a rough guide.", None),
-        ("Context: for Maths and Practical rows, the section the question was set in.", None),
+        (T["xlsx_mark_type"], None),
+        (T["xlsx_mark_type_note"], None),
+        ("Context: for skill rows, the section the question was set in.", None),
         ("AO: the assessment objectives the mark scheme gives for the whole part.", None),
         ("What it tests: a short label in our own words. No question or mark-scheme wording is reproduced anywhere in this file.", None),
         ("Flag: Y where the classification was a judgement call. The Flags tab lists them all with the reason and the alternative.", None),
@@ -255,11 +310,11 @@ def write_xlsx(cfg, topics, subs, rows, agg, missing, out):
     wt = wb.create_sheet("Topic list")
     wt.append(["Code", "Short name", "Specification wording", "Level", "Module"])
     for code, t in topics.items():
-        wt.append([code, t["name"], t["spec"], "Section", f"{code[:3]} {cfg['modules'][code[:3]]}"])
+        wt.append([code, t["name"], t["spec"], "Section", f"{mod_of(code)} {cfg['modules'][mod_of(code)]}"])
         for s in t.get("subs", []):
-            wt.append([s["code"], s["name"], s["spec"], "Sub-section", f"{code[:3]} {cfg['modules'][code[:3]]}"])
+            wt.append([s["code"], s["name"], s["spec"], "Sub-section", f"{mod_of(code)} {cfg['modules'][mod_of(code)]}"])
     for code, nm in SPECIAL.items():
-        wt.append([code, nm, nm, "Skill row" if code != "ESSAY" else "Essay", ""])
+        wt.append([code, nm, nm, "Skill row" if SPECIAL_CFG[code].get("skill") else SPECIAL_CFG[code]["type"], ""])
     style_header(wt, 5)
     widths(wt, [10, 40, 70, 13, 60])
     wt.freeze_panes = "A2"
@@ -273,7 +328,7 @@ def write_xlsx(cfg, topics, subs, rows, agg, missing, out):
     wr.append(hdr)
     for i, r in enumerate(rows, start=1):
         x = i + 1
-        wr.append([i, cfg["board"], cfg["subject"], r["series"], int(r["paper"]), r["question"], r["part"],
+        wr.append([i, cfg["board"], cfg["subject"], r["series"], pnum(r["paper"]), r["question"], r["part"],
                    r["part_marks"], r["alloc_marks"], r["mark_type"], r["topic_code"],
                    f"=IFERROR(VLOOKUP(K{x},'Topic list'!$A$2:$B${n_topic_rows},2,FALSE),\"CHECK CODE\")",
                    r["subtopic_code"], r["context_code"], r["ao"], r["skill_note"], r["basis"],
@@ -299,7 +354,7 @@ def write_xlsx(cfg, topics, subs, rows, agg, missing, out):
     for j, h in enumerate(homes, start=2):
         row = [h, agg["name"](h)]
         for p in papers:
-            row.append(f"=SUMIFS({R('I')},{R('K')},$A{j},{R('D')},\"{p['series']}\",{R('E')},{int(p['paper'])})")
+            row.append(f"=SUMIFS({R('I')},{R('K')},$A{j},{R('D')},\"{p['series']}\",{R('E')},{json.dumps(pnum(p['paper']))})")
         last = get_column_letter(2 + len(papers))
         row.append(f"=SUM(C{j}:{last}{j})")
         wp.append(row)
@@ -359,7 +414,7 @@ def write_xlsx(cfg, topics, subs, rows, agg, missing, out):
     flagged = [(i, r) for i, r in enumerate(rows, start=1) if r["flag"]]
     flagged.sort(key=lambda x: (0 if x[1]["flag_level"] == "Home" else 1, x[0]))
     for i, r in flagged:
-        wf.append([r["flag_level"], i, r["series"], int(r["paper"]), r["part"], r["alloc_marks"], r["topic_code"],
+        wf.append([r["flag_level"], i, r["series"], pnum(r["paper"]), r["part"], r["alloc_marks"], r["topic_code"],
                    agg["name"](r["topic_code"]), r["mark_type"], r["basis"], r["flag_reason"]])
         x = wf.max_row
         wf.cell(row=x, column=5).number_format = "@"
@@ -382,7 +437,7 @@ def write_xlsx(cfg, topics, subs, rows, agg, missing, out):
     wpp.append(["Series", "Paper", "Maximum mark", "Status", "Question paper file", "Mark scheme file", "Note"])
     for p in cfg["papers"]:
         status = "Not accessed" if p in missing else "Tallied"
-        wpp.append([p["series"], int(p["paper"]), cfg["paper_types"][p["paper"]]["total"], status, p.get("qp", ""), p.get("ms", ""), p.get("note", "")])
+        wpp.append([p["series"], pnum(p["paper"]), cfg["paper_types"][p["paper"]]["total"], status, p.get("qp", ""), p.get("ms", ""), p.get("note", "")])
     for b in cfg.get("blocked", []):
         wpp.append([b["series"], b.get("paper", ""), "", "NOT ACCESSED", "", "", b["reason"]])
     wpp.append([])
@@ -477,6 +532,10 @@ p{font-size:9.6pt;line-height:1.5;margin:0 0 2.4mm}
 .legend{display:flex;gap:6mm;margin-top:4mm;font-size:7.4pt;color:var(--muted);align-items:center}
 .legend i{display:inline-block;width:6mm;height:2.2mm;border-radius:0 .8mm .8mm 0;margin-right:1.6mm;vertical-align:-.2mm}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:7mm;position:absolute;left:16mm;right:16mm;bottom:31mm}
+.tiles.n4{grid-template-columns:repeat(4,1fr);gap:5mm}
+.tiles.n4 .tile b{font-size:18pt}
+.tiles.n4 .tile p{font-size:7.4pt}
+.tiles.n2{grid-template-columns:repeat(2,1fr)}
 .tile{border-top:.4mm solid var(--gold);padding-top:3mm}
 .tile b{font-family:Lora,serif;font-size:21pt;font-weight:700;display:block;line-height:1}
 .tile span{display:block;font-size:6.6pt;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-top:2mm}
@@ -546,6 +605,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
     span = f"{papers[0]['series']} to {papers[-1]['series']}" if nyear > 1 else papers[0]["series"]
     edition = cfg.get("edition", "")
     P = []
+    T = texts(cfg)
     pageno = [0]
     record = "A record of past papers, not a prediction."
 
@@ -570,22 +630,15 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
 </section>''')
 
     # ---- method
-    rules = [
-        ("Only papers we could open", f"Every paper and mark scheme here was downloaded from {esc(cfg['board'])}'s own website. A paper we could not open is not in the map. Nothing is estimated."),
-        ("One home per mark", "Every mark on a paper is given exactly one home, so each map adds up to the paper total. Check it: the bars on a Paper 1 map add up to 91."),
-        ("The home is a spec section", "A mark goes to the specification section its marking point belongs to, using the board's own numbering (3.2.4 is the immune system). That is the same list your RAG sheet is built from."),
-        ("Maths skills is its own row", "A mark earned by doing maths (a calculation, a graph, a statistics test) goes to Maths skills, whatever topic the question was dressed in."),
-        ("Practical skills is its own row", "A mark earned by knowing how to run, design or improve an experiment goes to Practical skills. Techniques the spec teaches as content (microscopy, cell fractionation, ELISA, sampling, PCR, gel electrophoresis) stay with their topic."),
-        ("Data marks stay with their topic", "A mark for reading or judging data is filed under the topic the data is about. You still need that topic to earn it."),
-        ("Synoptic questions are split", "When one question draws on more than one section, its marks are split by mark-scheme point. When the mark scheme lists more points than marks, the marks are shared in proportion to the points each section has, in whole marks."),
-        ("The essay stands alone", "The Paper 3 essay is 25 marks and you choose the content, so it has no single topic. It is shown as its own row and never split."),
-        ("Judgement calls are flagged", f"Where a mark could fairly sit in a different home, the row is flagged in the spreadsheet with the other option named: {fl['home_marks']} of {grand} marks ({100.0 * fl['home_marks'] / grand:.0f}%). A further {fl['detail_marks']} marks are flagged for detail only, where the home is not in doubt. Nothing was picked quietly."),
-        ("Our own tallies only", "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."),
-    ]
+    blocked_note = ""
+    if cfg.get("blocked"):
+        blocked_note = " Not included: " + "; ".join(esc(b.get("short", b["series"])) for b in cfg["blocked"]) + f" ({esc(cfg.get('blocked_why', 'not yet on the public site of the board when this was made'))})."
+    rules = [(t, b.replace("{board}", esc(cfg["board"]))) for t, b in cfg["method_rules"]]
+    rules.insert(len(rules) - 1, ("Judgement calls are flagged", f"Where a mark could fairly sit in a different home, the row is flagged in the spreadsheet with the other option named: {fl['home_marks']} of {grand} marks ({100.0 * fl['home_marks'] / grand:.0f}%). A further {fl['detail_marks']} marks are flagged for detail only, where the home is not in doubt. Nothing was picked quietly."))
     rules_html = "".join(f'<div class="rule"><h3><span>{i:02d}</span>{esc(t)}</h3><p>{b}</p></div>' for i, (t, b) in enumerate(rules, start=1))
     P.append(f'''<section class="page">{eyebrow("Method", "Read this once")}
 <h1>How these maps <em>were made</em></h1>
-<p class="lede">{word(npap).capitalize()} papers, {grand} marks, {span}. Each mark was read against the mark scheme and given a home. These are the rules, so you can check any number yourself.</p>
+<p class="lede">{word(npap).capitalize()} papers, {grand} marks, {span}. Each mark was read against the mark scheme and given a home. These are the rules, so you can check any number yourself.{blocked_note}</p>
 <div class="rules">{rules_html}</div>
 <div class="banner">A map tells you where marks <em>have been</em>. It cannot tell you what will come up next summer, and a topic with few marks here is still on your specification. Use it to decide where to <em>start</em>, not what to skip.</div>
 {foot()}</section>''')
@@ -594,8 +647,9 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
     def paper_page(p):
         pid = p["id"]
         marks = agg["by_paper"][pid]
-        essay = marks.get("ESSAY", 0)
-        items = [(h, m) for h, m in marks.items() if m > 0 and h != "ESSAY"]
+        strips = [(h, m) for h, m in marks.items() if m > 0 and h in SPECIAL and SPECIAL_CFG[h].get("strip")]
+        essay = sum(m for _, m in strips)
+        items = [(h, m) for h, m in marks.items() if m > 0 and not (h in SPECIAL and SPECIAL_CFG[h].get("strip"))]
         order = {h: i for i, h in enumerate(agg["homes"])}
         items.sort(key=lambda x: (-x[1], order[x[0]]))
         vmax = max(m for _, m in items)
@@ -607,40 +661,64 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
         out = []
         for h, m in items:
             cls = "bar-row" + (" top" if h in top_codes else "") + (" skill" if h in SPECIAL else "")
+            tagword = "skill" if (h in SPECIAL and SPECIAL_CFG[h].get("skill")) else (SPECIAL_CFG[h].get("tag", "") if h in SPECIAL else "")
             sub = ""
             if h in topics and topics[h].get("subs"):
                 bits = [f"{s['name']} {agg['sub_paper'][pid][s['code']]}" for s in topics[h]["subs"] if agg["sub_paper"][pid][s["code"]] > 0]
                 if bits:
                     sub = f"<small>{esc(' · '.join(bits))}</small>"
-            tag = '<span class="tag">skill</span>' if h in SPECIAL else ""
+            tag = f'<span class="tag">{esc(tagword)}</span>' if tagword else ""
             code = "" if h in SPECIAL else h
             pct = 100.0 * m / p["total"]
             out.append(f'<div class="{cls}"><span class="code">{code}</span><span class="name">{esc(agg["name"](h))}{tag}{sub}</span>'
                        f'<span class="track"><span class="fill" style="width:{100.0 * m / vmax:.1f}%"></span></span>'
                        f'<span class="val">{m}<small>{pct:.0f}%</small></span></div>')
         covers = cfg["paper_types"][p["paper"]]["covers"]
-        zero = [t for c, t in topics.items() if c[:3] in covers and marks.get(c, 0) == 0]
-        skills = marks.get("MS", 0) + marks.get("PS", 0)
+        covered = [c for c in topics if in_cover(c, covers)]
+        zero = [t for c, t in topics.items() if in_cover(c, covers) and marks.get(c, 0) == 0]
+        skill_codes = [c for c in SPECIAL if SPECIAL_CFG[c].get("skill")]
+        skills = sum(marks.get(c, 0) for c in skill_codes)
+        is_open = cfg["paper_types"][p["paper"]].get("open", False)
+        ntop = len(items) - sum(1 for h, _ in items if h in SPECIAL)
         essay_html = ""
         if essay:
-            essay_html = (f'<div class="essay"><b>{essay} marks</b><span>The synoptic essay. You choose the content, so these marks have no single topic. '
+            essay_html = (f'<div class="essay"><b>{essay} marks</b><span>{T["strip"]} '
                           f'The bars above share out the other {p["total"] - essay} marks.</span></div>')
         zero_html = ""
-        if zero and p["paper"] != "3":
+        if zero and not is_open:
             zero_html = f'<div class="zero"><b>No marks on this paper:</b> {esc(", ".join(t["name"] for t in zero))}. They are still on your specification.</div>'
-        elif p["paper"] == "3":
-            zero_html = f'<div class="zero"><b>Paper 3 can draw on any section.</b> {len(items) - sum(1 for h, _ in items if h in SPECIAL)} of {len(topics)} sections carried marks this time.</div>'
+        elif is_open:
+            zero_html = f'<div class="zero"><b>{esc(plabel(cfg, p["paper"]))} can draw on any section.</b> {ntop} of {len(topics)} sections carried marks this time.</div>'
         denom = p["total"]
         ao = agg["ao_paper"][pid]
-        return f'''<section class="page">{eyebrow(cfg["title"], f"Paper {p['paper']}", f"Set on {cfg['paper_types'][p['paper']]['covers_label']}")}
-<h1>{esc(p["series"])}, Paper {p["paper"]}: <em>where {p["total"]} marks went</em></h1>
+        if skill_codes:
+            detail = ", ".join(f'{marks.get(c, 0)} {SPECIAL_CFG[c].get("short", SPECIAL[c].lower())}' for c in skill_codes)
+            tile2 = f'<div class="tile"><b>{skills}</b><span>{esc(T["skill_tile_label"])}</span><p>{detail}. {esc(T["skill_tile_note"])}</p></div>'
+        else:
+            tile2 = f'<div class="tile"><b>{ntop} of {len(covered)}</b><span>Sections with marks</span><p>How many of the sections this paper is set on carried at least one mark.</p></div>'
+        aos = cfg.get("aos", ["AO1", "AO2", "AO3"])
+        if sum(ao.values()) == p["total"]:
+            tile3 = (f'<div class="tile"><b>{" · ".join(str(ao[a]) for a in aos)}</b><span>{" · ".join(aos)}</span>'
+                     f'<p>{esc(T["ao_tile"])}</p></div>')
+        else:
+            tile3 = ""
+        tile4 = ""
+        tt = cfg.get("type_tile")
+        if tt:
+            tmarks = agg["type_paper"][pid][tt["type"]]
+            tile4 = (f'<div class="tile"><b>{tmarks}</b><span>{esc(tt["label"])}</span>'
+                     f'<p>{esc(tt["note"])}</p></div>')
+        ntiles = 1 + sum(1 for t in (tile2, tile3, tile4) if t)
+        return f'''<section class="page">{eyebrow(cfg["title"], plabel(cfg, p["paper"]), f"Set on {cfg['paper_types'][p['paper']]['covers_label']}")}
+<h1>{esc(p["series"])}, {esc(plabel(cfg, p["paper"]))}: <em>where {p["total"]} marks went</em></h1>
 <div class="bars" style="--rh:{rh:.2f}mm;--bh:{bh:.2f}mm">{"".join(out)}</div>
 {essay_html}
 <div class="legend"><span><i style="background:var(--navy)"></i>Top five lines</span><span><i style="background:var(--lav)"></i>Other topics</span><span><i style="background:var(--gold)"></i>Skill rows, not topics</span><span>Percentages are of the whole paper.</span></div>
-<div class="tiles">
+<div class="tiles n{ntiles}">
 <div class="tile"><b>{top_sum} / {denom}</b><span>Top five lines</span><p>{esc(", ".join(agg["name"](h) for h in top_codes))}.</p></div>
-<div class="tile"><b>{skills}</b><span>Maths and practical marks</span><p>{marks.get("MS", 0)} maths, {marks.get("PS", 0)} practical. No topic revision earns these on its own.</p></div>
-<div class="tile"><b>{ao["AO1"]} · {ao["AO2"]} · {ao["AO3"]}</b><span>AO1 · AO2 · AO3</span><p>The mark scheme's own split: knowing it, applying it, analysing and evaluating.</p></div>
+{tile2}
+{tile4}
+{tile3}
 </div>
 {zero_html}
 {foot()}</section>'''
@@ -673,7 +751,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
 <h1>{years_word}: <em>where {grand} marks went</em></h1>
 <p class="lede">Every topic ranked by the marks it carried across {span}. The percentage is its share of all {grand} marks: that is how much of the exam it has been.</p>
 <table style="--th:9mm">{thead}{rank_rows(ranked[:half], 1)}</table>
-<p class="small" style="margin-top:3mm">Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is set on sections 3.1 to 3.4, Paper 2 on 3.5 to 3.8, Paper 3 on everything). Gold bars are skill rows, not topics.</p>
+<p class="small" style="margin-top:3mm">{esc(T["papers_note"])}</p>
 {foot()}</section>''')
     P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "Total marks, continued")}
 <h1>The rest of the <em>ranking</em></h1>
@@ -683,7 +761,8 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
 
     # ---- summary: frequency grid
     freq = sorted(summary, key=lambda s: (-(s["appeared"] / s["possible"] if s["possible"] else 0), -s["appeared"], -s["total"], agg["homes"].index(s["code"])))
-    cellmax = max((agg["by_paper"][p["id"]][s["code"]] for p in papers for s in summary if s["code"] != "ESSAY"), default=1)
+    cellmax = max((agg["by_paper"][p["id"]][s["code"]] for p in papers for s in summary
+                   if not (s["code"] in SPECIAL and SPECIAL_CFG[s["code"]].get("strip"))), default=1)
     yr_head = "".join(f'<th class="c" colspan="{sum(1 for p in papers if p["year"] == y)}">{y}</th>' for y in years)
     pp_head = "".join(f'<th class="c">P{p["paper"]}</th>' for p in papers)
 
@@ -693,9 +772,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
             cells = []
             for p in papers:
                 v = agg["by_paper"][p["id"]][s["code"]]
-                can = s["code"] in SPECIAL or s["code"][:3] in cfg["paper_types"][p["paper"]]["covers"]
-                if s["code"] == "ESSAY" and p["paper"] != "3":
-                    can = False
+                can = agg["can_appear"](s["code"], p)
                 if not can and v == 0:
                     cells.append('<td class="cell na"></td>')
                 else:
@@ -727,7 +804,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
     mods = OrderedDict((m, 0) for m in cfg["modules"])
     for s in summary:
         if s["code"] not in SPECIAL:
-            mods[s["code"][:3]] += s["total"]
+            mods[mod_of(s["code"])] += s["total"]
     extra = [(SPECIAL[c], next(s["total"] for s in summary if s["code"] == c)) for c in SPECIAL]
     mmax = max(list(mods.values()) + [v for _, v in extra]) or 1
     for m, v in mods.items():
@@ -740,26 +817,40 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
         for r in rows:
             if r["topic_code"] == code:
                 c = r["context_code"]
-                base = ".".join(c.split(".")[:3]) if c and c != "none" else "none"
+                base = c if c in topics else (subs[c]["parent"] if c in subs else "none")
                 ctx[base] += r["alloc_marks"]
         tot = sum(ctx.values())
         items = sorted(ctx.items(), key=lambda x: -x[1])[:8]
         body = "".join(f'<span>{esc((k + " " + topics[k]["name"]) if k in topics else "No single section")}</span><b>{v}</b>' for k, v in items)
         return f'<div class="card"><h2>{esc(label)}: <em>{tot} marks</em></h2><p class="small">The sections these marks were set in most often.</p><div class="kv">{body}</div></div>'
 
+    ctx_codes = [c for c in SPECIAL if SPECIAL_CFG[c].get("context")]
+    ctx_cards = ('<div class="cols">' + "".join(ctx_table(c, SPECIAL[c]) for c in ctx_codes[:2]) + '</div>') if ctx_codes else ""
     ao_all = defaultdict(int)
     for pid_, d_ in agg["ao_paper"].items():
         for k_, v_ in d_.items():
             ao_all[k_] += v_
+    ao_line = ""
+    if sum(ao_all.values()) == grand:
+        fmt = dict(grand=grand)
+        for a_ in cfg.get("aos", ["AO1", "AO2", "AO3"]):
+            fmt[a_] = ao_all[a_]
+            fmt["p" + a_[-1]] = f"{100.0 * ao_all[a_] / grand:.0f}%"
+        ao_line = f'<p class="small" style="margin-top:5mm">{esc(T["ao_note"].format(**fmt))}</p>'
     P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "Percentage importance")}
 <h1>The big picture: <em>share of all marks</em></h1>
-<p class="lede">The same {grand} marks grouped by the eight sections of the specification, with the two skill rows and the essay alongside.</p>
+<p class="lede">{esc(T["modules_lede"].format(grand=grand, n=word(len(cfg["modules"]))))}</p>
 <table style="--th:8.4mm"><tr><th>Section</th><th>Name</th><th></th><th class="num">Marks</th><th class="num">% of all</th></tr>{"".join(mod_rows)}</table>
-<div class="cols">{ctx_table("MS", "Maths skills")}{ctx_table("PS", "Practical skills")}</div>
-<p class="small" style="margin-top:5mm">The mark schemes' own split of the {grand} marks: {ao_all["AO1"]} for knowing the biology (AO1, {100.0 * ao_all["AO1"] / grand:.0f}%), {ao_all["AO2"]} for applying it (AO2, {100.0 * ao_all["AO2"] / grand:.0f}%) and {ao_all["AO3"]} for analysing and evaluating (AO3, {100.0 * ao_all["AO3"] / grand:.0f}%). Marks for reading or judging data are counted inside their topics above, not as a separate row.</p>
+{ctx_cards}
+{ao_line}
 {foot()}</section>''')
 
     # ---- RAG page
+    skill_names = [SPECIAL[c] for c in SPECIAL if SPECIAL_CFG[c].get("skill")]
+    skill_step = ""
+    if skill_names:
+        skill_step = (f'<div class="step"><div><h3>Add {word(len(skill_names))} row{"s" if len(skill_names) > 1 else ""} at the bottom: {esc(" and ".join(skill_names))}</h3>'
+                      f'<p>{esc(T["skill_step"])}</p></div></div>')
     start_here = [s for s in ranked if s["code"] not in SPECIAL][:3]
     eg = ", ".join(f"{s['name']} ({s['total']})" for s in start_here)
     P.append(f'''<section class="page">{eyebrow("Your next step", "Ten minutes")}
@@ -769,7 +860,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
 <div class="step"><div><h3>Open the subject tab on your RAG list</h3><p>Your topics should already be listed by specification section. The section numbers on these maps are the same numbers.</p></div></div>
 <div class="step"><div><h3>Fill in "Marks in past papers"</h3><p>Use the Marks column from the ranking pages. For this board the top three are {esc(eg)}.</p></div></div>
 <div class="step"><div><h3>Find your high marks and Red</h3><p>A topic that is Red on your sheet and high on the map is where your next blurt goes. High marks and Green can wait. Low marks and Red still gets done, later.</p></div></div>
-<div class="step"><div><h3>Add two rows at the bottom: Maths skills and Practical skills</h3><p>They are not topics, so no amount of content revision covers them. Rate them Red, Amber or Green like anything else and practise them with real questions.</p></div></div>
+{skill_step}
 <div class="step"><div><h3>Use the paper maps when you sit a past paper</h3><p>After marking it, find that paper's map. Tick the lines where you dropped marks. That is your error log sorted by topic, in two minutes.</p></div></div>
 </div>
 <div class="banner">One rule above all: this is a <em>record of past papers, not a prediction</em>. Do not drop a topic because its bar is short. Start with the long bars you are weakest on, then keep going down the list.</div>
@@ -794,6 +885,7 @@ def render_pdf(html_path, pdf_path):
 def main():
     key = sys.argv[1]
     cfg = json.loads((HERE / "subjects" / f"{key}.json").read_text(encoding="utf-8"))
+    configure(cfg)
     topics, subs, rows, errors, warnings, missing = load(cfg)
     print(f"{cfg['spec_label']}: {len(rows)} rows, {sum(r['alloc_marks'] for r in rows)} marks, "
           f"{len(cfg['papers']) - len(missing)} of {len(cfg['papers'])} papers tallied")

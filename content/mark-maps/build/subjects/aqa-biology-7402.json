@@ -378,7 +378,8 @@
     "3.7",
     "3.8"
    ],
-   "covers_label": "the whole specification"
+   "covers_label": "the whole specification",
+   "open": true
   }
  },
  "papers": [
@@ -462,8 +463,126 @@
    "qp": "AQA-74023-QP-JUN24-CR.PDF",
    "ms": "AQA-74023-MS-JUN24.PDF",
    "note": "Question paper is AQA's copyright-redacted version"
+  },
+  {
+   "file": "2025-06-p1.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "1",
+   "qp": "AQA-74021-QP-JUN25-CR.PDF",
+   "ms": "AQA-74021-MS-JUN25.PDF",
+   "note": "Question paper is AQA's copyright-redacted version"
+  },
+  {
+   "file": "2025-06-p2.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "2",
+   "qp": "AQA-74022-QP-JUN25.PDF",
+   "ms": "AQA-74022-MS-JUN25.PDF",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p3.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "3",
+   "qp": "AQA-74023-QP-JUN25.PDF",
+   "ms": "AQA-74023-MS-JUN25.PDF",
+   "note": ""
   }
  ],
  "source_note": "Question papers and mark schemes downloaded from AQA's public assessment resources page for A-level Biology 7402 (aqa.org.uk), December 2026.",
- "edition": "Pilot"
+ "edition": "December 2026",
+ "special": [
+  {
+   "code": "MS",
+   "name": "Maths skills",
+   "type": "Maths",
+   "context": true,
+   "skill": true,
+   "short": "maths"
+  },
+  {
+   "code": "PS",
+   "name": "Practical skills",
+   "type": "Practical",
+   "context": true,
+   "skill": true,
+   "short": "practical"
+  },
+  {
+   "code": "ESSAY",
+   "name": "Synoptic essay",
+   "type": "Essay",
+   "where_present": true,
+   "strip": true
+  }
+ ],
+ "topic_mark_types": [
+  "Knowledge",
+  "Data"
+ ],
+ "aos": [
+  "AO1",
+  "AO2",
+  "AO3"
+ ],
+ "method_rules": [
+  [
+   "Only papers we could open",
+   "Every paper and mark scheme here was downloaded from {board}'s own website. A paper we could not open is not in the map. Nothing is estimated."
+  ],
+  [
+   "One home per mark",
+   "Every mark on a paper is given exactly one home, so each map adds up to the paper total. Check it: the bars on a Paper 1 map add up to 91."
+  ],
+  [
+   "The home is a spec section",
+   "A mark goes to the specification section its marking point belongs to, using the board's own numbering (3.2.4 is the immune system). That is the same list your RAG sheet is built from."
+  ],
+  [
+   "Maths skills is its own row",
+   "A mark earned by doing maths (a calculation, a graph, a statistics test) goes to Maths skills, whatever topic the question was dressed in."
+  ],
+  [
+   "Practical skills is its own row",
+   "A mark earned by knowing how to run, design or improve an experiment goes to Practical skills. Techniques the spec teaches as content (microscopy, cell fractionation, ELISA, sampling, PCR, gel electrophoresis) stay with their topic."
+  ],
+  [
+   "Data marks stay with their topic",
+   "A mark for reading or judging data is filed under the topic the data is about. You still need that topic to earn it."
+  ],
+  [
+   "Synoptic questions are split",
+   "When one question draws on more than one section, its marks are split by mark-scheme point. When the mark scheme lists more points than marks, the marks are shared in proportion to the points each section has, in whole marks."
+  ],
+  [
+   "The essay stands alone",
+   "The Paper 3 essay is 25 marks and you choose the content, so it has no single topic. It is shown as its own row and never split."
+  ],
+  [
+   "Our own tallies only",
+   "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."
+  ]
+ ],
+ "texts": {
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a specification section, Maths skills, Practical skills or the essay.",
+  "xlsx_mark_type": "Mark type: Knowledge (recall, explain or apply biology), Data (reading or judging data, filed under the topic the data is about), Maths, Practical, Essay.",
+  "xlsx_mark_type_note": "Knowledge versus Data is the softest call in the file. It never changes a mark's home, so the maps are not affected, but treat the Data counts as a rough guide.",
+  "strip": "The synoptic essay. You choose the content, so these marks have no single topic.",
+  "skill_tile_label": "Maths and practical marks",
+  "skill_tile_note": "No topic revision earns these on its own.",
+  "ao_tile": "The mark scheme's own split: knowing it, applying it, analysing and evaluating.",
+  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is set on sections 3.1 to 3.4, Paper 2 on 3.5 to 3.8, Paper 3 on everything). Gold bars are skill rows, not topics.",
+  "modules_lede": "The same {grand} marks grouped by the {n} sections of the specification, with the two skill rows and the essay alongside.",
+  "ao_note": "The mark schemes' own split of the {grand} marks: {AO1} for knowing the biology (AO1, {p1}), {AO2} for applying it (AO2, {p2}) and {AO3} for analysing and evaluating (AO3, {p3}). Marks for reading or judging data are counted inside their topics above, not as a separate row."
+ },
+ "blocked": [
+  {
+   "series": "June 2026",
+   "paper": "1, 2, 3",
+   "reason": "Not on AQA's public assessment resources page when this map was made (December 2026). To be added when AQA publishes the papers and mark schemes."
+  }
+ ]
 }

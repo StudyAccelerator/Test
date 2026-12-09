@@ -1,0 +1,902 @@
+{
+ "key": "aqa-chemistry-7405",
+ "board": "AQA",
+ "subject": "Chemistry",
+ "spec_code": "7405",
+ "title": "AQA A-level Chemistry",
+ "spec_label": "AQA A-level Chemistry (7405)",
+ "edition": "First",
+ "modules": {
+  "3.1": "Physical chemistry",
+  "3.2": "Inorganic chemistry",
+  "3.3": "Organic chemistry"
+ },
+ "topics": [
+  {
+   "code": "3.1.1",
+   "name": "Atomic structure",
+   "spec": "Atomic structure",
+   "module": "3.1",
+   "subs": [
+    {
+     "code": "3.1.1.1",
+     "name": "Fundamental particles",
+     "spec": "Fundamental particles"
+    },
+    {
+     "code": "3.1.1.2",
+     "name": "Mass number, isotopes, mass spectrometry",
+     "spec": "Mass number, isotopes, mass spectrometry"
+    },
+    {
+     "code": "3.1.1.3",
+     "name": "Electron configuration",
+     "spec": "Electron configuration"
+    }
+   ]
+  },
+  {
+   "code": "3.1.2",
+   "name": "Amount of substance",
+   "spec": "Amount of substance",
+   "module": "3.1",
+   "subs": [
+    {
+     "code": "3.1.2.1",
+     "name": "Ar and Mr",
+     "spec": "Ar and Mr"
+    },
+    {
+     "code": "3.1.2.2",
+     "name": "Moles",
+     "spec": "Moles"
+    },
+    {
+     "code": "3.1.2.3",
+     "name": "Ideal gas equation",
+     "spec": "Ideal gas equation"
+    },
+    {
+     "code": "3.1.2.4",
+     "name": "Empirical formula",
+     "spec": "Empirical formula"
+    },
+    {
+     "code": "3.1.2.5",
+     "name": "Equations and calculations",
+     "spec": "Equations and calculations"
+    }
+   ]
+  },
+  {
+   "code": "3.1.3",
+   "name": "Bonding",
+   "spec": "Bonding",
+   "module": "3.1",
+   "subs": [
+    {
+     "code": "3.1.3.1",
+     "name": "Ionic",
+     "spec": "Ionic"
+    },
+    {
+     "code": "3.1.3.2",
+     "name": "Covalent and dative",
+     "spec": "Covalent and dative"
+    },
+    {
+     "code": "3.1.3.3",
+     "name": "Metallic",
+     "spec": "Metallic"
+    },
+    {
+     "code": "3.1.3.4",
+     "name": "Physical properties",
+     "spec": "Physical properties"
+    },
+    {
+     "code": "3.1.3.5",
+     "name": "Shapes",
+     "spec": "Shapes"
+    },
+    {
+     "code": "3.1.3.6",
+     "name": "Polarity",
+     "spec": "Polarity"
+    },
+    {
+     "code": "3.1.3.7",
+     "name": "Intermolecular forces",
+     "spec": "Intermolecular forces"
+    }
+   ]
+  },
+  {
+   "code": "3.1.4",
+   "name": "Energetics",
+   "spec": "Energetics",
+   "module": "3.1",
+   "subs": [
+    {
+     "code": "3.1.4.1",
+     "name": "Enthalpy change",
+     "spec": "Enthalpy change"
+    },
+    {
+     "code": "3.1.4.2",
+     "name": "Calorimetry",
+     "spec": "Calorimetry"
+    },
+    {
+     "code": "3.1.4.3",
+     "name": "Hess's law",
+     "spec": "Hess's law"
+    },
+    {
+     "code": "3.1.4.4",
+     "name": "Bond enthalpies",
+     "spec": "Bond enthalpies"
+    }
+   ]
+  },
+  {
+   "code": "3.1.5",
+   "name": "Kinetics",
+   "spec": "Kinetics",
+   "module": "3.1",
+   "subs": [
+    {
+     "code": "3.1.5.1",
+     "name": "Collision theory",
+     "spec": "Collision theory"
+    },
+    {
+     "code": "3.1.5.2",
+     "name": "Maxwell-Boltzmann",
+     "spec": "Maxwell-Boltzmann"
+    },
+    {
+     "code": "3.1.5.3",
+     "name": "Temperature",
+     "spec": "Temperature"
+    },
+    {
+     "code": "3.1.5.4",
+     "name": "Concentration and pressure",
+     "spec": "Concentration and pressure"
+    },
+    {
+     "code": "3.1.5.5",
+     "name": "Catalysts",
+     "spec": "Catalysts"
+    }
+   ]
+  },
+  {
+   "code": "3.1.6",
+   "name": "Equilibria and Kc",
+   "spec": "Chemical equilibria, Le Chatelier's principle and Kc",
+   "module": "3.1",
+   "subs": [
+    {
+     "code": "3.1.6.1",
+     "name": "Le Chatelier",
+     "spec": "Le Chatelier"
+    },
+    {
+     "code": "3.1.6.2",
+     "name": "Kc",
+     "spec": "Kc"
+    }
+   ]
+  },
+  {
+   "code": "3.1.7",
+   "name": "Redox",
+   "spec": "Oxidation, reduction and redox equations",
+   "module": "3.1"
+  },
+  {
+   "code": "3.1.8",
+   "name": "Thermodynamics",
+   "spec": "Thermodynamics",
+   "module": "3.1",
+   "subs": [
+    {
+     "code": "3.1.8.1",
+     "name": "Born-Haber cycles",
+     "spec": "Born-Haber cycles"
+    },
+    {
+     "code": "3.1.8.2",
+     "name": "Free energy and entropy",
+     "spec": "Free energy and entropy"
+    }
+   ]
+  },
+  {
+   "code": "3.1.9",
+   "name": "Rate equations",
+   "spec": "Rate equations",
+   "module": "3.1",
+   "subs": [
+    {
+     "code": "3.1.9.1",
+     "name": "Rate equations and Arrhenius",
+     "spec": "Rate equations and Arrhenius"
+    },
+    {
+     "code": "3.1.9.2",
+     "name": "Finding the rate equation",
+     "spec": "Finding the rate equation"
+    }
+   ]
+  },
+  {
+   "code": "3.1.10",
+   "name": "Kp",
+   "spec": "Equilibrium constant Kp for homogeneous systems",
+   "module": "3.1"
+  },
+  {
+   "code": "3.1.11",
+   "name": "Electrode potentials and cells",
+   "spec": "Electrode potentials and electrochemical cells",
+   "module": "3.1",
+   "subs": [
+    {
+     "code": "3.1.11.1",
+     "name": "Electrode potentials",
+     "spec": "Electrode potentials"
+    },
+    {
+     "code": "3.1.11.2",
+     "name": "Commercial cells",
+     "spec": "Commercial cells"
+    }
+   ]
+  },
+  {
+   "code": "3.1.12",
+   "name": "Acids and bases",
+   "spec": "Acids and bases",
+   "module": "3.1",
+   "subs": [
+    {
+     "code": "3.1.12.1",
+     "name": "Bronsted-Lowry",
+     "spec": "Bronsted-Lowry"
+    },
+    {
+     "code": "3.1.12.2",
+     "name": "pH",
+     "spec": "pH"
+    },
+    {
+     "code": "3.1.12.3",
+     "name": "Kw",
+     "spec": "Kw"
+    },
+    {
+     "code": "3.1.12.4",
+     "name": "Weak acids and Ka",
+     "spec": "Weak acids and Ka"
+    },
+    {
+     "code": "3.1.12.5",
+     "name": "pH curves and indicators",
+     "spec": "pH curves and indicators"
+    },
+    {
+     "code": "3.1.12.6",
+     "name": "Buffers",
+     "spec": "Buffers"
+    }
+   ]
+  },
+  {
+   "code": "3.2.1",
+   "name": "Periodicity",
+   "spec": "Periodicity",
+   "module": "3.2",
+   "subs": [
+    {
+     "code": "3.2.1.1",
+     "name": "Classification",
+     "spec": "Classification"
+    },
+    {
+     "code": "3.2.1.2",
+     "name": "Period 3 properties",
+     "spec": "Period 3 properties"
+    }
+   ]
+  },
+  {
+   "code": "3.2.2",
+   "name": "Group 2",
+   "spec": "Group 2, the alkaline earth metals",
+   "module": "3.2"
+  },
+  {
+   "code": "3.2.3",
+   "name": "Group 7, the halogens",
+   "spec": "Group 7(17), the halogens",
+   "module": "3.2",
+   "subs": [
+    {
+     "code": "3.2.3.1",
+     "name": "Trends",
+     "spec": "Trends"
+    },
+    {
+     "code": "3.2.3.2",
+     "name": "Chlorine and chlorate(I)",
+     "spec": "Chlorine and chlorate(I)"
+    }
+   ]
+  },
+  {
+   "code": "3.2.4",
+   "name": "Period 3 elements and oxides",
+   "spec": "Properties of Period 3 elements and their oxides",
+   "module": "3.2"
+  },
+  {
+   "code": "3.2.5",
+   "name": "Transition metals",
+   "spec": "Transition metals",
+   "module": "3.2",
+   "subs": [
+    {
+     "code": "3.2.5.1",
+     "name": "General properties",
+     "spec": "General properties"
+    },
+    {
+     "code": "3.2.5.2",
+     "name": "Substitution",
+     "spec": "Substitution"
+    },
+    {
+     "code": "3.2.5.3",
+     "name": "Shapes of complexes",
+     "spec": "Shapes of complexes"
+    },
+    {
+     "code": "3.2.5.4",
+     "name": "Coloured ions",
+     "spec": "Coloured ions"
+    },
+    {
+     "code": "3.2.5.5",
+     "name": "Variable oxidation states",
+     "spec": "Variable oxidation states"
+    },
+    {
+     "code": "3.2.5.6",
+     "name": "Catalysts",
+     "spec": "Catalysts"
+    }
+   ]
+  },
+  {
+   "code": "3.2.6",
+   "name": "Ions in aqueous solution",
+   "spec": "Reactions of ions in aqueous solution",
+   "module": "3.2"
+  },
+  {
+   "code": "3.3.1",
+   "name": "Introduction to organic chemistry",
+   "spec": "Introduction to organic chemistry",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.1.1",
+     "name": "Nomenclature",
+     "spec": "Nomenclature"
+    },
+    {
+     "code": "3.3.1.2",
+     "name": "Mechanisms",
+     "spec": "Mechanisms"
+    },
+    {
+     "code": "3.3.1.3",
+     "name": "Isomerism",
+     "spec": "Isomerism"
+    }
+   ]
+  },
+  {
+   "code": "3.3.2",
+   "name": "Alkanes",
+   "spec": "Alkanes",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.2.1",
+     "name": "Fractional distillation",
+     "spec": "Fractional distillation"
+    },
+    {
+     "code": "3.3.2.2",
+     "name": "Cracking",
+     "spec": "Cracking"
+    },
+    {
+     "code": "3.3.2.3",
+     "name": "Combustion",
+     "spec": "Combustion"
+    },
+    {
+     "code": "3.3.2.4",
+     "name": "Chlorination",
+     "spec": "Chlorination"
+    }
+   ]
+  },
+  {
+   "code": "3.3.3",
+   "name": "Halogenoalkanes",
+   "spec": "Halogenoalkanes",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.3.1",
+     "name": "Nucleophilic substitution",
+     "spec": "Nucleophilic substitution"
+    },
+    {
+     "code": "3.3.3.2",
+     "name": "Elimination",
+     "spec": "Elimination"
+    },
+    {
+     "code": "3.3.3.3",
+     "name": "Ozone depletion",
+     "spec": "Ozone depletion"
+    }
+   ]
+  },
+  {
+   "code": "3.3.4",
+   "name": "Alkenes",
+   "spec": "Alkenes",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.4.1",
+     "name": "Structure and bonding",
+     "spec": "Structure and bonding"
+    },
+    {
+     "code": "3.3.4.2",
+     "name": "Addition reactions",
+     "spec": "Addition reactions"
+    },
+    {
+     "code": "3.3.4.3",
+     "name": "Addition polymers",
+     "spec": "Addition polymers"
+    }
+   ]
+  },
+  {
+   "code": "3.3.5",
+   "name": "Alcohols",
+   "spec": "Alcohols",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.5.1",
+     "name": "Production",
+     "spec": "Production"
+    },
+    {
+     "code": "3.3.5.2",
+     "name": "Oxidation",
+     "spec": "Oxidation"
+    },
+    {
+     "code": "3.3.5.3",
+     "name": "Elimination",
+     "spec": "Elimination"
+    }
+   ]
+  },
+  {
+   "code": "3.3.6",
+   "name": "Organic analysis",
+   "spec": "Organic analysis",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.6.1",
+     "name": "Test-tube reactions",
+     "spec": "Test-tube reactions"
+    },
+    {
+     "code": "3.3.6.2",
+     "name": "Mass spectrometry",
+     "spec": "Mass spectrometry"
+    },
+    {
+     "code": "3.3.6.3",
+     "name": "Infrared",
+     "spec": "Infrared"
+    }
+   ]
+  },
+  {
+   "code": "3.3.7",
+   "name": "Optical isomerism",
+   "spec": "Optical isomerism",
+   "module": "3.3"
+  },
+  {
+   "code": "3.3.8",
+   "name": "Aldehydes and ketones",
+   "spec": "Aldehydes and ketones",
+   "module": "3.3"
+  },
+  {
+   "code": "3.3.9",
+   "name": "Carboxylic acids and derivatives",
+   "spec": "Carboxylic acids and derivatives",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.9.1",
+     "name": "Acids and esters",
+     "spec": "Acids and esters"
+    },
+    {
+     "code": "3.3.9.2",
+     "name": "Acylation",
+     "spec": "Acylation"
+    }
+   ]
+  },
+  {
+   "code": "3.3.10",
+   "name": "Aromatic chemistry",
+   "spec": "Aromatic chemistry",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.10.1",
+     "name": "Bonding in benzene",
+     "spec": "Bonding in benzene"
+    },
+    {
+     "code": "3.3.10.2",
+     "name": "Electrophilic substitution",
+     "spec": "Electrophilic substitution"
+    }
+   ]
+  },
+  {
+   "code": "3.3.11",
+   "name": "Amines",
+   "spec": "Amines",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.11.1",
+     "name": "Preparation",
+     "spec": "Preparation"
+    },
+    {
+     "code": "3.3.11.2",
+     "name": "Base properties",
+     "spec": "Base properties"
+    },
+    {
+     "code": "3.3.11.3",
+     "name": "Nucleophilic properties",
+     "spec": "Nucleophilic properties"
+    }
+   ]
+  },
+  {
+   "code": "3.3.12",
+   "name": "Polymers",
+   "spec": "Polymers",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.12.1",
+     "name": "Condensation polymers",
+     "spec": "Condensation polymers"
+    },
+    {
+     "code": "3.3.12.2",
+     "name": "Biodegradability",
+     "spec": "Biodegradability"
+    }
+   ]
+  },
+  {
+   "code": "3.3.13",
+   "name": "Amino acids, proteins and DNA",
+   "spec": "Amino acids, proteins and DNA",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.13.1",
+     "name": "Amino acids",
+     "spec": "Amino acids"
+    },
+    {
+     "code": "3.3.13.2",
+     "name": "Proteins",
+     "spec": "Proteins"
+    },
+    {
+     "code": "3.3.13.3",
+     "name": "Enzymes",
+     "spec": "Enzymes"
+    },
+    {
+     "code": "3.3.13.4",
+     "name": "DNA",
+     "spec": "DNA"
+    },
+    {
+     "code": "3.3.13.5",
+     "name": "Anticancer drugs",
+     "spec": "Anticancer drugs"
+    }
+   ]
+  },
+  {
+   "code": "3.3.14",
+   "name": "Organic synthesis",
+   "spec": "Organic synthesis",
+   "module": "3.3"
+  },
+  {
+   "code": "3.3.15",
+   "name": "NMR spectroscopy",
+   "spec": "Nuclear magnetic resonance spectroscopy",
+   "module": "3.3"
+  },
+  {
+   "code": "3.3.16",
+   "name": "Chromatography",
+   "spec": "Chromatography",
+   "module": "3.3"
+  }
+ ],
+ "special": [
+  {
+   "code": "MS",
+   "name": "Maths skills",
+   "type": "Maths",
+   "context": true,
+   "skill": true,
+   "short": "maths"
+  },
+  {
+   "code": "PS",
+   "name": "Practical skills",
+   "type": "Practical",
+   "context": true,
+   "skill": true,
+   "short": "practical"
+  }
+ ],
+ "topic_mark_types": [
+  "Knowledge",
+  "Calculation"
+ ],
+ "aos": [
+  "AO1",
+  "AO2",
+  "AO3"
+ ],
+ "type_tile": {
+  "type": "Calculation",
+  "label": "Calculation marks",
+  "note": "Counted inside the topic bars above, under the topic that teaches the calculation."
+ },
+ "paper_types": {
+  "1": {
+   "total": 105,
+   "covers": [
+    "3.2",
+    "3.1.1",
+    "3.1.2",
+    "3.1.3",
+    "3.1.4",
+    "3.1.6",
+    "3.1.7",
+    "3.1.8",
+    "3.1.10",
+    "3.1.11",
+    "3.1.12"
+   ],
+   "covers_label": "inorganic and physical chemistry"
+  },
+  "2": {
+   "total": 105,
+   "covers": [
+    "3.3",
+    "3.1.2",
+    "3.1.3",
+    "3.1.4",
+    "3.1.5",
+    "3.1.6",
+    "3.1.9"
+   ],
+   "covers_label": "organic and physical chemistry"
+  },
+  "3": {
+   "total": 90,
+   "covers": [
+    "3.1",
+    "3.2",
+    "3.3"
+   ],
+   "covers_label": "the whole specification",
+   "open": true
+  }
+ },
+ "papers": [
+  {
+   "file": "2022-06-p1.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "1",
+   "qp": "AQA-74051-QP-JUN22.PDF",
+   "ms": "AQA-74051-MS-JUN22.PDF"
+  },
+  {
+   "file": "2022-06-p2.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "2",
+   "qp": "AQA-74052-QP-JUN22.PDF",
+   "ms": "AQA-74052-MS-JUN22.PDF"
+  },
+  {
+   "file": "2022-06-p3.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "3",
+   "qp": "AQA-74053-QP-JUN22.PDF",
+   "ms": "AQA-74053-MS-JUN22.PDF"
+  },
+  {
+   "file": "2023-06-p1.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "1",
+   "qp": "AQA-74051-QP-JUN23.PDF",
+   "ms": "AQA-74051-MS-JUN23.PDF"
+  },
+  {
+   "file": "2023-06-p2.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "2",
+   "qp": "AQA-74052-QP-JUN23.PDF",
+   "ms": "AQA-74052-MS-JUN23.PDF"
+  },
+  {
+   "file": "2023-06-p3.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "3",
+   "qp": "AQA-74053-QP-JUN23.PDF",
+   "ms": "AQA-74053-MS-JUN23.PDF"
+  },
+  {
+   "file": "2024-06-p1.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "1",
+   "qp": "AQA-74051-QP-JUN24.PDF",
+   "ms": "AQA-74051-MS-JUN24.PDF"
+  },
+  {
+   "file": "2024-06-p2.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "2",
+   "qp": "AQA-74052-QP-JUN24.PDF",
+   "ms": "AQA-74052-MS-JUN24.PDF"
+  },
+  {
+   "file": "2024-06-p3.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "3",
+   "qp": "AQA-74053-QP-JUN24.PDF",
+   "ms": "AQA-74053-MS-JUN24.PDF"
+  },
+  {
+   "file": "2025-06-p1.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "1",
+   "qp": "AQA-74051-QP-JUN25.PDF",
+   "ms": "AQA-74051-MS-JUN25.PDF"
+  },
+  {
+   "file": "2025-06-p2.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "2",
+   "qp": "AQA-74052-QP-JUN25.PDF",
+   "ms": "AQA-74052-MS-JUN25.PDF"
+  },
+  {
+   "file": "2025-06-p3.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "3",
+   "qp": "AQA-74053-QP-JUN25.PDF",
+   "ms": "AQA-74053-MS-JUN25.PDF"
+  }
+ ],
+ "blocked": [
+  {
+   "series": "June 2026",
+   "paper": "1, 2, 3",
+   "reason": "Not on AQA's public assessment resources page in December 2026."
+  }
+ ],
+ "source_note": "Question papers and mark schemes downloaded from AQA's public assessment resources page for A-level Chemistry 7405 (aqa.org.uk), December 2026.",
+ "method_rules": [
+  [
+   "Only papers we could open",
+   "Every paper and mark scheme here was downloaded from {board}'s own website. A paper we could not open is not in the map. Nothing is estimated."
+  ],
+  [
+   "One home per mark",
+   "Every mark on a paper is given exactly one home, so each map adds up to the paper total. Check it: the bars on a Paper 1 map add up to 105."
+  ],
+  [
+   "The home is a spec section",
+   "A mark goes to the specification section its marking point belongs to, using the board's own numbering (3.1.12 is acids and bases). That is the same list your RAG sheet is built from."
+  ],
+  [
+   "Calculations stay with their topic",
+   "A calculation is filed whole under the section that teaches it: a buffer pH under acids and bases, a Kc under equilibria, a titration under amount of substance. Each paper's count of calculation marks is shown beside its map."
+  ],
+  [
+   "Maths skills is a small row",
+   "Only maths that no section teaches goes here: plotting a graph, drawing a line of best fit, a percentage uncertainty."
+  ],
+  [
+   "Practical skills is its own row",
+   "A mark earned by knowing how to carry out, design or improve an experiment goes to Practical skills: apparatus, method steps and the reasons for them, safety, sources of error. Reagents, conditions and observations the spec teaches as content stay with their topic."
+  ],
+  [
+   "Synoptic questions are split",
+   "When one question draws on more than one section, its marks are split by mark-scheme point. When the mark scheme lists more points than marks, the marks are shared in proportion to the points each section has, in whole marks."
+  ],
+  [
+   "Multiple choice counts too",
+   "Each multiple-choice question on Paper 3 is one mark, filed under the section it tests."
+  ],
+  [
+   "Our own tallies only",
+   "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."
+  ]
+ ],
+ "texts": {
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a specification section, Maths skills or Practical skills.",
+  "xlsx_mark_type": "Mark type: Knowledge (recall, explain or apply chemistry), Calculation (a calculation, filed under the section that teaches it), Maths, Practical.",
+  "xlsx_mark_type_note": "Knowledge versus Calculation never changes a mark's home, so the maps do not depend on it.",
+  "skill_tile_label": "Maths and practical marks",
+  "skill_tile_note": "No topic revision earns these on its own.",
+  "ao_tile": "The mark scheme's own split: knowing it, applying it, analysing and evaluating.",
+  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is inorganic with part of physical, Paper 2 is organic with part of physical, Paper 3 is everything). Gold bars are skill rows, not topics.",
+  "modules_lede": "The same {grand} marks grouped by the {n} branches of the specification, with the two skill rows alongside.",
+  "ao_note": "The mark schemes' own split of the {grand} marks: {AO1} for knowing the chemistry (AO1, {p1}), {AO2} for applying it (AO2, {p2}) and {AO3} for analysing and evaluating (AO3, {p3})."
+ }
+}

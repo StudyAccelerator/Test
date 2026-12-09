@@ -33,6 +33,18 @@ One agent per paper, given the codebook, the question paper text and the mark sc
 
 ## Status
 
-- AQA Biology 7402, June 2022 to June 2024 (9 papers, 780 marks): pilot built, waiting for Waleed's approval of the format and the topic granularity. Nothing else starts until he approves.
-- Papers already downloaded in an earlier session for later phases are not in the repo and must be downloaded again.
-- June 2026 papers were not on AQA's public page in December 2026.
+Waleed approved the pilot on 9 December 2026 and widened the job to six subjects (Biology, Chemistry, Maths, Physics, Psychology, Sociology) across AQA, OCR and Edexcel. Order: all AQA first, then OCR, then Edexcel, with a report to him after each specification. Phase 1 is June 2022 to June 2025 until the boards publish June 2026.
+
+| Specification | Phase 1 | Notes |
+|---|---|---|
+| AQA Biology 7402 | Done: 12 papers, 1,040 marks | June 2026 not public in December 2026 |
+| AQA Chemistry 7405 | Codebook and config written, tallies in progress | Calculations stay with their topic |
+| AQA Maths 7357 | Papers downloaded to scratchpad, not started | |
+| AQA Psychology 7182 | Papers downloaded to scratchpad, not started | Needs finer granularity: topic totals are fixed by paper design |
+| AQA Sociology 7192 | Papers downloaded to scratchpad, not started | Same as Psychology |
+| AQA Physics 7408 | Papers downloaded to scratchpad, not started | Papers 1, 2 and 3A first; five option papers 3BA to 3BE to be decided with Waleed |
+| OCR, Edexcel | Not surveyed yet | |
+
+Phase 2 availability, AQA Biology (older mark schemes are named `-W-MS-`): public are June 2017 Papers 2 and 3, June 2018 Paper 2, June 2019 Papers 2 and 3, November 2020 and November 2021 all three papers. Not public: June 2017 Paper 1, June 2018 Papers 1 and 3, June 2019 Paper 1.
+
+Exam papers are never in the repo. A new session downloads them again from the board's site (for AQA: the subject's assessment-resources page lists every file with its cdn.sanity.io link).
