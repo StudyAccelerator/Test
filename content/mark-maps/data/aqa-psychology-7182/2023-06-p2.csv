@@ -1,0 +1,25 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,2,01,01,1,1,Content,4.2.1,4.2.1f,,1xAO1,,"psychodynamic structure of personality, multiple choice",,,
+June 2023,2,02,02,1,1,Content,4.2.1,4.2.1d,,1xAO1,,state a cognitive approach assumption,,,
+June 2023,2,03,03,4,4,Content,4.2.1,4.2.1c,,4xAO2,,apply vicarious reinforcement to scenario,,,
+June 2023,2,04,04,6,6,Content,4.2.1,4.2.1c,,"2xAO2,4xAO3",,evaluate social learning theory applied to scenario,,,
+June 2023,2,05,05,4,4,Content,4.2.1,4.2.1e,,4xAO2,,apply biological approach to scenario,,,
+June 2023,2,06,06,8,8,Content,4.2.1,4.2.1d,,"3xAO1,5xAO3",,outline and discuss cognitive neuroscience,,,
+June 2023,2,07,07,2,2,Content,4.2.2,4.2.2g,,2xAO1,,contrast endogenous pacemakers and exogenous zeitgebers,,,
+June 2023,2,08,08,6,6,Content,4.2.2,4.2.2d,,"3xAO1,3xAO2",,fight or flight response applied to scenario,Y,Detail,"Credited content includes adrenaline and ANS branches (4.2.2c, 4.2.2a); kept whole in 4.2.2d as the bullet the question names"
+June 2023,2,09,09,16,16,Content,4.2.2,4.2.2e,,"6xAO1,4xAO2,6xAO3",,"discuss plasticity and functional recovery, applied",,,
+June 2023,2,10,10,1,1,Content,4.2.3,4.2.3.1b,none,1xAO2,,"identify unsuitable hypothesis type, multiple choice",,,
+June 2023,2,11,11,2,2,Content,4.2.3,4.2.3.1e,none,2xAO2,,justify repeated measures over independent groups,,,
+June 2023,2,12,12,3,3,Content,4.2.3,4.2.3.1i,none,3xAO2,,describe counterbalancing for this study,Y,Detail,Specification lists counterbalancing under control (4.2.3.1i); alternative 4.2.3.1e experimental designs since it serves repeated measures
+June 2023,2,13,13,4,4,Content,4.2.3,4.2.3.1o,none,4xAO2,,effect of self-report rating on data validity,Y,Detail,Marks centre on validity; alternatives 4.2.3c self-report and 4.2.3.1j demand characteristics were considered
+June 2023,2,14,14,4,4,Content,4.2.3,4.2.3.2a,none,4xAO2,,strength and limitation of quantitative data here,,,
+June 2023,2,15,15,4,4,Content,4.2.3,4.2.3.2c,none,"2xAO2,2xAO3",,interpret median and range from a table,Y,Detail,Marks are for what median and range indicate (descriptive statistics); alternative 4.2.3.2d reading a table
+June 2023,2,16,16,4,4,Content,4.2.3,4.2.3.2c,none,4xAO2,,limitation of range as measure of spread,,,
+June 2023,2,17,17,2,2,Content,4.2.3,4.2.3.3b,none,"1xAO1,1xAO2",,meaning of significance at 0.01 level,,,
+June 2023,2,18,18,2,2,Content,4.2.3,4.2.3.3b,none,"1xAO1,1xAO2",,explain type II error in context,,,
+June 2023,2,19,19,1,1,Content,4.2.3,4.2.3.3b,none,1xAO3,,way to reduce type II error risk,,,
+June 2023,2,20,20,4,4,Content,4.2.3,4.2.3.1c,none,"2xAO2,2xAO3",,"select sample by random or stratified method, strength",,,
+June 2023,2,21,21,4,4,Content,4.2.3,4.2.3.1h,none,"2xAO2,2xAO3",,operationalise two co-variables without self-report,Y,Detail,Treated as operationalising variables; alternatives 4.2.3d correlations (co-variables) and 4.2.3b observation as a method
+June 2023,2,22,22,5,5,Content,4.2.3,4.2.3.3c,none,"4xAO2,1xAO3",,choose correlation test and justify choice,,,
+June 2023,2,23,23,2,2,Content,4.2.3,4.2.3.1l,none,2xAO1,,reason for peer review,,,
+June 2023,2,24,24,6,6,Content,4.2.3,4.2.3.1k,none,6xAO1,,two ethical issues and how to deal with them,,,

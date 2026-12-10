@@ -669,6 +669,13 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
 <div class="banner">A map tells you where marks <em>have been</em>. It cannot tell you what will come up next summer, and a topic with few marks here is still on your specification. Use it to decide where to <em>start</em>, not what to skip.</div>
 {foot()}</section>''')
 
+    # subjects whose topic totals are fixed by the paper use the sections layout
+    if cfg.get("layout") == "sections":
+        import sections_layout
+        P.extend(sections_layout.pages(cfg, topics, subs, rows, agg, T, foot, eyebrow, word))
+        css = (CSS + sections_layout.CSS).replace("FONTS", "../../build/fonts")
+        return f'<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><title>Mark Maps: {esc(cfg["spec_label"])}</title><style>{css}</style></head><body>{"".join(P)}</body></html>'
+
     # the AO tile is shown only when every paper of the subject has a complete AO split
     ao_ok = all(sum(agg["ao_paper"][p["id"]].values()) == p["total"] for p in papers)
 

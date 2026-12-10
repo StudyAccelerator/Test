@@ -1,0 +1,44 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,3,01,01,2,2,Content,4.3.1,4.3.1a,,2xAO1,,define male-centred bias,,,
+June 2023,3,02,02,2,2,Content,4.3.1,4.3.1a,,2xAO3,,ways to avoid gender bias in research,,,
+June 2023,3,03,03,4,4,Content,4.3.1,4.3.1b,,4xAO2,,apply determinism to two fathers' remarks,,,
+June 2023,3,04,04,16,16,Content,4.3.1,4.3.1d,,"6xAO1,4xAO2,6xAO3",,"discuss levels of explanation, reductionism to holism",,,
+June 2023,3,05,05,2,2,Content,4.3.2,4.3.2b,,2xAO1,,define self-disclosure,,,
+June 2023,3,06,06,6,6,Content,4.3.2,4.3.2b,,6xAO3,,strength and limitation of self-disclosure,,,
+June 2023,3,07,07,8,8,Content,4.3.2,4.3.2c,,"3xAO1,5xAO3",,Duck's breakdown phases and evaluation,,,
+June 2023,3,08,08,8,8,Content,4.3.2,4.3.2e,,"3xAO1,5xAO3",,"absorption addiction model, outline and evaluate",,,
+June 2023,3,09,09,2,2,Content,4.3.3,4.3.3f,,2xAO1,,define gender dysphoria,,,
+June 2023,3,10,10,6,6,Content,4.3.3,4.3.3f,,6xAO3,,strength and limitation of biological dysphoria accounts,,,
+June 2023,3,11,11,8,8,Content,4.3.3,4.3.3e,,"3xAO1,5xAO3",,media effects on gender roles,,,
+June 2023,3,12,12,8,8,Content,4.3.3,4.3.3c,,"3xAO1,5xAO3",,"Kohlberg gender theory, outline and evaluate",,,
+June 2023,3,13,13,2,2,Content,4.3.4,4.3.4a,,2xAO1,,explain conservation in Piaget,,,
+June 2023,3,14,14,6,6,Content,4.3.4,4.3.4a,,6xAO3,,strength and limitation of Piaget conservation work,,,
+June 2023,3,15,15,8,8,Content,4.3.4,4.3.4c,,"3xAO1,5xAO3",,violation of expectation research,,,
+June 2023,3,16,16,8,8,Content,4.3.4,4.3.4d,,"3xAO1,5xAO3",,theory of mind account of autism,,,
+June 2023,3,17,17,4,4,Content,4.3.5,4.3.5a,,4xAO1,,match diagnosis terms to descriptions,,,
+June 2023,3,18,18,4,4,Content,4.2.3,4.2.3.1j,4.3.5,4xAO3,,reduce demand characteristics and investigator effects in drug trial,Y,Detail,"Single or double blind and standardising could instead sit with control and standardisation, 4.2.3.1i; same topic either way."
+June 2023,3,21,21,4,4,Content,4.2.3,4.2.3.1j,4.3.6,4xAO3,,reduce demand characteristics and investigator effects in drug trial,Y,Detail,"Single or double blind and standardising could instead sit with control and standardisation, 4.2.3.1i; same topic either way."
+June 2023,3,24,24,4,4,Content,4.2.3,4.2.3.1j,4.3.7,4xAO3,,reduce demand characteristics and investigator effects in drug trial,Y,Detail,"Single or double blind and standardising could instead sit with control and standardisation, 4.2.3.1i; same topic either way."
+June 2023,3,19,19,16,8,Content,4.3.5,4.3.5b,,"6xAO1,4xAO2,6xAO3",,genetic and dopamine explanations applied to Jay,Y,Detail,Answer may use one or more explanations; split evenly between biological and psychological indicative content and application.
+June 2023,3,19,19,16,8,Content,4.3.5,4.3.5c,,"6xAO1,4xAO2,6xAO3",,family and cognitive explanations applied to Jay,Y,Detail,"Same split as the other row; could be weighted differently, same topic."
+June 2023,3,20,20,4,2,Content,4.3.6,4.3.6a,,4xAO1,,name fear of new foods and dislike of flavours,,,
+June 2023,3,20,20,4,2,Content,4.3.6,4.3.6f,,4xAO1,,name restraint and disinhibition terms,,,
+June 2023,3,22,22,16,8,Content,4.3.6,4.3.6c,,"6xAO1,4xAO2,6xAO3",,genetic and neurochemical anorexia accounts applied to Elliot,Y,Detail,Evenly split between biological and psychological content; the medication and mother's history point biological.
+June 2023,3,22,22,16,8,Content,4.3.6,4.3.6d,,"6xAO1,4xAO2,6xAO3",,"family, social learning and cognitive anorexia accounts applied",Y,Detail,Split could be weighted towards psychological given three applied features; same topic.
+June 2023,3,23,23,4,4,Content,4.3.7,4.3.7e,,4xAO1,,match hardiness components to descriptions,,,
+June 2023,3,25,25,16,16,Content,4.3.7,4.3.7c,,"6xAO1,4xAO2,6xAO3",,"workplace stress, workload and control, applied to Carrie",,,
+June 2023,3,26,26,4,4,Content,4.2.3,4.2.3.3c,4.3.8,4xAO2,,why chi-squared suits this nominal data study,,,
+June 2023,3,27,27,4,4,Content,4.3.8,4.3.8e,,"2xAO2,2xAO3",,predict outcome using cognitive priming,,,
+June 2023,3,28,28,4,4,Content,4.2.3,4.2.3.1e,4.3.8,4xAO3,,fix independent groups problem by design change,,,
+June 2023,3,29,29,6,6,Content,4.3.8,4.3.8c,,6xAO1,,describe deindividuation in aggression,,,
+June 2023,3,30,30,6,6,Content,4.3.8,4.3.8c,,6xAO3,,evaluate deindividuation as explanation,,,
+June 2023,3,31,31,4,4,Content,4.2.3,4.2.3.3c,4.3.9,4xAO2,,why chi-squared suits this nominal data study,,,
+June 2023,3,32,32,4,4,Content,4.3.9,4.3.9a,,"2xAO2,2xAO3",,predict outcome using top-down profiling,,,
+June 2023,3,33,33,4,4,Content,4.2.3,4.2.3.1e,4.3.9,4xAO3,,fix independent groups problem by design change,,,
+June 2023,3,34,34,6,6,Content,4.3.9,4.3.9c,,6xAO1,,describe cognitive distortions in offending,,,
+June 2023,3,35,35,6,6,Content,4.3.9,4.3.9c,,6xAO3,,evaluate cognitive distortions in offending,,,
+June 2023,3,36,36,4,4,Content,4.2.3,4.2.3.3c,4.3.10,4xAO2,,why chi-squared suits this nominal data study,,,
+June 2023,3,37,37,4,4,Content,4.3.10,4.3.10d,,"2xAO2,2xAO3",,predict outcome using learning theory of gambling,,,
+June 2023,3,38,38,4,4,Content,4.2.3,4.2.3.1e,4.3.10,4xAO3,,fix independent groups problem by design change,,,
+June 2023,3,39,39,6,6,Content,4.3.10,4.3.10c,,6xAO1,,describe cue reactivity in nicotine addiction,,,
+June 2023,3,40,40,6,6,Content,4.3.10,4.3.10c,,6xAO3,,evaluate cue reactivity in nicotine addiction,,,

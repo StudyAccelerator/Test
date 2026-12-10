@@ -1,0 +1,19 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,1,01,01,3,3,Content,4.1.1,4.1.1e,,3xAO2,,name minority influence factors from examples,,,
+June 2022,1,02,02,1,1,Content,4.1.1,4.1.1d,,1xAO1,,name a resistance explanation,,,
+June 2022,1,03,03,4,4,Content,4.1.1,4.1.1d,,4xAO2,,apply resistance explanation to classroom scenario,,,
+June 2022,1,04,04,16,16,Content,4.1.1,4.1.1c,,"6xAO1,10xAO3",,situational variables in obedience and what they show,,,
+June 2022,1,05,05,2,2,Content,4.1.2,4.1.2a,,2xAO1,,how short-term memory capacity is studied,Y,Detail,"Could be sub-bullet on working memory components, same topic; capacity is a multi-store feature."
+June 2022,1,06,06,2,2,Content,4.1.2,4.1.2a,,2xAO1,,how short-term memory duration is studied,Y,Detail,"Same doubt as capacity part; working memory credit possible, same topic."
+June 2022,1,07,07,4,4,Content,4.1.2,4.1.2f,,4xAO3,,suggest cognitive interview techniques for film recall,,,
+June 2022,1,08,08,16,16,Content,4.1.2,4.1.2c,,"6xAO1,4xAO2,6xAO3",,working memory model applied to a scenario,,,
+June 2022,1,09,09,2,2,Content,4.1.3,4.1.3c,,2xAO1,,identify concepts not from Bowlby's theory,Y,Detail,Correct answers are interactional synchrony and stages (4.1.3a) but question is about Bowlby's concepts.
+June 2022,1,10,10,2,2,Content,4.1.3,4.1.3d,,2xAO1,,outline a cultural variation in attachment,,,
+June 2022,1,11,11,4,4,Content,4.1.3,4.1.3f,,4xAO2,,link early experience to adult relationships in scenario,Y,Detail,"Internal working model (4.1.3c) or maternal deprivation (4.1.3e) also fit, same topic."
+June 2022,1,12,12,16,16,Content,4.1.3,4.1.3b,,"6xAO1,10xAO3",,animal attachment studies and relevance to humans,,,
+June 2022,1,13,13,6,6,Content,4.1.4,4.1.4a,,6xAO1,,describe two definitions of abnormality,,,
+June 2022,1,14,14,3,3,Content,4.1.4,4.1.4c,,3xAO3,,limitation of systematic desensitisation,,,
+June 2022,1,15,15,2,2,Content,4.2.3,4.2.3.3c,4.1.4,2xAO2,,why Pearson's r suits the data,,,
+June 2022,1,16,16,1,1,Content,4.2.3,4.2.3.2f,4.1.4,1xAO2,,match scattergram to given correlation coefficient,Y,Detail,Reading a graph (4.2.3.2d) is the alternative.
+June 2022,1,17,17,4,4,Content,4.2.3,4.2.3.3b,4.1.4,4xAO2,,judge significance using critical values table,Y,Detail,Choosing the test and tails (4.2.3.3c) is the alternative.
+June 2022,1,18,18,8,8,Content,4.1.4,4.1.4e,,"3xAO1,5xAO3",,genetic explanation of OCD with evaluation,,,

@@ -1,0 +1,22 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,1,01,01,2,2,Content,4.1.1,4.1.1e,,2xAO1,,define flexibility as a minority influence feature,,,
+June 2025,1,02,02,4,4,Content,4.1.1,4.1.1c,,4xAO1,,describe authoritarian personality as cause of obedience,,,
+June 2025,1,03,03,2,2,Content,4.1.1,4.1.1c,,2xAO3,,one limitation of authoritarian personality account,,,
+June 2025,1,04,04,16,16,Content,4.1.1,4.1.1a,,"6xAO1,4xAO2,6xAO3",,"two conformity explanations (NSI, ISI) applied to scenario",,,
+June 2025,1,05,05,2,2,Content,4.1.2,4.1.2b,,2xAO1,,true statements about long-term memory types,,,
+June 2025,1,06,06,4,4,Content,4.1.2,4.1.2a,,4xAO1,,study of coding in memory stores,Y,Detail,Coding studies sit under the multi-store features; 4.1.2c lists coding for working memory but the expected study is of short and long-term stores.
+June 2025,1,07,07,2,2,Content,4.1.2,4.1.2d,,2xAO3,,exam revision strategy using retrieval failure cues,,,
+June 2025,1,08,08,6,6,Content,4.1.2,4.1.2d,,6xAO3,,evaluate interference as forgetting explanation,,,
+June 2025,1,09,09,6,6,Content,4.2.3,4.2.3.3c,4.1.2,6xAO2,,reasons for choosing chi-squared in given study,,,
+June 2025,1,10,10,4,4,Content,4.1.2,4.1.2e,,4xAO2,,leading question wording explains eyewitness result,,,
+June 2025,1,11,11,2,2,Content,4.1.3,4.1.3a,,2xAO1,,define reciprocity in caregiver-infant interaction,,,
+June 2025,1,12,12,2,2,Content,4.2.3,4.2.3.1f,4.1.3,2xAO3,,suggest behavioural categories for observation,,,
+June 2025,1,13,13,2,2,Content,4.2.3,4.2.3.1f,4.1.3,2xAO2,,how to sample behaviours in observation,Y,Detail,Event or time sampling could instead be filed under sampling (4.2.3.1c); same topic either way.
+June 2025,1,14,14,2,2,Content,4.2.3,4.2.3.1n,4.1.3,2xAO2,,interpret weak coefficient as low inter-observer reliability,Y,Detail,Could sit with correlation coefficients (4.2.3.2f); the marks credit the reliability conclusion.
+June 2025,1,15,15,2,2,Content,4.2.3,4.2.3.1n,4.1.3,2xAO3,,improve observer reliability through clearer categories or training,,,
+June 2025,1,16,16,3,3,Content,4.1.3,4.1.3b,,3xAO1,,findings of one animal attachment study,,,
+June 2025,1,17,17,3,3,Content,4.1.3,4.1.3b,,3xAO3,,limitation of the chosen animal study,,,
+June 2025,1,18,18,8,8,Content,4.1.3,4.1.3a,,"3xAO1,5xAO3",,discuss research findings on fathers in attachment,Y,Detail,Spec lists role of the father with stages of attachment; 4.1.3f later relationships is a partial alternative.
+June 2025,1,19,19,4,4,Content,4.1.4,4.1.4a,,4xAO2,,match four abnormality definitions to examples,,,
+June 2025,1,20,20,4,4,Content,4.1.4,4.1.4d,,4xAO1,,outline Ellis ABC model of depression,,,
+June 2025,1,21,21,16,16,Content,4.1.4,4.1.4e,,"6xAO1,10xAO3",,discuss neural OCD explanation and drug therapy,,,
