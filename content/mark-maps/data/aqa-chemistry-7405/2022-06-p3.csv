@@ -2,7 +2,7 @@ series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_
 June 2022,3,01,01.1,2,2,Knowledge,3.1.8,3.1.8.1,,2xAO1,,defining lattice dissociation enthalpy,,,
 June 2022,3,01,01.2,3,3,Calculation,3.1.8,3.1.8.1,,3xAO2,enthalpy of solution cycle,lattice enthalpy from solution and hydration cycle,Y,Detail,"First point is for drawing the labelled cycle; kept with the calculation as its working. Alternative: 1 Knowledge + 2 Calculation, same section."
 June 2022,3,01,01.3,3,3,Calculation,3.1.4,3.1.4.2,,3xAO2,calorimetry q = mc delta T,enthalpy of solution from temperature fall,,,
-June 2022,3,01,01.4,1,1,Maths,MS,,3.1.4.2,1xAO2,percentage uncertainty,uncertainty in a temperature difference,,,
+June 2022,3,01,01.4,1,1,Maths,3.1.4,3.1.4.2,,1xAO2,percentage uncertainty,uncertainty in a temperature difference,,,
 June 2022,3,01,01.5,2,2,Practical,PS,,3.1.4.2,2xAO3,RP2 enthalpy change; error or improvement,method change giving smaller percentage uncertainty,,,
 June 2022,3,01,01.6,1,1,Practical,PS,,3.1.4.2,1xAO3,RP2 enthalpy change; error or improvement,main source of error in calorimetry result,,,
 June 2022,3,01,01.7,4,3,Calculation,3.1.8,3.1.8.2,,"3xAO2,1xAO3",entropy change then free energy,entropy change and Gibbs free energy value,,,
@@ -22,7 +22,7 @@ June 2022,3,03,03.7,2,2,Knowledge,3.3.3,3.3.3.1,,2xAO3,,hydrolysis rate order an
 June 2022,3,04,04.1,2,2,Knowledge,3.1.5,3.1.5.4,,2xAO1,,concentration and collision frequency at the start,,,
 June 2022,3,04,04.2,2,2,Calculation,3.1.9,3.1.9.2,,2xAO2,tangent and gradient,tangent to concentration-time curve and its gradient,Y,Home,"Rate from a tangent to a concentration-time graph is filed under 3.1.9, which teaches it; rejected MS (drawing a tangent and reading a gradient as graph work)"
 June 2022,3,04,04.3,2,2,Calculation,3.1.2,,,2xAO3,concentration from gas volume ratio,concentration at a time from given expression,Y,Home,"No table row owns this given expression. Filed under 3.1.2 as the quantity found is a concentration. Alternatives: 3.1.9 (the section the question is set in, RP7 data processing), or MS for the graph-reading point."
-June 2022,3,04,04.4,2,2,Maths,MS,,3.1.9.2,"1xAO2,1xAO3",graph plot,plotting rate against concentration with best-fit line,,,
+June 2022,3,04,04.4,2,2,Maths,3.1.9,3.1.9.2,,"1xAO2,1xAO3",graph plot,plotting rate against concentration with best-fit line,,,
 June 2022,3,04,04.5,2,2,Knowledge,3.1.9,3.1.9.2,,2xAO3,,order from shape of rate-concentration graph,Y,Detail,"Order is read from the graph's shape with no sum, so Knowledge. Alternative: Calculation, because the table lists orders under 3.1.9."
 June 2022,3,05,05.1,2,1,Knowledge,3.3.2,3.3.2.2,,"1xAO1,1xAO2",,equation for cracking a long alkane,,,
 June 2022,3,05,05.1,2,1,Knowledge,3.2.5,3.2.5.6,,"1xAO1,1xAO2",,meaning of a heterogeneous catalyst,Y,Home,"The spec defines heterogeneous only in 3.2.5.6. Alternative: 3.1.5 (general idea of catalysts; the catalyst here is a zeolite, not a transition metal) or 3.3.2 (cracking context)."

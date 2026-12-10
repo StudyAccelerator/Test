@@ -2,20 +2,20 @@ series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_
 June 2022,3,01,01.1,2,2,Knowledge,3.1.4,3.1.4.1,,2xAO2,,matching R groups to residues in a tripeptide,,,
 June 2022,3,01,01.2,3,1,Knowledge,3.1.4,3.1.4.1,,3xAO1,,which molecules contain peptide bonds,Y,Home,"One mark per table row, each row compares four molecules; peptide-bond row filed under proteins. Alternative rejected: all three marks in 3.1.1; the molecules also touch 3.1.3, 3.1.5.1, 3.1.6"
 June 2022,3,01,01.2,3,2,Knowledge,3.1.1,,,3xAO1,,condensation reactions and polymers across four molecules,Y,Home,"Condensation row and polymer row filed under monomers and polymers. Alternatives rejected: the individual molecule sections 3.1.3, 3.1.4.1, 3.1.5.1, 3.1.6"
-June 2022,3,01,01.3,2,2,Maths,MS,,3.3.4.1,2xAO2,percentage,percentage increase to total residues in four chains,Y,Detail,"Home (MS) is certain; context only: haemoglobin chains set as 3.3.4.1, alternative context 3.1.4.1 (protein structure)"
+June 2022,3,01,01.3,2,2,Maths,3.3.4,3.3.4.1,,2xAO2,percentage,percentage increase to total residues in four chains,Y,Detail,"Home (MS) is certain; context only: haemoglobin chains set as 3.3.4.1, alternative context 3.1.4.1 (protein structure)"
 June 2022,3,01,01.4,1,1,Knowledge,3.3.4,3.3.4.1,,1xAO3,,dissociation curve shift with lowered oxygen affinity,Y,Home,"AO3 sketch on a graph, but the mark is for knowing the direction of shift. Alternatives rejected: MS graph drawing, Data"
 June 2022,3,01,01.5,2,2,Knowledge,3.3.4,3.3.4.1,,2xAO3,,when easier oxygen unloading helps tissues,Y,Home,"Second point links unloading to respiring tissues, so 3.5.2 also fits; kept with haemoglobin, the section the question is set in"
 June 2022,3,02,02.1,2,2,Knowledge,3.6.1,3.6.1.2,,2xAO1,,labelling parts of a pressure receptor,Y,Home,"Marked as a set of three labels; one label is the myelin or Schwann cell structure, which is 3.6.2.1. Kept whole in 3.6.1.2"
-June 2022,3,02,02.2,1,1,Maths,MS,,3.6.1.2,1xAO2,percentage uncertainty,uncertainty of one ruler reading,,,
+June 2022,3,02,02.2,1,1,Maths,3.6.1,3.6.1.2,,1xAO2,percentage uncertainty,uncertainty of one ruler reading,,,
 June 2022,3,02,02.3,1,1,Practical,PS,,3.6.1.2,1xAO3,error or improvement,procedural cause of an impossible reading,,,
-June 2022,3,02,02.4,2,2,Maths,MS,,3.6.2.1,2xAO2,rate; mean; units,mean impulse speed from distance and time,,,
+June 2022,3,02,02.4,2,2,Maths,3.6.2,3.6.2.1,,2xAO2,rate; mean; units,mean impulse speed from distance and time,,,
 June 2022,3,02,02.5,3,1,Knowledge,3.6.2,3.6.2.2,,3xAO3,,synaptic delay and central processing slow the response,Y,Home,"max rule: 5 points for 3 marks over four homes (3.6.2 two points: synapses and brain processing; 3.6.3 one; 3.6.1 one; PS one for an inattentive subject). Shares are 1.2, 0.6, 0.6 and 0.6, so 3.6.2 takes 1 and the two leftover marks go to the tied homes that come first in the mark scheme: 3.6.3 and 3.6.1. PS gets no mark."
 June 2022,3,02,02.5,3,1,Knowledge,3.6.3,,,3xAO3,,time needed for the muscle to contract,Y,Home,max rule: see the first row of this part; one of the two leftover marks.
 June 2022,3,02,02.5,3,1,Knowledge,3.6.1,3.6.1.2,,3xAO3,,time for receptor ion channels to open,Y,Home,max rule: see the first row of this part; one of the two leftover marks.
 June 2022,3,03,03.1,2,2,Practical,PS,,3.2.2,2xAO2,RP2 root tip squash; method step,purpose of the acid soak before staining,,,
 June 2022,3,03,03.2,2,2,Practical,PS,,3.2.2,2xAO3,RP2 root tip squash; method step,why squashing gives a viewable cell layer,,,
 June 2022,3,03,03.3,2,2,Knowledge,3.2.2,,,"1xAO1,1xAO2",,identifying and explaining a mitotic stage,,,
-June 2022,3,03,03.4,1,1,Maths,MS,,3.2.2,1xAO2,mitotic index,dividing cells as a fraction of all cells,,,
+June 2022,3,03,03.4,1,1,Maths,3.2.2,,,1xAO2,mitotic index,dividing cells as a fraction of all cells,,,
 June 2022,3,03,03.5,2,2,Practical,PS,,3.2.2,2xAO3,RP2 root tip squash; variables; sample size,why different samples give different index values,Y,Detail,max rule: 5 points for 2 marks. Four points are uncontrolled variables or sampling (PS); the point about cells dividing at different rates could be Knowledge 3.2.2. Either reading gives PS both marks (PS has the most points). Alternative rejected: Data
 June 2022,3,04,04.1,2,2,Knowledge,3.4.2,,,2xAO1,,defining genome and proteome,,,
 June 2022,3,04,04.2,2,2,Knowledge,3.8.4,3.8.4.1,,2xAO1,,why transferred DNA is expressed in another species,Y,Home,"Spec states this in 3.8.4.1, so filed there. Alternatives rejected: 3.4.1 for the code point and 3.4.2 for the transcription and translation points. More points than marks but all one home"
@@ -23,10 +23,10 @@ June 2022,3,04,04.3,1,1,Knowledge,3.8.4,3.8.4.1,,1xAO2,,limits of prokaryotes ex
 June 2022,3,04,04.4,2,2,Knowledge,3.8.4,3.8.4.1,,2xAO2,,naming control regions added to a transferred gene,,,
 June 2022,3,04,04.5,1,1,Knowledge,3.8.4,3.8.4.1,,1xAO1,,role of a marker gene,,,
 June 2022,3,04,04.6,2,2,Knowledge,3.8.4,3.8.4.1,,2xAO3,,why tissue-limited expression matters in a transgenic animal,Y,Home,AO3 application about where the protein is made in a GM animal; filed under recombinant DNA. Alternative rejected: 3.8.2.2 regulation of transcription
-June 2022,3,05,05.1,3,3,Maths,MS,,3.5.1,3xAO3,rate; units; standard form; graph read,scaling an uptake rate by area and time,Y,Detail,"Figure 8 is removed from the copyright-redacted paper; classified from the mark scheme, which shows a multi-step calculation. Home not in doubt"
-June 2022,3,05,05.2,2,2,Maths,MS,,3.5.1,2xAO3,statistics test,meaning of a P value,,,
+June 2022,3,05,05.1,3,3,Maths,3.5.1,,,3xAO3,rate; units; standard form; graph read,scaling an uptake rate by area and time,Y,Detail,"Figure 8 is removed from the copyright-redacted paper; classified from the mark scheme, which shows a multi-step calculation. Home not in doubt"
+June 2022,3,05,05.2,2,2,Maths,3.5.1,,,2xAO3,statistics test,meaning of a P value,,,
 June 2022,3,05,05.3,4,4,Knowledge,3.5.1,,,"2xAO2,2xAO3",,reduced light-dependent products limiting the Calvin cycle,Y,Detail,"Figure 8 is removed from the copyright-redacted paper; classified from the mark scheme, whose four points are all photosynthesis biochemistry. Alternative rejected: Data"
-June 2022,3,05,05.4,2,2,Maths,MS,,3.5.3,2xAO2,equation substitution; standard form; units,"dry mass gain from a given equation, with units",Y,Detail,"Home (MS) is certain; context only: production and dry mass set as 3.5.3, alternative context 3.5.1"
+June 2022,3,05,05.4,2,2,Maths,3.5.3,,,2xAO2,equation substitution; standard form; units,"dry mass gain from a given equation, with units",Y,Detail,"Home (MS) is certain; context only: production and dry mass set as 3.5.3, alternative context 3.5.1"
 June 2022,3,05,05.5,2,2,Knowledge,3.5.1,,,2xAO3,,why leaf defence pays for slow-growing shade plants,Y,Home,"max rule: 3 points for 2 marks. Two points are about photosynthesis; the slow leaf replacement point also fits 3.4.4 (adaptation) or 3.5.3, and was kept in the section the question is set in. Splitting it out would still give 3.5.1 both marks"
 June 2022,3,05,05.6,2,2,Data,3.4.5,,,2xAO3,,testing a claim against a bar chart and phylogeny,Y,Home,"Data about evolutionary order read from a phylogenetic tree, so filed under 3.4.5. Alternatives rejected: 3.7.3 or 3.4.4, or 3.5.1 as the section the rest of the question is set in. More points than marks but all one home"
 June 2022,3,06,06,25,25,Essay,ESSAY,,,"13xAO1,12xAO2",,06.1: 3.1.5.2 3.1.6 3.2.2 3.2.3 3.3.3 3.3.4.2 3.4.2 3.4.3 3.5.1 3.5.2 3.5.4 3.6.2.1 3.6.2.2 3.6.3 3.6.4.2 3.6.4.3 | 06.2: 3.1.1 3.1.4.2 3.1.5.2 3.1.6 3.2.2 3.3.2 3.3.4.1 3.6.1.3 3.4.3 3.5.1 3.5.2 3.5.4 3.6.2.1 3.6.2.2 3.6.3 3.6.4.1 3.6.4.2 3.6.4.3 3.7.4 3.8.4.1,,,

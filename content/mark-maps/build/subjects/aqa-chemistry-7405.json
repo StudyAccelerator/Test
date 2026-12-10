@@ -672,14 +672,6 @@
  ],
  "special": [
   {
-   "code": "MS",
-   "name": "Maths skills",
-   "type": "Maths",
-   "context": true,
-   "skill": true,
-   "short": "maths"
-  },
-  {
    "code": "PS",
    "name": "Practical skills",
    "type": "Practical",
@@ -690,7 +682,8 @@
  ],
  "topic_mark_types": [
   "Knowledge",
-  "Calculation"
+  "Calculation",
+  "Maths"
  ],
  "aos": [
   "AO1",
@@ -698,9 +691,12 @@
   "AO3"
  ],
  "type_tile": {
-  "type": "Calculation",
-  "label": "Calculation marks",
-  "note": "Counted inside the topic bars above, under the topic that teaches the calculation."
+  "type": [
+   "Calculation",
+   "Maths"
+  ],
+  "label": "Calculation and maths marks",
+  "note": "Counted inside the topic bars above, under the topic the question was set in."
  },
  "paper_types": {
   "1": {
@@ -877,11 +873,11 @@
   ],
   [
    "Calculations stay with their topic",
-   "A calculation is filed whole under the section that teaches it: a buffer pH under acids and bases, a Kc under equilibria, a titration under amount of substance. Each paper's count of calculation marks is shown beside its map."
+   "A calculation is filed whole under the section that teaches it: a buffer pH under acids and bases, a Kc under equilibria, a titration under amount of substance. Calculation marks are shaded teal on every bar, so you can see how much of a topic is maths."
   ],
   [
-   "Maths skills is a small row",
-   "Only maths that no section teaches goes here: plotting a graph, drawing a line of best fit, a percentage uncertainty."
+   "Graph and uncertainty marks too",
+   "Maths that no section teaches on its own (plotting a graph, a line of best fit, a percentage uncertainty) is filed under the topic the question was set in, also shaded teal."
   ],
   [
    "Practical skills is its own row",
@@ -901,18 +897,29 @@
   ]
  ],
  "texts": {
-  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a specification section, Maths skills or Practical skills.",
-  "xlsx_mark_type": "Mark type: Knowledge (recall, explain or apply chemistry), Calculation (a calculation, filed under the section that teaches it), Maths, Practical.",
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a specification section or Practical skills. Calculation and maths marks sit inside their topic.",
+  "xlsx_mark_type": "Mark type: Knowledge (recall, explain or apply chemistry), Calculation (a calculation, filed under the section that teaches it), Maths (graph work or an uncertainty, filed under the section the question was set in), Practical.",
   "xlsx_mark_type_note": "Knowledge versus Calculation never changes a mark's home, so the maps do not depend on it.",
-  "skill_tile_label": "Maths and practical marks",
-  "skill_tile_note": "No topic revision earns these on its own.",
+  "skill_tile_label": "Practical marks",
+  "skill_tile_note": "Experiment method and design, not a topic.",
   "ao_tile": "The mark scheme's own split: knowing it, applying it, analysing and evaluating.",
-  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is inorganic with part of physical, Paper 2 is organic with part of physical, Paper 3 is everything). Gold bars are skill rows, not topics.",
-  "modules_lede": "The same {grand} marks grouped by the {n} branches of the specification, with the two skill rows alongside.",
+  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is inorganic with part of physical, Paper 2 is organic with part of physical, Paper 3 is everything). Gold bars are skill rows, not topics. The teal end of a bar is the calculation and maths marks inside that topic.",
+  "modules_lede": "The same {grand} marks grouped by the {n} branches of the specification, with the practical skills row alongside.",
   "ao_note": "The mark schemes' own split of the {grand} marks: {AO1} for knowing the chemistry (AO1, {p1}), {AO2} for applying it (AO2, {p2}) and {AO3} for analysing and evaluating (AO3, {p3})."
  },
  "xlsx_type_col": {
-  "type": "Calculation",
-  "label": "Calculation marks within it"
+  "type": [
+   "Calculation",
+   "Maths"
+  ],
+  "label": "Calculation and maths marks within it"
+ },
+ "emphasis": {
+  "types": [
+   "Calculation",
+   "Maths"
+  ],
+  "legend": "Calculation and maths marks inside the topic",
+  "short": "Calculation and maths"
  }
 }

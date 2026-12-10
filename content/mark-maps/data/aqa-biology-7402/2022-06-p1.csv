@@ -2,7 +2,7 @@ series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_
 June 2022,1,01,01.1,4,4,Knowledge,3.2.1,3.2.1.1,,4xAO1,,nucleus structure and function,Y,Detail,"max rule: 4 from 7 points; two function points touch DNA replication (3.1.5.2) and transcription (3.4.2), kept in 3.2.1.1 as organelle function, neither would earn a whole mark if split"
 June 2022,1,01,01.2,1,1,Knowledge,3.1.2,,,1xAO1,,cell wall polymers in plants and fungi,Y,Home,single point needing two sections: filed as carbohydrate polymer naming (3.1.2); rejected 3.2.1.1 cell wall as part of cell structure; the fungal polymer is not named in the spec
 June 2022,1,01,01.3,1,1,Practical,PS,,3.4.6,1xAO2,apparatus/measurement choice,why mass was measured rather than counting plants,Y,Home,Practical versus topic: treated as a measurement choice in a field method; rejected Knowledge 3.4.6
-June 2022,1,01,01.4,2,2,Maths,MS,,3.4.6,2xAO2,equation: index of diversity (given formula),index of diversity calculation from biomass table,,,
+June 2022,1,01,01.4,2,2,Maths,3.4.6,,,2xAO2,equation: index of diversity (given formula),index of diversity calculation from biomass table,,,
 June 2022,1,01,01.5,2,1,Data,3.4.6,,,2xAO3,,predicting plant diversity from fungal species graph,Y,Detail,"Figure 1 redacted, classified from mark scheme; Knowledge versus Data: the prediction point rests on the figure so Data, rejected Knowledge"
 June 2022,1,01,01.5,2,1,Knowledge,3.4.6,,,2xAO3,,"farming lowers diversity, applied to soil fungi",Y,Detail,Knowledge versus Data: this point is recalled effect of farming on biodiversity applied to fungi; rejected Data (whole part as one Data row)
 June 2022,1,02,02.1,3,3,Knowledge,3.4.4,,,3xAO1,,antibiotic resistance by natural selection,,,
@@ -12,21 +12,21 @@ June 2022,1,02,02.4,3,3,Data,3.4.4,,,3xAO3,,evaluating growth-rate evidence for 
 June 2022,1,03,03.1,1,1,Knowledge,3.2.1,3.2.1.2,,1xAO1,,features unique to prokaryotic cells,,,
 June 2022,1,03,03.2,1,1,Knowledge,3.1.4,3.1.4.1,,1xAO1,,bond holding protein secondary structure,,,
 June 2022,1,03,03.3,2,2,Knowledge,3.2.3,,,2xAO2,,polypeptide orientation in phospholipid bilayer forming channel,Y,Home,two sections fit: bilayer hydrophobic/hydrophilic regions also sit in 3.1.3 (phospholipids); kept in 3.2.3 where the question is set
-June 2022,1,03,03.4,2,2,Maths,MS,,3.2.3,2xAO2,area of circle; decimal places,cross-sectional area of membrane channel,,,
+June 2022,1,03,03.4,2,2,Maths,3.2.3,,,2xAO2,area of circle; decimal places,cross-sectional area of membrane channel,,,
 June 2022,1,03,03.5,2,2,Knowledge,3.2.3,,,2xAO3,,cholesterol effect on membrane and channel formation,,,
 June 2022,1,03,03.6,3,2,Knowledge,3.2.4,,,3xAO2,,labelled monoclonal antibody binding its target,Y,Home,"max rule: 3 from 4 points, 2 antibody points (3.2.4) and 2 electron microscope points (3.2.1.3); tie, leftover to 3.2.4 as its point comes first"
 June 2022,1,03,03.6,3,1,Knowledge,3.2.1,3.2.1.3,,3xAO2,,electron microscope resolution and electron-dense label,Y,Home,max rule: see other row for this part
 June 2022,1,04,04.1,3,3,Knowledge,3.2.2,,,3xAO1,,stages of virus replication in host cell,,,
 June 2022,1,04,04.2,2,2,Knowledge,3.2.2,,,2xAO1,,mitosis compared with binary fission,,,
 June 2022,1,04,04.3,2,2,Knowledge,3.4.3,,,2xAO2,,chromosomes after meiosis II with non-disjunction,,,
-June 2022,1,04,04.4,2,2,Maths,MS,,3.4.3,2xAO3,percentage of a total (numbers from percentages and sample sizes),converting percentages to numbers of mothers,Y,Home,"Figure 7 redacted, classified from mark scheme; marks are for calculated values so Maths, rejected Data 3.4.3"
+June 2022,1,04,04.4,2,2,Maths,3.4.3,,,2xAO3,percentage of a total (numbers from percentages and sample sizes),converting percentages to numbers of mothers,Y,Home,"Figure 7 redacted, classified from mark scheme; marks are for calculated values so Maths, rejected Data 3.4.3"
 June 2022,1,05,05.1,1,1,Knowledge,3.1.4,3.1.4.1,,1xAO1,,meaning of quaternary structure,,,
 June 2022,1,05,05.2,2,2,Knowledge,3.1.4,3.1.4.2,,2xAO1,,active site shape and enzyme-substrate complex,,,
 June 2022,1,05,05.3,3,3,Practical,PS,,3.1.4.2,3xAO3,RP1 enzymes rate; controls,contents of control tubes in pH investigation,,,
 June 2022,1,05,05.4,3,3,Data,3.1.4,3.1.4.2,,3xAO3,,conclusions from substrate concentration against time curves,,,
 June 2022,1,06,06.1,4,2,Knowledge,3.3.4,3.3.4.2,,4xAO2,,environmental factors raising transpiration rate,Y,Home,two sections fit: the two factor points filed under water transport in plants (3.3.4.2); the two stomata points filed under 3.3.2; rejected whole part in 3.3.4.2
 June 2022,1,06,06.1,4,2,Knowledge,3.3.2,,,4xAO2,,stomatal opening and closing through the morning,Y,Home,two sections fit: stomata are taught in 3.3.2 (gas exchange and water loss); rejected 3.3.4.2 for these two points
-June 2022,1,06,06.2,2,2,Maths,MS,,3.3.4.2,2xAO2,percentage change; graph read,percentage increase in transpiration rate from graph,,,
+June 2022,1,06,06.2,2,2,Maths,3.3.4,3.3.4.2,,2xAO2,percentage change; graph read,percentage increase in transpiration rate from graph,,,
 June 2022,1,06,06.3,4,4,Practical,PS,,3.2.3,4xAO3,RP3 water potential; method design,designing osmosis test of root tissue in sea water,Y,Home,"Practical versus topic: the final point (how the result shows relative water potential) could be Knowledge 3.2.3; kept with the method as PS. Context given as 3.2.3 (osmosis), rejected 3.3.4.2"
 June 2022,1,07,07.1,3,2,Knowledge,3.1.5,3.1.5.1,,3xAO1,,DNA versus RNA nucleotide and strand differences,Y,Home,"max rule: 3 from 7 points; 4 general DNA/RNA points (3.1.5.1), 3 tRNA-specific points (3.4.2); leftover mark to 3.1.5.1"
 June 2022,1,07,07.1,3,1,Knowledge,3.4.2,,,3xAO1,,"tRNA-specific shape, anticodon and amino acid site",Y,Home,max rule: see other row for this part
@@ -35,7 +35,7 @@ June 2022,1,07,07.3,3,2,Knowledge,3.2.1,3.2.1.1,,3xAO2,,ribosomes attached to ro
 June 2022,1,07,07.3,3,1,Knowledge,3.2.1,3.2.1.3,,3xAO2,,denser particles travel further in ultracentrifuge,Y,Detail,split within 3.2.1 by subtopic; see other row for this part
 June 2022,1,08,08.1,2,1,Knowledge,3.2.1,3.2.1.1,,2xAO3,,red blood cells lack a nucleus,Y,Home,no spec statement covers this point; filed as cell specialisation 3.2.1.1; rejected 3.3.4.1 (red blood cells) and PS (reason for a method step)
 June 2022,1,08,08.1,2,1,Knowledge,3.3.4,3.3.4.1,,2xAO3,,protein found in red blood cells,Y,Home,split by marking point; see other row for this part
-June 2022,1,08,08.2,2,2,Maths,MS,,3.3.1,2xAO2,ratio; standard form; significant figures,surface area to volume ratio and volume,,,
+June 2022,1,08,08.2,2,2,Maths,3.3.1,,,2xAO2,ratio; standard form; significant figures,surface area to volume ratio and volume,,,
 June 2022,1,08,08.3,3,3,Knowledge,3.3.2,,,3xAO2,,thicker gill tissue lengthens diffusion pathway,Y,Detail,"Figure 11 redacted, classified from mark scheme; the first point is read from the image so could be Data 3.3.2; rejected 3.2.2 (cell division is only the stem)"
 June 2022,1,08,08.4,2,2,Knowledge,3.3.4,3.3.4.1,,2xAO2,,single versus double circulation and heart chambers,,,
 June 2022,1,09,09.1,5,5,Knowledge,3.3.4,3.3.4.2,,5xAO1,,mass flow of sucrose in phloem,,,

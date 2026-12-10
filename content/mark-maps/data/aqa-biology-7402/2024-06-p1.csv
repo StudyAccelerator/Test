@@ -10,31 +10,31 @@ June 2024,1,02,02.3,3,3,Knowledge,3.3.3,,,3xAO2,,micelles in absorbing a fat-sol
 June 2024,1,03,03.1,3,3,Knowledge,3.3.2,,,3xAO1,,mechanism of inspiration,,,
 June 2024,1,03,03.2,2,2,Practical,PS,,3.3.2,2xAO1,method step: thin specimen for optical microscope slide (same reasoning as RP2 squash),why tissue sections are cut thin,Y,Home,"Practical vs topic: slide preparation is not listed spec content so PS; rejected Knowledge 3.2.1.3 (optical microscope principle, scheme labels AO1)"
 June 2024,1,03,03.3,1,1,Knowledge,3.3.2,,,1xAO1,,identifying an airway in a lung micrograph,,,
-June 2024,1,03,03.4,2,2,Maths,MS,,3.3.2,2xAO2,mean; magnification (actual size); units,mean real alveolus size from image measurements,,,
-June 2024,1,03,03.5,2,2,Maths,MS,,3.3.2,2xAO2,uncertainty; percentage error,ruler uncertainty and percentage error,Y,Home,Maths vs Practical: stating the ruler's uncertainty (1 of 2 marks) could be PS apparatus precision; kept with the percentage error as MS
+June 2024,1,03,03.4,2,2,Maths,3.3.2,,,2xAO2,mean; magnification (actual size); units,mean real alveolus size from image measurements,,,
+June 2024,1,03,03.5,2,2,Maths,3.3.2,,,2xAO2,uncertainty; percentage error,ruler uncertainty and percentage error,Y,Home,Maths vs Practical: stating the ruler's uncertainty (1 of 2 marks) could be PS apparatus precision; kept with the percentage error as MS
 June 2024,1,04,04.1,1,1,Knowledge,3.1.2,,,1xAO1,,telling monosaccharides from a disaccharide,,,
 June 2024,1,04,04.2,3,3,Knowledge,3.1.2,,,3xAO1,,reducing sugar test and expected outcome,,,
-June 2024,1,04,04.3,1,1,Maths,MS,,3.1.2,1xAO2,percentage,share of daily energy as spoonfuls,,,
+June 2024,1,04,04.3,1,1,Maths,3.1.2,,,1xAO2,percentage,share of daily energy as spoonfuls,,,
 June 2024,1,04,04.4,3,3,Knowledge,3.2.3,,,3xAO2,,osmosis through a membrane raising pressure,,,
 June 2024,1,04,04.5,2,1,Knowledge,3.2.3,,,2xAO3,,less concentrated solution gives less osmosis,Y,Home,Knowledge vs Data/Practical: inferring the change from a result is AO3; filed as applied osmosis knowledge; rejected Data 3.2.3 and PS
-June 2024,1,04,04.5,2,1,Maths,MS,,3.2.3,2xAO3,ratio; percentage,pressure figures turned into a dilution factor,,,
+June 2024,1,04,04.5,2,1,Maths,3.2.3,,,2xAO3,ratio; percentage,pressure figures turned into a dilution factor,,,
 June 2024,1,05,05.1,4,4,Knowledge,3.2.2,,,4xAO1,,chromosomes in prophase and anaphase,,,
 June 2024,1,05,05.2,1,1,Knowledge,3.2.2,,,1xAO1,,recalling how mitotic index is defined,Y,Home,"Maths vs topic: recalling the formula with no calculation, so Knowledge 3.2.2; rejected MS (mitotic index equation)"
-June 2024,1,05,05.3,2,2,Maths,MS,,3.2.2,2xAO3,"statistics test: correlation coefficient, P value, null hypothesis",interpreting a correlation coefficient and probability,,,
+June 2024,1,05,05.3,2,2,Maths,3.2.2,,,2xAO3,"statistics test: correlation coefficient, P value, null hypothesis",interpreting a correlation coefficient and probability,,,
 June 2024,1,05,05.4,3,3,Data,3.2.2,,,3xAO3,,cell cycle stage proportions along a root,Y,Detail,Figure removed from the copyright-redacted paper; classified from the mark scheme only
 June 2024,1,06,06.1,3,3,Knowledge,3.4.2,,,3xAO1,,mRNA and tRNA structures compared,,,
 June 2024,1,06,06.2,1,1,Knowledge,3.4.2,,,1xAO2,,translating codons with a code table,,,
 June 2024,1,06,06.3,4,3,Knowledge,3.4.3,,,4xAO2,,"silent substitution: type, DNA change, same amino acid",Y,Home,DNA base change point also needs 3.4.2 (template complementary to mRNA); kept in 3.4.3 where the question is set
 June 2024,1,06,06.3,4,1,Knowledge,3.1.4,3.1.4.2,,4xAO2,,unchanged protein structure so active site unaffected,Y,Home,Two sections fit: enzyme structure point filed 3.1.4.2; rejected 3.4.3 (whole part as mutation) and 3.1.4.1 (protein structure)
 June 2024,1,07,07.1,3,2,Practical,PS,,3.1.4.2,3xAO2,table: layout and headings with units (RP1-type enzyme rate investigation),results table layout and headings,,,
-June 2024,1,07,07.1,3,1,Maths,MS,,3.1.4.2,3xAO2,units (time conversion); mean; decimal places,converting times and calculating means,,,
+June 2024,1,07,07.1,3,1,Maths,3.1.4,3.1.4.2,,3xAO2,units (time conversion); mean; decimal places,converting times and calculating means,,,
 June 2024,1,07,07.2,2,2,Knowledge,3.1.4,3.1.4.2,,2xAO2,,enzyme or substrate amount and complex formation,,,
 June 2024,1,07,07.3,3,3,Knowledge,3.1.4,3.1.4.2,,3xAO3,,"factor raising enzyme reaction rate, explained",Y,Home,"Practical vs topic: naming the method change (1 of 3 marks) could be PS; filed as applied enzyme knowledge. Scheme marks in alternative groups of three, so no max-rule sharing"
 June 2024,1,07,07.4,1,1,Practical,PS,,3.1.4.2,1xAO3,apparatus/measurement choice: valid way to quantify product (RP1-type),choosing a valid measure of enzyme activity,,,
 June 2024,1,08,08.1,2,2,Knowledge,3.3.4,3.3.4.1,,2xAO1,,artery wall structure related to function,,,
 June 2024,1,08,08.2,3,3,Data,3.3.4,3.3.4.1,,3xAO3,,conclusions from vessel diameter and risk data,,,
-June 2024,1,08,08.3,3,3,Maths,MS,,3.3.4.1,3xAO3,equation rearrangement (stroke volume); percentage change; rounding,"stroke volumes, percentage change, spotting rounding slip",,,
-June 2024,1,09,09.1,1,1,Maths,MS,,3.4.5,1xAO2,percentage,remaining percentage converted to a number,,,
+June 2024,1,08,08.3,3,3,Maths,3.3.4,3.3.4.1,,3xAO3,equation rearrangement (stroke volume); percentage change; rounding,"stroke volumes, percentage change, spotting rounding slip",,,
+June 2024,1,09,09.1,1,1,Maths,3.4.5,,,1xAO2,percentage,remaining percentage converted to a number,,,
 June 2024,1,09,09.2,1,1,Knowledge,3.4.5,,,1xAO3,,mating calls need the opposite sex present,Y,Home,"Knowledge vs Practical/Data: AO3 change to the set-up, but earned by reasoning about courtship; rejected PS (experimental design) and Data"
 June 2024,1,09,09.3,4,3,Knowledge,3.4.5,,,4xAO2,,disrupted courtship reduces successful breeding,Y,Detail,"max rule: 5 points for 4 marks; 4 knowledge points and 1 table-reading point give shares of 3.2 and 0.8, so Knowledge 3, Data 1. Same section either way."
 June 2024,1,09,09.3,4,1,Data,3.4.5,,,4xAO2,,reading the results table for the comparison,Y,Detail,max rule: see the other row of this part. Same section either way.

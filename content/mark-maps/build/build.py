@@ -186,6 +186,11 @@ def aggregate(cfg, topics, subs, rows):
 
     # the mark scheme's own assessment-objective split, counted once per part
     type_paper = {p["id"]: defaultdict(int) for p in papers}
+    emph_types = set((cfg.get("emphasis") or {}).get("types", []))
+    emph_paper = {p["id"]: defaultdict(int) for p in papers}
+    for r in rows:
+        if r["mark_type"] in emph_types and r["paper_id"] in emph_paper:
+            emph_paper[r["paper_id"]][r["topic_code"]] += r["alloc_marks"]
     for r in rows:
         type_paper[r["paper_id"]][r["mark_type"]] += r["alloc_marks"]
     ao_paper = {p["id"]: defaultdict(int) for p in papers}
@@ -212,7 +217,7 @@ def aggregate(cfg, topics, subs, rows):
                             years_appeared=sum(1 for y in years if yrs[y] > 0), by_year=yrs, subs=subtot,
                             data=sum(r["alloc_marks"] for r in rows if r["topic_code"] == h and r["mark_type"] == "Data")))
     return dict(papers=papers, years=years, homes=homes, by_paper=by_paper, sub_paper=sub_paper,
-                data_paper=data_paper, ao_paper=ao_paper, type_paper=type_paper, can_appear=can_appear, grand=grand, summary=summary, name=name)
+                data_paper=data_paper, ao_paper=ao_paper, type_paper=type_paper, emph_paper=emph_paper, can_appear=can_appear, grand=grand, summary=summary, name=name)
 
 
 DEFAULT_TEXTS = {
@@ -400,7 +405,8 @@ def write_xlsx(cfg, topics, subs, rows, agg, missing, out):
         yl = get_column_letter(y0 + len(years) - 1)
         row.append(f"=COUNTIF({get_column_letter(y0)}{x}:{yl}{x},\">0\")")
         if tcol:
-            row.append(f"=SUMIFS({R('I')},{R('K')},$B{x},{R('J')},\"{tcol['type']}\")")
+            tts = tcol["type"] if isinstance(tcol["type"], list) else [tcol["type"]]
+            row.append("=" + "+".join(f"SUMIFS({R('I')},{R('K')},$B{x},{R('J')},\"{t}\")" for t in tts))
         wsu.append(row)
         wsu.cell(row=x, column=2).number_format = "@"
         wsu.cell(row=x, column=5).number_format = "0.0%"
@@ -508,7 +514,7 @@ CSS = """
 @font-face{font-family:'Open Sans';font-weight:600;font-style:normal;src:url(FONTS/open-sans-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Open Sans';font-weight:700;font-style:normal;src:url(FONTS/open-sans-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Open Sans';font-weight:400;font-style:italic;src:url(FONTS/open-sans-latin-400-italic.woff2) format('woff2')}
-:root{--navy:#2E2557;--navy2:#3A3160;--cream:#FBF8F3;--gold:#C9A96E;--golddark:#9A7B3F;--lav:#C9C5D6;--lav2:#E6E3EE;--muted:#6B6685;--line:#E3DDCF}
+:root{--navy:#2E2557;--navy2:#3A3160;--cream:#FBF8F3;--gold:#C9A96E;--golddark:#9A7B3F;--lav:#C9C5D6;--lav2:#E6E3EE;--muted:#6B6685;--em:#3E8E87;--line:#E3DDCF}
 @page{size:A4;margin:0}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
@@ -547,8 +553,8 @@ p{font-size:9.6pt;line-height:1.5;margin:0 0 2.4mm}
 .bar-row .name small{display:block;font-size:6.9pt;font-weight:400;color:var(--muted);margin-top:.4mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bar-row.top .name{font-weight:700}
 .bar-row .track{height:var(--bh,3.3mm);display:flex;align-items:center}
-.bar-row .fill{height:100%;background:var(--lav);border-radius:0 1.2mm 1.2mm 0;min-width:.8mm}
-.bar-row.top .fill{background:var(--navy)}
+.bar-row .fill{height:100%;background:linear-gradient(to left,var(--em) var(--e,0%),var(--lav) var(--e,0%));border-radius:0 1.2mm 1.2mm 0;min-width:.8mm}
+.bar-row.top .fill{background:linear-gradient(to left,var(--em) var(--e,0%),var(--navy) var(--e,0%))}
 .bar-row.skill .fill{background:var(--gold)}
 .bar-row .val{font-size:9.6pt;font-weight:700;text-align:right;white-space:nowrap}
 .bar-row .val small{font-weight:400;color:var(--muted);font-size:7.6pt;margin-left:1.2mm}
@@ -581,8 +587,8 @@ td.code{font-size:7pt;color:var(--muted);font-weight:600}
 td.rank{font-size:7pt;color:var(--muted);width:6mm}
 td.nm{white-space:normal;line-height:1.1}
 tr.top td.nm,tr.top td.tot{font-weight:700}
-td .mini{display:inline-block;height:2.4mm;background:var(--lav);border-radius:0 .8mm .8mm 0;vertical-align:middle}
-tr.top td .mini{background:var(--navy)}
+td .mini{display:inline-block;height:2.4mm;background:linear-gradient(to left,var(--em) var(--e,0%),var(--lav) var(--e,0%));border-radius:0 .8mm .8mm 0;vertical-align:middle}
+tr.top td .mini{background:linear-gradient(to left,var(--em) var(--e,0%),var(--navy) var(--e,0%))}
 tr.skill td .mini{background:var(--gold)}
 tr.zero0 td{color:#A7A3B8}
 td.cell{text-align:center;font-size:7.8pt;width:var(--cw,8.4mm);min-width:var(--cw,8.4mm);border-left:.5mm solid var(--cream);border-bottom:.5mm solid var(--cream);padding:0}
@@ -707,7 +713,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
             code = "" if h in SPECIAL else h
             pct = 100.0 * m / p["total"]
             out.append(f'<div class="{cls}"><span class="code">{code}</span><span class="name">{esc(agg["name"](h))}{tag}{sub}</span>'
-                       f'<span class="track"><span class="fill" style="width:{100.0 * m / vmax:.1f}%"></span></span>'
+                       f'<span class="track"><span class="fill" style="width:{100.0 * m / vmax:.1f}%;--e:{100.0 * agg["emph_paper"][pid][h] / m:.1f}%"></span></span>'
                        f'<span class="val">{m}<small>{pct:.0f}%</small></span></div>')
         covers = cfg["paper_types"][p["paper"]]["covers"]
         covered = [c for c in topics if in_cover(c, covers)]
@@ -738,11 +744,14 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
                      f'<p>{esc(T["ao_tile"])}</p></div>')
         else:
             tile3 = ""
-        skill_legend = '<span><i style="background:var(--gold)"></i>Skill rows, not topics</span>' if skill_codes else ""
+        skill_legend = '<span><i style="background:var(--gold)"></i>Skill rows</span>' if skill_codes else ""
+        if cfg.get("emphasis"):
+            skill_legend += f'<span><i style="background:var(--em)"></i>{esc(cfg["emphasis"].get("short", cfg["emphasis"]["legend"]))}</span>'
         tile4 = ""
         tt = cfg.get("type_tile")
         if tt:
-            tmarks = agg["type_paper"][pid][tt["type"]]
+            ttypes = tt["type"] if isinstance(tt["type"], list) else [tt["type"]]
+            tmarks = sum(agg["type_paper"][pid][x] for x in ttypes)
             tile4 = (f'<div class="tile"><b>{tmarks}</b><span>{esc(tt["label"])}</span>'
                      f'<p>{esc(tt["note"])}</p></div>')
         ntiles = 1 + sum(1 for t in (tile2, tile3, tile4) if t)
@@ -768,6 +777,13 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
     vmax = ranked[0]["total"] or 1
     top5 = [s["code"] for s in [x for x in ranked if x["code"] not in SPECIAL][:5]]
     years_word = f"{word(nyear).capitalize()} summer{'s' if nyear != 1 else ''}"
+    emph_tot = defaultdict(int)
+    for p in papers:
+        for h, v in agg["emph_paper"][p["id"]].items():
+            emph_tot[h] += v
+    emph_note = ""
+    if cfg.get("emphasis"):
+        emph_note = f' The teal end of each bar is the {cfg["emphasis"]["legend"].lower().replace(" inside the topic", "")} inside that topic: {sum(emph_tot.values())} of the {grand} marks in all.'
 
     def rank_rows(chunk, start):
         out = []
@@ -776,7 +792,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
             ycells = "".join(f'<td class="num">{s["by_year"][y] or "·"}</td>' for y in years)
             code = "" if s["code"] in SPECIAL else s["code"]
             out.append(f'<tr class="{cls}"><td class="rank">{i}</td><td class="code">{code}</td><td class="nm">{esc(s["name"])}</td>'
-                       f'<td style="width:38mm"><span class="mini" style="width:{max(0.5, 36.0 * s["total"] / vmax):.1f}mm"></span></td>'
+                       f'<td style="width:38mm"><span class="mini" style="width:{max(0.5, 36.0 * s["total"] / vmax):.1f}mm;--e:{(100.0 * emph_tot.get(s["code"], 0) / s["total"]) if s["total"] else 0:.1f}%"></span></td>'
                        f'<td class="num tot">{s["total"]}</td><td class="num">{s["pct"]:.1f}%</td>{ycells}'
                        f'<td class="c">{s["appeared"]} of {s["possible"]}</td></tr>')
         return "".join(out)
@@ -786,7 +802,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
     half = (len(ranked) + 1) // 2
     P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "Ranked by total marks")}
 <h1>{years_word}: <em>where {grand} marks went</em></h1>
-<p class="lede">Every topic ranked by the marks it carried across {span}. The percentage is its share of all {grand} marks: that is how much of the exam it has been.</p>
+<p class="lede">Every topic ranked by the marks it carried across {span}. The percentage is its share of all {grand} marks: that is how much of the exam it has been.{esc(emph_note)}</p>
 <table style="--th:9mm">{thead}{rank_rows(ranked[:half], 1)}</table>
 <p class="small" style="margin-top:3mm">{esc(T["papers_note"])}</p>
 {foot()}</section>''')

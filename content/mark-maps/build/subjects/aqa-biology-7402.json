@@ -496,14 +496,6 @@
  "edition": "December 2026",
  "special": [
   {
-   "code": "MS",
-   "name": "Maths skills",
-   "type": "Maths",
-   "context": true,
-   "skill": true,
-   "short": "maths"
-  },
-  {
    "code": "PS",
    "name": "Practical skills",
    "type": "Practical",
@@ -521,7 +513,8 @@
  ],
  "topic_mark_types": [
   "Knowledge",
-  "Data"
+  "Data",
+  "Maths"
  ],
  "aos": [
   "AO1",
@@ -542,8 +535,8 @@
    "A mark goes to the specification section its marking point belongs to, using the board's own numbering (3.2.4 is the immune system). That is the same list your RAG sheet is built from."
   ],
   [
-   "Maths skills is its own row",
-   "A mark earned by doing maths (a calculation, a graph, a statistics test) goes to Maths skills, whatever topic the question was dressed in."
+   "Maths marks stay with their topic",
+   "A mark earned by doing maths (a calculation, a graph, a statistics test) is filed under the topic the question was set in, because revising that topic is how you get the question in the first place. Maths marks are shaded teal on every bar, so you can see how much of a topic is maths. A maths mark with no topic of its own takes the topic of the rest of its question."
   ],
   [
    "Practical skills is its own row",
@@ -567,15 +560,15 @@
   ]
  ],
  "texts": {
-  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a specification section, Maths skills, Practical skills or the essay.",
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a specification section, Practical skills or the essay. Maths marks sit inside their topic, with mark type Maths.",
   "xlsx_mark_type": "Mark type: Knowledge (recall, explain or apply biology), Data (reading or judging data, filed under the topic the data is about), Maths, Practical, Essay.",
   "xlsx_mark_type_note": "Knowledge versus Data is the softest call in the file. It never changes a mark's home, so the maps are not affected, but treat the Data counts as a rough guide.",
   "strip": "The synoptic essay. You choose the content, so these marks have no single topic.",
-  "skill_tile_label": "Maths and practical marks",
-  "skill_tile_note": "No topic revision earns these on its own.",
+  "skill_tile_label": "Practical marks",
+  "skill_tile_note": "Experiment design and method, not a topic.",
   "ao_tile": "The mark scheme's own split: knowing it, applying it, analysing and evaluating.",
-  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is set on sections 3.1 to 3.4, Paper 2 on 3.5 to 3.8, Paper 3 on everything). Gold bars are skill rows, not topics.",
-  "modules_lede": "The same {grand} marks grouped by the {n} sections of the specification, with the two skill rows and the essay alongside.",
+  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is set on sections 3.1 to 3.4, Paper 2 on 3.5 to 3.8, Paper 3 on everything). Gold bars are skill rows, not topics. The teal end of a bar is the maths marks inside that topic.",
+  "modules_lede": "The same {grand} marks grouped by the {n} sections of the specification, with the practical skills row and the essay alongside.",
   "ao_note": "The mark schemes' own split of the {grand} marks: {AO1} for knowing the biology (AO1, {p1}), {AO2} for applying it (AO2, {p2}) and {AO3} for analysing and evaluating (AO3, {p3}). Marks for reading or judging data are counted inside their topics above, not as a separate row."
  },
  "blocked": [
@@ -584,5 +577,19 @@
    "paper": "1, 2, 3",
    "reason": "Not on AQA's public assessment resources page when this map was made (December 2026). To be added when AQA publishes the papers and mark schemes."
   }
- ]
+ ],
+ "emphasis": {
+  "types": [
+   "Maths"
+  ],
+  "legend": "Maths marks inside the topic",
+  "short": "Maths marks"
+ },
+ "type_tile": {
+  "type": [
+   "Maths"
+  ],
+  "label": "Maths marks",
+  "note": "Calculations, graphs and statistics, counted inside the topic bars above."
+ }
 }

@@ -7,8 +7,10 @@ The rulebook every tally follows. One row per question part (more than one row w
 | `topic_code` | Meaning |
 |---|---|
 | a spec section, e.g. `3.1.12` | The mark is earned with the chemistry of that specification section |
-| `MS` | Maths skills (a small row in Chemistry: see section 3) |
+| `MS` | Retired 10 December 2026: graph and uncertainty marks now sit in their topic (see the note below) |
 | `PS` | Practical skills |
+
+> **Change of 10 December 2026 (Waleed's instruction).** Maths marks are no longer a home of their own. A mark earned by doing maths keeps mark type `Maths` (the maps shade it teal) but its home is the section the question was set in: `topic_code` is that three-part section and `subtopic_code` the four-part one where there is one, with `context_code` blank. A maths mark whose question is set in no section takes the section of the rest of its question, flagged Home. Everything below that says "MS" now means "mark type Maths, filed under the section the question was set in". The rules for deciding WHETHER a mark is maths are unchanged.
 
 ## 2. Spec sections (use the three-part code in `topic_code`; put the four-part code in `subtopic_code` when the spec has one)
 

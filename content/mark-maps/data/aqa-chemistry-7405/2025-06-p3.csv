@@ -9,7 +9,7 @@ June 2025,3,02,02.3,2,1,Knowledge,3.1.9,3.1.9.2,,2xAO2,,rate equation written fr
 June 2025,3,02,02.3,2,1,Calculation,3.1.9,3.1.9.1,,2xAO2,units of rate constant,units of the rate constant,,,
 June 2025,3,02,02.4,3,3,Calculation,3.1.9,3.1.9.2,,3xAO2,"initial rate from amount, volume and time",initial rate from thiosulfate amount and clock time,Y,Home,"Rate from amount over clock time is not a row of the calculation table; filed with initial rates (3.1.9.2). Rejected 3.1.2, which owns the moles and concentration steps."
 June 2025,3,02,02.5,1,1,Practical,PS,,3.1.9.2,1xAO3,RP7 rate by initial rate (clock method): source of error,why timing error exceeds the stopwatch resolution,,,
-June 2025,3,02,02.6,1,1,Maths,MS,,3.1.9.2,1xAO3,percentage uncertainty,percentage uncertainty in a recorded time,,,
+June 2025,3,02,02.6,1,1,Maths,3.1.9,3.1.9.2,,1xAO3,percentage uncertainty,percentage uncertainty in a recorded time,,,
 June 2025,3,02,02.7,2,2,Practical,PS,,3.1.9.2,2xAO3,RP7 rate by initial rate (clock method): improvement to cut uncertainty,method change that lengthens the measured time,,,
 June 2025,3,03,03.1,3,3,Knowledge,3.1.11,3.1.11.1,,3xAO3,,faults in a standard hydrogen electrode cell,Y,Home,"Standard conditions, salt bridge contents and inert electrode are cell construction taught in 3.1.11.1, so Knowledge. Rejected PS (RP8 setting up a cell)."
 June 2025,3,03,03.2,1,1,Practical,PS,,3.1.11.1,1xAO1,"RP8 EMF of a cell: apparatus choice, voltmeter",voltmeter property needed to read EMF,Y,Home,"The meter's property is a measurement apparatus choice the spec content does not state, so PS. Rejected 3.1.11.1 Knowledge (cell construction)."
