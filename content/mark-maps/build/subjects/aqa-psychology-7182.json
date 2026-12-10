@@ -1,0 +1,1031 @@
+{
+ "key": "aqa-psychology-7182",
+ "board": "AQA",
+ "subject": "Psychology",
+ "spec_code": "7182",
+ "title": "AQA A-level Psychology",
+ "spec_label": "AQA A-level Psychology (7182)",
+ "edition": "December 2026",
+ "file_stem": "Mark-Maps-AQA-Psychology",
+ "layout": "sections",
+ "modules": {
+  "P1": "Paper 1: Introductory topics",
+  "P2": "Paper 2: Psychology in context",
+  "P3": "Paper 3: Issues and options"
+ },
+ "topics": [
+  {
+   "code": "4.1.1",
+   "name": "Social influence",
+   "spec": "Social influence",
+   "module": "P1",
+   "subs": [
+    {
+     "code": "4.1.1a",
+     "name": "Conformity: types, explanations and Asch",
+     "spec": "Conformity: types, explanations and Asch"
+    },
+    {
+     "code": "4.1.1b",
+     "name": "Conformity to social roles (Zimbardo)",
+     "spec": "Conformity to social roles (Zimbardo)"
+    },
+    {
+     "code": "4.1.1c",
+     "name": "Obedience: explanations, Milgram and personality",
+     "spec": "Obedience: explanations, Milgram and personality"
+    },
+    {
+     "code": "4.1.1d",
+     "name": "Resistance to social influence",
+     "spec": "Resistance to social influence"
+    },
+    {
+     "code": "4.1.1e",
+     "name": "Minority influence",
+     "spec": "Minority influence"
+    },
+    {
+     "code": "4.1.1f",
+     "name": "Social influence and social change",
+     "spec": "Social influence and social change"
+    }
+   ]
+  },
+  {
+   "code": "4.1.2",
+   "name": "Memory",
+   "spec": "Memory",
+   "module": "P1",
+   "subs": [
+    {
+     "code": "4.1.2a",
+     "name": "Multi-store model",
+     "spec": "Multi-store model"
+    },
+    {
+     "code": "4.1.2b",
+     "name": "Types of long-term memory",
+     "spec": "Types of long-term memory"
+    },
+    {
+     "code": "4.1.2c",
+     "name": "Working memory model",
+     "spec": "Working memory model"
+    },
+    {
+     "code": "4.1.2d",
+     "name": "Forgetting: interference and retrieval failure",
+     "spec": "Forgetting: interference and retrieval failure"
+    },
+    {
+     "code": "4.1.2e",
+     "name": "Eyewitness testimony: what affects accuracy",
+     "spec": "Eyewitness testimony: what affects accuracy"
+    },
+    {
+     "code": "4.1.2f",
+     "name": "Cognitive interview",
+     "spec": "Cognitive interview"
+    }
+   ]
+  },
+  {
+   "code": "4.1.3",
+   "name": "Attachment",
+   "spec": "Attachment",
+   "module": "P1",
+   "subs": [
+    {
+     "code": "4.1.3a",
+     "name": "Caregiver-infant interactions and stages",
+     "spec": "Caregiver-infant interactions and stages"
+    },
+    {
+     "code": "4.1.3b",
+     "name": "Animal studies: Lorenz and Harlow",
+     "spec": "Animal studies: Lorenz and Harlow"
+    },
+    {
+     "code": "4.1.3c",
+     "name": "Explanations: learning theory and Bowlby",
+     "spec": "Explanations: learning theory and Bowlby"
+    },
+    {
+     "code": "4.1.3d",
+     "name": "Strange Situation and cultural variations",
+     "spec": "Strange Situation and cultural variations"
+    },
+    {
+     "code": "4.1.3e",
+     "name": "Maternal deprivation and Romanian orphans",
+     "spec": "Maternal deprivation and Romanian orphans"
+    },
+    {
+     "code": "4.1.3f",
+     "name": "Early attachment and later relationships",
+     "spec": "Early attachment and later relationships"
+    }
+   ]
+  },
+  {
+   "code": "4.1.4",
+   "name": "Psychopathology",
+   "spec": "Psychopathology",
+   "module": "P1",
+   "subs": [
+    {
+     "code": "4.1.4a",
+     "name": "Definitions of abnormality",
+     "spec": "Definitions of abnormality"
+    },
+    {
+     "code": "4.1.4b",
+     "name": "Characteristics of phobias, depression and OCD",
+     "spec": "Characteristics of phobias, depression and OCD"
+    },
+    {
+     "code": "4.1.4c",
+     "name": "Behavioural approach to phobias",
+     "spec": "Behavioural approach to phobias"
+    },
+    {
+     "code": "4.1.4d",
+     "name": "Cognitive approach to depression",
+     "spec": "Cognitive approach to depression"
+    },
+    {
+     "code": "4.1.4e",
+     "name": "Biological approach to OCD",
+     "spec": "Biological approach to OCD"
+    }
+   ]
+  },
+  {
+   "code": "4.2.1",
+   "name": "Approaches in Psychology",
+   "spec": "Approaches in Psychology",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "4.2.1a",
+     "name": "Origins: Wundt and Psychology as a science",
+     "spec": "Origins: Wundt and Psychology as a science"
+    },
+    {
+     "code": "4.2.1b",
+     "name": "Behaviourist approach",
+     "spec": "Behaviourist approach"
+    },
+    {
+     "code": "4.2.1c",
+     "name": "Social learning theory",
+     "spec": "Social learning theory"
+    },
+    {
+     "code": "4.2.1d",
+     "name": "Cognitive approach",
+     "spec": "Cognitive approach"
+    },
+    {
+     "code": "4.2.1e",
+     "name": "Biological approach",
+     "spec": "Biological approach"
+    },
+    {
+     "code": "4.2.1f",
+     "name": "Psychodynamic approach",
+     "spec": "Psychodynamic approach"
+    },
+    {
+     "code": "4.2.1g",
+     "name": "Humanistic Psychology",
+     "spec": "Humanistic Psychology"
+    },
+    {
+     "code": "4.2.1h",
+     "name": "Comparison of approaches",
+     "spec": "Comparison of approaches"
+    }
+   ]
+  },
+  {
+   "code": "4.2.2",
+   "name": "Biopsychology",
+   "spec": "Biopsychology",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "4.2.2a",
+     "name": "Divisions of the nervous system",
+     "spec": "Divisions of the nervous system"
+    },
+    {
+     "code": "4.2.2b",
+     "name": "Neurons and synaptic transmission",
+     "spec": "Neurons and synaptic transmission"
+    },
+    {
+     "code": "4.2.2c",
+     "name": "Endocrine system",
+     "spec": "Endocrine system"
+    },
+    {
+     "code": "4.2.2d",
+     "name": "Fight or flight",
+     "spec": "Fight or flight"
+    },
+    {
+     "code": "4.2.2e",
+     "name": "Localisation, lateralisation and plasticity",
+     "spec": "Localisation, lateralisation and plasticity"
+    },
+    {
+     "code": "4.2.2f",
+     "name": "Ways of studying the brain",
+     "spec": "Ways of studying the brain"
+    },
+    {
+     "code": "4.2.2g",
+     "name": "Biological rhythms",
+     "spec": "Biological rhythms"
+    }
+   ]
+  },
+  {
+   "code": "4.2.3",
+   "name": "Research methods",
+   "spec": "Research methods",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "4.2.3a",
+     "name": "Experiments",
+     "spec": "Experiments"
+    },
+    {
+     "code": "4.2.3b",
+     "name": "Observation",
+     "spec": "Observation"
+    },
+    {
+     "code": "4.2.3c",
+     "name": "Self-report: questionnaires and interviews",
+     "spec": "Self-report: questionnaires and interviews"
+    },
+    {
+     "code": "4.2.3d",
+     "name": "Correlations",
+     "spec": "Correlations"
+    },
+    {
+     "code": "4.2.3e",
+     "name": "Content analysis as a method",
+     "spec": "Content analysis as a method"
+    },
+    {
+     "code": "4.2.3f",
+     "name": "Case studies",
+     "spec": "Case studies"
+    },
+    {
+     "code": "4.2.3.1a",
+     "name": "Aims",
+     "spec": "Aims"
+    },
+    {
+     "code": "4.2.3.1b",
+     "name": "Hypotheses",
+     "spec": "Hypotheses"
+    },
+    {
+     "code": "4.2.3.1c",
+     "name": "Sampling",
+     "spec": "Sampling"
+    },
+    {
+     "code": "4.2.3.1d",
+     "name": "Pilot studies",
+     "spec": "Pilot studies"
+    },
+    {
+     "code": "4.2.3.1e",
+     "name": "Experimental designs",
+     "spec": "Experimental designs"
+    },
+    {
+     "code": "4.2.3.1f",
+     "name": "Observational design",
+     "spec": "Observational design"
+    },
+    {
+     "code": "4.2.3.1g",
+     "name": "Questionnaire and interview design",
+     "spec": "Questionnaire and interview design"
+    },
+    {
+     "code": "4.2.3.1h",
+     "name": "Variables and operationalisation",
+     "spec": "Variables and operationalisation"
+    },
+    {
+     "code": "4.2.3.1i",
+     "name": "Control, randomisation and standardisation",
+     "spec": "Control, randomisation and standardisation"
+    },
+    {
+     "code": "4.2.3.1j",
+     "name": "Demand characteristics and investigator effects",
+     "spec": "Demand characteristics and investigator effects"
+    },
+    {
+     "code": "4.2.3.1k",
+     "name": "Ethics",
+     "spec": "Ethics"
+    },
+    {
+     "code": "4.2.3.1l",
+     "name": "Peer review",
+     "spec": "Peer review"
+    },
+    {
+     "code": "4.2.3.1m",
+     "name": "Research and the economy",
+     "spec": "Research and the economy"
+    },
+    {
+     "code": "4.2.3.1n",
+     "name": "Reliability",
+     "spec": "Reliability"
+    },
+    {
+     "code": "4.2.3.1o",
+     "name": "Validity",
+     "spec": "Validity"
+    },
+    {
+     "code": "4.2.3.1p",
+     "name": "Features of science",
+     "spec": "Features of science"
+    },
+    {
+     "code": "4.2.3.1q",
+     "name": "Reporting investigations",
+     "spec": "Reporting investigations"
+    },
+    {
+     "code": "4.2.3.2a",
+     "name": "Quantitative and qualitative data",
+     "spec": "Quantitative and qualitative data"
+    },
+    {
+     "code": "4.2.3.2b",
+     "name": "Primary and secondary data, meta-analysis",
+     "spec": "Primary and secondary data, meta-analysis"
+    },
+    {
+     "code": "4.2.3.2c",
+     "name": "Descriptive statistics and calculations",
+     "spec": "Descriptive statistics and calculations"
+    },
+    {
+     "code": "4.2.3.2d",
+     "name": "Graphs and tables",
+     "spec": "Graphs and tables"
+    },
+    {
+     "code": "4.2.3.2e",
+     "name": "Distributions",
+     "spec": "Distributions"
+    },
+    {
+     "code": "4.2.3.2f",
+     "name": "Correlation coefficients",
+     "spec": "Correlation coefficients"
+    },
+    {
+     "code": "4.2.3.2g",
+     "name": "Levels of measurement",
+     "spec": "Levels of measurement"
+    },
+    {
+     "code": "4.2.3.2h",
+     "name": "Content and thematic analysis",
+     "spec": "Content and thematic analysis"
+    },
+    {
+     "code": "4.2.3.3a",
+     "name": "Sign test",
+     "spec": "Sign test"
+    },
+    {
+     "code": "4.2.3.3b",
+     "name": "Probability, significance and errors",
+     "spec": "Probability, significance and errors"
+    },
+    {
+     "code": "4.2.3.3c",
+     "name": "Choosing a statistical test",
+     "spec": "Choosing a statistical test"
+    }
+   ]
+  },
+  {
+   "code": "4.3.1",
+   "name": "Issues and debates",
+   "spec": "Issues and debates",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "4.3.1a",
+     "name": "Gender and culture bias",
+     "spec": "Gender and culture bias"
+    },
+    {
+     "code": "4.3.1b",
+     "name": "Free will and determinism",
+     "spec": "Free will and determinism"
+    },
+    {
+     "code": "4.3.1c",
+     "name": "Nature and nurture",
+     "spec": "Nature and nurture"
+    },
+    {
+     "code": "4.3.1d",
+     "name": "Holism and reductionism",
+     "spec": "Holism and reductionism"
+    },
+    {
+     "code": "4.3.1e",
+     "name": "Idiographic and nomothetic",
+     "spec": "Idiographic and nomothetic"
+    },
+    {
+     "code": "4.3.1f",
+     "name": "Ethical implications and social sensitivity",
+     "spec": "Ethical implications and social sensitivity"
+    }
+   ]
+  },
+  {
+   "code": "4.3.2",
+   "name": "Relationships",
+   "spec": "Relationships",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "4.3.2a",
+     "name": "Evolution and partner preferences",
+     "spec": "Evolution and partner preferences"
+    },
+    {
+     "code": "4.3.2b",
+     "name": "Factors affecting attraction",
+     "spec": "Factors affecting attraction"
+    },
+    {
+     "code": "4.3.2c",
+     "name": "Theories of romantic relationships and breakdown",
+     "spec": "Theories of romantic relationships and breakdown"
+    },
+    {
+     "code": "4.3.2d",
+     "name": "Virtual relationships",
+     "spec": "Virtual relationships"
+    },
+    {
+     "code": "4.3.2e",
+     "name": "Parasocial relationships",
+     "spec": "Parasocial relationships"
+    }
+   ]
+  },
+  {
+   "code": "4.3.3",
+   "name": "Gender",
+   "spec": "Gender",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "4.3.3a",
+     "name": "Sex, gender and androgyny",
+     "spec": "Sex, gender and androgyny"
+    },
+    {
+     "code": "4.3.3b",
+     "name": "Chromosomes and hormones",
+     "spec": "Chromosomes and hormones"
+    },
+    {
+     "code": "4.3.3c",
+     "name": "Cognitive explanations",
+     "spec": "Cognitive explanations"
+    },
+    {
+     "code": "4.3.3d",
+     "name": "Psychodynamic explanation",
+     "spec": "Psychodynamic explanation"
+    },
+    {
+     "code": "4.3.3e",
+     "name": "Social learning, culture and media",
+     "spec": "Social learning, culture and media"
+    },
+    {
+     "code": "4.3.3f",
+     "name": "Atypical gender development",
+     "spec": "Atypical gender development"
+    }
+   ]
+  },
+  {
+   "code": "4.3.4",
+   "name": "Cognition and development",
+   "spec": "Cognition and development",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "4.3.4a",
+     "name": "Piaget",
+     "spec": "Piaget"
+    },
+    {
+     "code": "4.3.4b",
+     "name": "Vygotsky",
+     "spec": "Vygotsky"
+    },
+    {
+     "code": "4.3.4c",
+     "name": "Baillargeon",
+     "spec": "Baillargeon"
+    },
+    {
+     "code": "4.3.4d",
+     "name": "Social cognition and theory of mind",
+     "spec": "Social cognition and theory of mind"
+    }
+   ]
+  },
+  {
+   "code": "4.3.5",
+   "name": "Schizophrenia",
+   "spec": "Schizophrenia",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "4.3.5a",
+     "name": "Classification, reliability and validity",
+     "spec": "Classification, reliability and validity"
+    },
+    {
+     "code": "4.3.5b",
+     "name": "Biological explanations",
+     "spec": "Biological explanations"
+    },
+    {
+     "code": "4.3.5c",
+     "name": "Psychological explanations",
+     "spec": "Psychological explanations"
+    },
+    {
+     "code": "4.3.5d",
+     "name": "Drug therapy",
+     "spec": "Drug therapy"
+    },
+    {
+     "code": "4.3.5e",
+     "name": "CBT, family therapy and token economies",
+     "spec": "CBT, family therapy and token economies"
+    },
+    {
+     "code": "4.3.5f",
+     "name": "Interactionist approach, diathesis-stress",
+     "spec": "Interactionist approach, diathesis-stress"
+    }
+   ]
+  },
+  {
+   "code": "4.3.6",
+   "name": "Eating behaviour",
+   "spec": "Eating behaviour",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "4.3.6a",
+     "name": "Food preferences",
+     "spec": "Food preferences"
+    },
+    {
+     "code": "4.3.6b",
+     "name": "Neural and hormonal control of eating",
+     "spec": "Neural and hormonal control of eating"
+    },
+    {
+     "code": "4.3.6c",
+     "name": "Anorexia: biological explanations",
+     "spec": "Anorexia: biological explanations"
+    },
+    {
+     "code": "4.3.6d",
+     "name": "Anorexia: psychological explanations",
+     "spec": "Anorexia: psychological explanations"
+    },
+    {
+     "code": "4.3.6e",
+     "name": "Obesity: biological explanations",
+     "spec": "Obesity: biological explanations"
+    },
+    {
+     "code": "4.3.6f",
+     "name": "Obesity: psychological explanations and dieting",
+     "spec": "Obesity: psychological explanations and dieting"
+    }
+   ]
+  },
+  {
+   "code": "4.3.7",
+   "name": "Stress",
+   "spec": "Stress",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "4.3.7a",
+     "name": "Physiology of stress",
+     "spec": "Physiology of stress"
+    },
+    {
+     "code": "4.3.7b",
+     "name": "Stress and illness",
+     "spec": "Stress and illness"
+    },
+    {
+     "code": "4.3.7c",
+     "name": "Sources of stress",
+     "spec": "Sources of stress"
+    },
+    {
+     "code": "4.3.7d",
+     "name": "Measuring stress",
+     "spec": "Measuring stress"
+    },
+    {
+     "code": "4.3.7e",
+     "name": "Individual differences in stress",
+     "spec": "Individual differences in stress"
+    },
+    {
+     "code": "4.3.7f",
+     "name": "Managing and coping with stress",
+     "spec": "Managing and coping with stress"
+    }
+   ]
+  },
+  {
+   "code": "4.3.8",
+   "name": "Aggression",
+   "spec": "Aggression",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "4.3.8a",
+     "name": "Neural, hormonal and genetic factors",
+     "spec": "Neural, hormonal and genetic factors"
+    },
+    {
+     "code": "4.3.8b",
+     "name": "Ethological and evolutionary explanations",
+     "spec": "Ethological and evolutionary explanations"
+    },
+    {
+     "code": "4.3.8c",
+     "name": "Social psychological explanations",
+     "spec": "Social psychological explanations"
+    },
+    {
+     "code": "4.3.8d",
+     "name": "Institutional aggression in prisons",
+     "spec": "Institutional aggression in prisons"
+    },
+    {
+     "code": "4.3.8e",
+     "name": "Media influences",
+     "spec": "Media influences"
+    }
+   ]
+  },
+  {
+   "code": "4.3.9",
+   "name": "Forensic Psychology",
+   "spec": "Forensic Psychology",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "4.3.9a",
+     "name": "Offender profiling",
+     "spec": "Offender profiling"
+    },
+    {
+     "code": "4.3.9b",
+     "name": "Biological explanations of offending",
+     "spec": "Biological explanations of offending"
+    },
+    {
+     "code": "4.3.9c",
+     "name": "Psychological explanations of offending",
+     "spec": "Psychological explanations of offending"
+    },
+    {
+     "code": "4.3.9d",
+     "name": "Dealing with offending behaviour",
+     "spec": "Dealing with offending behaviour"
+    }
+   ]
+  },
+  {
+   "code": "4.3.10",
+   "name": "Addiction",
+   "spec": "Addiction",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "4.3.10a",
+     "name": "Describing addiction",
+     "spec": "Describing addiction"
+    },
+    {
+     "code": "4.3.10b",
+     "name": "Risk factors",
+     "spec": "Risk factors"
+    },
+    {
+     "code": "4.3.10c",
+     "name": "Nicotine addiction",
+     "spec": "Nicotine addiction"
+    },
+    {
+     "code": "4.3.10d",
+     "name": "Gambling addiction",
+     "spec": "Gambling addiction"
+    },
+    {
+     "code": "4.3.10e",
+     "name": "Reducing addiction",
+     "spec": "Reducing addiction"
+    },
+    {
+     "code": "4.3.10f",
+     "name": "Theories of behaviour change",
+     "spec": "Theories of behaviour change"
+    }
+   ]
+  }
+ ],
+ "special": [],
+ "topic_mark_types": [
+  "Content"
+ ],
+ "aos": [
+  "AO1",
+  "AO2",
+  "AO3"
+ ],
+ "paper_types": {
+  "1": {
+   "total": 96,
+   "student_total": 96,
+   "covers": [
+    "P1",
+    "4.2.3"
+   ],
+   "covers_label": "Social influence, Memory, Attachment, Psychopathology",
+   "groups": [
+    {
+     "label": "All four topics are compulsory",
+     "sections": [
+      "4.1.1",
+      "4.1.2",
+      "4.1.3",
+      "4.1.4"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "total": 96,
+   "student_total": 96,
+   "covers": [
+    "P2"
+   ],
+   "covers_label": "Approaches, Biopsychology, Research methods",
+   "groups": [
+    {
+     "label": "All three topics are compulsory",
+     "sections": [
+      "4.2.1",
+      "4.2.2",
+      "4.2.3"
+     ]
+    }
+   ]
+  },
+  "3": {
+   "total": 240,
+   "student_total": 96,
+   "covers": [
+    "P3",
+    "4.2.3"
+   ],
+   "covers_label": "Issues and debates plus three option topics",
+   "groups": [
+    {
+     "label": "Compulsory",
+     "sections": [
+      "4.3.1"
+     ]
+    },
+    {
+     "label": "Option 1: you answer one",
+     "sections": [
+      "4.3.2",
+      "4.3.3",
+      "4.3.4"
+     ]
+    },
+    {
+     "label": "Option 2: you answer one",
+     "sections": [
+      "4.3.5",
+      "4.3.6",
+      "4.3.7"
+     ]
+    },
+    {
+     "label": "Option 3: you answer one",
+     "sections": [
+      "4.3.8",
+      "4.3.9",
+      "4.3.10"
+     ]
+    }
+   ]
+  }
+ },
+ "papers": [
+  {
+   "file": "2022-06-p1.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "1",
+   "qp": "AQA-71821-QP-JUN22.PDF",
+   "ms": "AQA-71821-MS-JUN22.PDF",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p2.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "2",
+   "qp": "AQA-71822-QP-JUN22.PDF",
+   "ms": "AQA-71822-MS-JUN22.PDF",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p3.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "3",
+   "qp": "AQA-71823-QP-JUN22.PDF",
+   "ms": "AQA-71823-MS-JUN22.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p1.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "1",
+   "qp": "AQA-71821-QP-JUN23.PDF",
+   "ms": "AQA-71821-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p2.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "2",
+   "qp": "AQA-71822-QP-JUN23.PDF",
+   "ms": "AQA-71822-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p3.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "3",
+   "qp": "AQA-71823-QP-JUN23.PDF",
+   "ms": "AQA-71823-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p1.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "1",
+   "qp": "AQA-71821-QP-JUN24.PDF",
+   "ms": "AQA-71821-MS-JUN24.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p2.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "2",
+   "qp": "AQA-71822-QP-JUN24.PDF",
+   "ms": "AQA-71822-MS-JUN24.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p3.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "3",
+   "qp": "AQA-71823-QP-JUN24.PDF",
+   "ms": "AQA-71823-MS-JUN24.PDF",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p1.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "1",
+   "qp": "AQA-71821-QP-JUN25.PDF",
+   "ms": "AQA-71821-MS-JUN25.PDF",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p2.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "2",
+   "qp": "AQA-71822-QP-JUN25.PDF",
+   "ms": "AQA-71822-MS-JUN25.PDF",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p3.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "3",
+   "qp": "AQA-71823-QP-JUN25.PDF",
+   "ms": "AQA-71823-MS-JUN25.PDF",
+   "note": ""
+  }
+ ],
+ "blocked": [
+  {
+   "series": "June 2026",
+   "paper": "1, 2, 3",
+   "short": "June 2026",
+   "reason": "Not on AQA's public assessment resources page when this map was made (December 2026). To be added when AQA publishes the papers and mark schemes."
+  }
+ ],
+ "source_note": "Question papers and mark schemes downloaded from AQA's public assessment resources page for A-level Psychology 7182 (aqa.org.uk), December 2026.",
+ "big_question_min": 8,
+ "method_rules": [
+  [
+   "Only papers we could open",
+   "Every paper and mark scheme here was downloaded from {board}'s own website. A paper we could not open is not in the map. Nothing is estimated."
+  ],
+  [
+   "Every topic is fixed at 24 marks",
+   "Each topic on the paper carries 24 marks every year (Research methods carries 48 on Paper 2). So the useful question is not which topic, it is which part of the topic. Every mark is filed under a bullet point of the specification, lettered by us in the order the specification lists them (4.1.2c is the working memory model)."
+  ],
+  [
+   "One home per mark",
+   "Every mark is given exactly one bullet, so each topic adds up to its marks on the paper."
+  ],
+  [
+   "Research methods asked inside another topic",
+   "A question set in a Paper 1 or Paper 3 topic that asks about sampling, validity, design or a calculation earns research methods marks. Those marks are filed under Research methods (4.2.3) and the topic it was set in is recorded, so you can see how often methods turn up outside Paper 2."
+  ],
+  [
+   "Essays are shared by their content",
+   "A 16 mark question is filed under the bullet it asks about. When it asks about two bullets, its marks are shared between them."
+  ],
+  [
+   "Paper 3 options",
+   "Paper 3 prints ten topics and you answer four: Issues and debates, then one topic from each option. Every option is mapped, so find your own four and ignore the rest."
+  ],
+  [
+   "Our own tallies only",
+   "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."
+  ]
+ ],
+ "texts": {
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a topic of the specification and a bullet within it.",
+  "xlsx_mark_type": "Mark type: Content for every row in this subject. The assessment objectives are in the AO column.",
+  "xlsx_mark_type_note": "",
+  "ao_tile": "The mark schemes' own split: knowledge, application and evaluation."
+ },
+ "xlsx_type_col": null
+}

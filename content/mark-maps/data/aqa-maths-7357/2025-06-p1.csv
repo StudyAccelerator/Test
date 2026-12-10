@@ -1,0 +1,44 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,1,01,1,1,1,Content,G,G2,,1xAO1,,derivative of a multiple of e to the x,,,
+June 2025,1,02,2,1,1,Content,D,D2,,1xAO2,,describing behaviour of a recurrence sequence,Y,Detail,"Behaviour of a recurrence sequence kept in D2; D5 (geometric series) is the same section, only the statement differs."
+June 2025,1,03,3,1,1,Content,F,F4,,1xAO1,,combining two logs into one,,,
+June 2025,1,04,4(a),1,1,Content,D,D1,,1xAO1,,validity range of a binomial expansion,,,
+June 2025,1,04,4(b),1,1,Content,D,D1,,1xAO1,,coefficient in a fractional-power binomial expansion,,,
+June 2025,1,05,5,3,3,Content,H,H2,,3xAO1,,integrating powers including a negative-half power,,,
+June 2025,1,06,6,2,2,Content,D,D4,,2xAO1,,sum of an arithmetic series,,,
+June 2025,1,07,7,2,2,Content,F,F1,,2xAO1,,sketch of a decaying exponential graph,,,
+June 2025,1,08,8,5,5,Content,E,E2,,"3xAO1,1xAO2,1xAO3",,"small angle approximations in a fraction, simplified to linear",Y,Home,"One mark is for simplifying the fraction by factorising or division; if treated as a named algebraic technique it would be B6, so one mark would move to section B. Kept in E2 as routine algebra (rule 4)."
+June 2025,1,09,9(a),4,4,Content,D,D5,,"2xAO1,1xAO2,1xAO3",,sum of first five terms of a geometric series,,,
+June 2025,1,09,9(b)(i),2,2,Content,D,D5,,"1xAO2,1xAO3",,deriving sum to infinity in terms of the ratio,,,
+June 2025,1,09,9(b)(ii),2,2,Content,B,B3,,"1xAO1,1xAO2",,greatest value of a quadratic expression,Y,Home,Maximum of a quadratic filed as B3 because it is an algebra question; G3 (maximising by differentiation) and D5 (series context) rejected.
+June 2025,1,09,9(b)(iii),2,2,Content,D,D5,,2xAO2,,range of a sum to infinity from bounds on the ratio term,Y,Home,Set in a geometric series context so kept with D5; B3 (quadratic bounds) rejected.
+June 2025,1,10,10(a),3,3,Content,F,F4,,"1xAO1,1xAO2,1xAO3",,rearranging exponential model into log-linear form,Y,Detail,Taking logs and splitting a product is F4; F6 (log graphs for parameters) is the same section.
+June 2025,1,10,10(b)(i),2,2,Content,F,F6,,"1xAO1,1xAO3",,parameter from intercept of a log graph,Y,Detail,Read from a log graph so F6; F7 (growth and decay model) is the same section.
+June 2025,1,10,10(b)(ii),2,2,Content,F,F6,,"1xAO1,1xAO3",,parameter from axis intercept of a log graph,Y,Detail,Read from a log graph so F6; F7 is the same section.
+June 2025,1,10,10(b)(iii),2,2,Content,F,F7,,"1xAO1,1xAO3",,starting temperature from the exponential model,,,
+June 2025,1,10,10(c),3,3,Content,F,F7,,"1xAO1,2xAO3",,time to reach a temperature using the model,Y,Detail,"Use of the model so F7; the log solving is F5, same section."
+June 2025,1,11,11(a),4,4,Content,G,G5,,"2xAO1,1xAO2,1xAO3",,implicit differentiation to show a stationary condition,Y,Detail,Final mark uses zero gradient (G3); both are section G.
+June 2025,1,11,11(b),3,3,Content,G,G3,,"1xAO3,2xAO2",,coordinates of stationary points after substitution,Y,Detail,"Substituting and solving is routine algebra (rule 4), kept with stationary points G3; G5 same section."
+June 2025,1,12,12(a),2,2,Content,B,B8,,2xAO2,,range of a quadratic function in set notation,,,
+June 2025,1,12,12(b),2,2,Content,B,B8,,2xAO2,,whether a many-to-one function has an inverse,,,
+June 2025,1,12,12(c),2,2,Content,B,B8,,2xAO1,,sketching an inverse function graph,,,
+June 2025,1,12,12(d)(i),1,1,Content,B,B8,,1xAO1,,forming a composite function,,,
+June 2025,1,12,12(d)(ii),1,1,Content,B,B8,,1xAO2,,range of a composite function,,,
+June 2025,1,13,13(a),3,3,Content,G,G5,,"2xAO1,1xAO3",,gradient of a parametric curve,,,
+June 2025,1,13,13(b),3,3,Content,G,G3,,"2xAO1,1xAO3",,tangent equation to a parametric curve,,,
+June 2025,1,13,13(c),3,3,Content,C,C3,,"1xAO1,1xAO2,1xAO3",,eliminating the parameter with justified root choice,,,
+June 2025,1,14,14,8,4,Content,H,H5,,"4xAO1,2xAO2,2xAO3",,integration by parts for the area integrand,,,
+June 2025,1,14,14,8,4,Content,H,H3,,"4xAO1,2xAO2,2xAO3",,area from definite integrals over two intervals,Y,Home,The mark for finding the x-axis crossing point is solving a trig equation (E7); kept in H3 as it sets the limits of the area.
+June 2025,1,15,15(a),4,4,Content,G,G3,,"3xAO3,1xAO2",,closest point on curve using normal or distance,Y,Home,"Uses a perpendicular gradient or minimises distance, so G3; C1 (straight lines) rejected."
+June 2025,1,15,15(b),4,1,Content,G,G2,,"2xAO1,1xAO2,1xAO3",,derivative of the cubic for the iteration,Y,Home,"One mark is for differentiating, so G by rule 6; I2 (iteration) rejected."
+June 2025,1,15,15(b),4,3,Content,I,I2,,"2xAO1,1xAO2,1xAO3",,building the Newton-Raphson formula,,,
+June 2025,1,15,15(c),2,2,Content,I,I2,,2xAO1,,applying the iteration three times,,,
+June 2025,1,15,15(d),2,2,Content,I,I4,,"1xAO1,1xAO3",,distance using the approximated root,Y,Home,"Only the distance formula is needed (C1 coordinate geometry, or J4); kept in I4 because it follows from the numerical result."
+June 2025,1,16,16(a),1,1,Content,E,E1,,1xAO2,,angle sum of a triangle in radians,,,
+June 2025,1,16,16(b)(i),5,2,Content,E,E1,,"2xAO1,1xAO2,2xAO3",,sine rule set up,,,
+June 2025,1,16,16(b)(i),5,3,Content,E,E6,,"2xAO1,1xAO2,2xAO3",,compound angle expansion with exact values to a cotangent form,Y,Detail,"Exact values (E3) and cot (E4) also feature, all section E."
+June 2025,1,16,16(b)(ii),1,1,Content,E,E7,,1xAO2,,angle from a cotangent value,Y,Detail,"Solving for x is E7; E4 (cot, exact values) same section."
+June 2025,1,17,17(a),5,3,Content,H,H5,,"3xAO1,1xAO2,1xAO3",,"substitution with du, rewriting and completing argument",,,
+June 2025,1,17,17(a),5,1,Content,G,G2,,"3xAO1,1xAO2,1xAO3",,du/dx for the substitution,Y,Home,Derivative found inside a substitution: G2 by rule 6 (ruling of the Maths check); H5 is the alternative.
+June 2025,1,17,17(a),5,1,Content,H,H2,,"3xAO1,1xAO2,1xAO3",,integrating the two term expression in u,,,
+June 2025,1,17,17(b),5,5,Content,H,H7,,"3xAO1,1xAO2,1xAO3",,separating variables and using initial condition,,,

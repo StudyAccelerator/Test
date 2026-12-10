@@ -1,0 +1,48 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,3,01,1,1,1,Content,D,D5,,1xAO1,,spot the convergent geometric series,,,
+June 2024,3,02,2,1,1,Content,B,B3,,1xAO1,,discriminant for repeated root,,,
+June 2024,3,03,3,1,1,Content,F,F1,,1xAO2,,which graph cannot be an exponential,,,
+June 2024,3,04,4,2,2,Content,G,G2,,2xAO1,,differentiate power plus exponential term,Y,Home,"Derivative of 2 to the x could count as gradient of exponentials (F2); kept with differentiation, both marks."
+June 2024,3,05,5,3,3,Content,E,E1,,"1xAO1,1xAO2,1xAO3",,segment area from sector and triangle,,,
+June 2024,3,06,6(a),3,3,Content,H,H2,,3xAO1,,integrate sum of power and root terms,,,
+June 2024,3,06,6(b),2,2,Content,H,H1,,"1xAO1,1xAO3",,find constant of integration from a point,Y,Detail,Could be read as H2 standard integral; same section either way.
+June 2024,3,07,7(a),2,2,Content,B,B5,,"1xAO1,1xAO2",,shade region from graphical inequalities,,,
+June 2024,3,07,7(b),3,3,Content,B,B4,,3xAO1,,"intersection of line and quadratic, exact form",,,
+June 2024,3,08,8(a),2,2,Content,F,F7,,2xAO3,,initial value from exponential model,,,
+June 2024,3,08,8(b),2,2,Content,F,F7,,2xAO3,,long-term limit of exponential model,,,
+June 2024,3,08,8(c)(i),2,2,Content,F,F7,,2xAO3,,find decay constant from given value,,,
+June 2024,3,08,8(c)(ii),2,2,Content,F,F7,,"1xAO1,1xAO3",,time to near maximum using model,,,
+June 2024,3,09,9(a),3,3,Content,C,C2,,3xAO1,,complete the square for circle equation,Y,Home,"Completing the square is a named technique (B3), but the part is about circle form, so kept in C2."
+June 2024,3,09,9(b),1,1,Content,C,C2,,1xAO1,,centre of circle from equation,,,
+June 2024,3,09,9(c),2,2,Content,C,C2,,"1xAO2,1xAO3",,where circle meets y-axis,,,
+June 2024,3,09,9(d),3,3,Content,C,C2,,"2xAO1,1xAO3",,angle at centre using tangent and radius,Y,Home,Distance and cosine work could be C1 or E1 (radian angle); kept with the circle tangent problem.
+June 2024,3,10,10,5,5,Content,G,G1,,"3xAO1,2xAO2",,differentiate cubic from first principles,,,
+June 2024,3,11,11,10,6,Content,H,H3,,"5xAO1,2xAO2,3xAO3",,"area between curve and axis, limits and evaluation",,,
+June 2024,3,11,11,10,4,Content,H,H5,,"5xAO1,2xAO2,3xAO3",,integration by parts setup and application,Y,Home,The mark for finding du and v could be split to G (differentiating ln) and H2; kept with the parts method it depends on.
+June 2024,3,12,12,1,1,Content,L,L3,,1xAO1,,interquartile range from frequency table,,,
+June 2024,3,13,13,1,1,Content,M,M2,,1xAO2,,identify Venn diagram for set expression,Y,Detail,Set notation could be M1; same section.
+June 2024,3,14,14(a),1,1,Content,L,L3,,1xAO1,,mean from summed data,,,
+June 2024,3,14,14(b),2,2,Content,L,L3,,2xAO1,,standard deviation from sums,,,
+June 2024,3,14,14(c),2,2,Content,L,L3,,2xAO2,,compare average and spread of two villages,,,
+June 2024,3,15,15(a),1,1,Content,N,N1,,1xAO1,,binomial mean,,,
+June 2024,3,15,15(b),1,1,Content,N,N1,,1xAO1,,binomial variance,,,
+June 2024,3,15,15(c),1,1,Content,N,N1,,1xAO1,,binomial cumulative probability below a value,,,
+June 2024,3,15,15(d),2,2,Content,N,N1,,2xAO1,,binomial upper tail probability,,,
+June 2024,3,15,15(e),2,2,Content,N,N1,,2xAO1,,binomial probability between two values,,,
+June 2024,3,15,15(f),2,2,Content,N,N3,,2xAO3,,judge whether binomial model suits context,,,
+June 2024,3,16,16,4,4,Content,O,O1,,"2xAO2,2xAO3",,correlation coefficient hypothesis test,,,
+June 2024,3,17,17(a),2,2,Content,N,N2,,2xAO3,,label normal curve at mean and one sd,,,
+June 2024,3,17,17(b),1,1,Content,N,N2,,1xAO1,,probability below the mean,,,
+June 2024,3,17,17(c),1,1,Content,N,N2,,1xAO1,,normal upper tail probability,,,
+June 2024,3,17,17(d),1,1,Content,N,N2,,1xAO1,,normal probability between two values,,,
+June 2024,3,17,17(e),2,2,Content,N,N2,,"1xAO1,1xAO3",,inverse normal for 95 percent threshold,,,
+June 2024,3,17,17(f),7,2,Content,O,O1,,"3xAO1,2xAO2,2xAO3",,hypotheses and conclusion in words for mean test,,,
+June 2024,3,17,17(f),7,5,Content,O,O3,,"3xAO1,2xAO2,2xAO3",,"sample mean, distribution, probability, comparison, rejection",Y,Detail,The mark for inferring rejection follows the comparison (O3) but could be seen as O1 wording.
+June 2024,3,18,18(a)(i),1,1,Content,M,M1,,1xAO1,,marginal probability from two-way table,,,
+June 2024,3,18,18(a)(ii),2,2,Content,M,M1,,2xAO1,,probability of complement of intersection,,,
+June 2024,3,18,18(a)(iii),2,2,Content,M,M2,,2xAO1,,conditional probability from table,,,
+June 2024,3,18,18(b),2,2,Content,M,M1,,"1xAO2,1xAO3",,test independence of two events,,,
+June 2024,3,19,19(a)(i),1,1,Content,O,O1,,1xAO2,,hypotheses for two-tailed proportion test,,,
+June 2024,3,19,19(a)(ii),5,5,Content,O,O2,,"3xAO1,2xAO3",,two-tailed binomial critical region,Y,Home,The mark for stating the binomial model could be N1; kept inside the test.
+June 2024,3,19,19(a)(iii),1,1,Content,O,O1,,1xAO2,,conclusion of test in context,,,
+June 2024,3,19,19(b),2,2,Content,K,K1,,2xAO2,,limitations of large data set for this inference,Y,Home,Missing values could be L4 (cleaning data); kept with sampling and representativeness.

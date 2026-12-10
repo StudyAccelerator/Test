@@ -560,8 +560,8 @@ p{font-size:9.6pt;line-height:1.5;margin:0 0 2.4mm}
 .tiles.n4 .tile b{font-size:18pt}
 .tiles.n4 .tile p{font-size:7.4pt}
 .tiles.n2{grid-template-columns:repeat(2,1fr)}
-table.subrank td.nm{white-space:nowrap}
-table.subrank .par{color:var(--muted);font-size:6.8pt;margin-left:2mm}
+table.subrank td.nm{white-space:normal;max-width:64mm;line-height:1.15}
+table.subrank .par{display:block;color:var(--muted);font-size:6.2pt;font-weight:400}
 .tile{border-top:.4mm solid var(--gold);padding-top:3mm}
 .tile b{font-family:Lora,serif;font-size:21pt;font-weight:700;display:block;line-height:1}
 .tile span{display:block;font-size:6.6pt;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-top:2mm}
@@ -685,7 +685,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
         top_codes = [h for h, _ in items[:5]]
         top_sum = sum(m for _, m in items[:5])
         avail = 184.0 - (17.0 if essay else 0.0)
-        rh = max(6.3, min(11.5, avail / len(items)))
+        rh = max(6.3, min(13.5, avail / len(items)))
         bh = max(3.0, min(4.6, rh * 0.42))
         out = []
         for h, m in items:
@@ -811,7 +811,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
             ycells = "".join(f'<td class="num">{x["yrs"][y] or "·"}</td>' for y in years)
             body.append(f'<tr class="{"top" if i <= 5 else ""}"><td class="rank">{i}</td><td class="code">{x["code"]}</td>'
                         f'<td class="nm">{esc(x["name"])}<span class="par">{esc(x["parent"])}</span></td>'
-                        f'<td style="width:30mm"><span class="mini" style="width:{max(0.5, 28.0 * x["total"] / smax):.1f}mm"></span></td>'
+                        f'<td style="width:17mm"><span class="mini" style="width:{max(0.5, 15.0 * x["total"] / smax):.1f}mm"></span></td>'
                         f'<td class="num tot">{x["total"]}</td><td class="num">{100.0 * x["total"] / grand:.1f}%</td>{ycells}'
                         f'<td class="c">{x["app"]} of {x["poss"]}</td></tr>')
         shead = f'<tr><th></th><th>{esc(sr.get("code_label", "Statement"))}</th><th>Skill</th><th></th><th class="num">Marks</th><th class="num">% of all</th>{yhead}<th class="c">Papers</th></tr>'

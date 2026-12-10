@@ -1,0 +1,56 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,3,01,1,1,1,Content,A,A1,,1xAO2,,counter-example to a claim about irrationals,,,
+June 2025,3,02,2,1,1,Content,E,E4,,1xAO1,,range of the arctan graph,,,
+June 2025,3,03,3,1,1,Content,G,G1,,1xAO2,,"shape of exponential curve, increasing and convex",Y,Home,Convex is a second derivative idea (G1); alternative F1 for exponential function behaviour
+June 2025,3,04,4(a),1,1,Content,F,F3,,1xAO1,,log of a power with matching base,,,
+June 2025,3,04,4(b),2,2,Content,F,F4,,2xAO1,,combining log laws to evaluate,,,
+June 2025,3,05,5,2,2,Content,B,B5,,2xAO1,,shading region from inequalities on graph,,,
+June 2025,3,06,6(a),2,2,Content,D,D1,,2xAO1,,finding binomial coefficients terms,,,
+June 2025,3,06,6(b),2,2,Content,D,D1,,"1xAO1,1xAO2",,using expansion to approximate a power,,,
+June 2025,3,07,7,3,3,Content,D,D3,,"1xAO1,1xAO2,1xAO3",,sigma sum of terms set equal to a value,Y,Detail,Terms form an arithmetic series (D4) but the question is set in sigma notation
+June 2025,3,08,8(a),3,3,Content,B,B10,,3xAO1,,finding partial fraction constants,,,
+June 2025,3,08,8(b),4,2,Content,H,H6,,"3xAO1,1xAO2",,integrating the partial fractions to logs,,,
+June 2025,3,08,8(b),4,2,Content,H,H3,,"3xAO1,1xAO2",,substituting limits then reaching given log answer,Y,Home,Final R1 combines logs; alternative is F4 laws of logarithms
+June 2025,3,09,9(a),2,2,Content,B,B9,,"1xAO1,1xAO3",,describing two transformations of reciprocal graph,,,
+June 2025,3,09,9(b),1,1,Content,B,B7,,1xAO1,,vertical asymptote of translated reciprocal graph,Y,Detail,Could sit with transformations B9 instead
+June 2025,3,09,9(c),2,2,Content,I,I1,,2xAO2,,why a change of sign test fails,,,
+June 2025,3,10,10(a),3,3,Content,E,E6,,"2xAO1,1xAO2",,writing a sin plus b cos as single sine,,,
+June 2025,3,10,10(b)(i),1,1,Content,E,E9,,1xAO2,,time of minimum in trig model,,,
+June 2025,3,10,10(b)(ii),1,1,Content,E,E9,,1xAO2,,maximum value from trig model,,,
+June 2025,3,10,10(b)(iii),5,3,Content,E,E9,,"3xAO1,2xAO3",,setting model to 15 and converting span to weeks,Y,Detail,"Mixed with solving trig equation marks (E7), same section"
+June 2025,3,10,10(b)(iii),5,2,Content,E,E7,,"3xAO1,2xAO3",,rearranging and solving trig equation for angles,Y,Detail,Could be routine algebra within E9; same section
+June 2025,3,11,11(a),4,4,Content,G,G6,,"3xAO3,1xAO2",,forming rate equation from surface area proportionality,,,
+June 2025,3,11,11(b),2,2,Content,G,G2,,"1xAO3,1xAO1",,volume expression then its derivative,Y,Detail,First mark is forming the volume (modelling); alternative G4 rates
+June 2025,3,11,11(c)(i),2,2,Content,G,G4,,"1xAO3,1xAO1",,chain rule linking rates of change,,,
+June 2025,3,11,11(c)(ii),2,2,Content,G,G4,,2xAO3,,interpreting a constant rate of edge shrinkage,Y,Home,Interpreting a differential equation result could be H8
+June 2025,3,12,12,3,3,Content,A,A1,,"2xAO2,1xAO3",,proof by contradiction on irrational product,,,
+June 2025,3,13,13,1,1,Content,L,L2,,1xAO2,,matching correlation coefficient to scatter diagram,,,
+June 2025,3,14,14,1,1,Content,N,N2,,1xAO1,,normal interval covering 95 percent,,,
+June 2025,3,15,15(a)(i),1,1,Content,N,N1,,1xAO1,,binomial probability of none,,,
+June 2025,3,15,15(a)(ii),1,1,Content,N,N1,,1xAO1,,cumulative binomial probability below a value,,,
+June 2025,3,15,15(a)(iii),2,2,Content,N,N1,,2xAO1,,upper tail binomial probability,,,
+June 2025,3,15,15(b),1,1,Content,N,N3,,1xAO3,,assumption needed for binomial model,Y,Home,"Could be criticising probability assumptions, M3"
+June 2025,3,16,16(a)(i),4,4,Content,L,L1,,"2xAO3,2xAO1",,reading histogram areas to estimate count,,,
+June 2025,3,16,16(a)(ii),1,1,Content,L,L1,,1xAO3,,why histogram estimate is approximate,,,
+June 2025,3,16,16(b),1,1,Content,L,L1,,1xAO2,,type of skew from histogram,,,
+June 2025,3,16,16(c),1,1,Content,L,L1,,1xAO2,,purpose of frequency density,,,
+June 2025,3,17,17(a),1,1,Content,L,L3,,1xAO1,,mean of small data set,,,
+June 2025,3,17,17(b),1,1,Content,L,L3,,1xAO1,,variance of small data set,,,
+June 2025,3,17,17(c),3,3,Content,N,N3,,"1xAO3,1xAO1,1xAO2",,comparing sample mean and variance with binomial model,Y,Home,Summary measure comparison could be L3
+June 2025,3,17,17(d)(i),1,1,Content,K,K1,,1xAO1,,naming opportunity sampling,,,
+June 2025,3,17,17(d)(ii),1,1,Content,K,K1,,1xAO3,,advantage of opportunity sampling,,,
+June 2025,3,18,18(a),4,4,Content,N,N2,,"2xAO3,2xAO1",,inverse normal quartiles and interquartile range,,,
+June 2025,3,18,18(b),6,2,Content,O,O1,,"2xAO1,2xAO2,2xAO3",,stating hypotheses and contextual conclusion,,,
+June 2025,3,18,18(b),6,4,Content,O,O3,,"2xAO1,2xAO2,2xAO3",,"normal mean test: model, p-value, comparison, decision",Y,Detail,Decision mark could be O1 rather than O3
+June 2025,3,19,19(a),1,1,Content,M,M1,,1xAO1,,probability from mutually exclusive events,,,
+June 2025,3,19,19(b),3,3,Content,M,M2,,3xAO1,,completing Venn diagram probabilities,,,
+June 2025,3,19,19(c),2,2,Content,M,M2,,2xAO1,,probability of union of overlaps from Venn,,,
+June 2025,3,19,19(d),2,2,Content,M,M2,,2xAO1,,conditional probability of complements,,,
+June 2025,3,19,19(e),2,2,Content,M,M1,,"1xAO1,1xAO2",,testing independence of two events,,,
+June 2025,3,20,20(a),1,1,Content,N,N2,,1xAO1,,lower tail normal probability,,,
+June 2025,3,20,20(b),1,1,Content,N,N2,,1xAO1,,normal probability between two values,,,
+June 2025,3,20,20(c)(i),1,1,Content,N,N2,,1xAO1,,upper tail normal probability,,,
+June 2025,3,20,20(c)(ii),2,2,Content,N,N2,,2xAO2,,why equality adds nothing for continuous variable,,,
+June 2025,3,20,20(d),2,2,Content,N,N2,,2xAO2,,comparing two normal models in context,Y,Home,Comparing mean and spread could be L3
+June 2025,3,20,20(e),1,1,Content,L,L4,,1xAO2,,reason for cleaning large data set,,,
+June 2025,3,20,20(f),1,1,Content,K,K1,,1xAO2,,why local sample cannot be compared with large data set,Y,Home,Could be L4 or L3 depending on view of the comparison

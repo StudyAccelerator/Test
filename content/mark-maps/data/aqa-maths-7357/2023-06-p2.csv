@@ -1,0 +1,49 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,2,01,1,1,1,Content,B,B5,,1xAO2,,quadratic inequality solution set read from graph,,,
+June 2023,2,02,2,1,1,Content,H,H3,,1xAO2,,combining definite integrals over adjoining intervals,Y,Detail,Property of definite integrals filed under H3; H1 (fundamental theorem) rejected as no antiderivative is used.
+June 2023,2,03,3,1,1,Content,C,C2,,1xAO1,,radius from circle equation,,,
+June 2023,2,04,4(a),3,3,Content,G,G2,,3xAO1,,differentiating powers including a root term,,,
+June 2023,2,04,4(b),2,2,Content,G,G3,,2xAO1,,tangent equation at a given point,,,
+June 2023,2,04,4(c),2,2,Content,G,G3,,"1xAO1,1xAO2",,arguing the gradient is never zero,,,
+June 2023,2,05,5(a),1,1,Content,D,D4,,1xAO1,,nth term of arithmetic sequence in context,Y,Detail,"Arithmetic sequence set in a real context that the paper does not call a model. Filed under D4 because the mark credits the nth term formula (rule 1); D6 (series in modelling, rule 8) rejected."
+June 2023,2,05,5(b)(i),3,3,Content,D,D4,,"1xAO1,2xAO3",,which term first reaches a target,Y,Detail,Uses the nth term in context; D4 chosen as for 5(a); D6 (series in modelling) rejected.
+June 2023,2,05,5(b)(ii),3,3,Content,D,D4,,"1xAO2,2xAO3",,arithmetic series total compared with a claim,Y,Detail,"Method mark names the arithmetic sum formula, so D4; D6 (series in modelling) rejected."
+June 2023,2,06,6(a)(i),1,1,Content,F,F6,,1xAO1,,constant from intercept of log graph line,,,
+June 2023,2,06,6(a)(ii),1,1,Content,F,F6,,1xAO1,,base from gradient of log graph line,,,
+June 2023,2,06,6(b),1,1,Content,F,F7,,1xAO3,,percentage growth rate from model base,,,
+June 2023,2,06,6(c)(i),2,2,Content,F,F7,,2xAO3,,prediction from exponential model,,,
+June 2023,2,06,6(c)(ii),1,1,Content,F,F7,,1xAO3,,limitation of extrapolating exponential model,,,
+June 2023,2,07,7(a),1,1,Content,B,B8,,1xAO1,,composite function expression,,,
+June 2023,2,07,7(b),1,1,Content,B,B8,,1xAO2,,domain of composite function,,,
+June 2023,2,07,7(c),3,3,Content,B,B8,,"1xAO1,1xAO2,1xAO3",,deriving inverse of composite function,,,
+June 2023,2,08,8(a),4,4,Content,E,E8,,"3xAO1,1xAO2",,proving identity giving cosec squared,Y,Detail,Whole part kept in E8 as an identity proof (rule 9). Two recall marks could instead sit in E4 (cosec definition) and E5 (Pythagorean identity); rejected.
+June 2023,2,08,8(b),3,3,Content,E,E4,,"1xAO1,2xAO2",,range of cosec squared fixes possible values,Y,Detail,"Marks turn on the range of cosec, so E4; E7 (solving trig equations) rejected."
+June 2023,2,08,8(c),3,3,Content,E,E5,,"2xAO1,1xAO2",,"exact cot from cosec squared, obtuse angle",Y,Detail,"Main method uses the cosec squared and cot squared identity, so E5; E4 (cot definition) or E7 (solving a trig equation) rejected."
+June 2023,2,09,9(a),2,2,Content,D,D1,,2xAO1,,binomial expansion with negative fractional power,,,
+June 2023,2,09,9(b),1,1,Content,D,D1,,1xAO2,,validity range of binomial expansion,,,
+June 2023,2,09,9(c),3,3,Content,D,D1,,"2xAO1,1xAO2",,approximating a surd reciprocal from the expansion,,,
+June 2023,2,10,10(a),1,1,Content,B,B6,,1xAO1,,expanding a squared bracket,Y,Home,"Stand-alone algebra part, so B6 under rule 4. It is the lead-in to the contradiction proof in 10(c), so A1 (Proof) is the rejected alternative."
+June 2023,2,10,10(b),2,2,Content,A,A1,,"1xAO1,1xAO2",,disproof by counter example,,,
+June 2023,2,10,10(c),3,3,Content,A,A1,,3xAO2,,proof by contradiction of an inequality,,,
+June 2023,2,11,11,1,1,Content,R,R4,,1xAO1,,tension balancing weight of hanging object,Y,Detail,"Equilibrium of a hanging object, so R4 under rule 10; R3 (weight equals mass times g) rejected."
+June 2023,2,12,12,1,1,Content,Q,Q2,,1xAO2,,velocity-time graph with zero net displacement,,,
+June 2023,2,13,13(a),2,2,Content,Q,Q3,,"1xAO1,1xAO2",,time between two speeds in free fall,Y,Home,"Constant acceleration formula, so Q3 under rule 10. The specification names vertical motion under gravity in R3, which is the rejected alternative."
+June 2023,2,13,13(b),3,3,Content,Q,Q3,,"1xAO1,1xAO2,1xAO3",,distance fallen as a lower bound for height,Y,Home,"Constant acceleration formula, so Q3 under rule 10; R3 (motion under gravity) rejected."
+June 2023,2,14,14,4,4,Content,Q,Q4,,"2xAO1,2xAO3",,integrating acceleration then finding a constant,,,
+June 2023,2,15,15,4,1,Content,R,R3,,"3xAO1,1xAO3",,mass from weight,Y,Detail,"Mark scheme gives a separate mark for converting weight to mass, so R3; could be treated as a routine step and kept with R2."
+June 2023,2,15,15,4,1,Content,R,R6,,"3xAO1,1xAO3",,friction from coefficient and normal reaction,,,
+June 2023,2,15,15,4,2,Content,R,R2,,"3xAO1,1xAO3",,Newton's second law for driving force,,,
+June 2023,2,16,16,4,4,Content,R,R5,,"3xAO1,1xAO3",,resultant vector force set against vector acceleration,Y,Detail,"Forces added as vectors with a two-dimensional acceleration, so R5; R2 (specification includes simple 2D vector force cases) rejected."
+June 2023,2,17,17(a)(i),2,2,Content,S,S1,,"1xAO2,1xAO3",,moments on supported plank to find mass,,,
+June 2023,2,17,17(a)(ii),2,2,Content,R,R4,,"1xAO1,1xAO3",,vertical force balance for second reaction,Y,Home,"Main method balances vertical forces, so R4 under rule 10. The alternative method takes moments and the question is a moments question, so S1 is the rejected alternative."
+June 2023,2,17,17(b),2,2,Content,S,S1,,"1xAO2,1xAO3",,symmetric supports change the reaction,,,
+June 2023,2,18,18(a),1,1,Content,Q,Q1,,1xAO1,,speed from velocity vector,Y,Home,Pure vector magnitude in a mechanics question; rule 10 keeps it in mechanics and Q1 names speed. J2 (magnitude of a vector) rejected.
+June 2023,2,18,18(b),2,2,Content,Q,Q1,,"1xAO2,1xAO3",,angle between two velocity directions,Y,Home,"Direction of velocity vectors found with trigonometry; rule 10 keeps vector marks in mechanics, though no kinematics statement names the skill. J2 (direction of a vector) rejected; Q3 also possible."
+June 2023,2,18,18(c),3,3,Content,Q,Q3,,"1xAO1,1xAO2,1xAO3",,position after constant velocity travel using vectors,Y,Detail,"Displacement from constant velocity and time in two dimensions, treated as Q3; Q1 (language of kinematics) rejected."
+June 2023,2,19,19(a),4,4,Content,R,R4,,"1xAO1,1xAO2,2xAO3",,"connected system with angled pull, finding resistance",Y,Detail,"Connected particles with a resolved force, so R4; main method treats the system as one body, so R2 is the rejected alternative."
+June 2023,2,19,19(b)(i),4,4,Content,R,R4,,"2xAO1,2xAO3",,tension in rod while system slows,,,
+June 2023,2,19,19(b)(ii),3,1,Content,R,R4,,"2xAO1,1xAO3",,deceleration from resistances on the system,Y,Home,"Separate mark for the deceleration found from the forces, so R4; keeping all three marks in Q3 as the part's main topic was rejected."
+June 2023,2,19,19(b)(ii),3,2,Content,Q,Q3,,"2xAO1,1xAO3",,stopping distance at constant deceleration,,,
+June 2023,2,19,19(c),1,1,Content,R,R4,,1xAO3,,modelling assumption about the connecting rod,,,
+June 2023,2,20,20,7,5,Content,Q,Q5,,"2xAO1,5xAO3",,"projectile components, flight time and horizontal distance",,,
+June 2023,2,20,20,7,2,Content,Q,Q3,,"2xAO1,5xAO3",,runner's constant acceleration over the same distance,Y,Detail,"Last two marks credit straight-line constant acceleration for the runner, so Q3; keeping the whole question in Q5 rejected."

@@ -1,0 +1,52 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,2,01,1,1,1,Content,C,C2,,1xAO1,,recognise the equation of a circle,,,
+June 2024,2,02,2,1,1,Content,H,H3,,1xAO2,,signed area from definite integral over regions,,,
+June 2024,2,03,3,1,1,Content,B,B5,,1xAO1,,solve a quadratic inequality,,,
+June 2024,2,04,4,3,2,Content,F,F5,,"2xAO1,1xAO2",,solve exponential equation by taking logs,Y,Detail,Taking logs and the final argument could be read as log laws F4; same section
+June 2024,2,04,4,3,1,Content,F,F4,,"2xAO1,1xAO2",,bringing the power down using log law,Y,Detail,Could be F5 as part of solving; same section
+June 2024,2,05,5,3,1,Content,G,G2,,"2xAO1,1xAO3",,derivatives of cubic and sine,,,
+June 2024,2,05,5,3,2,Content,G,G4,,"2xAO1,1xAO3",,quotient rule and correct result,Y,Detail,Derivative mark could be G2; same section
+June 2024,2,06,6,6,5,Content,E,E5,,"4xAO1,1xAO3,1xAO2",,"expand squares, use Pythagorean identity, solve for sine",Y,Detail,Expansion and solving are routine algebra staying in E; identity could also be E7 solving
+June 2024,2,06,6,6,1,Content,E,E3,,"4xAO1,1xAO3,1xAO2",,sign of sine for obtuse angle,Y,Detail,Could be E5 or E7; same section
+June 2024,2,07,7(a),1,1,Content,D,D5,,1xAO2,,build third term of geometric-type savings sum,Y,Detail,Could be D2 (recurrence); same section
+June 2024,2,07,7(b)(i),3,3,Content,D,D5,,3xAO3,,sum of geometric series for savings total,Y,Detail,"Modelling AO suggests D6; ruling says D5 for a context question, same section"
+June 2024,2,07,7(b)(ii),1,1,Content,D,D6,,1xAO3,,limitation of fixed interest assumption,,,
+June 2024,2,08,8(a)(i),1,1,Content,B,B11,,1xAO3,,write equation from data point in log model,Y,Home,Log-based model could go to F (F6 or F7) rather than B11
+June 2024,2,08,8(a)(ii),3,1,Content,B,B11,,"1xAO3,1xAO1,1xAO2",,eliminate constant between two model equations,Y,Detail,Could be B4 simultaneous equations; same section
+June 2024,2,08,8(a)(ii),3,2,Content,F,F4,,"1xAO3,1xAO1,1xAO2",,combine logs of quotient to log of eight,,,
+June 2024,2,08,8(a)(iii),1,1,Content,B,B11,,1xAO1,,find constant in model,Y,Home,Log-based model could go to F rather than B11
+June 2024,2,08,8(b),2,2,Content,B,B11,,2xAO3,,test model validity at small age,Y,Home,Log-based model could go to F rather than B11
+June 2024,2,09,9(a)(i),2,2,Content,D,D1,,2xAO1,,binomial expansion with negative power,,,
+June 2024,2,09,9(a)(ii),5,4,Content,D,D1,,"3xAO1,2xAO2",,rewrite and expand fraction as binomial series,,,
+June 2024,2,09,9(a)(ii),5,1,Content,D,D5,,"3xAO1,2xAO2",,state common ratio of expansion terms,Y,Detail,Could be D2 sequences; same section
+June 2024,2,09,9(b),3,3,Content,B,B10,,3xAO1,,find partial fraction constants,,,
+June 2024,2,09,9(c)(i),2,2,Content,D,D1,,"1xAO3,1xAO1",,combine partial fractions with expansions,Y,Home,Mark rests on the partial fractions result so could be B10
+June 2024,2,09,9(c)(ii),1,1,Content,D,D1,,1xAO2,,validity range of expansion,,,
+June 2024,2,10,10,4,1,Content,G,G2,,"2xAO1,2xAO2",,differentiate sum of power and cosine,Y,Detail,Same section either way
+June 2024,2,10,10,4,3,Content,G,G1,,"2xAO1,2xAO2",,second derivative and sign test for inflection,Y,Detail,Could be G3 stationary-point style testing; same section
+June 2024,2,11,11(a),1,1,Content,A,A1,,1xAO2,,spot error about endpoint of interval,Y,Home,Could be B5 inequality language rather than proof
+June 2024,2,11,11(b)(i),1,1,Content,A,A1,,1xAO2,,explain contradiction in teacher proof,,,
+June 2024,2,11,11(b)(ii),4,4,Content,A,A1,,4xAO2,,proof by contradiction no largest value,,,
+June 2024,2,12,12,1,1,Content,R,R2,,1xAO3,,net force gives acceleration in a line,,,
+June 2024,2,13,13,1,1,Content,Q,Q2,,1xAO2,,assumption implied by velocity-time graph shape,Y,Detail,Could be Q1 language; same section
+June 2024,2,14,14(a),1,1,Content,Q,Q1,,1xAO1,,evaluate displacement at given time,Y,Detail,Could be Q3; same section
+June 2024,2,14,14(b),2,2,Content,Q,Q1,,"1xAO3,1xAO1",,when displacement is positive,Y,Home,Quadratic inequality could be B5
+June 2024,2,15,15,4,4,Content,R,R5,,"3xAO1,1xAO3",,"vector resultant and acceleration, solve for unknowns",Y,Detail,Could be R2; same section
+June 2024,2,16,16,4,4,Content,Q,Q3,,"2xAO1,1xAO3,1xAO2",,free fall distances difference,Y,Detail,Could be R3 gravity; ruling says Q3
+June 2024,2,17,17,4,4,Content,S,S1,,"2xAO1,1xAO3,1xAO2",,moments on rod with unequal reactions,,,
+June 2024,2,18,18(a),5,5,Content,Q,Q4,,"3xAO1,1xAO3,1xAO2",,"differentiate displacement twice, find constant",Y,Home,Differentiating exponential could be G2 or F2
+June 2024,2,18,18(b),2,2,Content,Q,Q1,,"1xAO3,1xAO1",,initial displacement fixes constant,Y,Home,Exponential-based model could be F7
+June 2024,2,19,19(a)(i),2,2,Content,Q,Q3,,"1xAO3,1xAO2",,verify maximum height of vertical shot,,,
+June 2024,2,19,19(a)(ii),2,2,Content,Q,Q5,,2xAO3,,modelling assumptions for motion under gravity,Y,Detail,Could be Q3; same section
+June 2024,2,19,19(b),4,1,Content,Q,Q5,,"1xAO2,1xAO3,2xAO1",,resolve launch speed at angle,Y,Detail,Could be Q3; same section
+June 2024,2,19,19(b),4,3,Content,Q,Q3,,"1xAO2,1xAO3,2xAO1",,vertical constant acceleration to height,Y,Detail,Could be Q5 projectile; same section
+June 2024,2,20,20(a),3,3,Content,Q,Q3,,"1xAO3,1xAO1,1xAO2",,average velocity from displacement shows parallel,Y,Home,Parallel vectors could be J3
+June 2024,2,20,20(b),1,1,Content,Q,Q1,,1xAO2,,constant versus average velocity,Y,Detail,Could be Q3; same section
+June 2024,2,20,20(c),5,1,Content,Q,Q1,,"3xAO1,1xAO3,1xAO2",,speed from velocity vector,Y,Detail,Could be Q3; same section
+June 2024,2,20,20(c),5,4,Content,Q,Q3,,"3xAO1,1xAO3,1xAO2",,distances and right angle by Pythagoras,Y,Home,Alternative cosine rule method would be E1
+June 2024,2,21,21(a),1,1,Content,R,R2,,1xAO3,,explain equation of motion for hanging box,Y,Detail,Could be R4 connected particles; same section
+June 2024,2,21,21(b),1,1,Content,R,R3,,1xAO3,,normal reaction on slope,Y,Detail,Could be R5 resolving; same section
+June 2024,2,21,21(c),6,3,Content,R,R5,,"3xAO1,2xAO3,1xAO2",,resolve along slope and equation of motion,Y,Detail,Could be R2 or R4; same section
+June 2024,2,21,21(c),6,2,Content,R,R6,,"3xAO1,2xAO3,1xAO2",,friction expression and limiting coefficient reasoning,,,
+June 2024,2,21,21(c),6,1,Content,R,R4,,"3xAO1,2xAO3,1xAO2",,eliminate tension using connected box equation,Y,Detail,Could be R5; same section
+June 2024,2,21,21(d),1,1,Content,R,R4,,1xAO3,,modelling assumption for rope or pulley,Y,Detail,Could be R6 or other; same section

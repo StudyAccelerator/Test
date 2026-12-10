@@ -1,0 +1,52 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,3,01,1,1,1,Content,B,B7,,1xAO2,,matching modulus graph to its equation,Y,Detail,Graph is a translated modulus line; B7 (modulus graphs) chosen over B9 (transformations) because the options test the modulus shape and vertex.
+June 2023,3,02,2,1,1,Content,I,I3,,1xAO2,,when trapezium rule overestimates area,,,
+June 2023,3,03,3,1,1,Content,G,G3,,1xAO2,,normal at a stationary point,,,
+June 2023,3,04,4,2,2,Content,B,B1,,2xAO1,,rewriting a quotient using index laws,,,
+June 2023,3,05,5,3,1,Content,G,G2,,3xAO1,,derivative of exponential with constant multiple,Y,Home,Differentiating e to the kx: rule 6 sends it to G2; F2 (gradient of e to the kx) rejected.
+June 2023,3,05,5,3,2,Content,G,G3,,3xAO1,,gradient of curve at a given y value,Y,Home,"Evaluating the gradient at a point filed under G3; an alternative route solves for x with logs, which would point at F5 (rejected as not the main method)."
+June 2023,3,06,6(a),3,3,Content,B,B7,,"1xAO1,2xAO2",,sketching a factorised cubic,,,
+June 2023,3,06,6(b)(i),2,2,Content,B,B6,,"1xAO1,1xAO2",,factor theorem to find a constant,,,
+June 2023,3,06,6(b)(ii),2,2,Content,B,B9,,2xAO1,,vertical translation of a curve,,,
+June 2023,3,06,6(b)(iii),2,1,Content,B,B7,,2xAO2,,translated graph has one real root,Y,Detail,Root count read from the translated sketch filed under B7; B9 (transformations) rejected.
+June 2023,3,06,6(b)(iii),2,1,Content,B,B3,,2xAO2,,discriminant negative gives inequality,,,
+June 2023,3,07,7(a),4,4,Content,E,E1,,"1xAO1,1xAO2,2xAO3",,area from two sectors and a rhombus,Y,Detail,Sector area in radians and half ab sin C are both E1; E9 (trig in context) rejected because the marks credit the area formulae.
+June 2023,3,07,7(b)(i),6,2,Content,G,G2,,"2xAO1,3xAO2,1xAO3",,differentiating the area function,,,
+June 2023,3,07,7(b)(i),6,4,Content,G,G3,,"2xAO1,3xAO2,1xAO3",,locating and confirming a maximum,Y,Home,"One accuracy mark solves cos of angle equal to a half; kept with its stationary point method mark (rule 2), E7 (trig equation) rejected."
+June 2023,3,07,7(b)(ii),2,2,Content,G,G3,,"1xAO1,1xAO3",,exact maximum value of the area,Y,Home,Value at the maximum filed under G3; E3 (exact trig values) rejected though the accuracy mark needs sin of pi over 3.
+June 2023,3,07,7(c),2,1,Content,G,G3,,2xAO3,,angle for maximum unchanged by scaling,Y,Home,Reasoning about where the maximum occurs filed under G3; E1 (area of the logo model) rejected.
+June 2023,3,07,7(c),2,1,Content,E,E1,,2xAO3,,area scales by square of length factor,Y,Home,"Area quadrupling is about the sector and rhombus area model, so E1; G3 (maximum value) rejected."
+June 2023,3,08,8,7,1,Content,G,G2,,"6xAO1,1xAO2",,differentiating the substitution,Y,Home,"Mark for du/dx is a differentiation, so G2 by rule 6; H5 (substitution) rejected."
+June 2023,3,08,8,7,5,Content,H,H5,,"6xAO1,1xAO2",,integration by substitution,Y,Detail,"Two marks integrate simple powers of u, which could be H2 (standard integrals); kept in H5 as part of the substitution method."
+June 2023,3,08,8,7,1,Content,H,H3,,"6xAO1,1xAO2",,applying limits to reach given value,Y,Detail,Evaluating with limits filed under H3 (definite integrals); H5 rejected.
+June 2023,3,09,9(a),3,3,Content,C,C4,,"1xAO1,2xAO3",,height difference from parametric model,,,
+June 2023,3,09,9(b)(i),3,3,Content,G,G5,,3xAO1,,gradient from parametric equations,Y,Detail,"First mark differentiates each parametric equation, which could be G2; kept in G5 as parametric differentiation."
+June 2023,3,09,9(b)(ii),4,2,Content,G,G3,,"1xAO1,3xAO3",,parameter at lowest point of curve,,,
+June 2023,3,09,9(b)(ii),4,2,Content,C,C4,,"1xAO1,3xAO3",,support length from parametric model,Y,Home,Substituting the parameter into the model and giving a length in context filed under C4; G3 (stationary point) rejected.
+June 2023,3,09,9(b)(iii),2,2,Content,G,G3,,2xAO3,,angle of slide from gradient at endpoint,Y,Home,Angle from gradient of the tangent filed under G3; E9 (trig in context) and C4 (parametric model) rejected.
+June 2023,3,10,10,1,1,Content,L,L2,,1xAO1,,impossible value of correlation coefficient,Y,Home,Range of the correlation coefficient filed under L2 by rule 11; O1 (specification mentions correlation coefficients there) rejected.
+June 2023,3,11,11,1,1,Content,M,M1,,1xAO2,,mutually exclusive events property,,,
+June 2023,3,12,12(a),1,1,Content,N,N3,,1xAO3,,assumption needed for binomial model,Y,Home,Justifying the binomial model filed under N3; N1 (binomial) and M3 (probability assumptions) rejected.
+June 2023,3,12,12(b),1,1,Content,N,N1,,1xAO1,,binomial probability of exact value,,,
+June 2023,3,12,12(c),1,1,Content,N,N1,,1xAO1,,cumulative binomial probability,,,
+June 2023,3,12,12(d),2,2,Content,N,N1,,2xAO1,,binomial probability via complement,,,
+June 2023,3,12,12(e),1,1,Content,N,N1,,1xAO1,,mean of binomial distribution,Y,Home,Binomial mean filed under N1; L3 (summary measures) rejected.
+June 2023,3,12,12(f),2,2,Content,N,N1,,2xAO1,,standard deviation of binomial distribution,Y,Home,Binomial variance and standard deviation filed under N1; L3 (summary measures) rejected.
+June 2023,3,13,13(a),2,2,Content,M,M1,,"1xAO1,1xAO3",,independent draws with replacement,Y,Detail,Product of independent probabilities filed under M1; M2 (tree diagrams) rejected.
+June 2023,3,13,13(b),2,2,Content,M,M2,,"1xAO2,1xAO3",,conditional probability with at least one,,,
+June 2023,3,14,14(a),1,1,Content,N,N2,,1xAO1,,continuous distribution point probability,,,
+June 2023,3,14,14(b),7,1,Content,O,O1,,"3xAO1,2xAO2,2xAO3",,two tailed hypotheses for mean,Y,Detail,Hypotheses line filed under O1 per rule 11; O3 (the Normal mean test itself) rejected.
+June 2023,3,14,14(b),7,6,Content,O,O3,,"3xAO1,2xAO2,2xAO3",,test for Normal mean using sample mean,,,
+June 2023,3,14,14(c),2,2,Content,K,K1,,"1xAO2,1xAO3",,different samples can give different conclusions,Y,Home,Specification K1 names different samples leading to different conclusions; O3 (interpreting the test) rejected.
+June 2023,3,15,15(a)(i),3,1,Content,L,L3,,"2xAO1,1xAO3",,interquartile range from quartiles,Y,Detail,Finding the IQR is a spread measure (L3); L4 (outliers) rejected for this one mark.
+June 2023,3,15,15(a)(i),3,2,Content,L,L4,,"2xAO1,1xAO3",,outlier limits and removal,,,
+June 2023,3,15,15(a)(ii),1,1,Content,L,L4,,1xAO1,,naming an outlier,,,
+June 2023,3,15,15(b),4,4,Content,N,N1,,"3xAO1,1xAO3",,discrete distribution with unknown constant,,,
+June 2023,3,15,15(c)(i),2,2,Content,K,K1,,2xAO2,,quota sample using large data set,,,
+June 2023,3,15,15(c)(ii),1,1,Content,K,K1,,1xAO3,,drawback of quota sampling,,,
+June 2023,3,16,16(a)(i),1,1,Content,N,N2,,1xAO1,,Normal probability below a value,,,
+June 2023,3,16,16(a)(ii),1,1,Content,N,N2,,1xAO1,,Normal probability above a value,,,
+June 2023,3,16,16(a)(iii),1,1,Content,N,N2,,1xAO3,,Normal probability between two values,,,
+June 2023,3,16,16(b),6,6,Content,N,N2,,"3xAO1,3xAO3",,mean and sd from two percentages,,,
+June 2023,3,17,17,6,1,Content,O,O1,,"1xAO1,2xAO2,3xAO3",,one tailed hypotheses for proportion,Y,Detail,Hypotheses line filed under O1 per rule 11; O2 (the binomial test itself) rejected.
+June 2023,3,17,17,6,5,Content,O,O2,,"1xAO1,2xAO2,3xAO3",,binomial test for increased proportion,,,

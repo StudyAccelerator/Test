@@ -1,0 +1,45 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,2,01,1,1,1,Content,C,C2,,1xAO1,,equation of circle from centre and radius,,,
+June 2022,2,02,2,1,1,Content,G,G1,,1xAO2,,limit definition of derivative of sine,,,
+June 2022,2,03,3,1,1,Content,G,G1,,1xAO1,,identify concave graph,Y,Home,Concavity sits in G1 in the spec; B7 graphs is the other option
+June 2022,2,04,4,3,3,Content,E,E1,,"2xAO1,1xAO2",,largest angle in triangle by sine rule,,,
+June 2022,2,05,5(a),2,2,Content,D,D1,,2xAO1,,coefficients in a given binomial expansion,,,
+June 2022,2,05,5(b),2,2,Content,D,D1,,"1xAO1,1xAO2",,difference of two binomial expansions,,,
+June 2022,2,05,5(c),2,2,Content,H,H2,,2xAO1,,integrate polynomial result of earlier part,,,
+June 2022,2,06,6(a),2,2,Content,A,A1,,"1xAO1,1xAO2",,counter example to a claimed digit rule,,,
+June 2022,2,06,6(b),1,1,Content,A,A1,,1xAO1,,last digit of a large square,Y,Detail,Not itself a proof; no better home in the section list so kept with the proof question
+June 2022,2,06,6(c),2,2,Content,A,A1,,"1xAO1,1xAO2",,proof by exhaustion on last digits,,,
+June 2022,2,07,7(a),3,3,Content,B,B11,,"2xAO2,1xAO3",,area of triangle as function of q with domain,Y,Detail,"Could be B7 (graphs, inequalities) instead of B11; same section"
+June 2022,2,07,7(b),6,2,Content,G,G2,,"3xAO1,2xAO2,1xAO3",,differentiate area function,,,
+June 2022,2,07,7(b),6,4,Content,G,G3,,"3xAO1,2xAO2,1xAO3",,"stationary point, maximum value and justification",Y,Detail,Differentiation marks could sit in G3 as well; same section
+June 2022,2,08,8(a),2,2,Content,B,B7,,2xAO1,,sketch of reciprocal squared graph,,,
+June 2022,2,08,8(b),3,3,Content,B,B9,,3xAO2,,stretches mapping one curve to another,,,
+June 2022,2,09,9,4,1,Content,F,F4,,"3xAO1,1xAO2",,use a law of logarithms,,,
+June 2022,2,09,9,4,3,Content,F,F3,,"3xAO1,1xAO2",,"remove logs by raising base, reach final form",Y,Detail,Could be F4 or F5 instead of F3; same section
+June 2022,2,10,10(a)(i),3,3,Content,F,F7,,3xAO3,,exponential growth model value after five days,,,
+June 2022,2,10,10(a)(ii),2,2,Content,F,F7,,2xAO3,,limits of exponential model,,,
+June 2022,2,10,10(b)(i),3,1,Content,H,H7,,"1xAO2,2xAO3",,separating variables of the rate equation,,,
+June 2022,2,10,10(b)(i),3,2,Content,B,B10,,"1xAO2,2xAO3",,partial fractions to find constants,Y,Home,Whole part could go to B10 since the separation step is small; H7 alternative for one mark
+June 2022,2,10,10(b)(ii),5,3,Content,H,H6,,"3xAO1,2xAO3",,integrate partial fraction form to logs,,,
+June 2022,2,10,10(b)(ii),5,2,Content,H,H7,,"3xAO1,2xAO3",,"use initial condition, give t in terms of x",Y,Detail,Integration marks might all be H7; same section
+June 2022,2,10,10(b)(iii),2,2,Content,H,H8,,2xAO3,,time to half the plants from solution,Y,Detail,Could be H7; same section
+June 2022,2,11,11,1,1,Content,R,R3,,1xAO1,,find g from weight and mass,Y,Home,P1 (units and quantities) is the alternative
+June 2022,2,12,12,1,1,Content,Q,Q3,,1xAO1,,acceleration from constant acceleration relation,,,
+June 2022,2,13,13(a),3,3,Content,Q,Q5,,"1xAO1,1xAO2,1xAO3",,maximum height of projectile in terms of angle,,,
+June 2022,2,13,13(b),2,2,Content,Q,Q5,,"1xAO1,1xAO2",,greatest height over an angle range,Y,Home,Sine behaviour on an interval could be E3
+June 2022,2,13,13(c),1,1,Content,Q,Q5,,1xAO3,,modelling assumption about ball size,,,
+June 2022,2,14,14(a),3,3,Content,S,S1,,"2xAO1,1xAO3",,balance moments on rod to find load mass,,,
+June 2022,2,14,14(b),1,1,Content,S,S1,,1xAO3,,modelling assumption about coin,,,
+June 2022,2,15,15,4,4,Content,Q,Q2,,"3xAO1,1xAO3",,areas under velocity time graph for zero velocity time,,,
+June 2022,2,16,16(a),4,4,Content,Q,Q1,,"3xAO1,1xAO3",,parallel paths used to find unknown component,Y,Home,Pure vector geometry J5 is the alternative; Q3 also possible
+June 2022,2,16,16(b)(i),1,1,Content,Q,Q3,,1xAO2,,position vector with constant acceleration,,,
+June 2022,2,16,16(b)(ii),3,3,Content,Q,Q3,,"1xAO1,1xAO2,1xAO3",,show two paths do not coincide,Y,Home,Could be J5 or A1 (proof); kept in the mechanics section
+June 2022,2,17,17,7,5,Content,Q,Q4,,"4xAO1,1xAO2,2xAO3",,differentiate position vector twice with product rule,Y,Home,G4 is the alternative for the differentiation marks
+June 2022,2,17,17,7,2,Content,Q,Q1,,"4xAO1,1xAO2,2xAO3",,magnitude of acceleration vector using identity,Y,Home,Rule 5 could give the identity mark to E5; J2 for magnitude
+June 2022,2,18,18(a),4,4,Content,R,R4,,"2xAO1,1xAO2,1xAO3",,compare tensions in two strings in equilibrium,,,
+June 2022,2,18,18(b),4,4,Content,R,R4,,"2xAO1,2xAO3",,vertical equilibrium to find mass,,,
+June 2022,2,19,19(a),7,2,Content,R,R6,,"4xAO1,3xAO3",,friction law and coefficient result,,,
+June 2022,2,19,19(a),7,2,Content,R,R3,,"4xAO1,3xAO3",,resolve weight along and into slope,,,
+June 2022,2,19,19(a),7,3,Content,R,R5,,"4xAO1,3xAO3",,equation of motion up the slope,Y,Detail,Could be R2; same section
+June 2022,2,19,19(b)(i),3,3,Content,Q,Q3,,3xAO1,,distance with constant acceleration from rest,,,
+June 2022,2,19,19(b)(ii),1,1,Content,Q,Q3,,1xAO3,,particle assumption for crate,,,

@@ -39,8 +39,8 @@ Waleed approved the pilot on 9 December 2026 and widened the job to six subjects
 |---|---|---|
 | AQA Biology 7402 | Done: 12 papers, 1,040 marks | June 2026 not public in December 2026 |
 | AQA Chemistry 7405 | Done: 12 papers, 1,200 marks | Calculations stay with their topic. Two independent tallies of June 2023 Paper 1 agreed on 105 of 105 marks. June 2026 not public |
-| AQA Maths 7357 | Codebook and config written, tallies in progress | Homes are sections A to S with the numbered statement as sub-section; extra page ranking the statements |
-| AQA Psychology 7182 | Papers downloaded to scratchpad, not started | Needs finer granularity: topic totals are fixed by paper design |
+| AQA Maths 7357 | Phase 1 done: 12 papers, 1,200 marks, 21 page PDF | Homes are sections A to S with the numbered statement as sub-section; extra page ranking the statements. Three tallies of June 2023 Paper 2 agreed on 99 to 100 of 100 marks; two of June 2023 Paper 3 on 95, every difference a flagged call now settled by a written ruling |
+| AQA Psychology 7182 | Config written (126 bullets), sections layout in progress | Needs finer granularity: topic totals are fixed by paper design |
 | AQA Sociology 7192 | Papers downloaded to scratchpad, not started | Same as Psychology |
 | AQA Physics 7408 | Papers downloaded to scratchpad, not started | Papers 1, 2 and 3A first; five option papers 3BA to 3BE to be decided with Waleed |
 | OCR, Edexcel | Not surveyed yet | |

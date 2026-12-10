@@ -48,6 +48,24 @@ The mark scheme awards each mark on its own line (M1, A1, B1, R1, E1 and so on) 
 12. Multiple choice: one part worth 1 mark. Classify from the question itself.
 13. If a single mark needs two sections at once and rules 4 to 11 do not settle it, give it to the section the part is mainly set in, set `flag` to Y and name the other section.
 
+Rulings on recurring cases (added after the June 2023 Paper 2 consistency check):
+
+- A sequence or series in a real context goes to the technique it uses (D4 arithmetic, D5 geometric). It is D6 only when the paper sets the situation up as a model or asks about the model's limits.
+- A part that only asks you to expand, factorise or simplify is B6 (or B3 for a quadratic), even when a later part uses the result in a proof.
+- Free fall and vertical motion under gravity worked with the constant acceleration formulae are Q3, not R3. R3 takes a mark only for a statement about weight or g itself.
+- Speed or direction found from a velocity vector is Q1; a position or displacement found from a constant velocity or constant acceleration is Q3. Neither goes to J inside a mechanics question.
+- Newton's second law written for a whole system of connected particles is R4. For one body moving in a line it is R2; for one body with forces resolved in two directions it is R5.
+- A force question is split line by line: the weight or normal reaction line R3, the friction line R6, the equation of motion R2 (or R4, R5 as above).
+- Rule 6 is literal in pure questions: a mark for a derivative is G even when the derivative is a step inside another technique (du/dx in a substitution, f'(x) in Newton-Raphson). In mechanics, calculus applied to motion is Q4 (rule 10).
+- Rule 5 gives way where the specification names the technique inside another statement: completing the square to find a circle's centre and radius is C2, and integration with partial fractions is H6 apart from the splitting mark.
+- Partial fractions inside an integration: the mark for splitting into partial fractions is B10 (rule 5), the integration marks are H6.
+- An accuracy mark follows its method mark (rule 2), even when getting it means solving a trig equation or using another named technique. Rule 5 applies only when the mark scheme gives that technique a mark of its own.
+- Domain and range of a function go to B8, unless the function is an inverse trig function (E4) or a logarithm (F3).
+- Showing that an expression equals another for all values is a trig proof (E8) only when the result is a trig identity. Using an identity to rewrite one expression stays with that identity (E5 or E6).
+- Inside a hypothesis test, the marks for stating the hypotheses and the conclusion in context are O1; the probability or test statistic marks and the bare reject or do not reject decision go to O2 or O3. Interpreting a correlation coefficient's value or range is L2; testing it is O1.
+- Modelling assumptions in mechanics (particle, light inextensible string, smooth surface, no air resistance) stay with the statement of the question they sit in.
+- Resolving vertically on a rigid body in a moments question follows the main method: if the first method shown resolves forces it is R4, if it takes moments it is S1. Flag it either way, naming the other.
+
 ## 4. Rows
 
 One row per part per content statement. If the marks of a part fall under two statements (in the same section or in different sections) write two rows. Whole marks only; the rows of a part must add up to `part_marks`.

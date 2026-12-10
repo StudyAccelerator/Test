@@ -1,0 +1,54 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,2,01,1,1,1,Content,B,B9,,1xAO2,,stretch mapping log curve to doubled version,,,
+June 2025,2,02,2,1,1,Content,E,E4,,1xAO1,,recognise graph of cosecant,,,
+June 2025,2,03,3,1,1,Content,B,B5,,1xAO2,,quadratic inequality solution set notation,,,
+June 2025,2,04,4,2,2,Content,F,F5,,2xAO1,,"solve exponential equation using logs, exact form",,,
+June 2025,2,05,5,2,2,Content,E,E1,,2xAO1,,area of a sector in radians,,,
+June 2025,2,06,6(a)(i),1,1,Content,I,I3,,1xAO1,,missing ordinate value for trapezium table,,,
+June 2025,2,06,6(a)(ii),3,3,Content,I,I3,,3xAO1,,trapezium rule with five strips,,,
+June 2025,2,06,6(b),2,1,Content,G,G1,,2xAO2,,convexity of curve from second derivative sign,Y,Home,First mark is stating the curve is convex (G1 shape of curves); alternative is all I3 since the whole part concerns trapezium error
+June 2025,2,06,6(b),2,1,Content,I,I3,,2xAO2,,trapezium rule overestimates so claim is wrong,,,
+June 2025,2,07,7(a),2,2,Content,B,B6,,"1xAO2,1xAO3",,substitute point into cubic to form linear relation,Y,Home,Pure substitution into a cubic with no calculus; alternative is G3 because the question is set up for a stationary point
+June 2025,2,07,7(b),3,1,Content,G,G2,,"1xAO1,1xAO2,1xAO3",,differentiate cubic term by term,,,
+June 2025,2,07,7(b),3,2,Content,G,G3,,"1xAO1,1xAO2,1xAO3",,set gradient zero at stationary point and substitute,Y,Detail,Differentiation of px squared and qx could instead be G2; same section
+June 2025,2,07,7(c),1,1,Content,B,B4,,1xAO1,,solve pair of linear simultaneous equations,Y,Home,Purely algebraic hence-part so B4; alternative is G3 as it continues the stationary point work
+June 2025,2,07,7(d),3,3,Content,G,G3,,"1xAO1,1xAO2,1xAO3",,find second stationary point by solving gradient equation,,,
+June 2025,2,08,8(a),1,1,Content,E,E5,,1xAO1,,recall sec squared minus tan squared identity,,,
+June 2025,2,08,8(b),4,4,Content,E,E5,,"1xAO1,2xAO2,1xAO3",,expand product and use identity to reach constant,Y,Detail,Could be E8 as a trig proof; result is a constant not an identity so kept at E5
+June 2025,2,08,8(c),1,1,Content,E,E5,,1xAO2,,values where cosine is zero so result invalid,Y,Detail,Could be E4 since sec and tan are undefined there; same section
+June 2025,2,09,9(a),1,1,Content,C,C2,,1xAO1,,centre of circle from equation,,,
+June 2025,2,09,9(b),1,1,Content,C,C2,,1xAO2,,lowest point of circle below centre,,,
+June 2025,2,09,9(c),3,3,Content,C,C2,,"1xAO1,1xAO2,1xAO3",,intersect circle with given height to find x,Y,Home,"Scheme allows substituting into the modulus line instead (B7), but the circle route is main method and no mark is for modulus"
+June 2025,2,09,9(d)(i),2,2,Content,E,E1,,"1xAO1,1xAO3",,angle at circumference using right-angled trig in radians,Y,Home,Could be C2 as circle geometry; kept E1 as the work is trig and radians
+June 2025,2,09,9(d)(ii),2,2,Content,E,E1,,"1xAO1,1xAO3",,arc length from radius and angle,,,
+June 2025,2,10,10(a),4,4,Content,G,G4,,"2xAO1,1xAO2,1xAO3",,product rule on power times log,,,
+June 2025,2,10,10(b),5,5,Content,G,G3,,"2xAO1,3xAO2",,"stationary point value of y, reject zero",Y,Home,Last reasoning mark simplifies using exponent and log laws (F4/F3); kept with the stationary point work
+June 2025,2,10,10(c),1,1,Content,G,G3,,1xAO1,,find k from given stationary point,Y,Detail,Could be F3 or B1 style index reasoning; stays with stationary point
+June 2025,2,10,10(d),3,2,Content,G,G4,,"1xAO1,1xAO2,1xAO3",,differentiate again using product rule,,,
+June 2025,2,10,10(d),3,1,Content,G,G1,,"1xAO1,1xAO2,1xAO3",,second derivative never zero so no inflection,Y,Home,Part says prove; alternative is A1 but it is a calculus argument not a general proof
+June 2025,2,11,11,1,1,Content,R,R6,,1xAO3,,coefficient of friction from friction and reaction,,,
+June 2025,2,12,12,1,1,Content,Q,Q2,,1xAO2,,displacement from area under velocity-time graph,,,
+June 2025,2,13,13(a),2,2,Content,Q,Q3,,"1xAO2,1xAO3",,constant acceleration formula to show start from rest,,,
+June 2025,2,13,13(b),1,1,Content,Q,Q3,,1xAO3,,limit of constant acceleration model,,,
+June 2025,2,14,14,4,2,Content,Q,Q5,,"3xAO1,1xAO3",,vertical speed at landing for projectile,Y,Detail,Could be Q3 as constant acceleration vertically; kept Q5 as projectile
+June 2025,2,14,14,4,2,Content,Q,Q1,,"3xAO1,1xAO3",,speed from velocity components,Y,Detail,Speed from a velocity vector is Q1 by ruling; alternative Q5
+June 2025,2,15,15(a),4,4,Content,R,R5,,"2xAO1,1xAO2,1xAO3",,"magnitude of resultant of two forces, bearings",,,
+June 2025,2,15,15(b),2,2,Content,R,R5,,"1xAO1,1xAO3",,direction of resultant relative to a force,,,
+June 2025,2,15,15(c)(i),1,1,Content,R,R4,,1xAO2,,equilibrating force equals resultant in size,Y,Detail,Could be R5 as resultant work; same section
+June 2025,2,15,15(c)(ii),1,1,Content,R,R4,,1xAO2,,equilibrating force bearing opposite resultant,Y,Detail,Could be R5 as resultant work; same section
+June 2025,2,16,16(a),4,1,Content,R,R3,,"2xAO1,2xAO3",,weight component down the slope,,,
+June 2025,2,16,16(a),4,3,Content,R,R4,,"2xAO1,2xAO3",,constant speed so forces balance along slope,Y,Detail,Could be R5 as one body resolved in two directions; same section
+June 2025,2,16,16(b),7,1,Content,R,R6,,"5xAO1,2xAO3",,friction equals coefficient times reaction,,,
+June 2025,2,16,16(b),7,3,Content,R,R3,,"5xAO1,2xAO3",,weight component and normal reaction perpendicular to slope,,,
+June 2025,2,16,16(b),7,3,Content,R,R5,,"5xAO1,2xAO3",,equation of motion along slope for one body,Y,Detail,Could be R2 for motion in a line; same section
+June 2025,2,16,16(c),1,1,Content,R,R5,,1xAO3,,assume sledge is a particle,Y,Detail,Modelling assumption; could sit with R4 or R2; same section
+June 2025,2,17,17(a)(i),1,1,Content,J,J3,,1xAO1,,vector between two position vectors,,,
+June 2025,2,17,17(a)(ii),1,1,Content,J,J2,,1xAO1,,magnitude of a 3D vector,,,
+June 2025,2,17,17(b),5,2,Content,J,J3,,"3xAO1,1xAO2,1xAO3",,subtract position vectors for other two sides,,,
+June 2025,2,17,17(b),5,2,Content,J,J2,,"3xAO1,1xAO2,1xAO3",,magnitudes of the two sides,,,
+June 2025,2,17,17(b),5,1,Content,J,J5,,"3xAO1,1xAO2,1xAO3",,conclude triangle has three different sides,Y,Detail,Could be J4 distance between points; same section
+June 2025,2,18,18(a),4,4,Content,S,S1,,"1xAO1,3xAO3",,moments about end to find support reaction,,,
+June 2025,2,18,18(b)(i),1,1,Content,S,S1,,1xAO3,,reaction falls as child nears support,,,
+June 2025,2,18,18(b)(ii),1,1,Content,S,S1,,1xAO3,,chain tension unchanged by child at support,Y,Home,Reasoned by moments about B so S1; alternative R4 by resolving vertically
+June 2025,2,19,19(a),2,2,Content,Q,Q4,,"1xAO1,1xAO3",,differentiate displacement vector to get velocity,,,
+June 2025,2,19,19(b),6,6,Content,Q,Q4,,"3xAO1,3xAO3",,integrate acceleration then match parallel velocities,Y,Home,Parallel-vectors step could be J5 but vector work in a mechanics question stays in mechanics

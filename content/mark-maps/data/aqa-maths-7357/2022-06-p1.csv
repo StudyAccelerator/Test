@@ -1,0 +1,49 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,1,01,1,1,1,Content,C,C3,,1xAO1,,parametric pair to Cartesian circle,,,
+June 2022,1,02,2,1,1,Content,D,D2,,1xAO1,,period of an alternating sequence,,,
+June 2022,1,03,3,1,1,Content,B,B9,,1xAO2,,vertical stretch of a log curve,,,
+June 2022,1,04,4,1,1,Content,G,G1,,1xAO2,,sketch of derivative from a quadratic graph,,,
+June 2022,1,05,5,3,1,Content,G,G2,,3xAO1,,differentiating a power of a bracket,Y,Detail,Could be G4 chain rule; same section
+June 2022,1,05,5,3,2,Content,G,G3,,3xAO1,,"gradient at a point, tangent equation",,,
+June 2022,1,06,6(a),2,2,Content,D,D1,,2xAO1,,first two terms of a binomial expansion,,,
+June 2022,1,06,6(b),4,3,Content,E,E2,,"1xAO1,1xAO2,2xAO3",,small angle approximations for sin and cos,Y,Home,Closing argument mark could be read as belonging with the binomial expansion (D1)
+June 2022,1,06,6(b),4,1,Content,D,D1,,"1xAO1,1xAO2,2xAO3",,reusing the expansion from part (a),,,
+June 2022,1,07,7,3,3,Content,E,E4,,3xAO1,,sketch of a shifted cotangent graph,Y,Home,Shift by a quarter turn could be read as a graph transformation (B9)
+June 2022,1,08,8(a)(i),5,5,Content,C,C1,,"3xAO3,2xAO1",,perpendicular from a point to a parallel line,,,
+June 2022,1,08,8(a)(ii),2,2,Content,C,C1,,"1xAO1,1xAO2",,"distance between two points, surd form",,,
+June 2022,1,08,8(b)(i),2,2,Content,C,C2,,"1xAO3,1xAO2",,centre of circle tangent to two parallel lines,Y,Detail,Could be C1 (lines only); same section
+June 2022,1,08,8(b)(ii),2,2,Content,C,C2,,2xAO1,,equation of the circle,,,
+June 2022,1,09,9(a),3,3,Content,D,D4,,"1xAO3,1xAO1,1xAO2",,unique x giving equal differences,,,
+June 2022,1,09,9(b)(i),1,1,Content,D,D4,,1xAO1,,first term of the sequence,,,
+June 2022,1,09,9(b)(ii),1,1,Content,D,D4,,1xAO1,,common difference,,,
+June 2022,1,09,9(c),4,4,Content,D,D4,,"2xAO1,2xAO3",,term count where arithmetic sum passes a limit,,,
+June 2022,1,10,10(a),4,3,Content,E,E1,,"1xAO1,2xAO2,1xAO3",,sector and triangle area equation,,,
+June 2022,1,10,10(a),4,1,Content,E,E6,,"1xAO1,2xAO2,1xAO3",,double angle step to reach given equation,Y,Detail,Could be E8 (proving an identity); same section
+June 2022,1,10,10(b),2,2,Content,I,I1,,"1xAO1,1xAO2",,change of sign in an interval,,,
+June 2022,1,10,10(c)(i),3,1,Content,G,G2,,3xAO1,,differentiating sin of a multiple of theta,Y,Home,Differentiation inside Newton-Raphson; alternative is I2
+June 2022,1,10,10(c)(i),3,2,Content,I,I2,,2xAO1,,two Newton-Raphson steps,,,
+June 2022,1,10,10(c)(ii),1,1,Content,I,I2,,1xAO2,,how to improve a Newton-Raphson estimate,,,
+June 2022,1,10,10(c)(iii),2,2,Content,I,I2,,2xAO2,,why a starting value fails in Newton-Raphson,Y,Home,"First mark states the derivative is zero, which could be G3 stationary point"
+June 2022,1,11,11(a),3,3,Content,B,B6,,"1xAO1,2xAO2",,factor theorem with a parameter,,,
+June 2022,1,11,11(b)(i),3,3,Content,B,B7,,"2xAO1,1xAO2",,sketch of cubic with a repeated root,Y,Detail,Could be B6 (factor theorem link); same section
+June 2022,1,11,11(b)(ii),4,4,Content,B,B3,,"1xAO1,3xAO2",,"discriminant for a repeated factor, reject one value",Y,Detail,Could be B6 (factorising the cubic); same section
+June 2022,1,12,12(a)(i),2,2,Content,D,D5,,2xAO1,,sum to infinity of a geometric series,,,
+June 2022,1,12,12(a)(ii),2,2,Content,D,D5,,"1xAO1,1xAO2",,infinite sigma sum using the series result,Y,Detail,Sigma notation (D3) is the alternative; same section
+June 2022,1,12,12(b),4,3,Content,D,D5,,"2xAO1,1xAO2,1xAO3",,infinite series with trig ratio set to a value,,,
+June 2022,1,12,12(b),4,1,Content,E,E7,,"2xAO1,1xAO2,1xAO3",,solving for the smallest positive angle,,,
+June 2022,1,13,13(a),2,2,Content,B,B11,,"1xAO1,1xAO3",,fitting a model constant from a known point,,,
+June 2022,1,13,13(b),6,3,Content,G,G5,,"3xAO1,3xAO3",,implicit differentiation of the cave curve,,,
+June 2022,1,13,13(b),6,1,Content,G,G3,,"3xAO1,3xAO3",,setting the gradient to zero for the peak,,,
+June 2022,1,13,13(b),6,2,Content,B,B11,,"3xAO1,3xAO3",,using the model to get the height and concluding,Y,Home,Finding the y value at a stationary point could be G3
+June 2022,1,13,13(c),1,1,Content,B,B11,,1xAO3,,limitation of the cave model,,,
+June 2022,1,14,14(a),3,3,Content,I,I3,,"2xAO1,1xAO3",,trapezium rule with five ordinates,,,
+June 2022,1,14,14(b),6,3,Content,H,H5,,"3xAO1,2xAO2,1xAO3",,integration by parts of a log product,,,
+June 2022,1,14,14(b),6,3,Content,H,H3,,"3xAO1,2xAO2,1xAO3",,"limits, exact area and sign below the axis",Y,Home,Closing argument needs log laws (F4)
+June 2022,1,15,15(a)(i),1,1,Content,E,E4,,1xAO1,,cosecant as reciprocal of sine,,,
+June 2022,1,15,15(a)(ii),3,3,Content,G,G4,,"1xAO1,1xAO2,1xAO3",,derivative of cosec by chain or quotient rule,Y,Home,Closing mark rests on cosec and cot identities (E4)
+June 2022,1,15,15(a)(iii),3,3,Content,E,E5,,"2xAO1,1xAO2",,cosec squared minus one identity,Y,Detail,Could be E8 (proving an identity) or E4; same section
+June 2022,1,15,15(b)(i),6,1,Content,G,G2,,"4xAO1,1xAO2,1xAO3",,derivative of cosec in the substitution,Y,Home,Differentiation inside a substitution; alternative is H5
+June 2022,1,15,15(b)(i),6,4,Content,H,H5,,"4xAO1,1xAO2,1xAO3",,trig substitution to reach the new integral,,,
+June 2022,1,15,15(b)(i),6,1,Content,E,E5,,"4xAO1,1xAO2,1xAO3",,Pythagorean identity under the root,,,
+June 2022,1,15,15(b)(ii),3,1,Content,H,H2,,"1xAO1,2xAO2",,integrating sine,Y,Detail,Standard integral versus part of the substitution (H5)
+June 2022,1,15,15(b)(ii),3,2,Content,H,H5,,"1xAO1,2xAO2",,converting back to x and finishing,,,

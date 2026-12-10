@@ -1,0 +1,46 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,1,01,1,1,1,Content,B,B6,,1xAO1,,coefficient from expanding product of polynomials,,,
+June 2024,1,02,2,1,1,Content,B,B8,,1xAO1,,inverse of an exponential function,,,
+June 2024,1,03,3,1,1,Content,B,B6,,1xAO1,,algebraic division of quadratic by linear,,,
+June 2024,1,04,4,1,1,Content,E,E4,,1xAO1,,recognise graph of inverse cosine,,,
+June 2024,1,05,5,3,3,Content,E,E7,,3xAO1,,solve squared sine equation in a range,,,
+June 2024,1,06,6,2,2,Content,G,G4,,2xAO1,,chain rule on a power of a cubic,,,
+June 2024,1,07,7,4,4,Content,B,B2,,"3xAO1,1xAO2",,rationalise surd fraction to reach given form,,,
+June 2024,1,08,8(a),3,3,Content,D,D1,,3xAO1,,first three terms of binomial expansion,,,
+June 2024,1,08,8(b),2,2,Content,D,D1,,"1xAO2,1xAO3",,equate coefficients and solve for constant,,,
+June 2024,1,09,9(a),3,3,Content,E,E2,,"2xAO1,1xAO2",,small angle approximations to give quadratic,,,
+June 2024,1,09,9(b),2,2,Content,E,E2,,"1xAO1,1xAO3",,apply small angle result to a numerical value,,,
+June 2024,1,10,10(a),2,2,Content,D,D4,,"1xAO1,1xAO3",,sum of arithmetic series from first and last terms,,,
+June 2024,1,10,10(b),4,4,Content,D,D4,,4xAO3,,arithmetic series prizes problem,Y,Detail,"Real-life setting but not framed as a model, so D4 not D6; same section either way."
+June 2024,1,11,11(a),3,3,Content,B,B7,,3xAO1,,sketch factorised cubic with labelled roots,Y,Detail,Sketching a cubic filed under graphs of functions B7; B9 not used as no transformation yet.
+June 2024,1,11,11(b),2,2,Content,B,B9,,"1xAO2,1xAO3",,sketch graph after horizontal stretch and reflection,,,
+June 2024,1,12,12(a),2,2,Content,D,D2,,2xAO1,,generate terms from recurrence,,,
+June 2024,1,12,12(b),1,1,Content,D,D2,,1xAO2,,state period of sequence,,,
+June 2024,1,12,12(c),2,2,Content,D,D3,,"1xAO2,1xAO3",,sum of periodic sequence terms in sigma notation,Y,Detail,Sigma notation D3 chosen; D2 (periodic sequence) was the alternative.
+June 2024,1,13,13(a),2,2,Content,B,B6,,"1xAO1,1xAO2",,factor theorem check on cubic,,,
+June 2024,1,13,13(b),2,2,Content,B,B6,,2xAO1,,factorise cubic into linear times quadratic,,,
+June 2024,1,13,13(c),2,2,Content,A,A1,,2xAO2,,deduction that expression always has two factors above one,Y,Home,Proof of general result by deduction so A1; B6 (use of the factorisation) was the alternative.
+June 2024,1,14,14(a),2,2,Content,I,I1,,"1xAO1,1xAO2",,change of sign to locate root,,,
+June 2024,1,14,14(b),3,2,Content,F,F5,,"2xAO1,1xAO2",,take natural log of both sides to rearrange,Y,Home,Rearrangement to iteration form could be I2; F5 and F4 chosen as the marks credit log technique.
+June 2024,1,14,14(b),3,1,Content,F,F4,,"2xAO1,1xAO2",,log power rule to bring down exponent,Y,Detail,Same section as F5 split; the final reasoned mark was given to F5. Alternative I2 as above.
+June 2024,1,14,14(c)(i),2,2,Content,I,I2,,2xAO1,,compute three iterations,,,
+June 2024,1,14,14(c)(ii),2,2,Content,I,I2,,2xAO1,,cobweb diagram showing convergence,,,
+June 2024,1,14,14(c)(iii),1,1,Content,I,I2,,1xAO2,,why iteration fails from a starting value,,,
+June 2024,1,15,15(a),4,4,Content,E,E8,,"2xAO1,1xAO2,1xAO3",,prove trig expression equals given form,Y,Detail,"Identity proof so E8 for all marks; E6 (double angle) and E5 (cosec, sec) were alternatives, same section."
+June 2024,1,15,15(b)(i),1,1,Content,E,E7,,1xAO2,,reject cosine root because cosec undefined,Y,Detail,Trig equation reasoning E7; E4 (cosec definition) was the alternative.
+June 2024,1,15,15(b)(ii),1,1,Content,E,E7,,1xAO2,,correct solutions of trig equation,,,
+June 2024,1,16,16,5,5,Content,I,I3,,"2xAO1,1xAO2,2xAO3",,trapezium rule for volume of pipe,Y,Detail,Trapezium rule I3 chosen; I4 (numerical methods in context) was the alternative.
+June 2024,1,17,17(a),2,2,Content,B,B7,,2xAO2,,range of a modulus function in set notation,Y,Detail,"Modulus function B7; B8 (functions, domain and range) was the alternative."
+June 2024,1,17,17(b),1,1,Content,B,B8,,1xAO1,,domain of a log function,Y,Home,Domain of a function filed under B8; F3 (logarithms as inverses) was the alternative.
+June 2024,1,17,17(c)(i),1,1,Content,B,B8,,1xAO1,,form a composite function,,,
+June 2024,1,17,17(c)(ii),2,2,Content,B,B8,,2xAO2,,decide whether composite has an inverse,,,
+June 2024,1,18,18(a),5,5,Content,H,H5,,"2xAO1,1xAO2,2xAO3",,integration by substitution with limits changed,,,
+June 2024,1,18,18(b),4,2,Content,H,H2,,"3xAO1,1xAO2",,integrate power terms after substitution,,,
+June 2024,1,18,18(b),4,2,Content,H,H3,,"3xAO1,1xAO2",,evaluate definite integral between limits,,,
+June 2024,1,18,18(c),2,2,Content,H,H4,,2xAO2,,why more rectangles bound the area from below,Y,Home,Area as limit of a sum H4; H3 (definite integral and areas) was the alternative.
+June 2024,1,19,19,7,3,Content,G,G5,,"2xAO1,1xAO2,4xAO3",,implicit differentiation of equation,Y,Detail,"Mixed G5, G4, G3 marks; the A1 for the derivative went with the implicit method."
+June 2024,1,19,19,7,1,Content,G,G4,,"2xAO1,1xAO2,4xAO3",,product rule for term with exponential,Y,Detail,Product rule credited as G4 by technique.
+June 2024,1,19,19,7,3,Content,G,G3,,"2xAO1,1xAO2,4xAO3",,stationary point on axis then find constant,Y,Detail,G3 chosen for use of stationary condition; fixed constant found by substitution.
+June 2024,1,20,20(a),3,3,Content,G,G6,,"1xAO2,2xAO3",,form differential equation from rate statement,,,
+June 2024,1,20,20(b),5,5,Content,H,H7,,"2xAO1,3xAO3",,solve differential equation by separating variables,,,
+June 2024,1,20,20(c),2,2,Content,F,F5,,2xAO3,,solve exponential equation for half-empty time,Y,Home,Solving exponential with logs F5; H8 (interpreting solution) or F7 (exponential model) were alternatives.

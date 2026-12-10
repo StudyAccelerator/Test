@@ -1,0 +1,54 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,3,01,1,1,1,Content,D,D1,,1xAO1,,validity range of binomial expansion,,,
+June 2022,3,02,2,1,1,Content,H,H3,,1xAO3,,choose integral giving area between curve and line,,,
+June 2022,3,03,3,1,1,Content,B,B8,,1xAO3,,solve function equal to its inverse,,,
+June 2022,3,04,4,2,2,Content,H,H2,,2xAO1,,integrate sum of power terms,,,
+June 2022,3,05,5(a),2,2,Content,E,E3,,2xAO1,,sketch sine graph with doubled frequency,,,
+June 2022,3,05,5(b),1,1,Content,E,E3,,1xAO2,,values giving exactly two solutions from graph,,,
+June 2022,3,06,6(a),2,2,Content,C,C4,,"1xAO1,1xAO3",,evaluate parametric model at end value for length,,,
+June 2022,3,06,6(b)(i),3,3,Content,G,G5,,"2xAO1,1xAO3",,gradient of parametric curve via chain rule,,,
+June 2022,3,06,6(b)(ii),4,2,Content,G,G3,,"1xAO1,3xAO3",,set gradient to zero to find turning point,Y,Home,Turning-point marks could count as part of the parametric model (C4); split by mark line.
+June 2022,3,06,6(b)(ii),4,2,Content,C,C4,,"1xAO1,3xAO3",,substitute into model and compare width with length,Y,Home,Alternative home is G3 for the whole part as a stationary point question.
+June 2022,3,07,7(a)(i),3,3,Content,F,F6,,3xAO1,,straight line equation from two points on log graph,Y,Home,Finding a line from two points could be C1 straight lines; kept with the log graph context.
+June 2022,3,07,7(a)(ii),2,1,Content,F,F4,,"1xAO2,1xAO3",,apply a law of logarithms,Y,Detail,Reasoned final mark could also be F4 rather than F6.
+June 2022,3,07,7(a)(ii),2,1,Content,F,F6,,"1xAO2,1xAO3",,conclude power law form from log relationship,Y,Detail,Could sit with F4 instead.
+June 2022,3,07,7(b),2,2,Content,F,F6,,2xAO3,,use fitted power law to estimate unknown distance,,,
+June 2022,3,08,8(a),4,1,Content,G,G2,,"2xAO1,1xAO2,1xAO3",,differentiate volume with respect to depth,Y,Detail,Remaining marks are G4 rates of change.
+June 2022,3,08,8(a),4,3,Content,G,G4,,"2xAO1,1xAO2,1xAO3",,"rate times time, solve depth, show given value",Y,Detail,Could all be G4 if differentiation is counted as part of related rates.
+June 2022,3,08,8(b),3,3,Content,G,G4,,"1xAO1,2xAO3",,chain rule for related rates of change,,,
+June 2022,3,09,9(a),2,2,Content,A,A1,,2xAO2,,prove a number is even by contradiction,,,
+June 2022,3,09,9(b),3,3,Content,A,A1,,"1xAO1,1xAO2,1xAO3",,continue contradiction to reach odd and even clash,,,
+June 2022,3,09,9(c),1,1,Content,A,A1,,1xAO2,,state conclusion about integer solutions,,,
+June 2022,3,10,10(a),1,1,Content,B,B8,,1xAO2,,value excluded from domain of rational function,,,
+June 2022,3,10,10(b),2,2,Content,B,B8,,2xAO2,,explain why function is many-to-one,,,
+June 2022,3,10,10(c)(i),2,2,Content,B,B4,,"1xAO2,1xAO3",,equate curve and line to get quadratic,Y,Detail,Could be B3 or B8; kept as curve meeting line.
+June 2022,3,10,10(c)(ii),1,1,Content,B,B3,,1xAO1,,solve quadratic exactly,,,
+June 2022,3,10,10(d),5,2,Content,G,G4,,"3xAO1,1xAO2,1xAO3",,quotient rule to differentiate rational function,,,
+June 2022,3,10,10(d),5,3,Content,G,G3,,"3xAO1,1xAO2,1xAO3",,set gradient zero and link to earlier quadratic,,,
+June 2022,3,10,10(e),2,2,Content,B,B8,,2xAO2,,range of function in set notation,,,
+June 2022,3,11,11,1,1,Content,N,N2,,1xAO1,,standard deviation from normal notation,,,
+June 2022,3,12,12,1,1,Content,L,L1,,1xAO2,,skew from box plot,,,
+June 2022,3,13,13,2,2,Content,K,K1,,2xAO2,,why large data set cannot support claim,Y,Home,Second reason about years might be L1 interpreting data.
+June 2022,3,14,14(a),2,2,Content,N,N3,,2xAO3,,conditions needed for binomial model,Y,Detail,Could be N1 binomial distribution.
+June 2022,3,14,14(b)(i),1,1,Content,N,N1,,1xAO1,,single binomial probability,,,
+June 2022,3,14,14(b)(ii),2,2,Content,N,N1,,2xAO1,,cumulative binomial probability,,,
+June 2022,3,14,14(b)(iii),2,2,Content,N,N1,,2xAO1,,upper tail binomial probability,,,
+June 2022,3,14,14(c),3,3,Content,N,N1,,"2xAO1,1xAO3",,binomial standard deviation to find probability values,,,
+June 2022,3,15,15(a),1,1,Content,K,K1,,1xAO3,,identify population,,,
+June 2022,3,15,15(b)(i),1,1,Content,K,K1,,1xAO1,,name systematic sampling,,,
+June 2022,3,15,15(b)(ii),1,1,Content,K,K1,,1xAO3,,advantage of sampling method,,,
+June 2022,3,16,16(a),3,3,Content,M,M2,,3xAO1,,complete Venn diagram from counts,,,
+June 2022,3,16,16(b)(i),1,1,Content,M,M2,,1xAO1,,probability from Venn region,,,
+June 2022,3,16,16(b)(ii),2,2,Content,M,M2,,2xAO1,,probability of at least two from Venn,,,
+June 2022,3,16,16(b)(iii),2,2,Content,M,M2,,2xAO1,,conditional probability from Venn,,,
+June 2022,3,16,16(c),2,2,Content,M,M1,,"1xAO2,1xAO3",,test independence of two events,,,
+June 2022,3,17,17,6,2,Content,O,O1,,"2xAO1,2xAO2,2xAO3",,hypotheses and contextual conclusion,,,
+June 2022,3,17,17,6,4,Content,O,O3,,"2xAO1,2xAO2,2xAO3",,normal mean test statistic and comparison,Y,Detail,The formal reject-null mark could be counted with O1 conclusion.
+June 2022,3,18,18(a),3,3,Content,N,N3,,"2xAO2,1xAO3",,judge suitability of normal model,Y,Detail,Could be N2 normal distribution.
+June 2022,3,18,18(b)(i),1,1,Content,N,N2,,1xAO1,,probability at single point is zero,,,
+June 2022,3,18,18(b)(ii),1,1,Content,N,N2,,1xAO1,,normal probability between two values,,,
+June 2022,3,18,18(b)(iii),1,1,Content,N,N2,,1xAO3,,square normal probability for two athletes,Y,Home,Multiplying independent probabilities could be M1.
+June 2022,3,18,18(c),3,3,Content,L,L3,,3xAO1,,mean and sample standard deviation from summaries,,,
+June 2022,3,18,18(d),2,2,Content,L,L3,,2xAO2,,compare averages and spread,,,
+June 2022,3,19,19,6,2,Content,O,O1,,"1xAO1,2xAO2,3xAO3",,hypotheses and contextual conclusion,,,
+June 2022,3,19,19,6,4,Content,O,O2,,"1xAO1,2xAO2,3xAO3",,binomial test probability and comparison,Y,Detail,The formal not-reject mark could be counted with O1.

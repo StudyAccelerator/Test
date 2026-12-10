@@ -1,0 +1,52 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,1,01,1,1,1,Content,D,D1,,1xAO1,,coefficient in a binomial expansion,,,
+June 2023,1,02,2,1,1,Content,G,G2,,1xAO1,,differentiate a power term,,,
+June 2023,1,03,3,1,1,Content,B,B9,,1xAO2,,horizontal stretch of a log curve,,,
+June 2023,1,04,4,1,1,Content,E,E2,,1xAO2,,small angle approximation for cosine of double angle,,,
+June 2023,1,05,5(a),3,3,Content,I,I3,,3xAO1,,trapezium rule with six ordinates,,,
+June 2023,1,05,5(b),1,1,Content,I,I3,,1xAO2,,scale the trapezium estimate to a related integral,Y,Home,Could be H3 (estimating a definite integral); kept with the trapezium rule it follows from.
+June 2023,1,06,6,5,4,Content,F,F4,,"4xAO1,1xAO2",,"combine logs, solve resulting quadratic, get the root",,,
+June 2023,1,06,6,5,1,Content,F,F3,,"4xAO1,1xAO2",,reject root because log needs positive input,Y,Detail,Could be F4 with the rest; domain of a log chosen as F3.
+June 2023,1,07,7(a),3,3,Content,B,B2,,"2xAO1,1xAO2",,combine surd fractions by rationalising,,,
+June 2023,1,07,7(b),1,1,Content,A,A1,,1xAO2,,argue the result is rational for every n,Y,Home,Could be B2 (rational and surd manipulation); chosen A1 because it asks for a general deduction for all n.
+June 2023,1,08,8,6,5,Content,H,H5,,"4xAO1,1xAO2,1xAO3",,integration by parts on x times sine,,,
+June 2023,1,08,8,6,1,Content,H,H3,,"4xAO1,1xAO2,1xAO3",,substitute limits to reach the given exact value,Y,Detail,Final limits mark could stay with H5 as part of the same method.
+June 2023,1,09,9(a)(i),1,1,Content,C,C1,,1xAO1,,midpoint of a line segment,,,
+June 2023,1,09,9(a)(ii),4,4,Content,C,C1,,"2xAO1,1xAO2,1xAO3",,perpendicular bisector equation,,,
+June 2023,1,09,9(b)(i),3,3,Content,C,C2,,"1xAO1,2xAO3",,circle through two points with centre on a line,,,
+June 2023,1,09,9(b)(ii),1,1,Content,C,C2,,1xAO2,,count axis intersections of a circle,,,
+June 2023,1,10,10(a)(i),2,2,Content,E,E3,,2xAO1,,read angle with given sine from sine graph,Y,Detail,Could be E7 (solving a trig equation); same section.
+June 2023,1,10,10(a)(ii),1,1,Content,E,E3,,1xAO1,,sine symmetry about 90 degrees,Y,Detail,Could be E5; same section.
+June 2023,1,10,10(b)(i),2,2,Content,E,E3,,"1xAO2,1xAO3",,sine of angle shifted by 180 degrees,Y,Detail,Compound angle (E6) or identities (E5) are alternatives; same section.
+June 2023,1,10,10(b)(ii),3,3,Content,E,E5,,"1xAO1,1xAO2,1xAO3",,exact cosine using the Pythagorean identity,,,
+June 2023,1,11,11(a),1,1,Content,D,D2,,1xAO1,,second term of a recurrence,,,
+June 2023,1,11,11(b)(i),3,3,Content,D,D2,,"1xAO1,1xAO2,1xAO3",,form quadratic in p from recurrence,,,
+June 2023,1,11,11(b)(ii),3,3,Content,D,D2,,"1xAO1,1xAO2,1xAO3",,pick decreasing case and find later terms,,,
+June 2023,1,11,11(c)(i),1,1,Content,D,D2,,1xAO3,,limit equation for a recurrence,,,
+June 2023,1,11,11(c)(ii),1,1,Content,D,D2,,1xAO2,,value of the limit,,,
+June 2023,1,12,12(a),1,1,Content,E,E9,,1xAO3,,initial gap between two modelled heights,,,
+June 2023,1,12,12(b),5,1,Content,E,E9,,"2xAO1,1xAO2,2xAO3",,model gap as ceiling minus floor,,,
+June 2023,1,12,12(b),5,4,Content,E,E6,,"2xAO1,1xAO2,2xAO3",,write sum of sine and cosine as single cosine,,,
+June 2023,1,12,12(c),2,2,Content,E,E9,,"1xAO1,1xAO3",,minimum gap from the fitted model,Y,Detail,Could be E6 (using the R cos form); same section.
+June 2023,1,13,13(a),1,1,Content,E,E4,,1xAO1,,domain endpoint of arccos,,,
+June 2023,1,13,13(b)(i),4,4,Content,E,E3,,"2xAO1,2xAO2",,sketch cosine and a straight line with arccos,Y,Home,Line y=x mark could be C1 or B7; kept in E3 as the part is mainly trig graphs.
+June 2023,1,13,13(b)(ii),1,1,Content,E,E4,,1xAO2,,inverse trig graphs meet on y=x,Y,Home,Could be B8 (inverse functions); chosen E4 as it concerns arccos.
+June 2023,1,13,13(c),3,1,Content,G,G2,,3xAO1,,derivative needed for Newton-Raphson,Y,Home,Could be I2 with the method; the mark is for differentiating so G2.
+June 2023,1,13,13(c),3,2,Content,I,I2,,3xAO1,,apply Newton-Raphson iterations,,,
+June 2023,1,14,14(a)(i),1,1,Content,G,G2,,1xAO1,,derivative of an exponential with base 2,,,
+June 2023,1,14,14(a)(ii),2,2,Content,H,H2,,"1xAO1,1xAO2",,integrate an exponential with base 2,,,
+June 2023,1,14,14(b)(i),2,2,Content,H,H4,,"1xAO1,1xAO2",,exact area of widest rectangle,Y,Home,Mostly indices and surds (B1 or B2); kept with the rectangle approximation.
+June 2023,1,14,14(b)(ii),3,3,Content,D,D5,,"2xAO1,1xAO2",,sum of geometric series of rectangle areas,,,
+June 2023,1,14,14(b)(iii),3,1,Content,H,H4,,"2xAO1,1xAO3",,link rectangle limit to definite integral,Y,Detail,Split between H4 and H3 is a judgement; same section.
+June 2023,1,14,14(b)(iii),3,2,Content,H,H3,,"2xAO1,1xAO3",,evaluate the definite integral exactly,,,
+June 2023,1,15,15(a),7,1,Content,G,G2,,"4xAO1,2xAO2,1xAO3",,differentiate the square term,,,
+June 2023,1,15,15(a),7,2,Content,G,G5,,"4xAO1,2xAO2,1xAO3",,implicit differentiation of y terms,,,
+June 2023,1,15,15(a),7,1,Content,G,G4,,"4xAO1,2xAO2,1xAO3",,product rule on the xy term,,,
+June 2023,1,15,15(a),7,3,Content,G,G3,,"4xAO1,2xAO2,1xAO3",,set gradient zero then eliminate x,,,
+June 2023,1,15,15(b),2,2,Content,G,G3,,2xAO1,,coordinates of the stationary point,,,
+June 2023,1,16,16(a),3,3,Content,B,B10,,3xAO1,,split fraction into partial fractions,,,
+June 2023,1,16,16(b)(i),4,4,Content,G,G6,,"1xAO2,3xAO3",,form equation for rate of change of volume,,,
+June 2023,1,16,16(b)(ii),5,3,Content,H,H7,,"2xAO1,1xAO2,2xAO3",,"separate variables and integrate, constant zero",,,
+June 2023,1,16,16(b)(ii),5,1,Content,B,B10,,"2xAO1,1xAO2,2xAO3",,write integrand as partial fractions,Y,Home,Could be H6 (integration with partial fractions); rule 5 names the technique so B10.
+June 2023,1,16,16(b)(ii),5,1,Content,H,H6,,"2xAO1,1xAO2,2xAO3",,integrate the partial fractions into logs,,,
+June 2023,1,16,16(b)(iii),2,2,Content,H,H8,,2xAO3,,time to fill from the solved model,Y,Detail,Could be H7; same section.
