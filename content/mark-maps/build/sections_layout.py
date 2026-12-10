@@ -45,6 +45,9 @@ table.stab tr.z td{color:#A7A3B8}
 .shead .cd{font-size:7.4pt;color:var(--muted);font-weight:600}
 .shead .tg{font-size:6.4pt;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--golddark);border:.25mm solid var(--gold);border-radius:1mm;padding:.2mm 1.4mm}
 .shead .tt{margin-left:auto;font-size:8.4pt;color:var(--muted)}
+table.bigq{table-layout:fixed;width:100%}
+table.bigq th:nth-child(1){width:10mm}
+table.bigq th:nth-child(2){width:28mm}
 table.bigq td{height:auto;padding:1.4mm 1.5mm;vertical-align:top;white-space:normal;font-size:7.6pt;line-height:1.25}
 table.bigq td.nm{font-size:8.2pt;font-weight:600}
 table.bigq td small{display:block;color:var(--muted);font-size:6.4pt}
@@ -287,21 +290,33 @@ def pages(cfg, topics, subs, rows, agg, T, foot, eyebrow, word):
     for tc, t in topics.items():
         if not any((y, tc) in big for y in years):
             continue
-        cells = []
+        cells, lines = [], 1
         for y in years:
             if (y, tc) in big:
                 pm, d = big[(y, tc)]
                 names = [subs[sc]["name"] for sc, _ in sorted(d.items(), key=lambda x: -x[1])]
-                cells.append(f'<td>{esc(" + ".join(names))}<small>{pm} marks</small></td>')
+                txt = " + ".join(names[:2]) + (f" + {len(names) - 2} more" if len(names) > 2 else "")
+                cells.append(f'<td>{esc(txt)}<small>{pm} marks</small></td>')
+                lines = max(lines, -(-len(txt) // 24) + 1)
             else:
                 cells.append('<td class="no">·</td>')
-        brows.append(f'<tr><td class="code">{tc}</td><td class="nm">{esc(t["name"])}</td>{"".join(cells)}</tr>')
+        brows.append((3.3 * lines + 3.0, f'<tr><td class="code">{tc}</td><td class="nm">{esc(t["name"])}</td>{"".join(cells)}</tr>'))
     if brows:
         bhead = "".join(f'<th>{y}</th>' for y in years)
-        P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "The big questions")}
-<h1>The big questions: <em>what the longest one asked</em></h1>
-<p class="lede">{esc(T.get("bigq_lede", "The longest question in each topic, year by year, and the bullet point it was about. These are the questions with the most marks riding on one answer.").format(minq=minq))}</p>
-<table class="bigq"><tr><th></th><th>Topic</th>{bhead}</tr>{"".join(brows)}</table>
+        chunks, cur, h = [], [], 0.0
+        for rh, row in brows:
+            if cur and h + rh > (196 if not chunks else 222):
+                chunks.append(cur); cur, h = [], 0.0
+            cur.append(row); h += rh
+        chunks.append(cur)
+        for i, chunk in enumerate(chunks):
+            if i == 0:
+                head = f'<h1>The big questions: <em>what the longest one asked</em></h1><p class="lede">{esc(T.get("bigq_lede", "The longest question in each topic, year by year, and the bullet point it was about. These are the questions with the most marks riding on one answer.").format(minq=minq))}</p>'
+            else:
+                head = '<h1>The big questions, <em>continued</em></h1>'
+            P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "The big questions")}
+{head}
+<table class="bigq"><tr><th></th><th>Topic</th>{bhead}</tr>{"".join(chunk)}</table>
 {foot()}</section>''')
 
     # ---- how the marks are earned (assessment objectives)

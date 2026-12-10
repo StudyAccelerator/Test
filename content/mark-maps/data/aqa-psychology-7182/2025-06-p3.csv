@@ -1,0 +1,37 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,3,01,01,4,4,Content,4.3.1,4.3.1b,,"2xAO1,2xAO2",,apply two types of determinism to groups,,,
+June 2025,3,02,02,2,2,Content,4.2.3,4.2.3.2e,4.3.1,2xAO2,,"identify skew from mean, median, mode",Y,Detail,Reading central tendency values (4.2.3.2c) is the alternative; the answer is about distribution shape.
+June 2025,3,03,03,2,2,Content,4.2.3,4.2.3.2e,4.3.1,2xAO3,,adjust test difficulty to get normal spread,Y,Detail,Could be test design (4.2.3.1h); same topic.
+June 2025,3,04,04,4,4,Content,4.2.3,4.2.3d,4.3.1,4xAO3,,analyse existing data as correlation,Y,Detail,"Points span scattergraph (4.2.3.2d), coefficients (4.2.3.2f) and tests (4.2.3.3c); treated as one correlation answer."
+June 2025,3,05,05,4,4,Content,4.3.1,4.3.1a,,"2xAO1,2xAO2",,"define cultural relativism, apply to a topic",,,
+June 2025,3,06,06,8,8,Content,4.3.1,4.3.1e,,"3xAO1,5xAO3",,discuss idiographic approach,,,
+June 2025,3,07,07,4,4,Content,4.3.2,4.3.2c,,4xAO2,,apply investment model to couple,,,
+June 2025,3,08,08,4,4,Content,4.3.2,4.3.2d,,4xAO3,,evaluate absence of gating online,,,
+June 2025,3,09,09,16,16,Content,4.3.2,4.3.2b,,"6xAO1,4xAO2,6xAO3",,discuss filter theory applied to dating profile,Y,Detail,Filter theory could sit under 4.3.2c theories of relationships; the specification lists it under attraction.
+June 2025,3,10,10,4,4,Content,4.3.3,4.3.3d,,4xAO2,,apply identification and internalisation to boy,Y,Detail,Social learning (4.3.3e) is the alternative; the specification lists identification here under psychodynamic.
+June 2025,3,11,11,4,4,Content,4.3.3,4.3.3a,,4xAO3,,evaluate sex-role stereotypes' influence,Y,Detail,Media or social learning (4.3.3e) could take some points.
+June 2025,3,12,12,16,16,Content,4.3.3,4.3.3c,,"6xAO1,4xAO2,6xAO3",,discuss gender schema theory applied to child,,,
+June 2025,3,13,13,4,4,Content,4.3.4,4.3.4b,,4xAO2,,apply Vygotsky scaffolding to parent and child,,,
+June 2025,3,14,14,4,4,Content,4.3.4,4.3.4d,,4xAO3,,evaluate perspective-taking research,,,
+June 2025,3,15,15,16,16,Content,4.3.4,4.3.4a,,"6xAO1,4xAO2,6xAO3",,discuss Piaget sensorimotor stage with babies,Y,Detail,Object permanence critique via Baillargeon (4.3.4c) is part of the discussion; main content is Piaget.
+June 2025,3,16,16,8,8,Content,4.3.5,4.3.5e,,"3xAO1,5xAO3",,describe and evaluate family therapy,,,
+June 2025,3,17,17,16,16,Content,4.3.5,4.3.5f,,"6xAO1,10xAO3",,discuss diathesis-stress model,,,
+June 2025,3,18,18,8,8,Content,4.3.6,4.3.6f,,"3xAO1,5xAO3",,describe and evaluate boundary model,,,
+June 2025,3,19,19,16,16,Content,4.3.6,4.3.6b,,"6xAO1,10xAO3",,discuss neural and hormonal control of eating,,,
+June 2025,3,20,20,8,8,Content,4.3.7,4.3.7f,,"3xAO1,5xAO3",,describe and evaluate social support,,,
+June 2025,3,21,21,16,16,Content,4.3.7,4.3.7e,,"6xAO1,10xAO3",,discuss personality type and hardiness differences,,,
+June 2025,3,22,22,1,1,Content,4.3.8,4.3.8e,,1xAO1,,consequence of desensitisation,,,
+June 2025,3,23,23,1,1,Content,4.3.8,4.3.8e,,1xAO1,,disinhibition example in games,,,
+June 2025,3,24,24,2,2,Content,4.3.8,4.3.8b,,2xAO1,,outline evolutionary explanation of aggression,,,
+June 2025,3,25,25,4,4,Content,4.3.8,4.3.8b,,4xAO3,,evaluate evolutionary explanation of aggression,,,
+June 2025,3,26,26,16,16,Content,4.3.8,4.3.8d,,"6xAO1,4xAO2,6xAO3",,"discuss situational explanation, prison case",,,
+June 2025,3,27,27,1,1,Content,4.3.9,4.3.9b,,1xAO1,,role of atavistic form,,,
+June 2025,3,28,28,1,1,Content,4.3.9,4.3.9c,,1xAO1,,Eysenck criminal personality type,,,
+June 2025,3,29,29,2,2,Content,4.3.9,4.3.9d,,2xAO1,,outline one aim of custodial sentencing,,,
+June 2025,3,30,30,4,4,Content,4.3.9,4.3.9d,,4xAO3,,evaluate custodial sentencing,,,
+June 2025,3,31,31,16,16,Content,4.3.9,4.3.9c,,"6xAO1,4xAO2,6xAO3",,"discuss moral reasoning and offending, applied",,,
+June 2025,3,32,32,1,1,Content,4.3.10,4.3.10c,,1xAO1,,cue reactivity in addiction,Y,Detail,Could be 4.3.10f (conditioning-based behaviour change) or 4.3.10b; specification places cue reactivity with nicotine.
+June 2025,3,33,33,1,1,Content,4.3.10,4.3.10c,,1xAO1,,dopamine in nicotine addiction,,,
+June 2025,3,34,34,2,2,Content,4.3.10,4.3.10b,,2xAO1,,define risk factors in addiction,,,
+June 2025,3,35,35,4,4,Content,4.3.10,4.3.10b,,4xAO3,,evaluate risk factors in addiction,,,
+June 2025,3,36,36,16,16,Content,4.3.10,4.3.10e,,"6xAO1,4xAO2,6xAO3",,"discuss CBT for addiction, applied",,,
