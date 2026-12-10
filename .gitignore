@@ -48,3 +48,4 @@ lerna-debug.log*
 
 # email engine rendered output (derived from content/email-sequences)
 scripts/email-engine/build/
+__pycache__/
