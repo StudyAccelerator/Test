@@ -9,8 +9,10 @@
    - never on the diagnostic itself, the standalone sales pages or the sign-up
      pages (a pop-up over a form costs that form its own conversions);
    - never for someone who has already started or finished the diagnostic;
-   - once per visit, and not again for 14 days after it is closed (30 after a
-     click);
+   - once per visit. A first close usually means "not now", so it may come
+     back after 3 days; a second close waits 14 days and any later one 30, so
+     a student who uses the tracker every week is not asked every week (30
+     days after a click);
    - it waits while someone is typing, waits 40 seconds on the tracker (a tool
      people are in the middle of using) and 25 on the programme pages;
    - a real dialog: focus moves in, Tab stays inside, Escape and the backdrop
@@ -49,6 +51,21 @@ function delayFor(path: string): number {
   return 8000
 }
 
+/* Days of quiet after the first, second and any later close. */
+const QUIET_DAYS = [3, 14, 30]
+
+type Seen = { until: number; closes: number }
+
+function readSeen(): Seen {
+  try {
+    const raw = JSON.parse(localStorage.getItem(SEEN_KEY) || 'null')
+    if (raw && typeof raw === 'object') {
+      return { until: Number(raw.until) || 0, closes: Number(raw.closes) || 0 }
+    }
+  } catch {}
+  return { until: 0, closes: 0 }
+}
+
 function isTyping(): boolean {
   const el = document.activeElement
   if (!el) return false
@@ -74,8 +91,7 @@ export default function DiagnosticPopup() {
     try {
       if (localStorage.getItem(DIAGNOSTIC_KEY)) return
       if (sessionStorage.getItem(SEEN_KEY)) return
-      const until = Number(localStorage.getItem(SEEN_KEY) || 0)
-      if (until && Date.now() < until) return
+      if (Date.now() < readSeen().until) return
     } catch {
       return
     }
@@ -98,16 +114,17 @@ export default function DiagnosticPopup() {
     return () => clearTimeout(timer)
   }, [pathname])
 
-  const remember = (days: number) => {
+  const remember = (days: number, closes: number) => {
     try {
-      localStorage.setItem(SEEN_KEY, String(Date.now() + days * DAY))
+      localStorage.setItem(SEEN_KEY, JSON.stringify({ until: Date.now() + days * DAY, closes }))
     } catch {}
   }
 
   const close = useCallback((how: string) => {
     setOpen(false)
-    remember(14)
-    trackPopup('popup_dismiss', { how })
+    const closes = readSeen().closes + 1
+    remember(QUIET_DAYS[Math.min(closes, QUIET_DAYS.length) - 1], closes)
+    trackPopup('popup_dismiss', { how, closes })
     returnFocusRef.current?.focus?.()
   }, [])
 
@@ -198,7 +215,7 @@ export default function DiagnosticPopup() {
           ref={primaryRef}
           href={DIAGNOSTIC_HREF}
           onClick={() => {
-            remember(30)
+            remember(30, readSeen().closes)
             trackPopup('popup_click')
           }}
           className="mt-5 sm:mt-6 flex w-full justify-center items-center rounded-full bg-brand-purple text-brand-cream px-8 py-4 text-lg font-bold shadow-[inset_0_-8px_10px_rgba(255,255,255,.12),0_12px_28px_rgba(46,37,87,.3)] hover:bg-brand-purple-light hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-gold transition-all"
