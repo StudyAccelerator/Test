@@ -237,7 +237,7 @@ const BlogFooter = () => (
   <footer className="bg-brand-purple text-brand-cream py-10 px-8 mt-20">
     <div className="max-w-3xl mx-auto text-center space-y-4">
       <p className="font-serif text-2xl text-brand-gold">A-Level Accelerators</p>
-      <div className="flex gap-8 justify-center text-sm">
+      <div className="flex flex-wrap gap-x-8 gap-y-2 justify-center text-sm">
         <a href="/" className="text-brand-gold hover:text-white transition">Courses</a>
         <a href="/blog/" className="text-brand-gold hover:text-white transition">Blog</a>
         <a href="/revision-diagnostic/" className="text-brand-gold hover:text-white transition">Free Revision Diagnostic</a>

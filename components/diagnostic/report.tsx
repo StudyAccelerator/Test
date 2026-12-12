@@ -206,8 +206,8 @@ function CallbackCard({
         <>
           <p className={`mt-3 text-[15px] leading-relaxed ${body}`}>
             {isParent
-              ? <>He&apos;ll ring you, go through these results and build {child} a custom revision plan. Free, no pitch, no obligation. When works best?</>
-              : <>He&apos;ll ring you, go through these results and build you a custom revision plan. Free, no pitch, no obligation. When works best?</>}
+              ? <>He&apos;ll ring you, go through these results and build {child} a custom revision plan. It&apos;s free. When works best?</>
+              : <>He&apos;ll ring you, go through these results and build you a custom revision plan. It&apos;s free. When works best?</>}
           </p>
           <div className="mt-4 flex flex-wrap gap-2" role="radiogroup" aria-label="Best time for the call">
             {CALL_TIMES.map((t) => (
@@ -432,9 +432,10 @@ export default function Report({ diagnosis, answers, firstName, taker, childName
   /* Section 02 sells the free strategy call, not a programme (Waleed's call,
      7 October 2026): nobody buys £300 a month off a web page, the sales-call
      notes show the calls do the convincing, and a self-booked slot means he
-     is not ringing every lead by hand. The programme matched to the diagnosis
-     survives as a text link, and the callback card stays as the smaller door
-     for people who would rather be rung. */
+     is not ringing every lead by hand. Since 12 December 2026 (his ruling) the
+     report names no programme at all: the call is the only offer, the
+     programme is sold on the call, and the callback card stays as the smaller
+     door for people who would rather be rung. */
   const callCta = isParent && child ? `Book ${child}'s free strategy call` : 'Book my free strategy call'
   const routeSection = (
     <section id="route" className="px-5 sm:px-6 py-14 md:py-20 bg-[#241d47] relative overflow-hidden scroll-mt-4">
@@ -481,11 +482,11 @@ export default function Report({ diagnosis, answers, firstName, taker, childName
               30 minutes · on Zoom · with Dr Waleed himself
             </span>
           </div>
-          <h3 className="mt-4 font-serif font-bold text-3xl md:text-4xl text-brand-purple">Your free strategy call</h3>
+          <h3 className="mt-4 font-serif font-bold text-3xl md:text-4xl text-brand-purple">Your free academic strategy call</h3>
           <p className="mt-2 font-serif italic text-lg text-brand-gold leading-snug">
             {isParent
-              ? <>I read {child}&apos;s results with you, then build the plan from them.</>
-              : <>I read your results with you, then build the plan from them.</>}
+              ? <>I read {child}&apos;s results with you, then build their A-level strategy plan from them.</>
+              : <>I read your results with you, then build your A-level strategy plan from them.</>}
           </p>
           <ul className="mt-5 space-y-3 text-[15px] text-brand-text/80">
             {[
@@ -551,19 +552,31 @@ export default function Report({ diagnosis, answers, firstName, taker, childName
           </div>
         </motion.div>
 
-        <p className="mt-6 text-sm text-brand-cream/65 leading-relaxed max-w-2xl">
-          {isParent
-            ? <>Want to read about the programme first? {routing.primary.name} is the one matched to {child}&apos;s diagnosis. </>
-            : <>Want to read about the programme first? {routing.primary.name} is the one matched to your diagnosis. </>}
-          <a
-            href={routing.primary.href}
-            onClick={trackRoute('route_section', 'programme')}
-            className="underline underline-offset-4 text-brand-cream/85 hover:text-brand-gold transition"
-          >
-            See how it works
-          </a>
-          . {routing.secondaryLine}
-        </p>
+        <ol className="mt-7 grid gap-3 sm:grid-cols-3">
+          {[
+            ['1', 'Pick a time', 'Choose the slot that suits you. It takes about a minute.'],
+            [
+              '2',
+              isParent ? `I read ${child}'s results` : 'I read your results',
+              'Before we speak, so the 30 minutes go on the plan and not on the basics.',
+            ],
+            [
+              '3',
+              isParent ? `${child} leaves with the plan` : 'You leave with the plan',
+              "What to fix first, in what order, and what to stop doing. It's free.",
+            ],
+          ].map(([n, title, detail]) => (
+            <li key={n} className="rounded-2xl border border-brand-cream/15 bg-brand-cream/[0.06] px-4 py-4">
+              <p className="flex items-center gap-2.5 font-serif font-bold text-brand-cream">
+                <span aria-hidden="true" className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-brand-gold text-brand-purple text-xs font-bold">
+                  {n}
+                </span>
+                {title}
+              </p>
+              <p className="mt-1.5 text-sm text-brand-cream/70 leading-relaxed">{detail}</p>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   )
@@ -1064,13 +1077,6 @@ export default function Report({ diagnosis, answers, firstName, taker, childName
             >
               {callCta}
               <span aria-hidden="true" className="ml-2">→</span>
-            </a>
-            <a
-              href={routing.primary.href}
-              onClick={trackRoute('closing_band', 'programme')}
-              className="inline-flex justify-center items-center rounded-full border-2 border-brand-cream/25 text-brand-cream px-8 py-4 font-semibold hover:border-brand-gold hover:text-brand-gold transition-all"
-            >
-              See the {routing.primary.name}
             </a>
           </div>
           <p className="mt-5 text-sm text-brand-cream/55">

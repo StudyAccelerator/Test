@@ -41,6 +41,17 @@ export function trackFunnel(step: FunnelStep, params: Record<string, string | nu
   w.gtag?.('event', step, { variant, hero, ...params })
 }
 
+/* Site-wide diagnostic pop-up (12 December 2026). Three plain GA4 events so
+   the pop-up can be judged on its own numbers: how often it showed, how often
+   it was clicked, how often it was closed. `page` is the path it showed on. */
+export type PopupEvent = 'popup_shown' | 'popup_click' | 'popup_dismiss'
+
+export function trackPopup(event: PopupEvent, params: Record<string, string | number> = {}): void {
+  if (typeof window === 'undefined') return
+  const w = window as typeof window & { gtag?: TrackFn }
+  w.gtag?.('event', event, { page: window.location.pathname, ...params })
+}
+
 export function trackLead(): void {
   if (typeof window === 'undefined') return
   const w = window as typeof window & { fbq?: TrackFn; gtag?: TrackFn }
@@ -77,20 +88,43 @@ export function captureAttribution(): void {
     const ad = [qs.get('utm_content') || '', qs.get('utm_term') || ''].filter(Boolean).join(' / ')
     const fbclid = qs.has('fbclid')
     const gclid = qs.has('gclid')
+    /* src: an on-site door into the diagnostic (the site-wide pop-up sends
+       ?src=popup, 12 December 2026). It is a label, never a paid touch, so it
+       is added to whatever first touch is already stored instead of replacing
+       it: a lead then reads "google / organic (blog; src=popup)". */
+    const src = (qs.get('src') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 20)
     let refHost = ''
     try {
       refHost = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''
     } catch {}
     const paidTouch = Boolean(utmSource || utmMedium || campaign || ad || fbclid || gclid)
     const existing = localStorage.getItem(ATTRIBUTION_KEY)
-    if (existing && !paidTouch) return
+    if (existing && !paidTouch) {
+      if (src) {
+        try {
+          const a = JSON.parse(existing)
+          const flag = `src=${src}`
+          const ref = String(a.referrer || '')
+          if (!ref.includes(flag)) {
+            a.referrer = ref ? `${ref}; ${flag}` : flag
+            localStorage.setItem(ATTRIBUTION_KEY, JSON.stringify(a))
+          }
+        } catch {}
+      }
+      return
+    }
+    /* A click from one page of this site to another is not a referral. */
+    const ownHost = window.location.hostname.replace(/^www\./, '')
+    if (refHost === ownHost) refHost = ''
     let source = 'direct'
     if (utmSource || utmMedium) source = `${utmSource || '?'} / ${utmMedium || '?'}`
     else if (fbclid) source = 'facebook (click id, no utm)'
     else if (gclid) source = 'google ads (click id, no utm)'
     else if (refHost) source = `referral: ${refHost}`
+    else if (src === 'popup') source = 'site pop-up'
     const flags = []
     if (refHost) flags.push(refHost)
+    if (src) flags.push(`src=${src}`)
     if (qs.get('start') === '1') flags.push('start=1')
     if (qs.get('h')) flags.push(`h=${qs.get('h')}`)
     if (qs.get('for')) flags.push(`for=${qs.get('for')}`)

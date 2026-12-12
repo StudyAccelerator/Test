@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { Analytics } from "@vercel/analytics/next"
 import MetaPixel from "@/components/meta-pixel"
 import GoogleAnalytics from "@/components/google-analytics"
+import DiagnosticPopup from "@/components/diagnostic-popup"
 import "./globals.css"
 
 const SITE_URL = "https://alevelaccelerators.com"
@@ -104,6 +105,7 @@ export default function RootLayout({
       </head>
       <body>
         {children}
+        <DiagnosticPopup />
         <Analytics />
         <GoogleAnalytics />
         <MetaPixel />
