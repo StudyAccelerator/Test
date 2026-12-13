@@ -2,21 +2,21 @@
 
 Send: on Waleed's go (campaign to the workshop group, excluding paid members)
 Subject A: {$name}, Your Free 1:1 Strategy Call With Me
-Subject B: {$name}, Let's Build Your Plan For Mocks
-Preheader: 20 to 30 minutes on Zoom, your subjects, and a clear plan up to your mocks. A thank you for signing up to the workshop.
+Subject B: {$name}, Let's Build Your Christmas Holiday Plan
+Preheader: 30 minutes on Zoom, your subjects, and a clear plan for the holidays and your mocks. A thank you for signing up to the workshop.
 Goal: book free academic strategy calls from the whole workshop list, whether they joined live or not (Waleed, 19 November 2026). The call is the reward for signing up; the Top 1% Academy is deliberately NOT mentioned (his instruction: the call is where it gets offered). No review ask here: a review is never a condition of the call (Trustpilot's rules and the UK's 2025 rules on incentivised reviews), it is asked for afterwards.
 Links: 2 (the booking link in body and PS)
-Written: 19 November 2026
+Written: 19 November 2026, refreshed 13 December 2026 for the Christmas holidays (sent alongside Waleed's WhatsApp outreach)
 
 ---
 
 Hey {$name},
 
-You're nearly at the end of your first term, and mocks are coming up, either just before Christmas or just after.
+You're almost at the Christmas holidays, and for most of you, mocks are coming up in the new year.
 
-That makes this a good moment to check your hours are going to the right places.
+The holidays are the biggest block of free time you'll get before then, so it's worth making sure those hours go to the right places.
 
-I see the same thing every year. A student works hard right up to Christmas, sits the mocks, and the grade doesn't match the effort.
+I see the same thing every year. A student works hard all through the holidays, sits the mocks, and the grade doesn't match the effort.
 
 It's almost never down to ability. It's that nobody has sat down with them and worked out what to fix first.
 
@@ -24,7 +24,7 @@ As a doctor, I'd never start treatment before I'd examined the patient. Your rev
 
 So as a thank you for signing up to the Academic Accelerator Workshop and taking your grades seriously, I'd love to offer you a completely free academic strategy call.
 
-It's 20 to 30 minutes with me on Zoom, and you leave with three things.
+It's 30 minutes with me on Zoom, and you leave with three things.
 
 **1. Where your marks are going**
 We work out which of the four tiers is costing you the most: knowledge, recall, application or exam technique.
@@ -32,8 +32,8 @@ We work out which of the four tiers is costing you the most: knowledge, recall, 
 **2. What to fix first**
 We go through your subjects and put your red topics in order, so you know what comes first.
 
-**3. Your plan up to mocks**
-You leave with a clear plan for the rest of this term, built around your subjects and your week.
+**3. Your plan for the holidays**
+You leave with a clear plan for the Christmas holidays and the run up to your mocks, built around your subjects and your week.
 
 I keep a small number of these each week for students keen to get top grades this year. All I ask in return is that you keep me updated on the improvements you see :)
 
