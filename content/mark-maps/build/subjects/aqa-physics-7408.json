@@ -1,0 +1,729 @@
+{
+ "key": "aqa-physics-7408",
+ "board": "AQA",
+ "subject": "Physics",
+ "spec_code": "7408",
+ "title": "AQA A-level Physics",
+ "spec_label": "AQA A-level Physics (7408)",
+ "edition": "December 2026",
+ "file_stem": "Mark-Maps-AQA-Physics",
+ "modules": {
+  "3.1": "Measurements and their errors",
+  "3.2": "Particles and radiation",
+  "3.3": "Waves",
+  "3.4": "Mechanics and materials",
+  "3.5": "Electricity",
+  "3.6": "Further mechanics and thermal physics",
+  "3.7": "Fields and their consequences",
+  "3.8": "Nuclear physics"
+ },
+ "topics": [
+  {
+   "code": "3.1.1",
+   "name": "SI units and prefixes",
+   "spec": "SI units and prefixes",
+   "module": "3.1"
+  },
+  {
+   "code": "3.1.2",
+   "name": "Limitation of physical measurements",
+   "spec": "Limitation of physical measurements",
+   "module": "3.1"
+  },
+  {
+   "code": "3.1.3",
+   "name": "Estimation of physical quantities",
+   "spec": "Estimation of physical quantities",
+   "module": "3.1"
+  },
+  {
+   "code": "3.2.1",
+   "name": "Particles",
+   "spec": "Particles",
+   "module": "3.2",
+   "subs": [
+    {
+     "code": "3.2.1.1",
+     "name": "Constituents of the atom",
+     "spec": "Constituents of the atom"
+    },
+    {
+     "code": "3.2.1.2",
+     "name": "Stable and unstable nuclei",
+     "spec": "Stable and unstable nuclei"
+    },
+    {
+     "code": "3.2.1.3",
+     "name": "Particles, antiparticles and photons",
+     "spec": "Particles, antiparticles and photons"
+    },
+    {
+     "code": "3.2.1.4",
+     "name": "Particle interactions",
+     "spec": "Particle interactions"
+    },
+    {
+     "code": "3.2.1.5",
+     "name": "Classification of particles",
+     "spec": "Classification of particles"
+    },
+    {
+     "code": "3.2.1.6",
+     "name": "Quarks and antiquarks",
+     "spec": "Quarks and antiquarks"
+    },
+    {
+     "code": "3.2.1.7",
+     "name": "Applications of conservation laws",
+     "spec": "Applications of conservation laws"
+    }
+   ]
+  },
+  {
+   "code": "3.2.2",
+   "name": "EM radiation and quantum phenomena",
+   "spec": "EM radiation and quantum phenomena",
+   "module": "3.2",
+   "subs": [
+    {
+     "code": "3.2.2.1",
+     "name": "Photoelectric effect",
+     "spec": "Photoelectric effect"
+    },
+    {
+     "code": "3.2.2.2",
+     "name": "Collisions of electrons with atoms",
+     "spec": "Collisions of electrons with atoms"
+    },
+    {
+     "code": "3.2.2.3",
+     "name": "Energy levels and photon emission",
+     "spec": "Energy levels and photon emission"
+    },
+    {
+     "code": "3.2.2.4",
+     "name": "Wave-particle duality",
+     "spec": "Wave-particle duality"
+    }
+   ]
+  },
+  {
+   "code": "3.3.1",
+   "name": "Progressive and stationary waves",
+   "spec": "Progressive and stationary waves",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.1.1",
+     "name": "Progressive waves",
+     "spec": "Progressive waves"
+    },
+    {
+     "code": "3.3.1.2",
+     "name": "Longitudinal and transverse waves",
+     "spec": "Longitudinal and transverse waves"
+    },
+    {
+     "code": "3.3.1.3",
+     "name": "Superposition and stationary waves",
+     "spec": "Superposition and stationary waves"
+    }
+   ]
+  },
+  {
+   "code": "3.3.2",
+   "name": "Refraction, diffraction and interference",
+   "spec": "Refraction, diffraction and interference",
+   "module": "3.3",
+   "subs": [
+    {
+     "code": "3.3.2.1",
+     "name": "Interference",
+     "spec": "Interference"
+    },
+    {
+     "code": "3.3.2.2",
+     "name": "Diffraction",
+     "spec": "Diffraction"
+    },
+    {
+     "code": "3.3.2.3",
+     "name": "Refraction at a plane surface",
+     "spec": "Refraction at a plane surface"
+    }
+   ]
+  },
+  {
+   "code": "3.4.1",
+   "name": "Force, energy and momentum",
+   "spec": "Force, energy and momentum",
+   "module": "3.4",
+   "subs": [
+    {
+     "code": "3.4.1.1",
+     "name": "Scalars and vectors",
+     "spec": "Scalars and vectors"
+    },
+    {
+     "code": "3.4.1.2",
+     "name": "Moments",
+     "spec": "Moments"
+    },
+    {
+     "code": "3.4.1.3",
+     "name": "Motion along a straight line",
+     "spec": "Motion along a straight line"
+    },
+    {
+     "code": "3.4.1.4",
+     "name": "Projectile motion",
+     "spec": "Projectile motion"
+    },
+    {
+     "code": "3.4.1.5",
+     "name": "Newton's laws of motion",
+     "spec": "Newton's laws of motion"
+    },
+    {
+     "code": "3.4.1.6",
+     "name": "Momentum",
+     "spec": "Momentum"
+    },
+    {
+     "code": "3.4.1.7",
+     "name": "Work, energy and power",
+     "spec": "Work, energy and power"
+    },
+    {
+     "code": "3.4.1.8",
+     "name": "Conservation of energy",
+     "spec": "Conservation of energy"
+    }
+   ]
+  },
+  {
+   "code": "3.4.2",
+   "name": "Materials",
+   "spec": "Materials",
+   "module": "3.4",
+   "subs": [
+    {
+     "code": "3.4.2.1",
+     "name": "Bulk properties of solids",
+     "spec": "Bulk properties of solids"
+    },
+    {
+     "code": "3.4.2.2",
+     "name": "The Young modulus",
+     "spec": "The Young modulus"
+    }
+   ]
+  },
+  {
+   "code": "3.5.1",
+   "name": "Current electricity",
+   "spec": "Current electricity",
+   "module": "3.5",
+   "subs": [
+    {
+     "code": "3.5.1.1",
+     "name": "Basics of electricity",
+     "spec": "Basics of electricity"
+    },
+    {
+     "code": "3.5.1.2",
+     "name": "Current-voltage characteristics",
+     "spec": "Current-voltage characteristics"
+    },
+    {
+     "code": "3.5.1.3",
+     "name": "Resistivity",
+     "spec": "Resistivity"
+    },
+    {
+     "code": "3.5.1.4",
+     "name": "Circuits",
+     "spec": "Circuits"
+    },
+    {
+     "code": "3.5.1.5",
+     "name": "Potential divider",
+     "spec": "Potential divider"
+    },
+    {
+     "code": "3.5.1.6",
+     "name": "EMF and internal resistance",
+     "spec": "EMF and internal resistance"
+    }
+   ]
+  },
+  {
+   "code": "3.6.1",
+   "name": "Periodic motion",
+   "spec": "Periodic motion",
+   "module": "3.6",
+   "subs": [
+    {
+     "code": "3.6.1.1",
+     "name": "Circular motion",
+     "spec": "Circular motion"
+    },
+    {
+     "code": "3.6.1.2",
+     "name": "Simple harmonic motion",
+     "spec": "Simple harmonic motion"
+    },
+    {
+     "code": "3.6.1.3",
+     "name": "Simple harmonic systems",
+     "spec": "Simple harmonic systems"
+    },
+    {
+     "code": "3.6.1.4",
+     "name": "Forced vibrations and resonance",
+     "spec": "Forced vibrations and resonance"
+    }
+   ]
+  },
+  {
+   "code": "3.6.2",
+   "name": "Thermal physics",
+   "spec": "Thermal physics",
+   "module": "3.6",
+   "subs": [
+    {
+     "code": "3.6.2.1",
+     "name": "Thermal energy transfer",
+     "spec": "Thermal energy transfer"
+    },
+    {
+     "code": "3.6.2.2",
+     "name": "Ideal gases",
+     "spec": "Ideal gases"
+    },
+    {
+     "code": "3.6.2.3",
+     "name": "Molecular kinetic theory",
+     "spec": "Molecular kinetic theory"
+    }
+   ]
+  },
+  {
+   "code": "3.7.1",
+   "name": "Fields",
+   "spec": "Fields",
+   "module": "3.7"
+  },
+  {
+   "code": "3.7.2",
+   "name": "Gravitational fields",
+   "spec": "Gravitational fields",
+   "module": "3.7",
+   "subs": [
+    {
+     "code": "3.7.2.1",
+     "name": "Newton's law",
+     "spec": "Newton's law"
+    },
+    {
+     "code": "3.7.2.2",
+     "name": "Gravitational field strength",
+     "spec": "Gravitational field strength"
+    },
+    {
+     "code": "3.7.2.3",
+     "name": "Gravitational potential",
+     "spec": "Gravitational potential"
+    },
+    {
+     "code": "3.7.2.4",
+     "name": "Orbits of planets and satellites",
+     "spec": "Orbits of planets and satellites"
+    }
+   ]
+  },
+  {
+   "code": "3.7.3",
+   "name": "Electric fields",
+   "spec": "Electric fields",
+   "module": "3.7",
+   "subs": [
+    {
+     "code": "3.7.3.1",
+     "name": "Coulomb's law",
+     "spec": "Coulomb's law"
+    },
+    {
+     "code": "3.7.3.2",
+     "name": "Electric field strength",
+     "spec": "Electric field strength"
+    },
+    {
+     "code": "3.7.3.3",
+     "name": "Electric potential",
+     "spec": "Electric potential"
+    }
+   ]
+  },
+  {
+   "code": "3.7.4",
+   "name": "Capacitance",
+   "spec": "Capacitance",
+   "module": "3.7",
+   "subs": [
+    {
+     "code": "3.7.4.1",
+     "name": "Capacitance",
+     "spec": "Capacitance"
+    },
+    {
+     "code": "3.7.4.2",
+     "name": "Parallel plate capacitor",
+     "spec": "Parallel plate capacitor"
+    },
+    {
+     "code": "3.7.4.3",
+     "name": "Energy stored by a capacitor",
+     "spec": "Energy stored by a capacitor"
+    },
+    {
+     "code": "3.7.4.4",
+     "name": "Charge and discharge",
+     "spec": "Charge and discharge"
+    }
+   ]
+  },
+  {
+   "code": "3.7.5",
+   "name": "Magnetic fields",
+   "spec": "Magnetic fields",
+   "module": "3.7",
+   "subs": [
+    {
+     "code": "3.7.5.1",
+     "name": "Magnetic flux density",
+     "spec": "Magnetic flux density"
+    },
+    {
+     "code": "3.7.5.2",
+     "name": "Moving charges in a field",
+     "spec": "Moving charges in a field"
+    },
+    {
+     "code": "3.7.5.3",
+     "name": "Flux and flux linkage",
+     "spec": "Flux and flux linkage"
+    },
+    {
+     "code": "3.7.5.4",
+     "name": "Electromagnetic induction",
+     "spec": "Electromagnetic induction"
+    },
+    {
+     "code": "3.7.5.5",
+     "name": "Alternating currents",
+     "spec": "Alternating currents"
+    },
+    {
+     "code": "3.7.5.6",
+     "name": "Transformers",
+     "spec": "Transformers"
+    }
+   ]
+  },
+  {
+   "code": "3.8.1",
+   "name": "Radioactivity",
+   "spec": "Radioactivity",
+   "module": "3.8",
+   "subs": [
+    {
+     "code": "3.8.1.1",
+     "name": "Rutherford scattering",
+     "spec": "Rutherford scattering"
+    },
+    {
+     "code": "3.8.1.2",
+     "name": "Alpha, beta and gamma radiation",
+     "spec": "Alpha, beta and gamma radiation"
+    },
+    {
+     "code": "3.8.1.3",
+     "name": "Radioactive decay",
+     "spec": "Radioactive decay"
+    },
+    {
+     "code": "3.8.1.4",
+     "name": "Nuclear instability",
+     "spec": "Nuclear instability"
+    },
+    {
+     "code": "3.8.1.5",
+     "name": "Nuclear radius",
+     "spec": "Nuclear radius"
+    },
+    {
+     "code": "3.8.1.6",
+     "name": "Mass and energy",
+     "spec": "Mass and energy"
+    },
+    {
+     "code": "3.8.1.7",
+     "name": "Induced fission",
+     "spec": "Induced fission"
+    },
+    {
+     "code": "3.8.1.8",
+     "name": "Safety aspects",
+     "spec": "Safety aspects"
+    }
+   ]
+  }
+ ],
+ "special": [
+  {
+   "code": "PS",
+   "name": "Practical skills",
+   "type": "Practical",
+   "context": true,
+   "skill": true,
+   "short": "practical"
+  }
+ ],
+ "topic_mark_types": [
+  "Knowledge",
+  "Calculation",
+  "Maths"
+ ],
+ "aos": [
+  "AO1",
+  "AO2",
+  "AO3"
+ ],
+ "emphasis": {
+  "types": [
+   "Calculation",
+   "Maths"
+  ],
+  "legend": "Calculation and maths marks inside the topic",
+  "short": "Calculation and maths"
+ },
+ "type_tile": {
+  "type": [
+   "Calculation",
+   "Maths"
+  ],
+  "label": "Calculation and maths marks",
+  "note": "Counted inside the topic bars above, under the topic the question was set in."
+ },
+ "xlsx_type_col": {
+  "type": [
+   "Calculation",
+   "Maths"
+  ],
+  "label": "Calculation and maths marks within it"
+ },
+ "paper_types": {
+  "1": {
+   "total": 85,
+   "covers": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6.1"
+   ],
+   "covers_label": "sections 3.1 to 3.5 and periodic motion"
+  },
+  "2": {
+   "total": 85,
+   "covers": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8"
+   ],
+   "covers_label": "thermal physics, fields and nuclear physics, assuming everything in Paper 1"
+  },
+  "3A": {
+   "total": 45,
+   "covers": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8"
+   ],
+   "covers_label": "practical skills and data analysis across the whole specification",
+   "open": true,
+   "label": "Paper 3 Section A"
+  }
+ },
+ "papers": [
+  {
+   "file": "2022-06-p1.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "1",
+   "qp": "AQA-74081-QP-JUN22.PDF",
+   "ms": "AQA-74081-MS-JUN22.PDF"
+  },
+  {
+   "file": "2022-06-p2.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "2",
+   "qp": "AQA-74082-QP-JUN22.PDF",
+   "ms": "AQA-74082-MS-JUN22.PDF"
+  },
+  {
+   "file": "2022-06-p3a.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "3A",
+   "qp": "AQA-74083A-QP-JUN22.PDF",
+   "ms": "AQA-74083A-MS-JUN22.PDF"
+  },
+  {
+   "file": "2023-06-p1.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "1",
+   "qp": "AQA-74081-QP-JUN23.PDF",
+   "ms": "AQA-74081-MS-JUN23.PDF"
+  },
+  {
+   "file": "2023-06-p2.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "2",
+   "qp": "AQA-74082-QP-JUN23.PDF",
+   "ms": "AQA-74082-MS-JUN23.PDF"
+  },
+  {
+   "file": "2023-06-p3a.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "3A",
+   "qp": "AQA-74083A-QP-JUN23.PDF",
+   "ms": "AQA-74083A-MS-JUN23.PDF"
+  },
+  {
+   "file": "2024-06-p1.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "1",
+   "qp": "AQA-74081-QP-JUN24.PDF",
+   "ms": "AQA-74081-MS-JUN24.PDF"
+  },
+  {
+   "file": "2024-06-p2.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "2",
+   "qp": "AQA-74082-QP-JUN24.PDF",
+   "ms": "AQA-74082-MS-JUN24.PDF"
+  },
+  {
+   "file": "2024-06-p3a.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "3A",
+   "qp": "AQA-74083A-QP-JUN24.PDF",
+   "ms": "AQA-74083A-MS-JUN24.PDF"
+  },
+  {
+   "file": "2025-06-p1.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "1",
+   "qp": "AQA-74081-QP-JUN25.PDF",
+   "ms": "AQA-74081-MS-JUN25.PDF"
+  },
+  {
+   "file": "2025-06-p2.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "2",
+   "qp": "AQA-74082-QP-JUN25.PDF",
+   "ms": "AQA-74082-MS-JUN25.PDF"
+  },
+  {
+   "file": "2025-06-p3a.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "3A",
+   "qp": "AQA-74083A-QP-JUN25.PDF",
+   "ms": "AQA-74083A-MS-JUN25.PDF"
+  }
+ ],
+ "blocked": [
+  {
+   "series": "June 2026",
+   "paper": "1, 2, 3",
+   "reason": "Not on AQA's public assessment resources page in December 2026."
+  }
+ ],
+ "source_note": "Question papers and mark schemes downloaded from AQA's public assessment resources page for A-level Physics 7408 (aqa.org.uk), December 2026.",
+ "method_rules": [
+  [
+   "Only papers we could open",
+   "Every paper and mark scheme here was downloaded from {board}'s own website. A paper we could not open is not in the map. Nothing is estimated."
+  ],
+  [
+   "One home per mark",
+   "Every mark on a paper is given exactly one home, so each map adds up to the paper total. Check it: the bars on a Paper 1 map add up to 85."
+  ],
+  [
+   "The home is a spec section",
+   "A mark goes to the specification section its marking point belongs to, using the board's own numbering (3.7.4 is capacitance). That is the same list your RAG sheet is built from."
+  ],
+  [
+   "Calculations stay with their topic",
+   "A calculation is filed under the section the physics comes from: a capacitor discharge under capacitance, a projectile range under projectile motion. Calculation and maths marks are shaded teal on every bar, so you can see how much of a topic is maths."
+  ],
+  [
+   "Uncertainties and graphs too",
+   "Uncertainties, significant figures and units are taught in 3.1 and filed there when that is what the mark is for. Plotting and reading a graph is filed under the topic the experiment is about, shaded teal."
+  ],
+  [
+   "Practical skills is its own row",
+   "A mark earned by knowing how to carry out, design or improve an experiment goes to Practical skills: apparatus, method steps and the reasons for them, safety, sources of error. Paper 3 Section A is mostly this row and 3.1."
+  ],
+  [
+   "Synoptic questions are split",
+   "When one question draws on more than one section, its marks are split by mark-scheme point. When the mark scheme lists more points than marks, the marks are shared in proportion to the points each section has, in whole marks."
+  ],
+  [
+   "Multiple choice counts too",
+   "Each multiple-choice question on Papers 1 and 2 is one mark, filed under the section it tests."
+  ],
+  [
+   "Paper 3 Section B is in its own map",
+   "You answer one of five options in Paper 3 Section B (35 marks). Those are mapped in the separate Physics options PDF, so this map covers the 215 marks every student sits."
+  ],
+  [
+   "Our own tallies only",
+   "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."
+  ]
+ ],
+ "texts": {
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a specification section or Practical skills. Calculation and maths marks sit inside their topic.",
+  "xlsx_mark_type": "Mark type: Knowledge (recall, explain or apply physics), Calculation (a calculation, filed under the section the physics comes from), Maths (graph work, filed under the section the question was set in), Practical.",
+  "xlsx_mark_type_note": "Knowledge versus Calculation never changes a mark's home, so the maps do not depend on it.",
+  "skill_tile_label": "Practical marks",
+  "skill_tile_note": "Experiment method and design, not a topic.",
+  "ao_tile": "The mark scheme's own split: knowing it, applying it, analysing and evaluating.",
+  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is sections 3.1 to 3.6.1, Paper 2 is 3.6.2 to 3.8 but can use anything, Paper 3 Section A is everything). Gold bars are skill rows, not topics. The teal end of a bar is the calculation and maths marks inside that topic.",
+  "modules_lede": "The same {grand} marks grouped by the {n} sections of the specification, with the practical skills row alongside.",
+  "ao_note": "The mark schemes' own split of the {grand} marks: {AO1} for knowing the physics (AO1, {p1}), {AO2} for applying it (AO2, {p2}) and {AO3} for analysing and evaluating (AO3, {p3})."
+ }
+}

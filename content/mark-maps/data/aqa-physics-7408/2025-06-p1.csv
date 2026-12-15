@@ -1,0 +1,58 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,1,01,01.1,3,3,Knowledge,3.2.1,3.2.1.4,,3xAO2,,Electron capture quark change and exchange boson drawn,,,
+June 2025,1,01,01.2,1,1,Knowledge,3.2.1,3.2.1.4,,1xAO3,,Why electron capture needs orbiting electrons,Y,Detail,Could sit with unstable nuclei 3.2.1.2; same section
+June 2025,1,01,01.3,2,2,Calculation,3.2.1,3.2.1.1,,"1xAO2,1xAO3",,Neutron number from specific charge,,,
+June 2025,1,02,02.1,2,2,Knowledge,3.3.1,3.3.1.2,,2xAO1,,Meaning of transverse wave,,,
+June 2025,1,02,02.2,1,1,Knowledge,3.3.1,3.3.1.3,,1xAO1,,Stationary wave formed by superposition of opposite waves,,,
+June 2025,1,02,02.3,2,2,Knowledge,3.3.1,3.3.1.3,,2xAO2,,Phase relationship between points along stationary wave,,,
+June 2025,1,02,02.4,5,5,Calculation,3.3.1,3.3.1.3,,"1xAO1,4xAO3",,Mass per length then frequencies to choose wire and weight,Y,Home,Mostly a calculation on string harmonics; the design choice could be PS (RP1)
+June 2025,1,03,03.1,4,2,Calculation,3.6.1,3.6.1.2,,"2xAO1,2xAO2",,Angular frequency and maximum acceleration for SHM,,,
+June 2025,1,03,03.1,4,2,Maths,3.6.1,3.6.1.2,,"2xAO1,2xAO2",,Drawing acceleration-displacement line with correct end values,,,
+June 2025,1,03,03.2,1,1,Calculation,3.6.1,3.6.1.2,,1xAO1,,Locating half-maximum KE point on graph,Y,Detail,Could be Maths for graph work
+June 2025,1,04,04.1,1,1,Knowledge,3.4.2,3.4.2.2,,1xAO1,,Why modulus and breaking stress share a unit,Y,Detail,Breaking stress belongs to 3.4.2.1
+June 2025,1,04,04.2,3,3,Calculation,3.4.2,3.4.2.1,,3xAO3,,Cost of wire from volume and density,,,
+June 2025,1,04,04.3,1,1,Knowledge,3.4.2,3.4.2.1,,1xAO1,,Same material identified by equal density,,,
+June 2025,1,04,04.4,4,2,Maths,3.4.2,3.4.2.2,,4xAO3,,Best-fit line and reading values from graph,,,
+June 2025,1,04,04.4,4,2,Calculation,3.4.2,3.4.2.2,,4xAO3,,Finding modulus and comparing with wire W,,,
+June 2025,1,05,05.1,1,1,Calculation,3.5.1,3.5.1.6,,1xAO1,,Terminal pd from emf and internal resistance,,,
+June 2025,1,05,05.2,2,2,Calculation,3.5.1,3.5.1.6,,"1xAO1,1xAO2",,Internal resistance of cell array,Y,Detail,Series/parallel combining could be 3.5.1.4
+June 2025,1,05,05.3,3,3,Calculation,3.5.1,3.5.1.6,,3xAO3,,Cells per module from emf and current,Y,Detail,Series/parallel could be 3.5.1.4
+June 2025,1,06,06.1,2,2,Calculation,3.4.1,3.4.1.7,,"1xAO1,1xAO2",,Kinetic energy gained from impulse,Y,Detail,Uses momentum 3.4.1.6; quantity found is energy
+June 2025,1,06,06.2,3,2,Calculation,3.4.1,3.4.1.6,,"1xAO2,2xAO3",,Area under force-time graph equals impulse,,,
+June 2025,1,06,06.2,3,1,Maths,3.4.1,3.4.1.6,,"1xAO2,2xAO3",,Choosing and labelling force axis scale,Y,Detail,"Counting squares could also be Maths, so sharing is a judgement"
+June 2025,1,06,06.3,3,3,Calculation,3.4.1,3.4.1.4,,"1xAO1,2xAO2",,Time of flight of projectile launched above ground,,,
+June 2025,1,07,07.1,2,2,Calculation,3.6.1,3.6.1.1,,2xAO2,,Derive circular radius from kinetic energy and force,,,
+June 2025,1,07,07.2,1,1,Calculation,3.6.1,3.6.1.1,,1xAO2,,Speed at maximum centripetal force,,,
+June 2025,1,07,07.3,1,1,Knowledge,3.6.1,3.6.1.1,,1xAO3,,Way to take bend faster: bigger radius or friction,,,
+June 2025,1,07,07.4,2,2,Knowledge,3.6.1,3.6.1.1,,"1xAO1,1xAO2",,Forces on car on banked track drawn,Y,Home,Free-body diagram could be 3.4.1.5 or 3.4.1.1
+June 2025,1,07,07.5,2,2,Knowledge,3.6.1,3.6.1.1,,2xAO3,,Why banking allows greater speed,,,
+June 2025,1,08,08.1,2,2,Calculation,3.2.2,3.2.2.2,,2xAO2,,Electron speed from accelerating pd,Y,Home,Could be 3.7.3.3 or 3.4.1.7; chosen as fluorescent tube eV content
+June 2025,1,08,08.2,1,1,Knowledge,3.2.2,3.2.2.2,,1xAO1,,Inelastic collisions reduce mean electron speed,,,
+June 2025,1,08,08.3,2,1,Knowledge,3.2.2,3.2.2.3,,"1xAO1,1xAO3",,Reading emission spectrum: mostly UV output,Y,Detail,Split by marking point between spectrum and coating
+June 2025,1,08,08.3,2,1,Knowledge,3.2.2,3.2.2.2,,"1xAO1,1xAO3",,Coating absorbs UV and re-emits longer wavelength,Y,Detail,Split by marking point; could be 3.2.2.3
+June 2025,1,08,08.4,3,3,Calculation,3.2.2,3.2.2.3,,"1xAO1,2xAO2",,Photon energy in eV from peak wavelength,Y,Detail,Could be 3.2.1.3 photon energy
+June 2025,1,09,09,1,1,Knowledge,3.2.1,3.2.1.6,,AO1,,Quark content from strong interaction equation,Y,Detail,Could be 3.2.1.7 conservation
+June 2025,1,10,10,1,1,Knowledge,3.2.1,3.2.1.4,,AO1,,True statement about beta-minus decay,Y,Detail,Could be 3.2.1.6 or 3.2.1.7
+June 2025,1,11,11,1,1,Calculation,3.1.1,,,AO1,,Work done with prefixed units,Y,Home,Prefix handling chosen; alternative 3.4.1.7
+June 2025,1,12,12,1,1,Knowledge,3.2.2,3.2.2.1,,AO2,,What raises stopping potential,,,
+June 2025,1,13,13,1,1,Knowledge,3.2.2,3.2.2.4,,AO1,,Evidence for particle and wave nature of light,Y,Detail,Could be 3.2.2.1
+June 2025,1,14,14,1,1,Knowledge,3.3.1,3.3.1.3,,AO1,,Variable giving linear graph with harmonic frequency,,,
+June 2025,1,15,15,1,1,Knowledge,3.3.2,3.3.2.2,,AO1,,Assumption behind grating equation derivation,,,
+June 2025,1,16,16,1,1,Knowledge,3.5.1,3.5.1.2,,AO1,,Diode characteristic statement,,,
+June 2025,1,17,17,1,1,Knowledge,3.3.2,3.3.2.1,,AO1,,Fringe count formula for double slits,,,
+June 2025,1,18,18,1,1,Calculation,3.3.2,3.3.2.3,,AO2,,Refractive index from ray diagram,,,
+June 2025,1,19,19,1,1,Calculation,3.3.2,3.3.2.3,,AO2,,Light speed from critical angle,,,
+June 2025,1,20,20,1,1,Calculation,3.3.2,3.3.2.2,,AO2,,Number of grating maxima,,,
+June 2025,1,21,21,1,1,Knowledge,3.4.1,3.4.1.5,,AO2,,Skydiver terminal velocity statement,,,
+June 2025,1,22,22,1,1,Calculation,3.2.2,3.2.2.1,,AO2,,Work function from photon energy and electron speed,,,
+June 2025,1,23,23,1,1,Calculation,3.4.1,3.4.1.1,,AO2,,Ramp angle from balanced forces,Y,Detail,Could be 3.4.1.5
+June 2025,1,24,24,1,1,Calculation,3.4.1,3.4.1.2,,AO2,,Force on hinged rod by moments,,,
+June 2025,1,25,25,1,1,Knowledge,3.6.1,3.6.1.2,,AO1,,Momentum and GPE at zero acceleration in pendulum,Y,Detail,Could be 3.6.1.3
+June 2025,1,26,26,1,1,Knowledge,3.5.1,3.5.1.3,,AO2,,Combined resistivity of two series rods,,,
+June 2025,1,27,27,1,1,Calculation,3.2.2,3.2.2.4,,AO1,,De Broglie wavelength of alpha particle,,,
+June 2025,1,28,28,1,1,Calculation,3.5.1,3.5.1.4,,AO2,,Meter readings after switch closed,,,
+June 2025,1,29,29,1,1,Calculation,3.5.1,3.5.1.1,,AO1,,Charge from current-time graph,Y,Detail,Graph reading; could be 3.5.1.4
+June 2025,1,30,30,1,1,Knowledge,3.2.2,3.2.2.1,,AO1,,Planck constant from photoelectric graph,,,
+June 2025,1,31,31,1,1,Calculation,3.6.1,3.6.1.4,,AO2,,Mass at resonance of spring system,Y,Detail,Could be 3.6.1.3
+June 2025,1,32,32,1,1,Calculation,3.6.1,3.6.1.3,,AO2,,Frequency difference of pendulum on Earth and Moon,,,
+June 2025,1,33,33,1,1,Knowledge,3.2.2,3.2.2.3,,AO1,,Count emitted frequencies from energy levels,Y,Detail,Could be Calculation

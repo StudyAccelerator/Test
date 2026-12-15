@@ -1,0 +1,53 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,1,01,01.1,1,1,Knowledge,3.2.1,3.2.1.4,,1xAO1,,Naming the four fundamental interactions,,,
+June 2024,1,01,01.2,1,1,Knowledge,3.2.1,3.2.1.2,,1xAO1,,Products of free neutron beta-minus decay,Y,Detail,"Could sit in 3.2.1.6, where the spec says neutron decay should be known"
+June 2024,1,01,01.3,2,2,Knowledge,3.2.1,3.2.1.4,,2xAO1,,Identifying weak interaction as cause of neutron decay,,,
+June 2024,1,01,01.4,3,3,Knowledge,3.2.1,3.2.1.4,,3xAO1,,Virtual photon exchange and momentum change between electrons,,,
+June 2024,1,02,02.1,2,2,Knowledge,3.2.1,3.2.1.5,,"1xAO1,1xAO2",,"Classifying particles as baryon, hadron, lepton, meson",,,
+June 2024,1,02,02.2,3,3,Knowledge,3.2.1,3.2.1.7,,3xAO3,,Strangeness conservation shows reaction cannot occur,Y,Detail,Strangeness conservation is also listed under 3.2.1.5; chose the applying-conservation-laws sub-section
+June 2024,1,02,02.3,2,2,Knowledge,3.2.1,3.2.1.3,,2xAO1,,Comparing rest energies in pion decay,,,
+June 2024,1,02,02.4,1,1,Knowledge,3.2.1,3.2.1.3,,1xAO1,,Positron annihilation producing further photons,,,
+June 2024,1,02,02.5,1,1,Knowledge,3.2.1,3.2.1.5,,1xAO1,,Large collaborative effort needed in particle physics,,,
+June 2024,1,03,03.1,1,1,Knowledge,3.3.2,3.3.2.3,,1xAO2,,Completing ray path through two joined prisms,,,
+June 2024,1,03,03.2,2,2,Knowledge,3.3.2,3.3.2.3,,2xAO3,,Deducing which prism has higher refractive index,,,
+June 2024,1,03,03.3,1,1,Knowledge,3.3.2,3.3.2.2,,1xAO1,,Everyday application of a diffraction grating,,,
+June 2024,1,03,03.4,3,3,Calculation,3.3.2,3.3.2.2,,"2xAO2,1xAO3",,Grating lines per metre from first-order angle and spectrum reading,,,
+June 2024,1,03,03.5,3,3,Knowledge,3.3.2,3.3.2.2,,3xAO3,,Choosing grating order versus line density for resolution,,,
+June 2024,1,04,04.1,2,2,Calculation,3.4.1,3.4.1.6,,2xAO3,,Momentum and KE show neutron takes about 80% of energy,Y,Home,Nuclear fusion setting could point to 3.8.1.6 mass and energy; marks are momentum and KE algebra. Show-that reasoning could also be Knowledge
+June 2024,1,04,04.2,2,2,Calculation,3.4.1,3.4.1.7,,2xAO2,,Neutron speed from its kinetic energy,,,
+June 2024,1,05,05.1,4,4,Calculation,3.4.1,3.4.1.1,,4xAO3,,Scale vector triangle to find two cable tensions,Y,Detail,Drawing marks could be Maths type; kept as one calculation-style part
+June 2024,1,05,05.2,5,5,Calculation,3.4.1,3.4.1.8,,5xAO2,,Resistive force from energy lost sliding down cable,Y,Detail,Work-done-against-force wording could also place it in 3.4.1.7
+June 2024,1,05,05.3,3,3,Knowledge,3.4.1,3.4.1.6,,3xAO3,,Longer stopping time reduces impact force with packaging,,,
+June 2024,1,06,06.1,2,2,Calculation,3.5.1,3.5.1.4,,2xAO2,,Series circuit resistance of variable resistor,,,
+June 2024,1,06,06.2,5,5,Calculation,3.5.1,3.5.1.3,,5xAO2,,"Thermistor constant B from exponential law, with unit",Y,Detail,Unit mark kept inside the calculation rather than 3.1.1; sub-section for thermistor equation could be 3.5.1.4
+June 2024,1,06,06.3,2,2,Knowledge,3.5.1,3.5.1.3,,2xAO3,,Self-heating of thermistor by current changes resistance,,,
+June 2024,1,06,06.4,2,2,Knowledge,3.5.1,3.5.1.4,,2xAO1,,Meter readings showing charge and energy conservation in circuit,Y,Home,Describing meter use could be filed as PS (practical); treated as circuit physics content
+June 2024,1,07,07.1,1,1,Calculation,3.3.1,3.3.1.3,,1xAO3,,Component wave amplitude from stationary wave graph,Y,Detail,Could be Knowledge type (antinode is twice component amplitude)
+June 2024,1,07,07.2,2,2,Calculation,3.3.1,3.3.1.1,,2xAO3,,Wave speed from frequency and wavelength read off graph,Y,Detail,Could sit in 3.3.1.3 since wavelength comes from stationary pattern
+June 2024,1,07,07.3,1,1,Knowledge,3.3.1,3.3.1.3,,1xAO1,,Phase of the two waves at the instant of maximum displacement,,,
+June 2024,1,07,07.4,3,3,Maths,3.3.1,3.3.1.3,,3xAO3,,Sketching displacement-time graph with amplitude and period,Y,Detail,"Sketch marks taken as Maths; period mark is a small calculation, Knowledge also arguable"
+June 2024,1,08,08,1,1,Calculation,3.2.1,3.2.1.1,,1xAO2,,Specific charge of nucleus after different decays,,,
+June 2024,1,09,09,1,1,Knowledge,3.2.2,3.2.2.1,,1xAO1,,Photoelectric graph for two work functions,,,
+June 2024,1,10,10,1,1,Knowledge,3.2.2,3.2.2.1,,1xAO2,,Effect of frequency on photoelectron energy and current,,,
+June 2024,1,11,11,1,1,Calculation,3.2.2,3.2.2.3,,1xAO1,,Wavelength ratio from energy level gaps,,,
+June 2024,1,12,12,1,1,Calculation,3.2.2,3.2.2.4,,1xAO2,,de Broglie wavelength ratio electron to proton,,,
+June 2024,1,13,13,1,1,Calculation,3.3.1,3.3.1.1,,1xAO2,,Counting wave cycles emitted in a laser pulse,,,
+June 2024,1,14,14,1,1,Knowledge,3.3.1,3.3.1.2,,1xAO1,,Telling polarised from unpolarised light by Polaroid,,,
+June 2024,1,15,15,1,1,Knowledge,3.3.1,3.3.1.3,,1xAO1,,Wavelength from resonance lengths in air column,,,
+June 2024,1,16,16,1,1,Knowledge,3.3.2,3.3.2.1,,1xAO1,,Wavelength from path differences at interference maxima,,,
+June 2024,1,17,17,1,1,Knowledge,3.3.2,3.3.2.1,,1xAO1,,Factor that widens double-slit fringes,,,
+June 2024,1,18,18,1,1,Knowledge,3.4.1,3.4.1.5,,1xAO1,,Acceleration along slope with angled applied force,Y,Detail,Algebraic answer so Knowledge; resolving forces could be 3.4.1.1
+June 2024,1,19,19,1,1,Calculation,3.4.1,3.4.1.2,,1xAO2,,Moments about pivot to find rope angle,,,
+June 2024,1,20,20,1,1,Knowledge,3.4.1,3.4.1.4,,1xAO2,,Range scaling when launch speed doubles,Y,Detail,"Proportional scaling with no numbers: Knowledge chosen, Calculation arguable"
+June 2024,1,21,21,1,1,Calculation,3.4.1,3.4.1.4,,1xAO2,,Horizontal distance for given vertical deflection,,,
+June 2024,1,22,22,1,1,Knowledge,3.4.1,3.4.1.3,,1xAO2,,Acceleration-time graph with drag to terminal speed,,,
+June 2024,1,23,23,1,1,Calculation,3.4.1,3.4.1.5,,1xAO2,,Scale reading for person in accelerating lift,,,
+June 2024,1,24,24,1,1,Calculation,3.4.1,3.4.1.6,,1xAO2,,Air mass through engine from force and speed change,,,
+June 2024,1,25,25,1,1,Knowledge,3.4.2,3.4.2.1,,1xAO2,,Strain energy increase when load doubles,Y,Detail,"Proportional scaling with no numbers: Knowledge chosen, Calculation arguable"
+June 2024,1,26,26,1,1,Knowledge,3.4.1,3.4.1.7,,1xAO2,,Average power from released spring energy,Y,Home,"Spring energy is 3.4.2.1 content; quantity asked is power, so 3.4.1.7 chosen"
+June 2024,1,27,27,1,1,Calculation,3.5.1,3.5.1.6,,1xAO2,,Terminal pd with internal resistance,,,
+June 2024,1,28,28,1,1,Knowledge,3.6.1,3.6.1.1,,1xAO1,,Direction of friction for object on turntable,,,
+June 2024,1,29,29,1,1,Knowledge,3.6.1,3.6.1.1,,1xAO1,,Kinetic energy of circular motion from frequency,Y,Home,Kinetic energy could point to 3.4.1.7; the working is circular motion
+June 2024,1,30,30,1,1,Calculation,3.6.1,3.6.1.2,,1xAO1,,Speed in SHM at given displacement,,,
+June 2024,1,31,31,1,1,Knowledge,3.6.1,3.6.1.3,,1xAO2,,Period change when spring stiffness doubles,Y,Detail,"Proportional scaling with no numbers: Knowledge chosen, Calculation arguable"
+June 2024,1,32,32,1,1,Knowledge,3.6.1,3.6.1.3,,1xAO2,,Periods of mass-spring and pendulum under weaker gravity,Y,Detail,"Proportional scaling with no numbers: Knowledge chosen, Calculation arguable"

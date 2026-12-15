@@ -1,0 +1,55 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,1,01,01.1,2,2,Knowledge,3.2.1,3.2.1.2,,2xAO1,,alpha decay nuclear equation,,,
+June 2022,1,01,01.2,2,2,Knowledge,3.2.1,3.2.1.4,,"1xAO2,1xAO3",,weak-interaction exchange particle in beta decay,,,
+June 2022,1,01,01.3,2,2,Knowledge,3.2.2,3.2.2.3,,2xAO3,,matching line spectra of elements,,,
+June 2022,1,01,01.4,3,3,Calculation,3.2.2,3.2.2.3,,"1xAO3,2xAO2",,photon energy from wavelength in eV,,,
+June 2022,1,01,01.5,3,3,Knowledge,3.2.2,3.2.2.3,,3xAO1,,"emission versus absorption spectra, atomic transitions",,,
+June 2022,1,02,02.1,1,1,Knowledge,3.2.1,3.2.1.6,,1xAO1,,quark change in beta minus decay,,,
+June 2022,1,02,02.2,2,2,Knowledge,3.2.1,3.2.1.2,,2xAO1,,energy spread of beta particles implies neutrino,,,
+June 2022,1,02,02.3,1,1,Knowledge,3.2.1,3.2.1.7,,1xAO1,,identify particle by conservation laws,Y,Detail,Could be 3.2.1.4 as a neutrino-proton interaction; same section
+June 2022,1,02,02.4,3,3,Calculation,3.2.1,3.2.1.3,,3xAO3,,annihilation photon energy from rest energies,,,
+June 2022,1,03,03.1,3,3,Calculation,3.4.2,3.4.2.1,,3xAO3,,density from weight and dimensions,,,
+June 2022,1,03,03.2,2,2,Calculation,3.4.1,3.4.1.1,,2xAO2,,resolving rope tension into cable tension,,,
+June 2022,1,03,03.3,2,2,Knowledge,3.4.1,3.4.1.1,,2xAO2,,force components change with rope angle,,,
+June 2022,1,03,03.4,2,2,Calculation,3.4.1,3.4.1.2,,2xAO2,,moment of force at an angle,,,
+June 2022,1,03,03.5,4,4,Knowledge,3.4.1,3.4.1.2,,4xAO3,,design changes to raise moment about hinge,Y,Detail,Some points rest on weight/density (3.4.1.1 or 3.4.2.1 alternative) but the aim is moment; kept in moments
+June 2022,1,04,04.1,1,1,Calculation,3.5.1,3.5.1.1,,1xAO1,,lamp resistance from power and pd,,,
+June 2022,1,04,04.2,3,3,Calculation,3.5.1,3.5.1.6,,3xAO2,,emf from terminal pd and internal resistance,,,
+June 2022,1,04,04.3,3,3,Calculation,3.5.1,3.5.1.3,,3xAO2,,resistivity from wire resistance and size,,,
+June 2022,1,04,04.4,2,2,Knowledge,3.5.1,3.5.1.4,,2xAO3,,lamp brightness with series variable resistor,Y,Detail,Mark scheme mentions potential divider; 3.5.1.5 is the alternative
+June 2022,1,04,04.5,2,2,Knowledge,3.5.1,3.5.1.6,,2xAO3,,"lamp brightness, parallel resistor, internal resistance",Y,Detail,Could be 3.5.1.4 circuits; internal resistance reasoning chosen
+June 2022,1,05,05.1,2,2,Calculation,3.6.1,3.6.1.1,,2xAO1,,period from angular speed,,,
+June 2022,1,05,05.2,1,1,Knowledge,3.6.1,3.6.1.1,,1xAO1,,direction of centripetal force,,,
+June 2022,1,05,05.3,2,2,Calculation,3.6.1,3.6.1.1,,2xAO2,,"centripetal force from mass, radius, angular speed",,,
+June 2022,1,05,05.4,2,2,Knowledge,3.4.1,3.4.1.5,,2xAO1,,Newton's law evidence for resultant force,Y,Home,Question set in circular motion (3.6.1.1) but the marks test Newton's laws
+June 2022,1,05,05.5,2,2,Calculation,3.6.1,3.6.1.3,,2xAO1,,pendulum length from period,,,
+June 2022,1,05,05.6,2,2,Knowledge,3.6.1,3.6.1.4,,2xAO3,,effect of damping on amplitude and phase,Y,Detail,Could be 3.6.1.3 simple harmonic systems
+June 2022,1,06,06.1,1,1,Knowledge,3.3.2,3.3.2.3,,1xAO1,,ray bending shows larger refractive index,,,
+June 2022,1,06,06.2,2,2,Calculation,3.3.2,3.3.2.3,,2xAO2,,angle of refraction with Snell's law,,,
+June 2022,1,06,06.3,3,2,Calculation,3.3.2,3.3.2.3,,3xAO3,,critical angle and incidence angle calculations,Y,Detail,"Second point is a comparison conclusion, could be Knowledge"
+June 2022,1,06,06.3,3,1,Knowledge,3.3.2,3.3.2.3,,3xAO3,,draw reflected ray after total internal reflection,,,
+June 2022,1,07,07,1,1,Knowledge,3.1.1,,,1xAO1,,base units of work and moment,,,
+June 2022,1,08,08,1,1,Knowledge,3.1.1,,,1xAO3,,order of SI prefixes,,,
+June 2022,1,09,09,1,1,Calculation,3.1.3,,,1xAO1,,estimate kinetic energy of a car,,,
+June 2022,1,10,10,1,1,Calculation,3.2.1,3.2.1.1,,1xAO2,,specific charge of a nucleus,,,
+June 2022,1,11,11,1,1,Knowledge,3.2.1,3.2.1.2,,1xAO1,,strong force range behaviour,,,
+June 2022,1,12,12,1,1,Knowledge,3.2.1,3.2.1.5,,1xAO1,,strange particle properties,,,
+June 2022,1,13,13,1,1,Knowledge,3.2.1,3.2.1.6,,1xAO2,,allowed quark combination,,,
+June 2022,1,14,14,1,1,Knowledge,3.2.2,3.2.2.1,,1xAO2,,meaning of eVs in photoelectricity,,,
+June 2022,1,15,15,1,1,Knowledge,3.2.2,3.2.2.2,,1xAO1,,fluorescent tube coating process,,,
+June 2022,1,16,16,1,1,Knowledge,3.2.2,3.2.2.4,,1xAO1,,evidence for wave and particle behaviour,,,
+June 2022,1,17,17,1,1,Calculation,3.2.2,3.2.2.4,,1xAO2,,compare de Broglie wavelengths,Y,Detail,Could be Knowledge; answer needs a momentum comparison
+June 2022,1,18,18,1,1,Calculation,3.3.1,3.3.1.1,,1xAO2,,wave particle motion from frequency,,,
+June 2022,1,19,19,1,1,Calculation,3.3.1,3.3.1.3,,1xAO1,,harmonic frequency when tension changes,Y,Detail,Could be Knowledge; answer follows from a proportionality
+June 2022,1,20,20,1,1,Calculation,3.3.2,3.3.2.1,,1xAO2,,slit separation from fringe width,,,
+June 2022,1,21,21,1,1,Calculation,3.3.2,3.3.2.2,,1xAO2,,number of grating maxima,,,
+June 2022,1,22,22,1,1,Calculation,3.4.1,3.4.1.1,,1xAO1,,northward component of velocity,,,
+June 2022,1,23,23,1,1,Calculation,3.4.1,3.4.1.3,,1xAO2,,distance for thrown ball from time,,,
+June 2022,1,24,24,1,1,Calculation,3.4.1,3.4.1.5,,1xAO2,,tow rope tension from acceleration,,,
+June 2022,1,25,25,1,1,Knowledge,3.4.1,3.4.1.5,,1xAO1,,Newton third law pair,,,
+June 2022,1,26,26,1,1,Calculation,3.4.1,3.4.1.6,,1xAO2,,momentum change of bouncing ball,,,
+June 2022,1,27,27,1,1,Calculation,3.4.2,3.4.2.1,,1xAO1,,spring energy scaling with load,,,
+June 2022,1,28,28,1,1,Knowledge,3.4.2,3.4.2.1,,1xAO3,,stress and strain of two wires,Y,Detail,Young modulus 3.4.2.2 is the alternative sub-section
+June 2022,1,29,29,1,1,Calculation,3.5.1,3.5.1.1,,1xAO2,,electrons passing from current,,,
+June 2022,1,30,30,1,1,Calculation,3.5.1,3.5.1.4,,1xAO2,,impossible resistor combination,,,
+June 2022,1,31,31,1,1,Calculation,3.6.1,3.6.1.2,,1xAO2,,maximum speed in SHM,,,

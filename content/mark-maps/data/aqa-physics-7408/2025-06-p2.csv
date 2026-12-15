@@ -1,0 +1,51 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,2,01,01.1,3,3,Calculation,3.8.1,3.8.1.5,,3xAO2,,Estimate nuclear radius from alpha closest approach energy balance,Y,Detail,Closest approach could sit under 3.8.1.1 Rutherford scattering; spec lists it under nuclear radius
+June 2025,2,01,01.2,2,2,Knowledge,3.8.1,3.8.1.5,,2xAO1,,Why closest-approach radius is only an upper-limit estimate,,,
+June 2025,2,01,01.3,2,2,Knowledge,3.8.1,3.8.1.5,,2xAO1,,Sketch electron diffraction intensity pattern; first minimum gives radius,,,
+June 2025,2,01,01.4,2,2,Knowledge,3.8.1,3.8.1.5,,2xAO1,,Radius cube-root law implies constant nuclear density,,,
+June 2025,2,02,02.1,2,2,Knowledge,3.6.2,3.6.2.3,,2xAO1,,"Meaning of random motion: range of speeds, no preferred direction",,,
+June 2025,2,02,02.2,2,2,Knowledge,3.6.2,3.6.2.3,,2xAO1,,Two further kinetic theory assumptions,,,
+June 2025,2,02,02.3,3,3,Knowledge,3.6.2,3.6.2.3,,3xAO1,,Kinetic theory explanation of gas expanding at constant pressure,Y,Detail,3.6.2.2 ideal gases is the other sub-section candidate
+June 2025,2,02,02.4,1,1,Calculation,3.6.2,3.6.2.3,,1xAO2,,Change in mean kinetic energy from temperature rise,,,
+June 2025,2,02,02.5,3,3,Calculation,3.6.2,3.6.2.3,,3xAO3,,Compare derived specific heat with given value to test ideality,Y,Detail,Uses specific heat capacity (3.6.2.1) but built on 3/2 kT energy; same section either way
+June 2025,2,03,03.1,2,2,Calculation,3.8.1,3.8.1.3,,2xAO2,,Mass of plutonium from number of atoms,Y,Detail,Mass-from-atoms could be 3.8.1.6 (atomic mass unit); a Home-level alternative is 3.2.1.1 atom constituents
+June 2025,2,03,03.2,5,5,Calculation,3.8.1,3.8.1.3,,5xAO2,,Initial activity then time until power drops below threshold,,,
+June 2025,2,03,03.3,4,4,Calculation,3.6.2,3.6.2.1,,4xAO3,,"Energy to heat, melt and vaporise ice versus laser output",,,
+June 2025,2,04,04.1,3,3,Calculation,3.7.2,3.7.2.4,,3xAO1,,Orbital period of second moon by period-radius relationship,,,
+June 2025,2,04,04.2,1,1,Knowledge,3.7.2,3.7.2.3,,1xAO1,,Field strength as potential gradient is near constant over range,Y,Detail,Could be 3.7.2.2 field strength
+June 2025,2,04,04.3,1,1,Maths,3.7.2,3.7.2.3,,1xAO2,,Read distance where potential gradient is zero from graph,Y,Detail,Could be Calculation type or sub-section 3.7.2.2
+June 2025,2,04,04.4,3,3,Calculation,3.7.2,3.7.2.3,,3xAO2,,"Potential due to moon from graph, then its mass",,,
+June 2025,2,05,05.1,1,1,Knowledge,3.7.4,3.7.4.2,,1xAO1,,Meaning of dielectric constant,,,
+June 2025,2,05,05.2,2,2,Calculation,3.7.4,3.7.4.4,,2xAO2,,Time constant read from discharge current graph,Y,Detail,Graph read-off could be Maths type
+June 2025,2,05,05.3,2,2,Calculation,3.7.4,3.7.4.4,,"1xAO1,1xAO2",,Current fraction after five time constants as percentage,,,
+June 2025,2,05,05.4,3,3,Knowledge,3.7.4,3.7.4.4,,3xAO3,,"Sketch charging current: reversed, decaying, correct half-life",Y,Detail,Sketch could be classed Maths
+June 2025,2,06,06.1,3,3,Calculation,3.7.2,3.7.2.4,,3xAO3,,Compare centripetal acceleration with gravitational field strength,Y,Home,Centripetal acceleration part is 3.6.1.1 circular motion; set mainly in gravitation
+June 2025,2,06,06.2,1,1,Knowledge,3.7.5,3.7.5.2,,1xAO2,,Field direction giving circular path for positive ion,,,
+June 2025,2,06,06.3,3,3,Calculation,3.7.5,3.7.5.2,,"1xAO1,2xAO2",,Flux density for circular motion plus base units,Y,Home,Base-unit mark could be 3.1.1; kept within the single calculation
+June 2025,2,06,06.4,3,3,Calculation,3.7.3,3.7.3.2,,3xAO2,,Acceleration of charged ion in electric field,Y,Home,Acceleration step is 3.4.1.5 Newton law; set in electric field context
+June 2025,2,06,06.5,3,3,Calculation,3.7.3,3.7.3.2,,3xAO2,,Resultant field of two point charges at right angles,,,
+June 2025,2,07,07,1,1,Calculation,3.7.2,3.7.2.4,,1xAO2,,Escape velocity ratio from density and radius,,,
+June 2025,2,08,08,1,1,Calculation,3.6.2,3.6.2.2,,1xAO2,,"New gas volume under added pressure, constant temperature",,,
+June 2025,2,09,09,1,1,Knowledge,3.6.2,3.6.2.2,,1xAO2,,Temperature behaviour along a pressure-volume curve,,,
+June 2025,2,10,10,1,1,Knowledge,3.6.2,3.6.2.2,,1xAO2,,Expression for absolute zero from pressure-temperature data,Y,Detail,"Algebraic extrapolation, could be Maths type"
+June 2025,2,11,11,1,1,Knowledge,3.7.3,3.7.3.2,,1xAO2,,Field lines between unequal opposite charges,,,
+June 2025,2,12,12,1,1,Calculation,3.7.3,3.7.3.1,,1xAO2,,Coulomb force ratio with changed charges,,,
+June 2025,2,13,13,1,1,Knowledge,3.7.3,3.7.3.3,,1xAO1,,Change in electric potential energy through potential difference,,,
+June 2025,2,14,14,1,1,Knowledge,3.7.3,3.7.3.3,,1xAO1,,Force direction on electron from equipotential diagram,Y,Detail,Could be 3.7.3.2 field strength
+June 2025,2,15,15,1,1,Knowledge,3.7.3,3.7.3.2,,1xAO2,,Point of zero field near unequal opposite charges,,,
+June 2025,2,16,16,1,1,Knowledge,3.7.3,3.7.3.2,,1xAO1,,Field versus position between parallel plates,,,
+June 2025,2,17,17,1,1,Calculation,3.7.4,3.7.4.2,,1xAO2,,Capacitance after plate size and dielectric change,,,
+June 2025,2,18,18,1,1,Calculation,3.7.4,3.7.4.1,,1xAO2,,Resistance during constant-current capacitor charging,Y,Home,Resistance step is 3.5.1.1; question set around capacitor charge
+June 2025,2,19,19,1,1,Knowledge,3.7.5,3.7.5.4,,1xAO2,,Eddy-current braking on magnets with differing ramps,Y,Home,Resistivity role could be 3.5.1.3
+June 2025,2,20,20,1,1,Calculation,3.7.5,3.7.5.1,,1xAO2,,Current to support wire of changed dimensions,,,
+June 2025,2,21,21,1,1,Calculation,3.7.5,3.7.5.4,,1xAO2,,Mean induced emf in half rotation of coil,,,
+June 2025,2,22,22,1,1,Calculation,3.7.5,3.7.5.4,,1xAO2,,Emf across block moving in magnetic field,,,
+June 2025,2,23,23,1,1,Calculation,3.7.5,3.7.5.6,,1xAO2,,Transformer efficiency from peak values,Y,Detail,Peak to rms is 3.7.5.5
+June 2025,2,24,24,1,1,Calculation,3.7.5,3.7.5.5,,1xAO2,,Frequency from oscilloscope trace and time base,,,
+June 2025,2,25,25,1,1,Calculation,3.8.1,3.8.1.2,,1xAO2,,Distance using inverse square law for gamma count rate,,,
+June 2025,2,26,26,1,1,Calculation,3.8.1,3.8.1.4,,1xAO2,,Shortest-wavelength gamma energy from nuclear level diagram,,,
+June 2025,2,27,27,1,1,Knowledge,3.8.1,3.8.1.4,,1xAO1,,Decay mode leaving electrons excited,,,
+June 2025,2,28,28,1,1,Calculation,3.8.1,3.8.1.6,,1xAO2,,Alpha kinetic energy from mass difference,,,
+June 2025,2,29,29,1,1,Knowledge,3.8.1,3.8.1.7,,1xAO1,,Which role water does not have in nuclear industry,,,
+June 2025,2,30,30,1,1,Knowledge,3.8.1,3.8.1.7,,1xAO1,,Purpose of a reactor moderator,,,
+June 2025,2,31,31,1,1,Knowledge,3.8.1,3.8.1.6,,1xAO1,,Region of binding energy curve where fission releases energy,,,

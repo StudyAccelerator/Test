@@ -1,0 +1,52 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,2,01,01.1,2,2,Calculation,3.6.2,3.6.2.1,,2xAO2,,heating time from power and specific heat,,,
+June 2022,2,01,01.2,3,3,Calculation,3.6.2,3.6.2.1,,"2xAO3,1xAO1",,steam production rate versus heater power,,,
+June 2022,2,02,02.1,2,2,Knowledge,3.6.2,3.6.2.3,,2xAO1,,kinetic theory assumptions,,,
+June 2022,2,02,02.2,3,3,Knowledge,3.6.2,3.6.2.3,,3xAO2,,gas pressure from molecular collisions with Newton's laws,,,
+June 2022,2,02,02.3,3,3,Calculation,3.6.2,3.6.2.2,,"1xAO1,2xAO2",,"moles of gas from pressure, volume and kinetic energy",Y,Detail,Uses both pV=nRT and the kinetic energy relation; filed with the quantity found (3.6.2.2) rather than 3.6.2.3.
+June 2022,2,02,02.4,2,2,Knowledge,3.6.2,3.6.2.2,,2xAO2,,sketch isotherm for doubled temperature,Y,Detail,Curve drawing could be read as Maths; treated as knowing the isotherm shape.
+June 2022,2,03,03.1,2,2,Knowledge,3.7.3,3.7.3.1,,2xAO3,,where excess charge sits on a conductor,,,
+June 2022,2,03,03.2,4,3,Maths,3.7.3,3.7.3.2,,"2xAO1,2xAO2",,tangent and gradient of potential graph,Y,Detail,Gradient value mark could instead be Calculation as the field strength.
+June 2022,2,03,03.2,4,1,Calculation,3.7.3,3.7.3.2,,"2xAO1,2xAO2",,unit for field strength,Y,Home,Stating a unit could be 3.1.1 (SI units); rulebook puts unit of a calculated answer with its section.
+June 2022,2,03,03.3,3,3,Calculation,3.7.4,3.7.4.1,,"2xAO2,1xAO3",,show sphere capacitance from potential data,Y,Home,Quantity found is capacitance (3.7.4.1) but the physics is potential of a sphere (3.7.3.3).
+June 2022,2,03,03.4,3,3,Calculation,3.7.4,3.7.4.3,,"1xAO2,2xAO3",,change in stored capacitor energy,,,
+June 2022,2,04,04.1,2,2,Knowledge,3.7.2,3.7.2.2,,2xAO3,,compare masses from field line pattern,,,
+June 2022,2,04,04.2,1,1,Knowledge,3.7.2,3.7.2.2,,1xAO1,,field directions on diagram,,,
+June 2022,2,04,04.3,1,1,Calculation,3.7.2,3.7.2.2,,1xAO2,,asteroid radius from surface field strength,,,
+June 2022,2,04,04.4,1,1,Knowledge,3.7.2,3.7.2.2,,1xAO2,,sketch field strength against distance,Y,Detail,Mark scheme ref is 3.7.2.3; Maths type also possible.
+June 2022,2,04,04.5,2,2,Knowledge,3.7.2,3.7.2.3,,2xAO2,,meaning of area under field strength graph,,,
+June 2022,2,04,04.6,4,4,Calculation,3.7.2,3.7.2.1,,"2xAO1,2xAO2",,resultant gravitational force and acceleration,Y,Home,Vector addition and F=ma could place it in 3.4.1.1 or 3.4.1.5; mark scheme says gravitational.
+June 2022,2,04,04.7,1,1,Knowledge,3.7.2,3.7.2.4,,1xAO3,,why orbit round one star cannot be circular,Y,Detail,Mark scheme ref is 3.7.2.3 (equipotential idea).
+June 2022,2,05,05.1,3,3,Knowledge,3.7.5,3.7.5.6,,3xAO1,,roles of transformer core and secondary,,,
+June 2022,2,05,05.2,3,3,Knowledge,3.7.5,3.7.5.6,,"1xAO1,2xAO3",,laminated core reduces eddy current losses,,,
+June 2022,2,05,05.3,2,2,Knowledge,3.7.5,3.7.5.6,,"1xAO1,1xAO3",,reason for chosen transmission voltage,,,
+June 2022,2,05,05.4,3,3,Calculation,3.7.5,3.7.5.6,,3xAO2,,line current from chained efficiencies,,,
+June 2022,2,06,06.1,2,2,Knowledge,3.8.1,3.8.1.6,,2xAO1,,define nuclear binding energy,,,
+June 2022,2,06,06.2,3,3,Calculation,3.8.1,3.8.1.6,,3xAO2,,binding energy of iron nucleus in MeV,,,
+June 2022,2,06,06.3,2,2,Knowledge,3.8.1,3.8.1.6,,2xAO2,,mark fission products on binding energy curve,,,
+June 2022,2,06,06.4,3,3,Knowledge,3.8.1,3.8.1.4,,"1xAO1,2xAO3",,decay mode of neutron-rich fragments,,,
+June 2022,2,07,07,1,1,Calculation,3.6.2,3.6.2.2,,1xAO2,,final temperature after two gas changes,,,
+June 2022,2,08,08,1,1,Knowledge,3.6.2,3.6.2.3,,1xAO2,,which gas quantities double with temperature,Y,Detail,Could be 3.6.2.2 (pressure and temperature).
+June 2022,2,09,09,1,1,Calculation,3.7.2,3.7.2.2,,1xAO2,,surface field strength from radius and mass,,,
+June 2022,2,10,10,1,1,Calculation,3.6.1,3.6.1.1,,1xAO1,,angular speed of Moon,,,
+June 2022,2,11,11,1,1,Calculation,3.7.2,3.7.2.4,,1xAO2,,escape speed from surface,,,
+June 2022,2,12,12,1,1,Calculation,3.7.2,3.7.2.4,,1xAO2,,rotation period at orbital limit,Y,Home,Circular motion at the surface could be 3.6.1.1.
+June 2022,2,13,13,1,1,Knowledge,3.7.2,3.7.2.4,,1xAO2,,how orbit radius changes satellite quantities,,,
+June 2022,2,14,14,1,1,Calculation,3.7.5,3.7.5.2,,1xAO2,,path radius change in magnetic field,,,
+June 2022,2,15,15,1,1,Calculation,3.7.3,3.7.3.3,,1xAO2,,final speed after acceleration through pd,Y,Home,Charge accelerated through a pd could sit in 3.7.5.2 or 3.4.1.7.
+June 2022,2,16,16,1,1,Calculation,3.7.3,3.7.3.3,,1xAO1,,potential energy change in uniform field,Y,Detail,Could be 3.7.3.2 (uniform field).
+June 2022,2,17,17,1,1,Calculation,3.7.4,3.7.4.1,,1xAO2,,average current from repeated capacitor cycles,Y,Home,Average current from repeated charging could be 3.5.1.1.
+June 2022,2,18,18,1,1,Calculation,3.7.4,3.7.4.4,,1xAO2,,true statement about discharging capacitor,,,
+June 2022,2,19,19,1,1,Calculation,3.7.4,3.7.4.2,,1xAO2,,capacitance after changing plate dimensions,,,
+June 2022,2,20,20,1,1,Calculation,3.7.4,3.7.4.3,,1xAO2,,stored energy with battery connected,Y,Detail,Could be 3.7.4.2 (plate separation).
+June 2022,2,21,21,1,1,Calculation,3.7.4,3.7.4.4,,1xAO2,,energy fraction left after discharge time,,,
+June 2022,2,22,22,1,1,Calculation,3.7.5,3.7.5.1,,1xAO2,,flux density holding wire up,,,
+June 2022,2,23,23,1,1,Knowledge,3.7.5,3.7.5.4,,1xAO2,,phase gap between flux and emf,Y,Detail,Could be 3.7.5.5 (alternating currents).
+June 2022,2,24,24,1,1,Calculation,3.7.5,3.7.5.5,,1xAO2,,power with alternating current in resistor,,,
+June 2022,2,25,25,1,1,Knowledge,3.8.1,3.8.1.1,,1xAO1,,what scattering experiment showed,,,
+June 2022,2,26,26,1,1,Knowledge,3.8.1,3.8.1.2,,1xAO1,,properties of three radiations,,,
+June 2022,2,27,27,1,1,Calculation,3.8.1,3.8.1.3,,1xAO2,,mass left from two decaying nuclides,,,
+June 2022,2,28,28,1,1,Calculation,3.8.1,3.8.1.3,,1xAO2,,decay constant range from half-life,,,
+June 2022,2,29,29,1,1,Knowledge,3.8.1,3.8.1.4,,1xAO1,,evidence for nuclear energy levels,Y,Home,Energy levels could be read as 3.2.2.3 (atomic levels).
+June 2022,2,30,30,1,1,Knowledge,3.8.1,3.8.1.2,,1xAO1,,false statement about gamma,,,
+June 2022,2,31,31,1,1,Knowledge,3.8.1,3.8.1.7,,1xAO1,,induced fission in reactor,,,

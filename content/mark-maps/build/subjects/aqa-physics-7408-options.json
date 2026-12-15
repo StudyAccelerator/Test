@@ -1,0 +1,726 @@
+{
+ "key": "aqa-physics-7408-options",
+ "board": "AQA",
+ "subject": "Physics options",
+ "spec_code": "7408",
+ "title": "AQA A-level Physics: Paper 3 options",
+ "spec_label": "AQA A-level Physics (7408), Paper 3 Section B options",
+ "edition": "December 2026",
+ "file_stem": "Mark-Maps-AQA-Physics-Options",
+ "layout": "sections",
+ "modules": {
+  "3.9": "Astrophysics",
+  "3.10": "Medical physics",
+  "3.11": "Engineering physics",
+  "3.12": "Turning points in physics",
+  "3.13": "Electronics"
+ },
+ "topics": [
+  {
+   "code": "3.9.1",
+   "name": "Telescopes",
+   "spec": "Telescopes",
+   "module": "3.9",
+   "subs": [
+    {
+     "code": "3.9.1.1",
+     "name": "Astronomical refracting telescope",
+     "spec": "Astronomical refracting telescope"
+    },
+    {
+     "code": "3.9.1.2",
+     "name": "Reflecting telescopes",
+     "spec": "Reflecting telescopes"
+    },
+    {
+     "code": "3.9.1.3",
+     "name": "Radio, I-R, U-V and X-ray telescopes",
+     "spec": "Radio, I-R, U-V and X-ray telescopes"
+    },
+    {
+     "code": "3.9.1.4",
+     "name": "Large diameter telescopes",
+     "spec": "Large diameter telescopes"
+    }
+   ]
+  },
+  {
+   "code": "3.9.2",
+   "name": "Classification of stars",
+   "spec": "Classification of stars",
+   "module": "3.9",
+   "subs": [
+    {
+     "code": "3.9.2.1",
+     "name": "Luminosity",
+     "spec": "Luminosity"
+    },
+    {
+     "code": "3.9.2.2",
+     "name": "Absolute magnitude",
+     "spec": "Absolute magnitude"
+    },
+    {
+     "code": "3.9.2.3",
+     "name": "Temperature and black-body radiation",
+     "spec": "Temperature and black-body radiation"
+    },
+    {
+     "code": "3.9.2.4",
+     "name": "Stellar spectral classes",
+     "spec": "Stellar spectral classes"
+    },
+    {
+     "code": "3.9.2.5",
+     "name": "The HR diagram",
+     "spec": "The HR diagram"
+    },
+    {
+     "code": "3.9.2.6",
+     "name": "Supernovae, neutron stars, black holes",
+     "spec": "Supernovae, neutron stars, black holes"
+    }
+   ]
+  },
+  {
+   "code": "3.9.3",
+   "name": "Cosmology",
+   "spec": "Cosmology",
+   "module": "3.9",
+   "subs": [
+    {
+     "code": "3.9.3.1",
+     "name": "Doppler effect",
+     "spec": "Doppler effect"
+    },
+    {
+     "code": "3.9.3.2",
+     "name": "Hubble's law",
+     "spec": "Hubble's law"
+    },
+    {
+     "code": "3.9.3.3",
+     "name": "Quasars",
+     "spec": "Quasars"
+    },
+    {
+     "code": "3.9.3.4",
+     "name": "Detecting exoplanets",
+     "spec": "Detecting exoplanets"
+    }
+   ]
+  },
+  {
+   "code": "3.10.1",
+   "name": "Physics of the eye",
+   "spec": "Physics of the eye",
+   "module": "3.10",
+   "subs": [
+    {
+     "code": "3.10.1.1",
+     "name": "Physics of vision",
+     "spec": "Physics of vision"
+    },
+    {
+     "code": "3.10.1.2",
+     "name": "Defects of vision and lenses",
+     "spec": "Defects of vision and lenses"
+    }
+   ]
+  },
+  {
+   "code": "3.10.2",
+   "name": "Physics of the ear",
+   "spec": "Physics of the ear",
+   "module": "3.10",
+   "subs": [
+    {
+     "code": "3.10.2.1",
+     "name": "The ear as a detector",
+     "spec": "The ear as a detector"
+    },
+    {
+     "code": "3.10.2.2",
+     "name": "Sensitivity and frequency response",
+     "spec": "Sensitivity and frequency response"
+    },
+    {
+     "code": "3.10.2.3",
+     "name": "Defects of hearing",
+     "spec": "Defects of hearing"
+    }
+   ]
+  },
+  {
+   "code": "3.10.3",
+   "name": "Biological measurement",
+   "spec": "Biological measurement",
+   "module": "3.10",
+   "subs": [
+    {
+     "code": "3.10.3.1",
+     "name": "ECG machines and waveform",
+     "spec": "ECG machines and waveform"
+    }
+   ]
+  },
+  {
+   "code": "3.10.4",
+   "name": "Non-ionising imaging",
+   "spec": "Non-ionising imaging",
+   "module": "3.10",
+   "subs": [
+    {
+     "code": "3.10.4.1",
+     "name": "Ultrasound imaging",
+     "spec": "Ultrasound imaging"
+    },
+    {
+     "code": "3.10.4.2",
+     "name": "Fibre optics and endoscopy",
+     "spec": "Fibre optics and endoscopy"
+    },
+    {
+     "code": "3.10.4.3",
+     "name": "MR scanner",
+     "spec": "MR scanner"
+    }
+   ]
+  },
+  {
+   "code": "3.10.5",
+   "name": "X-ray imaging",
+   "spec": "X-ray imaging",
+   "module": "3.10",
+   "subs": [
+    {
+     "code": "3.10.5.1",
+     "name": "Diagnostic X-rays",
+     "spec": "Diagnostic X-rays"
+    },
+    {
+     "code": "3.10.5.2",
+     "name": "Image detection and enhancement",
+     "spec": "Image detection and enhancement"
+    },
+    {
+     "code": "3.10.5.3",
+     "name": "Absorption of X-rays",
+     "spec": "Absorption of X-rays"
+    },
+    {
+     "code": "3.10.5.4",
+     "name": "CT scanner",
+     "spec": "CT scanner"
+    }
+   ]
+  },
+  {
+   "code": "3.10.6",
+   "name": "Radionuclide imaging and therapy",
+   "spec": "Radionuclide imaging and therapy",
+   "module": "3.10",
+   "subs": [
+    {
+     "code": "3.10.6.1",
+     "name": "Imaging techniques",
+     "spec": "Imaging techniques"
+    },
+    {
+     "code": "3.10.6.2",
+     "name": "Half-life",
+     "spec": "Half-life"
+    },
+    {
+     "code": "3.10.6.3",
+     "name": "Gamma camera",
+     "spec": "Gamma camera"
+    },
+    {
+     "code": "3.10.6.4",
+     "name": "High-energy X-rays",
+     "spec": "High-energy X-rays"
+    },
+    {
+     "code": "3.10.6.5",
+     "name": "Radioactive implants",
+     "spec": "Radioactive implants"
+    },
+    {
+     "code": "3.10.6.6",
+     "name": "Imaging comparisons",
+     "spec": "Imaging comparisons"
+    }
+   ]
+  },
+  {
+   "code": "3.11.1",
+   "name": "Rotational dynamics",
+   "spec": "Rotational dynamics",
+   "module": "3.11",
+   "subs": [
+    {
+     "code": "3.11.1.1",
+     "name": "Moment of inertia",
+     "spec": "Moment of inertia"
+    },
+    {
+     "code": "3.11.1.2",
+     "name": "Rotational kinetic energy",
+     "spec": "Rotational kinetic energy"
+    },
+    {
+     "code": "3.11.1.3",
+     "name": "Rotational motion",
+     "spec": "Rotational motion"
+    },
+    {
+     "code": "3.11.1.4",
+     "name": "Torque and angular acceleration",
+     "spec": "Torque and angular acceleration"
+    },
+    {
+     "code": "3.11.1.5",
+     "name": "Angular momentum",
+     "spec": "Angular momentum"
+    },
+    {
+     "code": "3.11.1.6",
+     "name": "Work and power",
+     "spec": "Work and power"
+    }
+   ]
+  },
+  {
+   "code": "3.11.2",
+   "name": "Thermodynamics and engines",
+   "spec": "Thermodynamics and engines",
+   "module": "3.11",
+   "subs": [
+    {
+     "code": "3.11.2.1",
+     "name": "First law",
+     "spec": "First law"
+    },
+    {
+     "code": "3.11.2.2",
+     "name": "Non-flow processes",
+     "spec": "Non-flow processes"
+    },
+    {
+     "code": "3.11.2.3",
+     "name": "The p-V diagram",
+     "spec": "The p-V diagram"
+    },
+    {
+     "code": "3.11.2.4",
+     "name": "Engine cycles",
+     "spec": "Engine cycles"
+    },
+    {
+     "code": "3.11.2.5",
+     "name": "Second law and engines",
+     "spec": "Second law and engines"
+    },
+    {
+     "code": "3.11.2.6",
+     "name": "Reversed heat engines",
+     "spec": "Reversed heat engines"
+    }
+   ]
+  },
+  {
+   "code": "3.12.1",
+   "name": "Discovery of the electron",
+   "spec": "Discovery of the electron",
+   "module": "3.12",
+   "subs": [
+    {
+     "code": "3.12.1.1",
+     "name": "Cathode rays",
+     "spec": "Cathode rays"
+    },
+    {
+     "code": "3.12.1.2",
+     "name": "Thermionic emission",
+     "spec": "Thermionic emission"
+    },
+    {
+     "code": "3.12.1.3",
+     "name": "Specific charge of the electron",
+     "spec": "Specific charge of the electron"
+    },
+    {
+     "code": "3.12.1.4",
+     "name": "Millikan's experiment",
+     "spec": "Millikan's experiment"
+    }
+   ]
+  },
+  {
+   "code": "3.12.2",
+   "name": "Wave-particle duality",
+   "spec": "Wave-particle duality",
+   "module": "3.12",
+   "subs": [
+    {
+     "code": "3.12.2.1",
+     "name": "Newton's corpuscular theory",
+     "spec": "Newton's corpuscular theory"
+    },
+    {
+     "code": "3.12.2.2",
+     "name": "Young's double slits",
+     "spec": "Young's double slits"
+    },
+    {
+     "code": "3.12.2.3",
+     "name": "Electromagnetic waves",
+     "spec": "Electromagnetic waves"
+    },
+    {
+     "code": "3.12.2.4",
+     "name": "Discovery of photoelectricity",
+     "spec": "Discovery of photoelectricity"
+    },
+    {
+     "code": "3.12.2.5",
+     "name": "Wave-particle duality",
+     "spec": "Wave-particle duality"
+    },
+    {
+     "code": "3.12.2.6",
+     "name": "Electron microscopes",
+     "spec": "Electron microscopes"
+    }
+   ]
+  },
+  {
+   "code": "3.12.3",
+   "name": "Special relativity",
+   "spec": "Special relativity",
+   "module": "3.12",
+   "subs": [
+    {
+     "code": "3.12.3.1",
+     "name": "Michelson-Morley experiment",
+     "spec": "Michelson-Morley experiment"
+    },
+    {
+     "code": "3.12.3.2",
+     "name": "Einstein's postulates",
+     "spec": "Einstein's postulates"
+    },
+    {
+     "code": "3.12.3.3",
+     "name": "Time dilation",
+     "spec": "Time dilation"
+    },
+    {
+     "code": "3.12.3.4",
+     "name": "Length contraction",
+     "spec": "Length contraction"
+    },
+    {
+     "code": "3.12.3.5",
+     "name": "Mass and energy",
+     "spec": "Mass and energy"
+    }
+   ]
+  },
+  {
+   "code": "3.13.1",
+   "name": "Discrete semiconductor devices",
+   "spec": "Discrete semiconductor devices",
+   "module": "3.13",
+   "subs": [
+    {
+     "code": "3.13.1.1",
+     "name": "MOSFET",
+     "spec": "MOSFET"
+    },
+    {
+     "code": "3.13.1.2",
+     "name": "Zener diode",
+     "spec": "Zener diode"
+    },
+    {
+     "code": "3.13.1.3",
+     "name": "Photodiode",
+     "spec": "Photodiode"
+    },
+    {
+     "code": "3.13.1.4",
+     "name": "Hall effect sensor",
+     "spec": "Hall effect sensor"
+    }
+   ]
+  },
+  {
+   "code": "3.13.2",
+   "name": "Analogue and digital signals",
+   "spec": "Analogue and digital signals",
+   "module": "3.13",
+   "subs": [
+    {
+     "code": "3.13.2.1",
+     "name": "Analogue and digital signals",
+     "spec": "Analogue and digital signals"
+    }
+   ]
+  },
+  {
+   "code": "3.13.3",
+   "name": "Analogue signal processing",
+   "spec": "Analogue signal processing",
+   "module": "3.13",
+   "subs": [
+    {
+     "code": "3.13.3.1",
+     "name": "LC resonance filters",
+     "spec": "LC resonance filters"
+    },
+    {
+     "code": "3.13.3.2",
+     "name": "The ideal op-amp",
+     "spec": "The ideal op-amp"
+    }
+   ]
+  },
+  {
+   "code": "3.13.4",
+   "name": "Op-amp circuits",
+   "spec": "Op-amp circuits",
+   "module": "3.13",
+   "subs": [
+    {
+     "code": "3.13.4.1",
+     "name": "Inverting amplifier",
+     "spec": "Inverting amplifier"
+    },
+    {
+     "code": "3.13.4.2",
+     "name": "Non-inverting amplifier",
+     "spec": "Non-inverting amplifier"
+    },
+    {
+     "code": "3.13.4.3",
+     "name": "Summing amplifier",
+     "spec": "Summing amplifier"
+    },
+    {
+     "code": "3.13.4.4",
+     "name": "Real op-amps",
+     "spec": "Real op-amps"
+    }
+   ]
+  },
+  {
+   "code": "3.13.5",
+   "name": "Digital signal processing",
+   "spec": "Digital signal processing",
+   "module": "3.13",
+   "subs": [
+    {
+     "code": "3.13.5.1",
+     "name": "Combinational logic",
+     "spec": "Combinational logic"
+    },
+    {
+     "code": "3.13.5.2",
+     "name": "Sequential logic",
+     "spec": "Sequential logic"
+    },
+    {
+     "code": "3.13.5.3",
+     "name": "Astables",
+     "spec": "Astables"
+    }
+   ]
+  },
+  {
+   "code": "3.13.6",
+   "name": "Data communication systems",
+   "spec": "Data communication systems",
+   "module": "3.13",
+   "subs": [
+    {
+     "code": "3.13.6.1",
+     "name": "Principles of communication",
+     "spec": "Principles of communication"
+    },
+    {
+     "code": "3.13.6.2",
+     "name": "Transmission media",
+     "spec": "Transmission media"
+    },
+    {
+     "code": "3.13.6.3",
+     "name": "Time-division multiplexing",
+     "spec": "Time-division multiplexing"
+    },
+    {
+     "code": "3.13.6.4",
+     "name": "AM and FM",
+     "spec": "AM and FM"
+    }
+   ]
+  }
+ ],
+ "special": [],
+ "topic_mark_types": [
+  "Knowledge",
+  "Calculation",
+  "Maths"
+ ],
+ "aos": [
+  "AO1",
+  "AO2",
+  "AO3"
+ ],
+ "paper_types": {
+  "3B": {
+   "total": 175,
+   "student_total": 35,
+   "covers": [
+    "3.9",
+    "3.10",
+    "3.11",
+    "3.12",
+    "3.13"
+   ],
+   "covers_label": "the five options; you answer one",
+   "groups": [
+    {
+     "label": "Option: Astrophysics (3BA)",
+     "sections": [
+      "3.9.1",
+      "3.9.2",
+      "3.9.3"
+     ]
+    },
+    {
+     "label": "Option: Medical physics (3BB)",
+     "sections": [
+      "3.10.1",
+      "3.10.2",
+      "3.10.3",
+      "3.10.4",
+      "3.10.5",
+      "3.10.6"
+     ]
+    },
+    {
+     "label": "Option: Engineering physics (3BC)",
+     "sections": [
+      "3.11.1",
+      "3.11.2"
+     ]
+    },
+    {
+     "label": "Option: Turning points in physics (3BD)",
+     "sections": [
+      "3.12.1",
+      "3.12.2",
+      "3.12.3"
+     ]
+    },
+    {
+     "label": "Option: Electronics (3BE)",
+     "sections": [
+      "3.13.1",
+      "3.13.2",
+      "3.13.3",
+      "3.13.4",
+      "3.13.5",
+      "3.13.6"
+     ]
+    }
+   ],
+   "label": "Paper 3 Section B"
+  }
+ },
+ "papers": [
+  {
+   "file": "2022-06-p3b.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "3B",
+   "qp": "AQA-74083BA to BE-QP-JUN22.PDF",
+   "ms": "AQA-74083BA to BE-MS-JUN22.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p3b.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "3B",
+   "qp": "AQA-74083BA to BE-QP-JUN23.PDF",
+   "ms": "AQA-74083BA to BE-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p3b.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "3B",
+   "qp": "AQA-74083BA to BE-QP-JUN24.PDF",
+   "ms": "AQA-74083BA to BE-MS-JUN24.PDF",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p3b.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "3B",
+   "qp": "AQA-74083BA to BE-QP-JUN25.PDF",
+   "ms": "AQA-74083BA to BE-MS-JUN25.PDF",
+   "note": ""
+  }
+ ],
+ "blocked": [
+  {
+   "series": "June 2026",
+   "paper": "3B",
+   "short": "June 2026",
+   "reason": "Not on AQA's public assessment resources page when this map was made (December 2026)."
+  }
+ ],
+ "source_note": "Question papers and mark schemes for the five option papers 7408/3BA to 3BE downloaded from AQA's public assessment resources page for A-level Physics 7408 (aqa.org.uk), December 2026.",
+ "big_question_min": 5,
+ "method_rules": [
+  [
+   "Only papers we could open",
+   "Every paper and mark scheme here was downloaded from {board}'s own website. A paper we could not open is not in the map. Nothing is estimated."
+  ],
+  [
+   "Find your own option",
+   "Paper 3 Section B is 35 marks, and you answer one of five options: Astrophysics, Medical physics, Engineering physics, Turning points in physics or Electronics. All five are mapped, so find yours and ignore the rest. The core papers are in the main Physics map."
+  ],
+  [
+   "Every option carries 35 marks",
+   "Each option is the same 35 marks every year, so the useful question is which part of the option they went to. Every mark is filed under a numbered sub-section of the specification (3.9.2.5 is the HR diagram)."
+  ],
+  [
+   "Calculations stay with their topic",
+   "A calculation is filed under the sub-section the physics comes from. Core physics used inside an option question (a decay equation inside medical physics, say) stays with the option sub-section the question is about."
+  ],
+  [
+   "Synoptic questions are split",
+   "When one question draws on more than one sub-section, its marks are split by mark-scheme point, in whole marks."
+  ],
+  [
+   "Our own tallies only",
+   "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."
+  ]
+ ],
+ "texts": {
+  "xlsx_homes": "Every mark on every option paper listed in the Papers tab, given one home: an option section and a sub-section within it.",
+  "xlsx_mark_type": "Mark type: Knowledge, Calculation or Maths. The assessment objectives are in the AO column.",
+  "xlsx_mark_type_note": "",
+  "ao_tile": "The mark schemes' own split: knowing it, applying it, analysing and evaluating.",
+  "sections_summary_lede": "Each option carries the same 35 marks a year, so the question is which part of it they went to. Each table shows a section sub-section by sub-section across {span}.",
+  "options_step": "Only your own option matters. On each paper map and in the tables, find your option and ignore the other four."
+ },
+ "xlsx_type_col": null
+}

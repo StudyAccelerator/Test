@@ -1,0 +1,54 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,2,01,01.1,1,1,Knowledge,3.6.2,3.6.2.3,,1xAO1,,internal energy of ideal gas is kinetic,Y,Detail,Could sit in 3.6.2.1 thermal energy; spec ties ideal-gas internal energy to kinetic theory
+June 2023,2,01,01.2,1,1,Knowledge,3.6.2,3.6.2.3,,1xAO1,,momentum change on elastic wall collision,,,
+June 2023,2,01,01.3,1,1,Knowledge,3.6.2,3.6.2.3,,1xAO1,,collision frequency from speed and distance,,,
+June 2023,2,01,01.4,2,2,Knowledge,3.6.2,3.6.2.3,,2xAO1,,kinetic theory pressure from one particle via Newton,,,
+June 2023,2,02,02.1,5,5,Calculation,3.6.2,3.6.2.2,,"2xAO1,3xAO2",,molar mass from pV=nRT and added mass,,,
+June 2023,2,02,02.2,2,2,Knowledge,3.6.2,3.6.2.2,,2xAO2,,why hot tyre pressure check misleads,,,
+June 2023,2,03,03.1,2,2,Knowledge,3.7.2,3.7.2.2,,2xAO1,,properties of a radial gravitational field,Y,Detail,General field points could be 3.7.1 or inverse-square in 3.7.2.1; same chapter 3.7.2 for the bulk
+June 2023,2,03,03.2,1,1,Knowledge,3.7.2,3.7.2.3,,1xAO2,,area under force-height graph is work done,,,
+June 2023,2,03,03.3,2,2,Calculation,3.7.2,3.7.2.2,,2xAO2,,ratio of Sun and Earth surface field strengths,,,
+June 2023,2,03,03.4,1,1,Knowledge,3.7.2,3.7.2.2,,1xAO2,,why Sun's field dominates probe escape,Y,Detail,Could be 3.7.2.3 potential and work done argument
+June 2023,2,03,03.5,4,4,Calculation,3.7.2,3.7.2.3,,"2xAO1,2xAO2",,mass of body from KE change and potential change,,,
+June 2023,2,04,04.1,2,2,Knowledge,3.7.3,3.7.3.2,,2xAO2,,sketch field strength variation between mesh and wire,,,
+June 2023,2,04,04.2,2,2,Calculation,3.7.3,3.7.3.3,,2xAO3,,speed ratio from equal energy gained and masses,Y,Detail,Could be 3.7.3.2 uniform field work; same section
+June 2023,2,04,04.3,1,1,Knowledge,3.7.3,3.7.3.3,,1xAO3,,air collisions change the particle speed ratio,Y,Detail,Physics is motion in field with losses; sub-section uncertain
+June 2023,2,04,04.4,3,3,Calculation,3.8.1,3.8.1.2,,3xAO3,,test counts against inverse-square and exponential models,Y,Home,Experimental data test on alpha source distance; alternatives 3.8.1.3 (exponential) or PS; chose inverse-square radiation section
+June 2023,2,05,05.1,3,3,Calculation,3.7.4,3.7.4.4,,"1xAO1,2xAO2",,time between two charging voltages for RC circuit,,,
+June 2023,2,05,05.2,4,4,Calculation,3.7.4,3.7.4.4,,"3xAO2,1xAO3",,capacitance from charging current graph,,,
+June 2023,2,05,05.3,3,3,Calculation,3.7.4,3.7.4.4,,3xAO3,,discharge resistor from voltage-time graph,,,
+June 2023,2,06,06.1,2,2,Knowledge,3.8.1,3.8.1.5,,"1xAO1,1xAO2",,advantages of electrons over alphas for radius,,,
+June 2023,2,06,06.2,2,2,Knowledge,3.8.1,3.8.1.5,,2xAO1,,sketch of electron diffraction intensity against angle,,,
+June 2023,2,06,06.3,2,2,Calculation,3.8.1,3.8.1.5,,"1xAO1,1xAO2",,show nuclear density independent of nucleon number,,,
+June 2023,2,06,06.4,1,1,Knowledge,3.8.1,3.8.1.5,,1xAO3,,why constant nuclear density is approximate,,,
+June 2023,2,06,06.5,3,3,Calculation,3.8.1,3.8.1.5,,3xAO2,,R0 and nuclear density for chlorine-35,,,
+June 2023,2,07,07.1,1,1,Knowledge,3.8.1,3.8.1.7,,1xAO1,,name a reactor moderator material,,,
+June 2023,2,07,07.2,2,2,Knowledge,3.8.1,3.8.1.7,,"1xAO1,1xAO2",,benefits of slowing fission neutrons,,,
+June 2023,2,07,07.3,2,2,Calculation,3.8.1,3.8.1.7,,"1xAO2,1xAO3",,kinetic energy lost in glider collision model,Y,Home,Collision energy sums could be 3.4.1.6 momentum; spec names this model within fission moderation
+June 2023,2,07,07.4,3,3,Calculation,3.8.1,3.8.1.7,,3xAO2,,number of collisions to reach thermal neutron energy,Y,Home,"Uses 3/2 kT from 3.6.2.3, but the quantity found belongs to moderation"
+June 2023,2,07,07.5,2,2,Knowledge,3.8.1,3.8.1.7,,2xAO2,,why light nuclei make better moderators,,,
+June 2023,2,08,08,1,1,Calculation,3.6.2,3.6.2.1,,,,heater efficiency and water mass heated,,,
+June 2023,2,09,09,1,1,Knowledge,3.6.2,3.6.2.2,,,,which gas law gives absolute zero,,,
+June 2023,2,10,10,1,1,Calculation,3.7.3,3.7.3.1,,,,estimate electric to gravitational force ratio of protons,Y,Home,Could be 3.7.2.1 or 3.1.3 estimation; Coulomb force section chosen
+June 2023,2,11,11,1,1,Knowledge,3.7.2,3.7.2.4,,,,escape velocity proportionality to mass and radius,,,
+June 2023,2,12,12,1,1,Knowledge,3.7.2,3.7.2.4,,,,speed of circular orbit at height,,,
+June 2023,2,13,13,1,1,Knowledge,3.7.2,3.7.2.4,,,,false statement about geostationary orbit,,,
+June 2023,2,14,14,1,1,Knowledge,3.7.3,3.7.3.2,,,,field at centre from symmetrical point charges,Y,Detail,"Symbolic superposition with no numbers, so Knowledge by the rule; Calculation is the alternative"
+June 2023,2,15,15,1,1,Calculation,3.7.3,3.7.3.1,,,,force change after distance increase,,,
+June 2023,2,16,16,1,1,Knowledge,3.7.3,3.7.3.2,,,,field direction from electron path,,,
+June 2023,2,17,17,1,1,Knowledge,3.7.3,3.7.3.3,,,,area under field-distance graph is potential,,,
+June 2023,2,18,18,1,1,Knowledge,3.7.4,3.7.4.2,,,,polar molecule orientation in field,Y,Detail,Spec places polar molecule rotation under dielectric action; 3.7.3.2 is the alternative within fields
+June 2023,2,19,19,1,1,Calculation,3.8.1,3.8.1.5,,,,closest approach of alpha to gold nucleus,Y,Detail,Could be 3.8.1.1 Rutherford; spec lists closest approach under nuclear radius
+June 2023,2,20,20,1,1,Calculation,3.7.5,3.7.5.1,,,,flux density from change in force and current,,,
+June 2023,2,21,21,1,1,Knowledge,3.7.5,3.7.5.2,,,,ions of two isotopes in magnetic field,,,
+June 2023,2,22,22,1,1,Knowledge,3.7.5,3.7.5.4,,,,emf graph from flux graph,,,
+June 2023,2,23,23,1,1,Calculation,3.7.5,3.7.5.4,,,,emf across aircraft wing tips,,,
+June 2023,2,24,24,1,1,Calculation,3.7.5,3.7.5.4,,,,peak emf of rotating coil,Y,Detail,3.7.5.5 alternating currents or 3.7.5.3 flux linkage are alternatives
+June 2023,2,25,25,1,1,Knowledge,3.8.1,3.8.1.3,,,,waste storage and decay constant hazard,Y,Detail,Spec cites waste storage under decay; 3.8.1.8 safety is the alternative
+June 2023,2,26,26,1,1,Knowledge,3.8.1,3.8.1.1,,,,false statement about gold foil scattering,,,
+June 2023,2,27,27,1,1,Calculation,3.7.5,3.7.5.6,,,,primary current of non-ideal transformer,,,
+June 2023,2,28,28,1,1,Knowledge,3.8.1,3.8.1.3,,,,what randomness of decay prevents predicting,,,
+June 2023,2,29,29,1,1,Knowledge,3.8.1,3.8.1.2,,,,radiation type for thickness gauge,,,
+June 2023,2,30,30,1,1,Calculation,3.8.1,3.8.1.3,,,,tritium activity at later time,,,
+June 2023,2,31,31,1,1,Calculation,3.8.1,3.8.1.6,,,,power from fuel mass loss rate,,,
+June 2023,2,32,32,1,1,Calculation,3.8.1,3.8.1.3,,,,initial nuclei from activity graph,,,

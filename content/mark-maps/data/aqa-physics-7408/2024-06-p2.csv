@@ -1,0 +1,54 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,2,01,01.1,1,1,Calculation,3.6.2,3.6.2.2,,1xAO1,,"moles of gas from pressure, volume, temperature",,,
+June 2024,2,01,01.2,3,3,Calculation,3.6.2,3.6.2.3,,3xAO2,,"rms speed of molecules, with significant figures",,,
+June 2024,2,01,01.3,2,2,Calculation,3.6.2,3.6.2.3,,2xAO2,,temperature change needed to double rms speed,,,
+June 2024,2,01,01.4,3,3,Calculation,3.6.2,3.6.2.1,,"2xAO2,1xAO3",,heat removed: cooling vapour plus condensation,,,
+June 2024,2,02,02.1,2,2,Knowledge,3.7.4,3.7.4.4,,2xAO2,,initial current from voltage-time gradient and capacitance,Y,Detail,algebraic derivation could be typed Calculation or Maths; section unchanged
+June 2024,2,02,02.2,2,1,Maths,3.7.4,3.7.4.4,,"1xAO1,1xAO3",,time constant read off decay graph,Y,Detail,graph reading could be typed Calculation; same section
+June 2024,2,02,02.2,2,1,Calculation,3.7.4,3.7.4.4,,"1xAO1,1xAO3",,resistance from time constant and capacitance,,,
+June 2024,2,02,02.3,3,3,Calculation,3.7.4,3.7.4.4,,"1xAO2,2xAO3",,time to reach given capacitor voltage,,,
+June 2024,2,02,02.4,2,2,Calculation,3.7.4,3.7.4.2,,2xAO2,,voltage ratio for two capacitors with dielectric and spacing,,,
+June 2024,2,03,03.1,3,3,Calculation,3.7.5,3.7.5.4,,"1xAO1,1xAO2,1xAO3",,average induced emf in rod falling through field,Y,Detail,"flux step touches 3.7.5.3 but quantity found is emf, so 3.7.5.4"
+June 2024,2,03,03.2,4,4,Knowledge,3.7.5,3.7.5.4,,"2xAO2,2xAO3",,how emf changes as rod falls different ways,,,
+June 2024,2,04,04.1,1,1,Knowledge,3.8.1,3.8.1.7,,1xAO1,,second role of reactor coolant,,,
+June 2024,2,04,04.2,2,2,Knowledge,3.8.1,3.8.1.7,,2xAO1,,properties wanted in a reactor coolant,,,
+June 2024,2,04,04.3,2,2,Knowledge,3.8.1,3.8.1.7,,"1xAO1,1xAO1",,reducing reactor power with control rods,,,
+June 2024,2,05,05.1,3,3,Calculation,3.7.2,3.7.2.2,,3xAO2,,Moon's field strength at satellite from circular motion,Y,Home,two of three points are circular motion (3.6.1.1) but quantity found is gravitational field strength
+June 2024,2,05,05.2,2,2,Calculation,3.7.2,3.7.2.2,,2xAO2,,distance from Moon using its field strength,Y,Detail,could sit in 3.7.2.1 Newton's law; same section
+June 2024,2,05,05.3,3,3,Knowledge,3.7.2,3.7.2.4,,3xAO2,,why satellite matches Moon's angular speed,Y,Home,centripetal force and angular speed idea could be 3.6.1.1; set in orbits so 3.7.2.4
+June 2024,2,06,06.1,3,3,Knowledge,3.7.3,3.7.3.3,,3xAO1,,meaning of a negative electric potential,,,
+June 2024,2,06,06.2,4,1,Knowledge,3.7.3,3.7.3.3,,"2xAO1,1xAO2,1xAO3",,"field equals potential gradient, steepest section",Y,Detail,E is 3.7.3.2 quantity but relation to gradient sits in 3.7.3.3
+June 2024,2,06,06.2,4,1,Maths,3.7.3,3.7.3.3,,"2xAO1,1xAO2,1xAO3",,tangent or triangle on straight section of graph,,,
+June 2024,2,06,06.2,4,2,Calculation,3.7.3,3.7.3.3,,"2xAO1,1xAO2,1xAO3",,field value and its unit,,,
+June 2024,2,06,06.3,2,2,Calculation,3.7.3,3.7.3.3,,2xAO2,,kinetic energy needed from potential difference,,,
+June 2024,2,06,06.4,3,3,Knowledge,3.7.3,3.7.3.3,,3xAO3,,electron motion in a potential well,Y,Detail,could be argued as 3.7.3.2 field-based motion; same section
+June 2024,2,07,07.1,1,1,Maths,3.8.1,3.8.1.3,,1xAO1,,reason for logarithmic axis on decay data,Y,Detail,could be Knowledge instead of Maths; same section
+June 2024,2,07,07.2,5,2,Maths,3.8.1,3.8.1.3,,"3xAO2,2xAO3",,best-fit line and readings from log graph,Y,Detail,log readings could be Calculation; same section
+June 2024,2,07,07.2,5,3,Calculation,3.8.1,3.8.1.3,,"3xAO2,2xAO3",,decay constant from graph and link to sides of dice,,,
+June 2024,2,07,07.3,2,2,Knowledge,3.8.1,3.8.1.2,,"1xAO1,1xAO3",,safe handling of strong source in school versus hospital,Y,Home,could be PS (safety) or 3.8.1.8; spec lists safe handling under 3.8.1.2
+June 2024,2,07,07.4,2,2,Knowledge,3.8.1,3.8.1.2,,2xAO1,,risk versus benefit of medical X-rays,,,
+June 2024,2,08,08,1,1,Knowledge,3.6.2,3.6.2.2,,,,work done by gas in different processes,,,
+June 2024,2,09,09,1,1,Calculation,3.6.2,3.6.2.3,,,,rms speed of three molecules,,,
+June 2024,2,10,10,1,1,Calculation,3.6.2,3.6.2.2,,,,final gas temperature from work at constant pressure,,,
+June 2024,2,11,11,1,1,Knowledge,3.7.4,3.7.4.2,,,,effect of separating capacitor plates with battery connected,,,
+June 2024,2,12,12,1,1,Knowledge,3.7.5,3.7.5.6,,,,what improves transformer efficiency,,,
+June 2024,2,13,13,1,1,Calculation,3.7.5,3.7.5.5,,,,oscilloscope setting for rms voltage waveform,,,
+June 2024,2,14,14,1,1,Calculation,3.7.5,3.7.5.5,,,,frequency and phase difference from oscilloscope traces,Y,Home,phase difference could be 3.3.1.1; oscilloscope reading placed in 3.7.5.5
+June 2024,2,15,15,1,1,Knowledge,3.7.5,3.7.5.6,,,,best change to raise power transmission efficiency,Y,Home,resistivity change could point to 3.5.1.3; transmission losses are in 3.7.5.6
+June 2024,2,16,16,1,1,Knowledge,3.7.5,3.7.5.2,,,,circuits per second for electron in magnetic field,Y,Home,circular motion could be 3.6.1.1; set in moving charges 3.7.5.2
+June 2024,2,17,17,1,1,Calculation,3.8.1,3.8.1.6,,,,energy released in nuclear fusion from masses,,,
+June 2024,2,18,18,1,1,Knowledge,3.8.1,3.8.1.6,,,,false statement about fission binding energies,Y,Detail,fission context could be 3.8.1.7; same section
+June 2024,2,19,19,1,1,Calculation,3.8.1,3.8.1.6,,,,mass lost from energy released,,,
+June 2024,2,20,20,1,1,Calculation,3.8.1,3.8.1.5,,,,scaling nuclear radius with nucleon number,,,
+June 2024,2,21,21,1,1,Calculation,3.7.2,3.7.2.4,,,,synchronous orbit radius for another planet,,,
+June 2024,2,22,22,1,1,Calculation,3.7.2,3.7.2.4,,,,order of magnitude of asteroid radius from escape speed,Y,Home,order of magnitude estimate could be 3.1.3; escape speed is 3.7.2.4
+June 2024,2,23,23,1,1,Knowledge,3.7.2,3.7.2.3,,,,work between points on equipotentials of binary stars,,,
+June 2024,2,24,24,1,1,Knowledge,3.7.3,3.7.3.1,,,,identifying what the permittivity of free space equals,Y,Home,correct option is a capacitor statement (3.7.4.2); chose Coulomb constant 3.7.3.1
+June 2024,2,25,25,1,1,Calculation,3.7.3,3.7.3.1,,,,force change when charges doubled and distance halved,,,
+June 2024,2,26,26,1,1,Knowledge,3.7.3,3.7.3.3,,,,charge layout with zero potential and zero field at point,Y,Detail,could be 3.7.3.2 field rather than potential; same section
+June 2024,2,27,27,1,1,Calculation,3.7.3,3.7.3.2,,,,field holding an ion stationary from specific charge,,,
+June 2024,2,28,28,1,1,Calculation,3.7.3,3.7.3.1,,,,particle pair with greatest electric to gravitational force ratio,Y,Detail,reasoning with ratios; Knowledge vs Calculation in doubt
+June 2024,2,29,29,1,1,Knowledge,3.8.1,3.8.1.1,,,,nuclear radius limit deduced from alpha scattering,Y,Detail,nuclear radius 3.8.1.5 is the other sub-section
+June 2024,2,30,30,1,1,Knowledge,3.8.1,3.8.1.4,,,,decay mode of nuclide read from N-Z graph,Y,Home,decay modes also appear in 3.2.1.2; N-Z graph is listed in 3.8.1.4
+June 2024,2,31,31,1,1,Calculation,3.2.1,3.2.1.2,,,,neutrons left after neutron capture and two beta decays,Y,Detail,beta decay could be 3.2.1.4; same section
+June 2024,2,32,32,1,1,Calculation,3.8.1,3.8.1.3,,,,rock age from lead to uranium ratio,,,
