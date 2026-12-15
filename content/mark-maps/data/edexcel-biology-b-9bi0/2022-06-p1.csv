@@ -1,0 +1,48 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,1,1,1(a)(i),1,1,Knowledge,6.2,,,,,example of Gram negative endotoxin producer,Y,Detail,Bacterium naming could sit in 2.1; same-topic toxin context kept at 6.2 for the home
+June 2022,1,1,1(a)(ii),1,1,Knowledge,2.1,,,,,Gram negative versus positive wall structure,,,
+June 2022,1,1,1(b)(i),1,1,Maths,6.2,,,,units,scaling toxin dose per kg to body mass,,,
+June 2022,1,1,1(b)(ii),2,2,Knowledge,6.2,,,,,endotoxin versus exotoxin differences,,,
+June 2022,1,2,2(a),2,2,Knowledge,2.3,,,,,how meiosis varies gametes,Y,Home,Variation from meiosis; 8.1 is the other option if read as population variation
+June 2022,1,2,2(b),3,3,Knowledge,2.4,,,,,fertilisation events forming zygote,,,
+June 2022,1,3,3(a),1,1,Knowledge,3.1,,,,,malaria pathogen name and taxonomic rank,Y,Home,Malaria pathogen identity could be 6.5
+June 2022,1,3,3(b),3,3,Knowledge,7.4,,,,,making a GM fungus with foreign gene,,,
+June 2022,1,3,3(c),3,3,Knowledge,6.6,,,,,ethical and risk side of two malaria control methods,Y,Home,Points about modifying DNA and wider risk could be 7.4 GM debate; question is about malaria control
+June 2022,1,4,4(a),1,1,Knowledge,2.2,,,,,lambda phage genome and capsid type,,,
+June 2022,1,4,4(b),2,2,Maths,2.2,,,,magnification,actual size from image scale,,,
+June 2022,1,4,4(c)(i),3,3,Knowledge,2.2,,,,,lag before lysis: infection and virus assembly steps,,,
+June 2022,1,4,4(c)(ii),2,2,Maths,2.2,,,,rate,mean rate from log graph values,,,
+June 2022,1,4,4(c)(iii),2,2,Maths,2.2,,,,graph plot,sketching continued growth curve shape,Y,Detail,"Drawing the curve is maths but marks rest on viral growth; Data or Knowledge possible, same home"
+June 2022,1,5,5(a)(i),1,1,Knowledge,5.7,,,,,site of light-dependent stage,,,
+June 2022,1,5,5(a)(ii),1,1,Knowledge,5.7,,,,,where protons build up in chloroplast,,,
+June 2022,1,5,5(a)(iii),1,1,Knowledge,1.4,,,,,chloroplast location for translation,Y,Home,Identifying chloroplast ribosome site; 2.1 or 5.7 are alternatives
+June 2022,1,5,5(b)(i),1,1,Maths,5.7,,,,units,choosing correct units for photosynthesis rate,Y,Detail,Could be Knowledge; same home
+June 2022,1,5,5(b)(ii),3,3,Data,5.7,,,,,conclusions from CO2 and temperature graph,,,
+June 2022,1,5,5(b)(iii),4,4,Knowledge,5.7,,,,,CO2 and temperature effects on GALP formation,,,
+June 2022,1,6,6(a),2,2,Knowledge,1.2,,,,,phospholipid structure,,,
+June 2022,1,6,6(b),2,2,Knowledge,1.2,,,,,why bipolar lipid forms a membrane,Y,Home,Membrane function could be 4.2
+June 2022,1,6,6(c)(i),1,1,Maths,1.2,,,,mean,mean from graph of fatty acid percentages,Y,Home,Membrane lipid data could be 4.2
+June 2022,1,6,6(c)(ii),2,2,Data,1.2,,,,,conclusions about branched fatty acids and temperature,Y,Home,Membrane data could be 4.2
+June 2022,1,6,6(d),3,3,Knowledge,4.2,,,,,why membrane lipids change with temperature: permeability and fluidity,Y,Home,Lipid composition could be 1.2
+June 2022,1,7,7(a)(i),1,1,Knowledge,6.7,,,,,antibody binding to macrophage surface,,,
+June 2022,1,7,7(a)(ii),1,1,Knowledge,1.3,,,,,protein breakdown by hydrolysis to amino acids,,,
+June 2022,1,7,7(a)(iii),2,2,Knowledge,4.2,,,,,osmosis into region of low water potential,,,
+June 2022,1,7,7(a)(iv),3,3,Knowledge,6.7,,,,,antigen presentation leading to T helper activation,,,
+June 2022,1,7,7(b),6,6,Data,6.7,,,,,discussing phagocytosis factors from four graphs,Y,Home,One of 13 bullet points (ATP unavailable) is 4.2 but rounding gave it no mark
+June 2022,1,8,8(a)(i),1,1,Maths,4.5,,,,ratio,ratio of oxygen partial pressures,,,
+June 2022,1,8,8(a)(ii),2,2,Knowledge,4.5,,,,,why arterial and pulmonary oxygen levels differ,Y,Home,Blood circulation context could be 4.4
+June 2022,1,8,8(b)(i),2,2,Knowledge,7.2,,,,,transcription factor raising glycolytic enzyme expression,,,
+June 2022,1,8,8(b)(ii),4,3,Knowledge,5.4,,,,,no oxygen so electron chain and ATP yield fail,,,
+June 2022,1,8,8(b)(ii),4,1,Knowledge,5.2,,,,,ATP from glycolysis alone in hypoxia,Y,Home,Anaerobic respiration 5.5 is the alternative
+June 2022,1,8,8(b)(iii),2,2,Data,7.2,,,,,compare HIF-1 and HIF-2 level changes,,,
+June 2022,1,8,8(b)(iv),2,2,Knowledge,7.2,,,,,why two HIFs differ: different genes and timing,,,
+June 2022,1,9,9(a)(i),1,1,Knowledge,4.3,,,,,gas movement in a root,,,
+June 2022,1,9,9(a)(ii),1,1,Knowledge,4.3,,,,,woody stem exchange surface,,,
+June 2022,1,9,9(b)(i),1,1,Practical,PS,,4.3,,apparatus,measuring insect water loss,,,
+June 2022,1,9,9(b)(ii),1,1,Maths,4.3,,,,percentage,percentage increase in water loss,,,
+June 2022,1,9,9(b)(iii),2,2,Practical,PS,,4.3,,method step,why start humidity was set in the method,Y,Detail,Answer is insect biology (4.3); kept as method step per rulebook
+June 2022,1,9,9(b)(iv),3,3,Knowledge,4.3,,,,,explaining spiracle and humidity water loss results,Y,Detail,Could be Data; same home
+June 2022,1,9,9(c)(i),1,1,Maths,4.3,,,,standard form,total lamellae in standard form,,,
+June 2022,1,9,9(c)(ii),6,4,Data,4.3,,,,,gill structure versus fish activity from table,Y,Home,"Share of 20 points: 14 data, 2 gas exchange, 4 respiration/ATP/muscle; sharing cut 4.3 Data and 5.1 below their point counts"
+June 2022,1,9,9(c)(ii),6,1,Knowledge,4.3,,,,,gill surface area and distance explain gas exchange,Y,Home,Part of shared 6-mark levels part (see Data row)
+June 2022,1,9,9(c)(ii),6,1,Knowledge,5.1,,,,,"oxygen for aerobic respiration, ATP, muscle energy",Y,Home,Muscle and ATP points could be 4.2 or 5.5; muscle not in spec

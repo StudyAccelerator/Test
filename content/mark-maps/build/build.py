@@ -839,7 +839,7 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
                         f'<td style="width:17mm"><span class="mini" style="width:{max(0.5, 15.0 * x["total"] / smax):.1f}mm"></span></td>'
                         f'<td class="num tot">{x["total"]}</td><td class="num">{100.0 * x["total"] / grand:.1f}%</td>{ycells}'
                         f'<td class="c">{x["app"]} of {x["poss"]}</td></tr>')
-        shead = f'<tr><th></th><th>{esc(sr.get("code_label", "Statement"))}</th><th>Skill</th><th></th><th class="num">Marks</th><th class="num">% of all</th>{yhead}<th class="c">Papers</th></tr>'
+        shead = f'<tr><th></th><th>{esc(sr.get("code_label", "Statement"))}</th><th>{esc(sr.get("name_label", "Name"))}</th><th></th><th class="num">Marks</th><th class="num">% of all</th>{yhead}<th class="c">Papers</th></tr>'
         th = max(5.4, min(9.0, 196.0 / len(shown)))
         P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "One level down")}
 <h1>{esc(sr["title"].split(":")[0])}{(": <em>" + esc(sr["title"].split(":", 1)[1].strip()) + "</em>") if ":" in sr["title"] else ""}</h1>

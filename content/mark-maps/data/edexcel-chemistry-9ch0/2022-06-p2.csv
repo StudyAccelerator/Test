@@ -1,0 +1,48 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,2,1,1(a),1,1,Knowledge,6,6C,,,,repeat unit of an addition polymer,,,
+June 2022,2,1,1(b),1,1,Knowledge,6,6C,,,,non-uses of waste poly(alkene) plastics,,,
+June 2022,2,1,1(c),1,1,Knowledge,17,17C,,,,repeat unit of a polyester from diol and diacid,,,
+June 2022,2,1,1(d),1,1,Knowledge,6,6C,,,,sustainable polymer life cycle approaches,,,
+June 2022,2,2,2(a),1,1,Knowledge,6,6A,,,,definition of hydrocarbon,,,
+June 2022,2,2,2(b),2,2,Knowledge,2,2A,,,,branching lowers boiling point via London forces,,,
+June 2022,2,2,2(c),1,1,Knowledge,6,6C,,,,products of heterolytic fission,Y,Home,Statement sits in alkenes (6C) but is general bond fission; 6B radical or 6A also possible
+June 2022,2,3,3(a)(i),3,3,Knowledge,6,6C,,,,electrophilic addition mechanism of chlorine to alkene,,,
+June 2022,2,3,3(a)(ii),1,1,Knowledge,6,6A,,,,name of the dihalogenoalkane product,Y,Home,Name-only mark so 6A; could be 6C as part of the alkene reaction
+June 2022,2,3,3(b),1,1,Knowledge,6,6D,,,,classifying a halogenoalkane,,,
+June 2022,2,4,4(a)(i),4,4,Calculation,5,,,,ideal gas pV=nRT with unit conversion,"volume of gas from mass, pressure, temperature",,,
+June 2022,2,4,4(a)(ii),1,1,Knowledge,3,,,,,why food packs use nitrogen rather than air,Y,Home,"Credit is for stopping oxidation of food, so Redox I; alternative 2A (unreactive nitrogen) or no clear topic"
+June 2022,2,4,4(b),2,2,Knowledge,2,2A,,,,dot-and-cross for covalent molecule and ionic ion,,,
+June 2022,2,4,4(c),4,4,Knowledge,2,2A,,,,shapes and bond angles of ammonia and ammonium,,,
+June 2022,2,4,4(d),4,4,Knowledge,18,18B,,,,amine acting as nucleophile and as base,Y,Home,Amine reactions with acyl chloride and acid sit in 18B; 17C (acyl chloride reactions) is the alternative
+June 2022,2,5,5(a),2,2,Knowledge,2,2A,,,,density of oil from layering of ice and water,Y,Home,"Only loosely tied to ice density in 2A (hydrogen bonding); no clearly better topic, 5 considered"
+June 2022,2,5,5(b),3,3,Calculation,5,,,,moles and Avogadro constant,extra molecules in water compared with ice,,,
+June 2022,2,6,6(a),1,1,Knowledge,17,17B,,,,spotting compound without a ketone group,,,
+June 2022,2,6,6(b),1,1,Knowledge,17,17B,,,,spotting compound with aldehyde and ketone groups,,,
+June 2022,2,6,6(c)(i),2,2,Practical,PS,,6E,,"CP5 apparatus choice (reflux versus distillation), spec 6E.39",why reflux set-up wrongly used for aldehyde,Y,Home,Apparatus reasoning so Practical skills; alternative is 6E Knowledge (oxidation to aldehyde versus acid)
+June 2022,2,6,6(c)(ii),1,1,Knowledge,3,,,,,oxidation number of chromium in dichromate,,,
+June 2022,2,6,6(c)(iii),1,1,Knowledge,3,,,,,balancing oxidation half-equation of alcohol to aldehyde,,,
+June 2022,2,6,6(c)(iv),1,1,Practical,PS,,6E,,"CP5 method step, why anti-bumping granules used",role of anti-bumping granules,,,
+June 2022,2,6,6(c)(v),3,3,Calculation,5,,,,percentage yield,percentage yield of aldehyde from alcohol,,,
+June 2022,2,6,6(d)(i),4,2,Knowledge,2,2A,,,,similar London forces and dipole forces of ketone,Y,Home,General intermolecular forces kept in 2A; 17B possible for the ketone dipole point
+June 2022,2,6,6(d)(i),4,2,Knowledge,17,17C,,,,acid hydrogen bonding and its greater strength,Y,Home,Rulebook gives hydrogen bonding in carboxylic acids to 17C; 2A is the alternative
+June 2022,2,6,6(d)(ii),2,2,Knowledge,17,17B,,,,"ketone hydrogen bonds to water, diagram",Y,Home,Rulebook gives hydrogen bonding of ketones to 17B; 2A is the alternative
+June 2022,2,7,7(a)(i),2,2,Knowledge,18,18B,,,,reducing a nitrile to a primary amine,Y,Home,Amine preparation sits in 18B; 6D or 17C (nitrile chemistry) not teaching this reduction
+June 2022,2,7,7(a)(ii),3,3,Knowledge,18,18B,,,,making an amine from a halogenoalkane with ammonia,Y,Home,Preparation of amines 18B; reaction with ammonia is also in 6D (6D.32)
+June 2022,2,7,7(b),1,1,Knowledge,7,7B,,,,infrared N-H absorption to identify amide,,,
+June 2022,2,7,7(c),6,3,Knowledge,18,18B,,,,zwitterion and acid-base reactions of amino acids,,,
+June 2022,2,7,7(c),6,3,Knowledge,17,17A,,,,"optical activity of alanine versus glycine, enantiomers",,,
+June 2022,2,7,7(d),2,2,Knowledge,18,18B,,,,extra basic amine group in lysine,Y,Detail,Could also be read as a titration idea in 5 or 12; 18B chosen as amino acid basicity
+June 2022,2,8,8(a),1,1,Knowledge,19,19B,,,,counting carbon-13 NMR peaks for two esters,,,
+June 2022,2,8,8(b),1,1,Knowledge,6,6A,,,,molecular formula of an ester from skeleton,Y,Home,Formula from structure treated as 6A; 17C possible since the compound is an ester
+June 2022,2,8,8(c),1,1,Knowledge,17,17C,,,,acid component of the esters,,,
+June 2022,2,8,8(d),1,1,Knowledge,6,6A,,,,naming the alcohol branch of the ester,Y,Home,Name-only mark so 6A; 6E or 17C possible
+June 2022,2,8,8(e),1,1,Knowledge,6,6A,,,,systematic name of an ester,Y,Home,Name-only mark so 6A; 17C possible
+June 2022,2,8,8(f)(i),3,3,Knowledge,6,6A,,,,drawing structural isomers of an ester,,,
+June 2022,2,8,8(f)(ii),2,2,Knowledge,17,17C,,,,acyl chloride plus alcohol giving ester equation,,,
+June 2022,2,8,8(g),4,4,Knowledge,17,17C,,,,acid versus alkaline ester hydrolysis comparison,,,
+June 2022,2,9,9(a),1,1,Knowledge,16,,,,,writing rate equation from given orders,,,
+June 2022,2,9,9(b),1,1,Calculation,16,,,,rate constant units,units of rate constant for second order,,,
+June 2022,2,9,9(c),2,2,Calculation,9,,,,rate,average rates over two time intervals,Y,Home,Rulebook gives rate from time taken to 9; 16 (rate data) is the alternative
+June 2022,2,9,9(d),2,2,Knowledge,16,,,,,using rate and half-life data to rule out orders,,,
+June 2022,2,9,9(e),7,5,Maths,16,,,,"graph plot: table values, axes, plotting, gradient","1/T and ln k values, axes, plot, gradient",Y,Detail,Table values and gradient reading could be Calculation; same topic either way
+June 2022,2,9,9(e),7,2,Calculation,16,,,,activation energy from Arrhenius gradient,"gradient sign, units and activation energy",Y,Detail,Sign and units of gradient could be counted as Maths; same topic either way

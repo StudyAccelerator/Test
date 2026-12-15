@@ -1,0 +1,53 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,2,1,1(a),3,3,Knowledge,2.1,,,,,"roles of ER, Golgi, mitochondria",,,
+June 2025,2,1,1(b)(i),3,3,Knowledge,1.4,,,,,steps of DNA replication,,,
+June 2025,2,1,1(b)(ii),2,2,Knowledge,1.4,,,,,altered nucleotide blocks backbone formation,Y,Home,"Antiviral acting by stopping replication could be 2.2, but the points are DNA bond chemistry"
+June 2025,2,2,2(a)(i),1,1,Knowledge,2.4,,,,,identify cell stage in oogenesis,,,
+June 2025,2,2,2(a)(ii),3,3,Knowledge,2.3,,,,,events of prophase I,,,
+June 2025,2,2,2(a)(iii),3,3,Knowledge,2.4,,,,,compare egg and sperm formation,,,
+June 2025,2,2,2(b)(i),1,1,Maths,2.4,,,,graph read,read graph then scale up for four oocytes,,,
+June 2025,2,2,2(b)(ii),2,1,Data,2.4,,,,,trend of embryo percentage with sperm number,Y,Detail,"Seven points shared by largest remainder: Data 1, Knowledge 1; Knowledge point got fewer marks than points"
+June 2025,2,2,2(b)(ii),2,1,Knowledge,2.4,,,,,egg coat digestion and multiple sperm entry,Y,Detail,"Same home, mark type split only"
+June 2025,2,3,3(a)(i),1,1,Knowledge,4.4,,,,,pick ventricular systole on ECG,,,
+June 2025,2,3,3(a)(ii),3,3,Knowledge,4.4,,,,,myogenic spread from SAN through AVN,,,
+June 2025,2,3,3(b)(i),2,2,Maths,9.8,,,,mean; unit conversion; equation name,mean heart rate times stroke volume to dm3,Y,Detail,"Could be 4.4 (cardiac output), same mark type"
+June 2025,2,3,3(b)(ii),4,1,Knowledge,9.8,,,,,drug blocking noradrenaline receptors,Y,Home,Receptor blocking could sit in 9.2; chose 9.8 as sympathetic control of heart rate
+June 2025,2,3,3(b)(ii),4,3,Data,9.8,,,,,heart rate patterns with and without drug,Y,Detail,"Six points, four marks, one compulsory knowledge point; data points shared down to 3"
+June 2025,2,4,4(a)(i),1,1,Knowledge,1.3,,,,,bond type in protein folding,,,
+June 2025,2,4,4(a)(ii),1,1,Knowledge,1.4,,,,,type of point mutation shown,,,
+June 2025,2,4,4(a)(iii),2,2,Knowledge,1.3,,,,,hydrophobic amino acid makes haemoglobin stick,,,
+June 2025,2,4,4(b)(i),2,2,Data,4.5,,,,,compare two dissociation curve ranges,Y,Detail,Could be Knowledge; same home
+June 2025,2,4,4(b)(ii),1,1,Data,4.5,,,,,wide spread on graph implies other genes,Y,Home,Idea of other genes affecting phenotype could belong to 8.1
+June 2025,2,4,4(b)(iii),3,2,Knowledge,4.5,,,,,low affinity means less oxygen loaded,Y,Home,Rulebook shares four points across two homes
+June 2025,2,4,4(b)(iii),3,1,Knowledge,5.5,,,,,"less aerobic respiration and ATP, more lactate",Y,Home,Could be 5.1; chose 5.5 for lactate and ATP yield
+June 2025,2,5,5(a),1,1,Knowledge,9.3,,,,,functions of auxin,,,
+June 2025,2,5,5(b)(i),1,1,Maths,9.3,,,,percentage,percentage increase in root length,,,
+June 2025,2,5,5(b)(ii),4,2,Data,9.3,,,,,trend and correlation in auxin graphs,,,
+June 2025,2,5,5(b)(ii),4,1,Maths,9.3,,,,statistics error bars,error bar overlap and significance,,,
+June 2025,2,5,5(b)(ii),4,1,Knowledge,1.6,,,,,roots take up minerals and their uses,Y,Home,"Root uptake point could be 4.7; shared 5 points, knowledge got fewer marks than points"
+June 2025,2,6,6(a)(i),1,1,Knowledge,3.1,,,,,order of classification ranks,,,
+June 2025,2,6,6(a)(ii),1,1,Knowledge,3.1,,,,,method to show evolutionary relationship,,,
+June 2025,2,6,6(b)(i),3,3,Maths,8.3,,,,equation name,Hardy-Weinberg heterozygote count,,,
+June 2025,2,6,6(b)(ii),2,2,Knowledge,3.2,,,,,resistant rats survive and pass on allele,Y,Home,Allele frequency change could be 8.3
+June 2025,2,6,6(b)(iii),2,2,Knowledge,8.3,,,,,heterozygote advantage keeps allele in pool,Y,Home,Could be 3.2 natural selection
+June 2025,2,7,7(a)(i),1,1,Knowledge,1.1,,,,,which sugars contain fructose,,,
+June 2025,2,7,7(a)(ii),1,1,Knowledge,1.1,,,,,bond joining sugar units,,,
+June 2025,2,7,7(a)(iii),1,1,Maths,1.1,,,,formula from condensation,formula of four-unit sugar chain,,,
+June 2025,2,7,7(b)(i),1,1,Knowledge,4.2,,,,,water moves down water potential gradient,,,
+June 2025,2,7,7(b)(ii),2,2,Knowledge,4.2,,,,,solubility and water potential in dry weather,Y,Home,Solubility of chain length could be 1.1
+June 2025,2,7,7(c)(i),2,2,Maths,9.9,,,,rate; units,maximum clearance rate with units,,,
+June 2025,2,7,7(c)(ii),2,2,Knowledge,9.9,,,,,ultrafiltration of small molecule,,,
+June 2025,2,7,7(c)(iii),2,2,Knowledge,9.9,,,,,no reabsorption of inulin in tubule,,,
+June 2025,2,8,8(a),1,1,Knowledge,10.2,,,,,choose NPP formula,Y,Detail,Rulebook lists NPP under Maths but nothing is calculated
+June 2025,2,8,8(b)(i),2,2,Maths,10.1,,,,statistics test,rank ties and d squared,Y,Home,Section could be 10.2 or 10.3 given the heather context
+June 2025,2,8,8(b)(ii),3,3,Maths,10.1,,,,statistics test,calculate Spearman coefficient,Y,Home,Same question as 8(b)(i)
+June 2025,2,8,8(b)(iii),3,1,Data,10.1,,,,,state significant negative correlation,,,
+June 2025,2,8,8(b)(iii),3,2,Maths,10.1,,,,statistics test,compare with critical value and probability,Y,Detail,"Four points, three marks; maths got fewer marks than points"
+June 2025,2,8,8(c),6,1,Knowledge,10.2,,,,,heather productivity and carbon fixation,Y,Home,28 bullets sorted by home; productivity and carbon fixation could be 10.3
+June 2025,2,8,8(c),6,2,Knowledge,10.3,,,,,"succession, shading, management effects on plants",Y,Home,Many bullets could be 10.4 or 3.3
+June 2025,2,8,8(c),6,1,Knowledge,3.3,,,,,biodiversity and species loss,Y,Home,Could be 10.3 or 10.4
+June 2025,2,8,8(c),6,2,Knowledge,10.4,,,,,"peat carbon, climate, income and sustainability",Y,Home,Income and farming points could be 3.3 economic reasons
+June 2025,2,9,9(a)(i),1,1,Knowledge,9.7,,,,,direction light crosses retina,,,
+June 2025,2,9,9(a)(ii),3,3,Knowledge,9.7,,,,,rhodopsin breakdown reduces transmitter release,,,
+June 2025,2,9,9(b),6,3,Knowledge,9.7,,,,,"rods, cones, summation and acuity ideas",Y,Detail,"23 bullets split Knowledge 10, Data 13; shared 3 and 3"
+June 2025,2,9,9(b),6,3,Data,9.7,,,,,rod and cone numbers across species,Y,Detail,"Same home, mark type split only"

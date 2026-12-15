@@ -1,0 +1,49 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,1,1,1(a),2,2,Knowledge,4.4,,,,,which vessel types have endothelium and valves,,,
+June 2024,1,1,1(b),2,2,Knowledge,4.6,,,,,how tissue fluid forms at capillaries,,,
+June 2024,1,2,2(a),1,1,Knowledge,1.1,,,,,disaccharide partner and bond formation reaction,,,
+June 2024,1,2,2(b),3,3,Knowledge,1.1,,,,,amylose versus amylopectin structure,,,
+June 2024,1,3,3(a),2,2,Knowledge,2.2,,,,,host cell requirement and receptor specificity of viruses,,,
+June 2024,1,3,3(b)(i),3,3,Knowledge,2.2,,,,,delay before viral numbers rise in lytic cycle,,,
+June 2024,1,3,3(b)(ii),2,2,Maths,2.2,,,,"graph read, log scale, significant figures","read log graph, convert, difference to 3 s.f.",,,
+June 2024,1,4,4(a),2,2,Knowledge,5.7,,,,,"inorganic sources of C, H, O in photosynthesis",,,
+June 2024,1,4,4(b),1,1,Knowledge,5.7,,,,,site of photolysis and electron excitation,,,
+June 2024,1,4,4(c)(i),3,3,Knowledge,5.7,,,,,why acetate lets plants grow without light,,,
+June 2024,1,4,4(c)(ii),1,1,Knowledge,5.7,,,,,advantage of artificial photosynthesis for food,Y,Home,"No spec home for this; nearest 5.7, alternative 10.4 (sustainability and food production)"
+June 2024,1,5,5(a),1,1,Maths,6.2,,,,percentage,percentage surviving septicaemia,Y,Detail,"Context is septicaemia (6.2); no biology needed, maths filed in the question section"
+June 2024,1,5,5(b)(i),1,1,Knowledge,2.1,,,,,Gram positive and negative wall features,,,
+June 2024,1,5,5(b)(ii),1,1,Knowledge,6.2,,,,,endotoxin versus exotoxin statements,,,
+June 2024,1,5,5(c),1,1,Knowledge,6.7,,,,,type of immunity a vaccine gives,,,
+June 2024,1,5,5(d)(i),3,3,Knowledge,6.7,,,,,T helper cell numbers over time after implant,Y,Detail,"Explaining a graph, so could be Data; same section either way"
+June 2024,1,5,5(d)(ii),3,3,Knowledge,6.7,,,,,secondary response and memory cells in vaccinated mice,Y,Detail,"Explaining a graph, so could be Data; same section either way"
+June 2024,1,6,6(a),1,1,Knowledge,2.1,,,,,location of DNA inside mitochondria,Y,Home,Organelle content so 2.1; alternative 1.4
+June 2024,1,6,6(b),1,1,Knowledge,1.4,,,,,circular DNA structure and phosphodiester count,Y,Home,DNA structure so 1.4; alternative 2.1 (mitochondrial DNA)
+June 2024,1,6,6(c),4,4,Data,7.1,,,,,"family gel bands, inherited and mitochondrial DNA",Y,Detail,"Knowledge versus Data; paternity-style profiling is 7.1 per ruling, alternative 3.1 rejected"
+June 2024,1,6,6(d)(i),1,1,Knowledge,1.4,,,,,name the point mutation type,,,
+June 2024,1,6,6(d)(ii),2,2,Knowledge,1.4,,,,,changed base pairing alters tRNA shape,Y,Home,tRNA structure placed in 1.4; alternative 2.1 or none
+June 2024,1,6,6(d)(iii),2,2,Knowledge,1.4,,,,,altered tRNA role in translation,Y,Detail,Translation is 1.4; no competing section
+June 2024,1,7,7(a)(i),2,2,Knowledge,5.2,,,,,"ATP made outside mitochondria, glycolysis and substrate level",,,
+June 2024,1,7,7(a)(ii),3,3,Knowledge,5.4,,,,,proton leak reduces gradient and ATP synthase flow,,,
+June 2024,1,7,7(b)(i),1,1,Maths,5.1,,,,magnification,magnification of bird photograph,Y,Home,"No biology section for a bird photo; filed with question context (respiration), alternative 2.1 where magnification is taught"
+June 2024,1,7,7(b)(ii),1,1,Maths,5.1,,,,ratio,length to mass ratio from table,Y,Home,"No natural home; filed with question context, alternative 4.1 or 3.2"
+June 2024,1,7,7(c)(i),2,2,Practical,PS,,5.1,,"controls and validity, method step",why feeders were kept stocked throughout,Y,Detail,Why a step is done stays PS; the biology is respiration not limited by food (5.1)
+June 2024,1,7,7(c)(ii),6,3,Data,5.1,,,,,"bird respiration graph descriptions, ATP and heat",Y,Home,"Levels part, 26 content points shared by largest remainder; 11 data points; Knowledge versus Data soft; alternative 5.4 for leaked respiration data"
+June 2024,1,7,7(c)(ii),6,2,Knowledge,5.1,,,,,"ATP demand, heat production, switching to leaked respiration",Y,Home,"Levels part, 26 content points shared by largest remainder; 7 points; alternative 5.4 for proton leak ideas"
+June 2024,1,7,7(c)(ii),6,1,Knowledge,4.1,,,,,surface area to volume ratio and body heat loss,Y,Home,"Levels part, 26 content points shared by largest remainder; 4 SA:V points; alternative 9.9 (temperature regulation). Error-bar significance point (1) and mitochondrial division (1) and proton gradient (2) got 0 marks"
+June 2024,1,8,8(a),3,3,Knowledge,2.4,,,,,timing of acrosome reaction for fertilisation,,,
+June 2024,1,8,8(b),4,4,Data,2.4,,,,,which protein forms present at each sperm stage,Y,Detail,"Applying given information, could be Knowledge; same section"
+June 2024,1,8,8(c),3,2,Knowledge,7.2,,,,,"DNA methylation silences gene, no transcription",Y,Home,"3 of 4 points are 7.2, 1 is 2.4; shared 2 and 1 by largest remainder, 7.2 got fewer marks than points"
+June 2024,1,8,8(c),3,1,Knowledge,2.4,,,,,missing protein G mistimes capacitation and acrosome reaction,Y,Home,One point in 2.4; allocation from largest remainder
+June 2024,1,8,8(d)(i),2,2,Knowledge,7.4,,,,,meaning of knockout mice,,,
+June 2024,1,8,8(d)(ii),3,3,Practical,PS,,7.4,,"controls and variables, measurement choice",design test of protein G effect on fertility,,,
+June 2024,1,9,9(a)(i),3,1,Knowledge,2.3,,,,,cell number rising by mitosis in early embryo,Y,Home,"Four points in four homes shared 3 marks, fourth home got 0; alternative 7.3"
+June 2024,1,9,9(a)(i),3,1,Knowledge,7.3,,,,,early embryo cells still unspecialised,Y,Home,"Four points in four homes shared 3 marks, fourth home got 0; alternative 7.2"
+June 2024,1,9,9(a)(i),3,1,Knowledge,7.2,,,,,no globin genes switched on yet,Y,Home,"Four points in four homes shared 3 marks, fourth home got 0; alternative 7.3; yolk sac point (2.4) got 0"
+June 2024,1,9,9(a)(ii),4,4,Data,4.5,,,,,how globin subunit sources and types change over time,Y,Home,Fetal and adult haemoglobin data so 4.5; alternative 7.2 (gene switching)
+June 2024,1,9,9(a)(iii),2,2,Maths,4.5,,,,"rate, graph read, units",rate of change of gamma globin percentage,,,
+June 2024,1,9,9(b)(i),2,2,Maths,1.4,,,,ratio,ratio of unaffected to affected people,Y,Home,Sickle cell named in 1.4; alternative 7.4 where the question is set
+June 2024,1,9,9(b)(ii),6,2,Knowledge,7.4,,,,,"ethics and modified stem cell treatment, gene silencing in therapy",Y,Home,"Levels part, 32 content points, 8 homes, shared 6 by largest remainder with ties by order; ethics 11 points plus method 1; alternative 7.3"
+June 2024,1,9,9(b)(ii),6,1,Knowledge,1.4,,,,,sickle cell mutation and non-sickling consequence,Y,Home,"Levels part, 32 content points, 8 homes, shared 6 by largest remainder with ties by order; 5 points; alternative 1.3 for shape change"
+June 2024,1,9,9(b)(ii),6,1,Knowledge,7.2,,,,,BCL11A product controls globin switch via transcription,Y,Home,"Levels part, 32 content points, 8 homes, shared 6 by largest remainder with ties by order; 4 points; alternative 4.5"
+June 2024,1,9,9(b)(ii),6,1,Knowledge,6.7,,,,,own cells avoid immune rejection,Y,Home,"Levels part, 32 content points, 8 homes, shared 6 by largest remainder with ties by order; 4 points, no rejection or antigen ideas"
+June 2024,1,9,9(b)(ii),6,1,Knowledge,4.5,,,,,fetal haemoglobin and oxygen affinity,Y,Home,"Levels part, 32 content points, 8 homes, shared 6 by largest remainder with ties by order; 2 points tied with 7.3 and 2.3, won on mark scheme order"

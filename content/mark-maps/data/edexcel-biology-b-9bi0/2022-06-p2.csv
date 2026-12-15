@@ -1,0 +1,48 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,2,1,1(a),1,1,Knowledge,1.4,,,,,Name of bond in DNA backbone,,,
+June 2022,2,1,1(b),3,3,Knowledge,1.4,,,,,Roles of enzymes in DNA replication,,,
+June 2022,2,1,1(c),2,2,Maths,1.4,,,,percentage,Base percentages to nucleotide count,,,
+June 2022,2,2,2(a)(i),1,1,Knowledge,9.3,,,,,Auxin and cytokinin balance for lateral buds,,,
+June 2022,2,2,2(a)(ii),3,3,Knowledge,9.3,,,,,Auxin acting via receptor and transcription factor,Y,Home,Mechanism fits hormone on transcription factor (9.2) or gene expression (7.2); filed 9.3 as the question is about auxin
+June 2022,2,2,2(b),4,2,Data,9.3,,,,,Describing germination results under light sequences,,,
+June 2022,2,2,2(b),4,1,Maths,9.3,,,,statistics SD,Judging significance from standard deviation overlap,Y,Detail,Could be Data; kept Maths as it is SD overlap and significance
+June 2022,2,2,2(b),4,1,Knowledge,9.3,,,,,Phytochrome forms interconverting and effect on germination,Y,Detail,Five points for four marks; sharing gave Knowledge fewer marks than points
+June 2022,2,3,3(a)(i),1,1,Knowledge,2.1,,,,,Identify smooth endoplasmic reticulum from diagram,,,
+June 2022,2,3,3(a)(ii),1,1,Knowledge,2.1,,,,,Organelle order in protein synthesis,Y,Home,Could be 1.4 protein synthesis; question tests organelle roles
+June 2022,2,3,3(a)(iii),2,2,Knowledge,2.1,,,,,Lysosome enzymes and what they digest,,,
+June 2022,2,3,3(b)(i),3,3,Maths,2.4,,,,ratio; graph read; significant figures,"Graph read, ratio rearrangement, volume, two sig figs",,,
+June 2022,2,3,3(b)(ii),3,2,Data,2.4,,,,,Describing nucleus to cytoplasm ratio changes in blastocyst cells,Y,Detail,Three data points of four shared 3 marks; Data got fewer marks than points
+June 2022,2,3,3(b)(ii),3,1,Knowledge,7.3,,,,,Cells differentiating as the embryo develops,Y,Home,Differentiation could stay with the blastocyst section 2.4; filed 7.3 as the spec places differentiation there
+June 2022,2,4,4(a)(i),1,1,Knowledge,9.8,,,,,Brain region controlling heart rate,Y,Home,Brain regions are also listed in 9.4; filed 9.8 as the cardiac centre
+June 2022,2,4,4(a)(ii),1,1,Knowledge,9.8,,,,,Autonomic transmitter raising heart rate,,,
+June 2022,2,4,4(b)(i),3,3,Maths,4.4,,,,graph read; units; equation rearrangement,"Pressure reading, area unit conversion, force",,,
+June 2022,2,4,4(b)(ii),4,3,Knowledge,4.4,,,,,Leaking valve causing backflow and lower output pressure,Y,Detail,Five points for four marks; this home got fewer marks than points
+June 2022,2,4,4(b)(ii),4,1,Knowledge,5.1,,,,,Less oxygen delivery reducing respiration in muscles,Y,Home,"Could stay with circulation 4.4, or 5.5 if anaerobic respiration is credited"
+June 2022,2,5,5(a),1,1,Knowledge,9.7,,,,,Identify retinal cell type from diagram,,,
+June 2022,2,5,5(b),3,3,Knowledge,9.7,,,,,Rhodopsin breakdown leading to hyperpolarisation of rod,,,
+June 2022,2,5,5(c),6,2,Data,9.7,,,,,Describing dark adaptation data for two wavelengths,Y,Detail,"Levels part; 5 data bullets of 16 shared 6 marks, Data got fewer marks than points"
+June 2022,2,5,5(c),6,4,Knowledge,9.7,,,,,"Rod and cone pigments, sensitivity and convergence explaining results",Y,Detail,Levels part shared by points; same home either way
+June 2022,2,6,6(a),1,1,Knowledge,9.9,,,,,Where glucose is found along the nephron,,,
+June 2022,2,6,6(b)(i),3,3,Knowledge,4.6,,,,,Oncotic pressure returning tissue fluid to capillaries,,,
+June 2022,2,6,6(b)(ii),4,4,Knowledge,9.9,,,,,Loop of Henle gradient and diuretic effect on urine,,,
+June 2022,2,7,7(a)(i),1,1,Knowledge,8.2,,,,,Meaning of dominant allele,,,
+June 2022,2,7,7(a)(ii),2,1,Knowledge,8.2,,,,,Two alleles and environment giving range of phenotypes,Y,Home,Environmental variation point could be 8.1; sharing gave this home fewer marks than points
+June 2022,2,7,7(a)(ii),2,1,Knowledge,3.2,,,,,Survival advantage of grey colouration,Y,Home,Could be 8.3 if read as allele frequency change
+June 2022,2,7,7(a)(iii),3,3,Maths,8.3,,,,equation name; HW,Hardy-Weinberg heterozygote count,,,
+June 2022,2,7,7(b),6,4,Data,8.3,,,,,Describing and evaluating owl snow and colour data,Y,Home,Data about owl alleles under selection; could be 10.4 as it concerns climate change
+June 2022,2,7,7(b),6,1,Knowledge,3.2,,,,,Less snow making grey owls conspicuous so selected against,Y,Home,Could be 8.3 if read as allele frequency change
+June 2022,2,7,7(b),6,1,Knowledge,10.4,,,,,Greenhouse effect and warming as the cause,Y,Home,Climate change point; could be 3.2 context of the owls
+June 2022,2,8,8(a),1,1,Maths,10.3,,,,statistics test,Choosing correlation test for time and soil depth,Y,Home,Spearman or correlation on field data could be 10.1
+June 2022,2,8,8(b),5,5,Knowledge,10.3,,,,,"Succession changing soil depth, nitrate and leaf litter",Y,Detail,"Some points tied to table values, so partly Data"
+June 2022,2,8,8(c)(i),3,3,Knowledge,4.5,,,,,Single binding site and no cooperativity in dissociation curve,,,
+June 2022,2,8,8(c)(ii),3,1,Knowledge,4.5,,,,,Leghaemoglobin supplying oxygen in low oxygen soil,Y,Home,Oxygen for respiration could be 5.1; sharing gave fewer marks than points
+June 2022,2,8,8(c)(ii),3,1,Knowledge,4.2,,,,,Oxygen allowing active uptake of mineral ions,Y,Home,Could be 5.1 respiration
+June 2022,2,8,8(c)(ii),3,1,Knowledge,1.6,,,,,Mineral ions and their uses in plants,Y,Home,Could be 4.2 if kept with uptake
+June 2022,2,9,9(a)(i),1,1,Knowledge,1.1,,,,,Identify beta glucose in cellulose,,,
+June 2022,2,9,9(a)(ii),2,2,Knowledge,1.1,,,,,Drawing a hydrolysis product of cellulose,,,
+June 2022,2,9,9(a)(iii),3,3,Knowledge,1.1,,,,,Cellulose structure suited to cell wall,,,
+June 2022,2,9,9(b)(i),1,1,Knowledge,3.3,,,,,Why diversity index beats species count,,,
+June 2022,2,9,9(b)(ii),2,2,Knowledge,3.3,,,,,Advantages of in-situ over ex-situ conservation,,,
+June 2022,2,9,9(b)(iii),4,1,Data,3.3,,,,,Comparing diversity change between the two areas,Y,Detail,Data versus Knowledge only
+June 2022,2,9,9(b)(iii),4,3,Knowledge,3.3,,,,,"Reasons paper project raises diversity: burning, niches, income",Y,Home,Human effects on ecosystems could be 10.4
+June 2022,2,9,9(c),2,2,Knowledge,10.4,,,,,Limitations of CITES,,,

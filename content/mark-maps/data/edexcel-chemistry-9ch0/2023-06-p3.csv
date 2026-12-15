@@ -1,0 +1,63 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,3,1,1(a),1,1,Knowledge,6,6B,,,,balanced combustion equation for an alkane,,,
+June 2023,3,1,1(b),2,2,Knowledge,6,6B,,,,pollutants from incomplete combustion of a fuel,,,
+June 2023,3,1,1(c),2,2,Knowledge,6,6B,,,,why sulfur in fuels causes harm,,,
+June 2023,3,1,1(d),2,2,Knowledge,6,6B,,,,equation for reforming an alkane into a ring,Y,Detail,Could be read as 6A (skeletal formulae) but same topic 6 so only the lettered part is in doubt
+June 2023,3,2,2(a)(i),1,1,Knowledge,4,4A,,,,equation for Group 2 metal burning in oxygen,,,
+June 2023,3,2,2(a)(ii),3,3,Knowledge,4,4A,,,,explaining reactivity trend down Group 2,,,
+June 2023,3,2,2(b)(i),1,1,Knowledge,4,4A,,,,solubility trend of Group 2 sulfates,,,
+June 2023,3,2,2(b)(ii),2,2,Knowledge,4,4A,,,,why calcium stops reacting with sulfuric acid,,,
+June 2023,3,2,2(c)(i),1,1,Knowledge,4,4A,,,,test and result for oxygen gas,Y,Detail,"Gas test seen after nitrate decomposition; kept as a test-tube test in 4A, alternative was PS"
+June 2023,3,2,2(c)(ii),1,1,Knowledge,4,4A,,,,equation for nitrate thermal decomposition,,,
+June 2023,3,2,2(c)(iii),2,2,Knowledge,3,,,,,oxidation number changes show redox,Y,Home,Oxidation number work goes to 3 by rule; alternative 4A because the reaction is a Group 1 nitrate decomposition
+June 2023,3,3,3(a),1,1,Knowledge,6,6E,,,,alcohol dehydration equation,,,
+June 2023,3,3,3(b),1,1,Knowledge,6,6E,,,,formula of the acid catalyst for dehydration,Y,Home,"Bare formula recall; filed with the dehydration reagent in 6E, alternative 12 (acids)"
+June 2023,3,3,3(c),2,2,Knowledge,2,2A,,,,dot-and-cross diagram of a covalent oxoacid,,,
+June 2023,3,3,3(d)(i),1,1,Practical,PS,,6E,,method step: apparatus set-up angle,reason for tilting the tube,,,
+June 2023,3,3,3(d)(ii),1,1,Practical,PS,,6E,,method step: where to heat,problem of heating the reactant not the catalyst,,,
+June 2023,3,3,3(d)(iii),1,1,Practical,PS,,6E,,safety,fire hazard from heat position,,,
+June 2023,3,3,3(d)(iv),1,1,Practical,PS,,6E,,apparatus: suck-back prevention,purpose of the one-way valve,,,
+June 2023,3,3,3(d)(v),1,1,Knowledge,6,6C,,,,bromine water test for an alkene,,,
+June 2023,3,3,3(d)(vi),2,2,Calculation,5,,,,moles and gas volume at r.t.p.,molecules to moles to gas volume,,,
+June 2023,3,4,4(a),6,6,Practical,PS,,8,,CP8 design of enthalpy of solution experiment; 8.5,designing a calorimetry method for dissolving a solid,,,
+June 2023,3,4,4(b),2,2,Calculation,8,,,,Hess,Hess cycle for hydration enthalpy,,,
+June 2023,3,4,4(c),2,2,Knowledge,13,13A,,,,comparing hydration enthalpies by ion size and charge density,,,
+June 2023,3,5,5(a),3,3,Practical,PS,,14,,CP10 apparatus: labelling cell components,naming electrode and solutions in a measuring cell,Y,Home,Rulebook puts setting up a cell to measure emf in PS; alternative 14 Knowledge (cell diagram content)
+June 2023,3,5,5(b),5,3,Calculation,14,,,,emf,cell emf values from electrode data,Y,Detail,"Three separate emf sums split from the explanation points; same topic, only the mark type is in doubt"
+June 2023,3,5,5(b),5,2,Knowledge,14,,,,,final chromium oxidation state and feasibility conclusion,,,
+June 2023,3,5,5(c),1,1,Knowledge,14,,,,,reduction half-equation from a cell diagram,,,
+June 2023,3,5,5(d),2,2,Knowledge,14,,,,,electron flow and redox in a fuel cell,,,
+June 2023,3,5,5(e),1,1,Knowledge,14,,,,,advantage of a fuel cell over petrol,,,
+June 2023,3,6,6(a),1,1,Knowledge,19,19C,,,,how chromatography separates components,,,
+June 2023,3,6,6(b)(i),1,1,Knowledge,19,19C,,,,why fewer spots appear than amino acids,Y,Home,Filed as separation by chromatography in 19C; alternative 18B (the tripeptide and its amino acids)
+June 2023,3,6,6(b)(ii),3,3,Knowledge,19,19C,,,,plotting spots on a two-way chromatogram from Rf data,Y,Detail,Could be Calculation (Rf) or Maths (plotting); same topic 19C
+June 2023,3,6,6(b)(iii),1,1,Knowledge,19,19C,,,,locating agent for colourless amino acids,Y,Home,Chromatography of amino acids filed in 19C; alternative 18B
+June 2023,3,6,6(c),1,1,Knowledge,19,19C,,,,technique coupled with GC in forensics,,,
+June 2023,3,7,7(a)(i),1,1,Practical,PS,,5,,titration technique: pipette handling,removing an air bubble from a pipette,,,
+June 2023,3,7,7(a)(ii),1,1,Maths,5,,,,percentage uncertainty,maximum volume from two uncertain pipette readings,,,
+June 2023,3,7,7(a)(iii),2,2,Maths,5,,,,percentage uncertainty,comparing percentage uncertainty of two methods,,,
+June 2023,3,7,7(b)(i),1,1,Practical,PS,,5,,apparatus: measuring cylinder precision,suitability of a measuring cylinder for small volume,,,
+June 2023,3,7,7(b)(ii),4,4,Calculation,12,,,,buffer pH,mass of salt needed for a target buffer pH,,,
+June 2023,3,7,7(b)(iii),1,1,Practical,PS,,5,,safety: handling concentrated ammonia,fume cupboard precaution,,,
+June 2023,3,7,7(c)(i),1,1,Knowledge,15,15A,,,,showing three dative bonds to a metal ion,,,
+June 2023,3,7,7(c)(ii),1,1,Knowledge,15,15A,,,,water ligands completing an octahedral complex,,,
+June 2023,3,7,7(d)(i),1,1,Practical,PS,,5,,method step: separating precipitate,process before titrating boiled sample,Y,Home,Separation technique treated as practical; alternative 4A (hardness precipitate chemistry)
+June 2023,3,7,7(d)(ii),6,6,Calculation,5,,,,titration,EDTA titration giving two hardness values,Y,Home,Titration result goes to 5; alternative 15 because EDTA complexes calcium
+June 2023,3,8,8(a)(i),2,2,Practical,PS,,16,,CP13b methods to follow a rate; 16.3,methods for monitoring a clock reaction,,,
+June 2023,3,8,8(a)(ii),1,1,Knowledge,16,,,,,why a step with many ions is slow,,,
+June 2023,3,8,8(a)(iii),1,1,Knowledge,16,,,,,rate equation from the rate-determining step,,,
+June 2023,3,8,8(b)(i),1,1,Knowledge,9,,,,,drawing Maxwell-Boltzmann curve at higher temperature,,,
+June 2023,3,8,8(b)(ii),2,2,Knowledge,9,,,,,temperature effect on rate via distribution,,,
+June 2023,3,8,8(c)(i),3,3,Calculation,16,,,,activation energy,activation energy from an Arrhenius graph gradient,Y,Detail,"Gradient reading could be Maths, but the table keeps Arrhenius graph work as one calculation in 16"
+June 2023,3,8,8(c)(ii),3,2,Calculation,16,,,,activation energy,fraction of molecules above Ea with and without catalyst,,,
+June 2023,3,8,8(c)(ii),3,1,Knowledge,9,,,,,conclusion about catalyst raising reacting fraction,Y,Home,Catalyst effect is the general idea in 9; alternative 16 because it follows the Arrhenius sums
+June 2023,3,9,9(a)(i),1,1,Knowledge,17,17C,,,,why acidification follows alkaline ester hydrolysis,,,
+June 2023,3,9,9(a)(ii),1,1,Knowledge,17,17C,,,,equation for acid hydrolysis of an ester,,,
+June 2023,3,9,9(b),7,7,Knowledge,18,18C,,,,deducing four isomers from combined evidence,Y,Home,"Final structures from several kinds of evidence go to 18C; alternative split between 17C (esters, acid) and 19B (carbon NMR peaks)"
+June 2023,3,9,9(c)(i),4,4,Knowledge,18,18A,,,,acylation mechanism of an aromatic ring with catalyst,,,
+June 2023,3,9,9(c)(ii),2,2,Knowledge,17,17B,,,,iodoform test to tell a ketone from an aldehyde,,,
+June 2023,3,10,10(a),1,1,Knowledge,15,15A,,,,electronic configuration of a d-block ion,Y,Home,D-block ion goes to 15A; alternative 1 (electronic configuration)
+June 2023,3,10,10(b)(i),5,5,Calculation,13,13B,,,entropy,total entropy change from standard data,,,
+June 2023,3,10,10(b)(ii),1,1,Knowledge,13,13B,,,,sign of free energy for a feasible reaction,,,
+June 2023,3,10,10(b)(iii),6,6,Calculation,11,,,,Kp,equilibrium amounts to Kp with units,,,
+June 2023,3,10,10(c),2,2,Knowledge,13,13B,,,,why system entropy rises on decomposition,,,

@@ -1,0 +1,48 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,2,1,1(a),1,1,Knowledge,6,6A,,,,skeletal formula of a named cycloalkane,,,
+June 2023,2,1,1(b),1,1,Knowledge,6,6A,,,,general formula of a cycloalkene,,,
+June 2023,2,1,1(c),2,2,Knowledge,6,6B,,,,limits of radical substitution for making one product,,,
+June 2023,2,2,2(a),1,1,Knowledge,6,6B,,,,ethanol as renewable biofuel versus fossil fuel,,,
+June 2023,2,2,2(b),1,1,Knowledge,6,6E,,,,complete combustion equation of an alcohol,,,
+June 2023,2,2,2(c),1,1,Knowledge,6,6E,,,,reagents turning an alcohol into an iodoalkane,,,
+June 2023,2,2,2(d)(i),1,1,Knowledge,7,7B,,,,choosing infrared absorption ranges for an alcohol,,,
+June 2023,2,2,2(d)(ii),1,1,Knowledge,19,19B,,,,carbon-13 peak count for propan-2-ol,,,
+June 2023,2,2,2(e),1,1,Knowledge,3,,,,,half-equation for alcohol oxidation to acid,Y,Home,Half-equation outside a cell question goes to Topic 3 by the rulebook; rejected 6E (oxidation of alcohols).
+June 2023,2,3,3(a),1,1,Calculation,19,19A,,,accurate mass,identify compound from accurate molecular ion mass,Y,Detail,"Multiple choice; could be Knowledge, same home either way."
+June 2023,2,3,3(b),2,2,Calculation,5,,,,"moles, gas volume at r.t.p.",molar mass from mass and gas volume,,,
+June 2023,2,3,3(c),4,4,Calculation,5,,,,ideal gas,molar mass from pV=nRT data with sig figs,,,
+June 2023,2,4,4(a),4,4,Calculation,5,,,,empirical formula,empirical formula from combustion to carbon dioxide,,,
+June 2023,2,4,4(b)(i),1,1,Knowledge,6,6C,,,,definition of an electrophile,,,
+June 2023,2,4,4(b)(ii),4,4,Knowledge,18,18A,,,,why benzene resists bromination but ethene does not,,,
+June 2023,2,5,5(a)(i),1,1,Practical,PS,,16,,CP13b/16.3 following rate by gas pressure,why pressure change can track this reaction,Y,Home,Could be 16 Knowledge about rate methods; rulebook sends choice of method to follow a reaction to PS.
+June 2023,2,5,5(a)(ii),1,1,Practical,PS,,16,,CP13b/16.3 variables to control,conditions held constant for pressure method,,,
+June 2023,2,5,5(b)(i),1,1,Knowledge,16,,,,,shape of concentration-time graph for a reactant,,,
+June 2023,2,5,5(b)(ii),1,1,Knowledge,16,,,,,rate against concentration graph for first order,,,
+June 2023,2,5,5(c),1,1,Calculation,16,,,,rate change from orders,new rate after changing two concentrations,Y,Detail,"Multiple choice; Calculation or Knowledge, same home."
+June 2023,2,5,5(d)(i),3,3,Knowledge,9,,,,,reaction profile with and without catalyst,,,
+June 2023,2,5,5(d)(ii),2,2,Knowledge,9,,,,,economic gain from using a catalyst,Y,Home,Lower temperature and yield point could be Topic 10; 9.9 names economic benefit of catalysts.
+June 2023,2,6,6(a)(i),1,1,Practical,PS,,16,,CP13a method step,keeping two reagent concentrations effectively constant,,,
+June 2023,2,6,6(a)(ii),2,2,Practical,PS,,16,,"CP13a method step, quenching",purpose of adding hydrogencarbonate to samples,,,
+June 2023,2,6,6(b)(i),1,1,Practical,PS,,16,,"CP13a method, titre as proxy",why titre can stand in for concentration,Y,Home,Could be 16 Knowledge on orders from data; chosen PS as measurement choice.
+June 2023,2,6,6(b)(ii),2,2,Maths,16,,,,graph plot,plotting titre against time,,,
+June 2023,2,6,6(b)(iii),1,1,Knowledge,16,,,,,reading zero order from graph shape,,,
+June 2023,2,6,6(c)(i),2,2,Knowledge,16,,,,,rate-determining step from rate equation,,,
+June 2023,2,6,6(c)(ii),1,1,Calculation,16,,,,rate from orders,rate in second experiment from orders,Y,Detail,"Multiple choice; Calculation or Knowledge, same home."
+June 2023,2,6,6(c)(iii),2,2,Knowledge,16,,,,,effect of swapping halogen given zero order,,,
+June 2023,2,7,7(a),4,3,Knowledge,17,17B,,,,"carbonyl solubility, hydrogen bond diagram, ethanal boiling",Y,Home,"Three points (solubility, diagram, ethanal forces) filed 17B; alternative 2A for intermolecular forces."
+June 2023,2,7,7(a),4,1,Knowledge,17,17C,,,,acid boils higher through hydrogen bonding,Y,Home,Acid hydrogen bonding named in 17C.10; alternative 2A.
+June 2023,2,7,7(b)(i),4,4,Knowledge,17,17B,,,,cyanide addition to carbonyl mechanism,,,
+June 2023,2,7,7(b)(ii),3,3,Knowledge,17,17B,,,,why product forms as racemic mixture,Y,Home,Racemic point inside the HCN mechanism question; alternative 17A.4.
+June 2023,2,7,7(c)(i),3,3,Practical,PS,,17B,,"18C.22 filtration, recrystallisation, drying",purifying and drying a solid derivative,,,
+June 2023,2,7,7(c)(ii),2,2,Knowledge,17,17B,,,,identify carbonyl from derivative melting range and infrared,Y,Home,Justification point uses melting data (17B) and IR (7B) together; main topic 17B.
+June 2023,2,7,7(c)(iii),2,2,Knowledge,19,19B,,,,labelling proton environments for low-resolution NMR,,,
+June 2023,2,8,8(a),1,1,Knowledge,6,6A,,,,count structural isomers of an alkane,,,
+June 2023,2,8,8(b),3,3,Knowledge,6,6C,,,,electrophilic addition mechanism of bromine to alkene,,,
+June 2023,2,8,8(c)(i),2,2,Knowledge,6,6C,,,,why chloride cannot start the addition,,,
+June 2023,2,8,8(c)(ii),2,2,Knowledge,6,6C,,,,carbocation stability decides main product,,,
+June 2023,2,8,8(d),6,3,Knowledge,6,6A,,,,"E/Z isomerism: restricted rotation, priority, examples",,,
+June 2023,2,8,8(d),6,3,Knowledge,17,17A,,,,"optical isomerism: chiral centre, mirror images, rotation",,,
+June 2023,2,9,9(a),5,1,Knowledge,6,6D,,,,deduce the halogenoalkane in a reaction chain,Y,Home,"Chain of reactions; could be whole block 18C (deduction from combined evidence), split by point instead."
+June 2023,2,9,9(a),5,2,Knowledge,6,6E,,,,deduce alcohol and its oxidation product,Y,Home,"Alcohol and ketone points; alternative 17B for ketone, or 18C."
+June 2023,2,9,9(a),5,2,Knowledge,18,18C,,,,deduce Grignard reagent and its acid product,Y,Detail,"Grignard statement is 18C.20; home certain, only rating of structure-deduction in doubt."
+June 2023,2,9,9(b),5,5,Calculation,5,,,,"titration, back titration, percentage",nitrogen percentage by back titration,,,

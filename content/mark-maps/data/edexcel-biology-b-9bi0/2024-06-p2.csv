@@ -1,0 +1,49 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,2,1,1(a)(i),1,1,Knowledge,2.1,,,,,organelle bounded by the vacuole membrane,,,
+June 2024,2,1,1(a)(ii),1,1,Knowledge,2.1,,,,,organelle where translation happens,Y,Home,Question asks which structure; 1.4 translation process was the alternative
+June 2024,2,1,1(a)(iii),1,1,Knowledge,2.1,,,,,which organelles an archaeon lacks,,,
+June 2024,2,1,1(b),2,2,Maths,2.1,,,,magnification,"magnification from measured width, standard form",,,
+June 2024,2,1,1(c),2,2,Knowledge,2.1,,,,,why stored toxin precursor and enzyme are kept in separate organelles,Y,Home,Organelle compartmentalisation (2.1) chosen; 1.5 enzyme-substrate separation was the alternative
+June 2024,2,2,2(a)(i),3,3,Knowledge,2.5,,,,,embryo sac formation from megaspore,,,
+June 2024,2,2,2(a)(ii),1,1,Knowledge,2.5,,,,,ploidy of nuclei in plant reproduction,,,
+June 2024,2,2,2(b),1,1,Knowledge,9.3,,,,,growth substance triggering enzyme production in seeds,,,
+June 2024,2,2,2(c)(i),1,1,Knowledge,8.2,,,,,genotypes giving one phenotype in dihybrid system,,,
+June 2024,2,2,2(c)(ii),4,4,Knowledge,8.2,,,,,dihybrid cross with gene interaction and ratios,,,
+June 2024,2,3,3(a)(i),1,1,Knowledge,1.2,,,,,drawing triglyceride from glycerol and fatty acids,,,
+June 2024,2,3,3(a)(ii),1,1,Knowledge,1.2,,,,,reaction type forming ester bonds,,,
+June 2024,2,3,3(b)(i),1,1,Maths,1.2,,,,percentage,"mass from percentage composition, significant figures",,,
+June 2024,2,3,3(b)(ii),2,2,Knowledge,1.2,,,,,saturated versus unsaturated fatty acid structure,,,
+June 2024,2,3,3(b)(iii),3,3,Data,1.2,,,,,judging healthier lipids from fatty acid table,Y,Home,One of four points concerns heart disease and plaques (4.4 atherosclerosis); kept all in 1.2
+June 2024,2,4,4(a),3,3,Knowledge,4.3,,,,,alveolar adaptations for gas exchange,,,
+June 2024,2,4,4(b),1,1,Knowledge,9.2,,,,,mode of action of adrenaline in cells,,,
+June 2024,2,4,4(c)(i),2,2,Maths,4.3,,,,graph tangent,"tangent to spirometry curve, rate",,,
+June 2024,2,4,4(c)(ii),3,3,Knowledge,4.3,,,,,faster ventilation maintains gradient and oxygen uptake,,,
+June 2024,2,5,5(a),6,2,Data,10.4,,,,,"fire counts and climate link, correlation and sample points",Y,Home,Fire-count and climate points could sit in 10.3 with the succession data; levels part shared by point count
+June 2024,2,5,5(a),6,1,Knowledge,10.4,,,,,"climate change, carbon dioxide and emission measures",Y,Home,Climate points kept in 10.4; 10.3 or 10.2 for carbon-removal ideas; marks shared by point count
+June 2024,2,5,5(a),6,1,Data,10.3,,,,,vegetation change over forest age from graph,Y,Detail,Knowledge versus Data split of succession points; shared by point count
+June 2024,2,5,5(a),6,2,Knowledge,10.3,,,,,"succession, climax community, niches and shading",Y,Detail,Knowledge versus Data split; shared by point count
+June 2024,2,5,5(b)(i),3,3,Maths,3.3,,,,equation name,index of diversity calculation,Y,Home,Index of diversity is 3.3 per ruling; question sits in succession (10.3)
+June 2024,2,5,5(b)(ii),1,1,Knowledge,3.3,,,,,why diversity index beats species count,,,
+June 2024,2,5,5(b)(iii),2,2,Knowledge,3.3,,,,,why diverse areas resist environmental change,Y,Home,Food webs and niches could be 10.3; gene pool points fit 3.3
+June 2024,2,6,6(a),3,3,Knowledge,4.5,,,,,"shape of oxygen dissociation curve, cooperative binding",,,
+June 2024,2,6,6(b),3,3,Knowledge,4.5,,,,,shifted curve unloads more oxygen than raising inhaled oxygen,Y,Detail,Partly reading the graph (Data); home unchanged
+June 2024,2,7,7(a),1,1,Knowledge,9.4,,,,,locate hypothalamus on brain diagram,,,
+June 2024,2,7,7(b)(i),4,3,Knowledge,9.9,,,,,"heat production, vasodilation, sweating in exercise",Y,Detail,Shared by point count with the data point
+June 2024,2,7,7(b)(i),4,1,Data,9.9,,,,,core versus skin temperature comparison,Y,Detail,Shared by point count; one point reads the graphs
+June 2024,2,7,7(b)(ii),1,1,Knowledge,9.9,,,,,ectotherm thermoregulation method,,,
+June 2024,2,7,7(b)(iii),2,1,Knowledge,9.1,,,,,positive feedback idea applied to cooling,,,
+June 2024,2,7,7(b)(iii),2,1,Knowledge,9.9,,,,,slower metabolism releasing less heat,,,
+June 2024,2,7,7(c),3,3,Knowledge,9.9,,,,,"hypothalamus, ADH and concentrated urine",,,
+June 2024,2,8,8(a),1,1,Knowledge,9.4,,,,,identify neurone in spinal cord section,,,
+June 2024,2,8,8(b)(i),2,2,Maths,9.5,,,,graph read,"distance from graph speed and time, unit conversion",,,
+June 2024,2,8,8(b)(ii),2,2,Knowledge,9.5,,,,,loss of myelin slows saltatory conduction,,,
+June 2024,2,8,8(c)(i),1,1,Knowledge,1.3,,,,,bonds in tertiary structure,,,
+June 2024,2,8,8(c)(ii),4,4,Knowledge,9.5,,,,,inhibitory postsynaptic potential generation at synapse,,,
+June 2024,2,8,8(c)(iii),3,2,Knowledge,9.5,,,,,"toxin blocks channels, no transmitter, paralysis",Y,Detail,Shared by point count with the graph-reading point
+June 2024,2,8,8(c)(iii),3,1,Data,9.5,,,,,calcium rise smaller with toxin,Y,Detail,Shared by point count; one point reads the graph
+June 2024,2,9,9(a)(i),2,2,Knowledge,8.3,,,,,founder effect and recessive alleles in captive group,,,
+June 2024,2,9,9(a)(ii),2,2,Maths,8.3,,,,equation name,heterozygote frequency from allele frequency,,,
+June 2024,2,9,9(a)(iii),2,2,Knowledge,8.3,,,,,conditions for constant allele frequencies,,,
+June 2024,2,9,9(a)(iv),2,2,Knowledge,10.4,,,,,how CITES protects species,,,
+June 2024,2,9,9(b),6,4,Knowledge,3.3,,,,,"zoo conservation roles, ex situ and in situ, ethics",Y,Detail,Knowledge versus Data split of levels points; shared by point count
+June 2024,2,9,9(b),6,2,Data,3.3,,,,,zoo graphs: endangered numbers and research percentages,Y,Detail,Knowledge versus Data split; shared by point count

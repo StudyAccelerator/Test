@@ -617,7 +617,8 @@
  "sub_ranking": {
   "title": "One level down: the skills with the most marks",
   "lede": "Each section of the specification is a list of numbered statements (B10 is partial fractions). These are the same {grand} marks ranked one level down.",
-  "top": 30
+  "top": 30,
+  "name_label": "Skill"
  },
  "paper_types": {
   "1": {

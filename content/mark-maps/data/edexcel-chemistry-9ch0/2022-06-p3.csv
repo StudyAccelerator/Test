@@ -1,0 +1,45 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,3,1,1(a),2,2,Knowledge,1,,,,,definition of relative atomic mass,,,
+June 2022,3,1,1(b),2,2,Calculation,1,,,,Ar from isotope abundances,weighted mean mass of neon isotopes,,,
+June 2022,3,2,2(a)(i),4,4,Knowledge,15,15A,,,,why a hydrated cobalt ion solution is coloured,,,
+June 2022,3,2,2(a)(ii),3,3,Knowledge,15,15A,,,,shape of a complex ion by electron pair repulsion,Y,Home,Complex ion shape filed with transition metals per rulebook; the VSEPR reasoning could be 2A.
+June 2022,3,2,2(a)(iii),3,3,Practical,PS,,15B,,"CP12 method step, washing and drying crystals",why rinse with cold water and dry in warm oven,,,
+June 2022,3,2,2(b),2,2,Practical,PS,,15B,,"CP12 error, causes of yield loss",practical causes of lost product,Y,Home,Reasons for low yield are procedural losses so Practical; topic 5 (yield) is the alternative.
+June 2022,3,3,3(a)(i),3,3,Practical,PS,,4A,,"method step, flame test procedure (4A.8)",how to perform a flame test,,,
+June 2022,3,3,3(a)(ii),1,1,Knowledge,4,4A,,,,metal ion from yellow flame,,,
+June 2022,3,3,3(b)(i),1,1,Knowledge,4,4C,,,,anion from barium chloride test,,,
+June 2022,3,3,3(b)(ii),1,1,Knowledge,4,4C,,,,formula of salt from identified ions,Y,Detail,Could sit with 4A (cation) instead of 4C; same topic number.
+June 2022,3,3,3(c)(i),2,2,Practical,PS,,5,,"error, effect of lost solid on water of crystallisation result",effect of omitting crucible lid,,,
+June 2022,3,3,3(c)(ii),2,2,Practical,PS,,5,,"error, effect of incomplete heating",effect of too short heating time,,,
+June 2022,3,3,3(c)(iii),3,3,Calculation,5,,,,water of crystallisation,n from percentage composition,,,
+June 2022,3,4,4(a)(i),5,5,Calculation,13,13B,,,"entropy, total entropy change",show a carbonate is stable using entropy,,,
+June 2022,3,4,4(a)(ii),3,3,Calculation,13,13B,,,"entropy, feasibility temperature",lowest temperature for decomposition,,,
+June 2022,3,4,4(b),3,3,Knowledge,4,4A,,,,thermal stability of magnesium versus barium carbonate,,,
+June 2022,3,4,4(c),2,2,Knowledge,4,4C,,,,validity of sulfuric acid carbonate test,Y,Detail,Insoluble barium sulfate point could be 4A; same topic number.
+June 2022,3,5,5,6,6,Knowledge,18,18A,,,,benzene versus phenol bromination reactivity,,,
+June 2022,3,6,6(a),4,4,Calculation,5,,,,empirical formula from combustion data,empirical formula from combustion masses,,,
+June 2022,3,6,6(b),7,7,Knowledge,19,19B,,,,deducing ester structure from proton NMR,Y,Home,Only the final structure mark (1 of 7) could instead go to 18C as a deduction using the formula as well.
+June 2022,3,7,7(a)(i),4,4,Knowledge,17,17B,,,,mechanism of cyanide addition to propanone,,,
+June 2022,3,7,7(a)(ii),6,2,Knowledge,6,6E,,,,dehydration reagent and alkene product,Y,Home,Scheme table completed step by step so each step goes to its own topic; 18C route rejected.
+June 2022,3,7,7(a)(ii),6,4,Knowledge,17,17C,,,,"nitrile hydrolysis, esterification reagent and type",Y,Home,Per-step homes used (17C.11 and 17C.12); 18C synthesis route rejected.
+June 2022,3,7,7(a)(iii),2,2,Knowledge,6,6C,,,,addition polymer equation from ester monomer,,,
+June 2022,3,7,7(b),3,3,Practical,PS,,17B,,"method apparatus, distillation setup (18C.22vi)",drawing distillation apparatus,,,
+June 2022,3,7,7(c)(i),2,2,Practical,PS,,17B,,"method step, recrystallisation filtration (18C.22iv)",reason for warming funnel before filtering,,,
+June 2022,3,7,7(c)(ii),2,2,Practical,PS,,17B,,"method step, recrystallisation (18C.22iv)",how cooling and suction filtering purify crystals,,,
+June 2022,3,7,7(c)(iii),2,2,Knowledge,17,17B,,,,identify carbonyl by derivative melting temperature,Y,Home,"Spec 17B.8iv names this; melting temperature technique (18C.22vii, Practical) is the alternative."
+June 2022,3,8,8(a),5,3,Practical,PS,,12,,"CP9 experiment design, titration and pH readings",plan to collect pH titration data,,,
+June 2022,3,8,8(a),5,2,Calculation,12,,,,Ka from half-neutralisation point,find Ka from half-equivalence pH,Y,Home,Whole answer could be Practical (CP9); split because last two points are the Ka chemistry.
+June 2022,3,8,8(b),3,3,Calculation,12,,,,buffer concentrations and volumes,volumes needed for a pH 4.70 buffer,,,
+June 2022,3,8,8(c),6,6,Calculation,12,,,,pH of strong base after neutralisation,pH of excess alkali mixture,,,
+June 2022,3,9,9(a)(i),1,1,Knowledge,12,,,,,why an indicator suits a weak acid titration poorly,,,
+June 2022,3,9,9(a)(ii),2,2,Practical,PS,,5,,"error, burette air bubble effect on titre",air bubble effect on titre,,,
+June 2022,3,9,9(b)(i),3,3,Knowledge,14,,,,,starch iodine end point explanation,Y,Home,Iodine titration chemistry filed under redox II; Practical (titration technique) is the alternative.
+June 2022,3,9,9(b)(ii),5,5,Calculation,14,,,,redox titration then moles and mass,mass of citric acid after iodate titration,Y,Home,Main working is the iodate redox titration so 14; topic 5 (amounts and acid-base titration) is the alternative.
+June 2022,3,9,9(c),3,2,Knowledge,17,17C,,,,carboxylic acid compound reacts with alkali,Y,Detail,Choosing the compound could be 17C; stays 17 either way.
+June 2022,3,9,9(c),3,1,Knowledge,5,,,,,effect of extra acid on calculated mass,Y,Home,Titration-consequence point filed under 5; 17C is the alternative.
+June 2022,3,10,10(a)(i),2,2,Practical,PS,,16,,"CP13a method step, quenching samples",why a base is added to samples,,,
+June 2022,3,10,10(a)(ii),1,1,Knowledge,4,4C,,,,ionic equation hydrogencarbonate with acid,Y,Home,Hydrogencarbonate with acid is a 4C reaction; topic 12 acid-base is the alternative.
+June 2022,3,10,10(b)(i),2,2,Maths,16,,,,graph plot,plotting titre against time,,,
+June 2022,3,10,10(b)(ii),3,3,Knowledge,16,,,,,graph shape showing zero order in iodine,,,
+June 2022,3,10,10(c)(i),2,2,Knowledge,16,,,,,rate-determining step from rate equation,,,
+June 2022,3,10,10(c)(ii),2,2,Knowledge,16,,,,,whether hydrogen ions act as catalyst in mechanism,Y,Home,Catalyst regeneration read from the mechanism so 16; topic 9 catalysts is the alternative.

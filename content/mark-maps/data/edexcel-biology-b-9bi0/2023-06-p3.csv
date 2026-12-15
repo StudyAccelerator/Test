@@ -1,0 +1,57 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,3,1,1(a),1,1,Knowledge,1.1,,,,,Drawing beta glucose ring structure,,,
+June 2023,3,1,1(b),3,3,Knowledge,1.1,,,,,Starch versus cellulose structural differences,,,
+June 2023,3,1,1(c),2,2,Knowledge,1.1,,,,,Why starch suits energy storage,,,
+June 2023,3,2,2(a)(i),1,1,Practical,PS,,4.3,,CP7 dissection method step,Where to cut to expose tracheal system,,,
+June 2023,3,2,2(a)(ii),1,1,Practical,PS,,4.3,,CP7 method step,Reason for submerging dissected insect,Y,Detail,Why-a-step-is-done stays practical; topic biology would be 4.3 either way
+June 2023,3,2,2(b)(i),2,2,Knowledge,4.3,,,,,Naming trachea and spiracle in insect,,,
+June 2023,3,2,2(b)(ii),1,1,Knowledge,4.3,,,,,Tracheoles supply oxygen to muscle,,,
+June 2023,3,2,2(b)(iii),2,2,Maths,4.3,,,,magnification,Scaling diameter from image measurements,,,
+June 2023,3,3,3(a)(i),1,1,Knowledge,7.4,,,,,Ligase joins gene into plasmid,,,
+June 2023,3,3,3(a)(ii),1,1,Knowledge,7.4,,,,,Agrobacterium acts as vector,,,
+June 2023,3,3,3(b),2,1,Knowledge,7.3,,,,,Totipotent plant cells regrow whole plants,Y,Home,"Four points across 7.3, 7.4, 2.3 shared by largest remainder; 2.3 mitosis point got none, alternative 2.3"
+June 2023,3,3,3(b),2,1,Knowledge,7.4,,,,,Cells carry the inserted resistance gene,Y,Home,Tie with 2.3 mitosis point (0.5 each) went to the earlier point in the scheme; alternative 2.3
+June 2023,3,3,3(c),3,2,Knowledge,10.3,,,,,Weed competition for named resources reduced,Y,Home,Five points shared by largest remainder; whole answer could be 7.4 as one GM crop benefit; photosynthesis use point (5.7) got no mark
+June 2023,3,3,3(c),3,1,Knowledge,7.4,,,,,Herbicide kills weeds but spares GM crop,Y,Home,Alternative would be all three marks in 7.4 GM crop debate
+June 2023,3,4,4(a)(i),2,2,Maths,9.3,,,,dilution,Working out dilution volumes for target concentration,Y,Home,"Worded as describe a method, but marks are for the volume ratios; alternative PS (making up a dilution)"
+June 2023,3,4,4(a)(ii),2,2,Practical,PS,,9.3,,CP14 why a step is done,Reasons for embryo removal and sterilising,Y,Detail,Why-a-step stays practical; the biology is 9.3 gibberellin and amylase
+June 2023,3,4,4(b)(i),2,2,Practical,PS,,9.3,,CP14 controls variables,Controlling an abiotic and a biotic variable,,,
+June 2023,3,4,4(b)(ii),3,3,Practical,PS,,9.3,,CP14 error or improvement; aseptic step inside another method,Improvements for valid results in starch assay,,,
+June 2023,3,5,5(a)(i),2,2,Knowledge,2.1,,,,,Prokaryote versus eukaryote cell differences,,,
+June 2023,3,5,5(a)(ii),3,3,Knowledge,2.1,,,,,Gram negative stain result and antibiotic choice,Y,Home,Antibiotic-choice point could be 6.3; ruling files why Gram types respond differently under 2.1
+June 2023,3,5,5(b)(i),4,4,Knowledge,6.1,,,,CP13,Streak plating to isolate bacterial species,,,
+June 2023,3,5,5(b)(ii),3,3,Knowledge,6.1,,,,,Aseptic and incubation precautions against pathogens,Y,Home,Culturing question so 6.1; alternative PS (general precautions)
+June 2023,3,6,6(a)(i),1,1,Maths,4.2,,,,equation water potential,Water potential from pressure and osmotic potential,,,
+June 2023,3,6,6(a)(ii),2,2,Knowledge,4.2,,,,,Direction of osmosis between cell and solution,,,
+June 2023,3,6,6(b)(i),3,3,Maths,4.2,,,,graph plot,Plotting percentage mass change graph,,,
+June 2023,3,6,6(b)(ii),1,1,Maths,4.2,,,,graph read,Reading zero-change concentration from graph,,,
+June 2023,3,6,6(b)(iii),5,5,Practical,PS,,4.2,,CP6 error or improvement,Strengths and flaws in potato disc method,Y,Home,Mix of strengths and fixes; alternative Data in 4.2 (judging a described method)
+June 2023,3,7,7(a)(i),1,1,Maths,10.3,,,,statistics test,Stating a null hypothesis,,,
+June 2023,3,7,7(a)(ii),4,1,Knowledge,10.1,,,,,Random sampling and sun versus shade selection,Y,Home,"Six points shared by largest remainder, two sampling points to 10.1, rest practical design"
+June 2023,3,7,7(a)(ii),4,3,Practical,PS,,10.3,,CP16 method and controls,Measuring leaf area and controlling other factors,Y,Home,Same shared part; the sampling points could all be 10.1 alternative
+June 2023,3,7,7(b)(i),2,2,Maths,10.3,,,,statistics SD,Range from two standard deviations,,,
+June 2023,3,7,7(b)(ii),3,3,Maths,10.3,,,,statistics test,Calculating t from means and SDs,,,
+June 2023,3,7,7(b)(iii),3,3,Maths,10.3,,,,statistics test,"Comparing t with critical value, rejecting null",Y,Detail,"Significance counts as maths; could be Data, same section"
+June 2023,3,8,8(a)(i),3,2,Knowledge,4.5,,,,,Haemoglobin binding and cooperative oxygen loading,Y,Home,"Structure point (four chains) is 1.3, loading points 4.5; shared by largest remainder"
+June 2023,3,8,8(a)(i),3,1,Knowledge,1.3,,,,,Four chains and haem groups of haemoglobin,Y,Home,Alternative all in 4.5 as loading of oxygen
+June 2023,3,8,8(a)(ii),1,1,Knowledge,4.5,,,,,Sketching shifted dissociation curve in muscle,Y,Detail,"Drawing a curve could be Maths, but mark is for Bohr knowledge"
+June 2023,3,8,8(a)(iii),2,2,Knowledge,4.5,,,,,Bohr shift benefit in respiring tissue,,,
+June 2023,3,8,8(b)(i),1,1,Knowledge,8.2,,,,,Probability from carrier by carrier cross,,,
+June 2023,3,8,8(b)(ii),2,2,Knowledge,8.2,,,,,Why heterozygote shows no symptoms,Y,Home,Dominant allele still makes protein; alternative 1.4
+June 2023,3,8,8(c)(i),3,3,Maths,8.3,,,,equation Hardy-Weinberg,Heterozygote frequency using Hardy-Weinberg,,,
+June 2023,3,8,8(c)(ii),2,2,Knowledge,8.3,,,,,Hardy-Weinberg assumptions not met on island,,,
+June 2023,3,9,9(a),4,4,Knowledge,4.4,,,,,Atherosclerosis leading to heart attack and death,,,
+June 2023,3,9,9(b),9,5,Knowledge,4.4,,,,,Lifestyle and confounding factors in CHD,Y,Detail,"29 indicative bullets counted (17 knowledge, 12 data); bullet counting could shift a mark between types"
+June 2023,3,9,9(b),9,4,Data,4.4,,,,,Reading CHD death data and its limits,Y,Detail,Same shared part; Data versus Knowledge split depends on bullet count
+June 2023,3,10,10(a),2,2,Practical,PS,,5.5,,CP9 apparatus measurement,Extra measurements for rate per gram,,,
+June 2023,3,10,10(b),2,2,Practical,PS,,5.5,,CP9 controls error or improvement,Improvements for valid respirometer results,,,
+June 2023,3,10,10(c)(i),1,1,Maths,5.1,,,,ratio,Halving rate for ten degrees lower,Y,Home,Set in respiration; the rule is enzyme theory so alternative 1.5
+June 2023,3,10,10(c)(ii),2,2,Knowledge,1.5,,,,,Cooler temperature slows enzyme collisions,Y,Home,Question set in respiration; alternative 5.1
+June 2023,3,10,10(d),3,3,Knowledge,5.4,,,,,Oxygen as final acceptor driving ATP synthesis,,,
+June 2023,3,11,11(a)(i),1,1,Knowledge,10.3,,,,,Another factor changing wildflower numbers,,,
+June 2023,3,11,11(a)(ii),5,5,Data,10.1,,,,,Strengths and weaknesses of lawn survey method,Y,Detail,"Judging a survey is Data; could be Knowledge of sampling, same section"
+June 2023,3,11,11(b)(i),3,3,Maths,3.3,,,,equation index of diversity,Calculating index of diversity for quadrat,,,
+June 2023,3,11,11(b)(ii),2,2,Practical,PS,,3.3,,error or improvement,Improving method for diversity index,Y,Home,Could be Knowledge in 3.3 or 10.1 sampling
+June 2023,3,11,11(c)(i),2,2,Maths,10.3,,,,ratio,Scaling bee numbers from nectar data,Y,Home,Section set in unclear; alternative 10.2
+June 2023,3,11,11(c)(ii),4,3,Knowledge,10.3,,,,,Short and long term effects of fewer flowers,Y,Detail,Seven points shared; pollination could be 2.5
+June 2023,3,11,11(c)(ii),4,1,Maths,10.3,,,,percentage,Percentage fall in bee numbers,Y,Detail,One data-percentage point got a mark by largest remainder

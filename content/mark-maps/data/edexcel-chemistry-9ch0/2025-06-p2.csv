@@ -1,0 +1,42 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,2,1,1(a),1,1,Knowledge,7,7A,,,,which isomer lacks a given molecular ion peak,,,
+June 2025,2,1,1(b),1,1,Knowledge,7,7A,,,,fragment ion distinguishing two carbonyl isomers,,,
+June 2025,2,2,2(a),1,1,Knowledge,2,2A,,,,branching and boiling temperature of alkane isomers,,,
+June 2025,2,2,2(b),2,2,Knowledge,2,2A,,,,hydrogen bonding versus London forces on volatility,,,
+June 2025,2,2,2(c),1,1,Knowledge,2,2A,,,,forces overcome when iodine vaporises,,,
+June 2025,2,2,2(d),4,4,Knowledge,2,2A,,,,"molecular shape, net dipole and boiling temperature",,,
+June 2025,2,3,3(a),1,1,Calculation,5,,,,atom economy,atom economy of a soap-making reaction,,,
+June 2025,2,3,3(b),1,1,Knowledge,6,6A,,,,systematic name of a triol,Y,Detail,"Mark is only for the name so 6A; functional group topic 6E also fits, same topic."
+June 2025,2,4,4(a)(i),4,4,Calculation,8,,,,bond enthalpy (photon energy per mole compared with bond enthalpies),photon energy per mole versus bond energies,Y,Home,Comparison with mean bond enthalpies fits Topic 8; question is set in radical substitution so 6 (6B) is the alternative.
+June 2025,2,4,4(a)(ii),2,2,Knowledge,6,6B,,,,two butyl radicals from propagation,,,
+June 2025,2,4,4(a)(iii),2,2,Knowledge,6,6B,,,,radical stability explains product ratio,Y,Detail,"Stem says carbocation but marking points are about radicals in substitution; 6C also possible, same topic."
+June 2025,2,4,4(b),2,2,Knowledge,2,2A,,,,dot-and-cross for hydroxide ion and hydroxyl radical,Y,Home,Dot-and-cross diagrams are 2A; 6 (6A radical definition) rejected.
+June 2025,2,4,4(c),1,1,Knowledge,6,6C,,,,which process is not heterolytic fission,Y,Detail,"Heterolytic fission is statement 6C.23; 6D nucleophilic substitution options also fit, same topic."
+June 2025,2,5,5(a),4,4,Calculation,5,,,,"moles, reacting volume of acid",acid volume needed to react with carbonate mass,,,
+June 2025,2,5,5(b),1,1,Knowledge,9,,,,,surface area and rate of powder,,,
+June 2025,2,5,5(c)(i),4,4,Calculation,5,,,,ideal gas,gas volume at raised temperature versus syringe size,,,
+June 2025,2,5,5(c)(ii),3,3,Knowledge,9,,,,,Maxwell-Boltzmann curve at higher temperature,,,
+June 2025,2,5,5(d),2,1,Maths,9,,,,graph plot (tangent),drawing tangent for initial rate,Y,Detail,Tangent mark kept as Maths and rate-with-units as Calculation; same topic either way.
+June 2025,2,5,5(d),2,1,Calculation,9,,,,rate,rate from tangent gradient with units,,,
+June 2025,2,6,6(a),6,4,Knowledge,17,17B,,,,aldehyde and methyl ketone distinguishing tests,,,
+June 2025,2,6,6(a),6,2,Knowledge,17,17C,,,,carbonate test for carboxylic acid,,,
+June 2025,2,6,6(b)(i),1,1,Knowledge,17,17B,,,,"reaction type of 2,4-DNPH with aldehyde",,,
+June 2025,2,6,6(b)(ii),1,1,Knowledge,17,17B,,,,"2,4-DNPH derivative of benzaldehyde",,,
+June 2025,2,7,7(a),7,7,Knowledge,18,18B,,,,two routes to primary amine compared,Y,Home,One point (nucleophilic substitution) could be 6D and the atom economy point 5; kept whole in 18B.11 preparation.
+June 2025,2,7,7(b)(i),3,3,Knowledge,18,18B,,,,nitroarene reduction equation and reagents,,,
+June 2025,2,7,7(b)(ii),4,4,Knowledge,18,18B,,,,amine basicity from pKb and lone pair,Y,Home,Codebook says base strength of amines is 18B but to flag and name 12.
+June 2025,2,7,7(c),3,3,Knowledge,17,17C,,,,curly arrows for acyl chloride with amine,Y,Home,Acyl chloride with amine is 17C statement 14iv; 18B (amide preparation) is the alternative.
+June 2025,2,8,8(a),1,1,Knowledge,6,6A,,,,molecular formula from structure,,,
+June 2025,2,8,8(b),1,1,Knowledge,6,6A,,,,draw the geometric isomer,,,
+June 2025,2,8,8(c),1,1,Knowledge,6,6A,,,,why only one compound shows E/Z isomerism,,,
+June 2025,2,8,8(d),1,1,Knowledge,6,6C,,,,reagent converting alkene to diol,,,
+June 2025,2,8,8(e)(i),3,3,Knowledge,18,18A,,,,sigma and pi overlap in delocalised benzene,,,
+June 2025,2,8,8(e)(ii),4,4,Knowledge,18,18A,,,,evidence favouring delocalised benzene over Kekule,,,
+June 2025,2,8,8(f),3,3,Knowledge,2,2A,,,,solubility of anethole in ethanol and water,Y,Home,Solubility explained by structure and intermolecular forces so 2A; organic topic 6A rejected.
+June 2025,2,8,8(g),1,1,Knowledge,19,19B,,,,count of carbon-13 NMR peaks,,,
+June 2025,2,9,9(a)(i),2,2,Calculation,16,,,,"Arrhenius table values (1/T, k)",complete reciprocal temperature and rate constant,Y,Detail,"Data preparation for a graph; Maths type considered, same topic."
+June 2025,2,9,9(a)(ii),5,3,Maths,16,,,,"graph plot (axes, plotting, gradient)","Arrhenius graph axes, points, line, gradient",Y,Detail,Split between graph work and using gradient; same topic.
+June 2025,2,9,9(a)(ii),5,2,Calculation,16,,,,activation energy,"gradient sign and units, then activation energy",,,
+June 2025,2,9,9(a)(iii),2,2,Knowledge,16,,,,,order deduced from rate constant units,Y,Detail,Units reasoning could be seen as Calculation; same topic.
+June 2025,2,9,9(b)(i),3,3,Knowledge,16,,,,,SN1 mechanism for tertiary bromide,Y,Home,Placed with SN1 evidence in Topic 16; 6 (6D) nucleophilic substitution mechanism rejected.
+June 2025,2,9,9(b)(ii),1,1,Knowledge,16,,,,,slow step explains zero order in hydroxide,,,

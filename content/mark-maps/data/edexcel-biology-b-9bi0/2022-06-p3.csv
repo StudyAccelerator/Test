@@ -1,0 +1,53 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,3,1,1(a)(i),1,1,Knowledge,9.5,,,,,name of resting membrane potential,,,
+June 2022,3,1,1(a)(ii),4,4,Knowledge,9.5,,,,,ion channel events producing the action potential rise,,,
+June 2022,3,1,1(b),2,2,Data,9.5,,,,,threshold stimulus inferred from response table,,,
+June 2022,3,2,2(a)(i),2,2,Maths,2.3,,,,equation name: mitotic index; percentage,mitotic index from stage counts,,,
+June 2022,3,2,2(a)(ii),2,1,Data,2.3,,,,,mitotic index trend with distance from tip,,,
+June 2022,3,2,2(a)(ii),2,1,Knowledge,2.3,,,,,dividing cells confined to meristem near tip,Y,Home,Cell differentiation away from the tip could be 7.3 instead of 2.3.
+June 2022,3,2,2(b),2,2,Practical,PS,,2.3,,CP3; method step,justified improvements to root tip squash method,,,
+June 2022,3,3,3(a)(i),2,2,Practical,PS,,5.7,,controls,control tubes for algae bead photosynthesis test,,,
+June 2022,3,3,3(a)(ii),3,3,Knowledge,5.7,,,,,indicator colour from net CO2 exchange at light levels,Y,Detail,Could be Data (explaining a results table); compensation point also touches 5.1 respiration.
+June 2022,3,3,3(b),3,3,Practical,PS,,5.7,,variables; apparatus; measurement,modifying bead method for valid quantitative results,,,
+June 2022,3,4,4(a),1,1,Data,8.2,,,,,spotting sex difference from fly diagrams,Y,Home,"No section teaches telling fly sexes apart; set in a genetics question so 8.2, alternative 3.1."
+June 2022,3,4,4(b)(i),2,2,Knowledge,8.2,,,,,monohybrid cross F2 phenotype ratio,,,
+June 2022,3,4,4(b)(ii),3,3,Knowledge,8.2,,,,,dihybrid cross with unlinked genes,,,
+June 2022,3,4,4(b)(iii),4,4,Knowledge,8.2,,,,,sex-linked eye colour inheritance explained,,,
+June 2022,3,5,5(a),2,2,Maths,2.5,,,,magnification,magnification from photo length and actual length,Y,Home,Magnification is taught in 2.1; filed under 2.5 as the section the question was set in.
+June 2022,3,5,5(b)(i),2,2,Knowledge,2.5,,,,,naming pollen grain nuclei,,,
+June 2022,3,5,5(b)(ii),3,3,Knowledge,2.5,,,,,double fertilisation outcomes,,,
+June 2022,3,5,5(c),5,5,Practical,PS,,2.5,,CP4; variables; method step; repeats,designing pH investigation on pollen tube growth,Y,Home,Rate calculation and microscope measurement points could be Maths 2.5 or 2.1 Knowledge; kept as whole-plan design.
+June 2022,3,6,6(a),4,3,Knowledge,3.2,,,,,selection by collection favouring camouflaged plants,Y,Home,Allele frequency increase point could be 8.3; sharing gave 3.2 fewer marks than its four points.
+June 2022,3,6,6(a),4,1,Knowledge,8.1,,,,,new colour allele arising by mutation,Y,Home,Mutation as source of variation is 8.1; alternative 3.2 as part of natural selection.
+June 2022,3,6,6(b)(i),4,4,Knowledge,3.1,,,,,gel electrophoresis comparison to show same species,Y,Detail,Restriction and PCR steps could be 7.1; same-species comparison keeps it in 3.1.
+June 2022,3,6,6(b)(ii),2,2,Knowledge,5.7,,,,,green leaf advantage via light capture for growth,Y,Home,"Scheme offers pollinator route as alternative (2.5), or generally adaptation 3.2; chose first route."
+June 2022,3,7,7(a)(i),3,3,Knowledge,4.2,,,,,active transport of ions into root,,,
+June 2022,3,7,7(a)(ii),2,2,Knowledge,1.6,,,,,named plant mineral ion and its role,,,
+June 2022,3,7,7(b)(i),1,1,Maths,10.1,,,,statistics test; null hypothesis,null hypothesis for height comparison,,,
+June 2022,3,7,7(b)(ii),5,3,Knowledge,10.1,,,,,random sampling with quadrats and large sample,Y,Home,Sample number could be PS as experimental design; ruling puts how to sample in 10.1.
+June 2022,3,7,7(b)(ii),5,2,Practical,PS,,10.1,,CP16; method step; controls,measuring plant height and controlling a variable,,,
+June 2022,3,7,7(b)(iii),2,2,Maths,10.1,,,,statistics test,choosing a suitable statistical test,,,
+June 2022,3,8,8(a),3,3,Knowledge,1.5,,,,,temperature effect on enzyme rate and denaturation,,,
+June 2022,3,8,8(b)(i),4,4,Practical,PS,,1.5,,CP1; variables; controls,controlling variables in catalase gas collection,,,
+June 2022,3,8,8(b)(ii),1,1,Maths,1.5,,,,tangent,initial rate read from volume time graph,,,
+June 2022,3,8,8(b)(iii),2,2,Knowledge,1.5,,,,,rate falling as substrate is used up,,,
+June 2022,3,8,8(c),3,3,Knowledge,1.5,,,,,more enzyme gives more product until substrate limits,,,
+June 2022,3,9,9(a),3,3,Knowledge,4.7,,,,,xylem versus phloem structure,,,
+June 2022,3,9,9(b)(i),3,3,Maths,4.7,,,,area or volume; units; significant figures,"bubble movement converted to volume rate, 2 sig figs",,,
+June 2022,3,9,9(b)(ii),3,3,Data,4.7,,,,,potometer results explained by light and air movement,,,
+June 2022,3,9,9(b)(iii),4,4,Practical,PS,,4.7,,CP8; method step; controls; repeats,method to compare leaf surface water loss,,,
+June 2022,3,10,10(a),2,2,Knowledge,10.2,,,,,gross primary productivity meaning and units,,,
+June 2022,3,10,10(b),2,2,Knowledge,10.2,,,,,fate of energy in uneaten plant material,,,
+June 2022,3,10,10(c),9,1,Knowledge,3.3,,,,,isolated populations and reduced genetic diversity,Y,Home,"Marks shared by largest remainder across 28 points in many homes; mapping of dung beetle points between 10.3, 10.4, 3.3 and 10.2 is a judgement."
+June 2022,3,10,10(c),9,1,Knowledge,8.3,,,,,small gene pool and allele frequency change,Y,Home,"Marks shared by largest remainder across 28 points in many homes; mapping of dung beetle points between 10.3, 10.4, 3.3 and 10.2 is a judgement."
+June 2022,3,10,10(c),9,1,Knowledge,10.2,,,,,dung decomposition and nutrient recycling,Y,Home,"Marks shared by largest remainder across 28 points in many homes; mapping of dung beetle points between 10.3, 10.4, 3.3 and 10.2 is a judgement."
+June 2022,3,10,10(c),9,3,Knowledge,10.3,,,,,"food, drugs and disease limiting beetle numbers",Y,Home,"Marks shared by largest remainder across 28 points in many homes; mapping of dung beetle points between 10.3, 10.4, 3.3 and 10.2 is a judgement."
+June 2022,3,10,10(c),9,3,Knowledge,10.4,,,,,"farming and wider human effects, economics, judging claim",Y,Home,"Marks shared by largest remainder across 28 points in many homes; mapping of dung beetle points between 10.3, 10.4, 3.3 and 10.2 is a judgement. The one evaluative no-evidence point was Data 10.4 but received no mark."
+June 2022,3,11,11(a)(i),2,2,Maths,6.1,,,,percentage change,percentage increase in yeast count from graph,,,
+June 2022,3,11,11(a)(ii),1,1,Maths,6.1,,,,graph read,extrapolating cell number from growth graph,,,
+June 2022,3,11,11(b),2,2,Knowledge,6.1,,,,,aseptic precautions against bacterial contamination,Y,Home,Could be PS (precautions inside a method); filed 6.1 as culturing question.
+June 2022,3,11,11(c)(i),2,2,Maths,6.1,,,,standard form; unit conversion,haemocytometer cell density in standard form,,,
+June 2022,3,11,11(c)(ii),2,2,Knowledge,6.1,,,,,inaccuracies in counting cells with haemocytometer,Y,Home,Sources of error could be PS; ruling places cell counting in 6.1.
+June 2022,3,11,11(d)(i),3,3,Maths,6.1,,,,statistics SD,standard deviation of a small sample,,,
+June 2022,3,11,11(d)(ii),3,2,Maths,6.1,,,,statistics SD overlap,SD overlap deciding whether doubling claim holds,,,
+June 2022,3,11,11(d)(ii),3,1,Data,6.1,,,,,anomalous value or error weakening the conclusion,Y,Detail,"Four points for three marks, so sharing gave Data one mark for two points."

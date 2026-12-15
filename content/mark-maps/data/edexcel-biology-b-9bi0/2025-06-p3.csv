@@ -1,0 +1,54 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,3,1,1(a),2,2,Maths,2.1,,,,magnification,Magnification from drawing size and actual size,,,
+June 2025,3,1,1(b),2,2,Knowledge,2.1,,,,,What a light microscope shows of a yeast cell,Y,Detail,Could be read as Data from the diagram; home is the same
+June 2025,3,1,1(c)(i),1,1,Knowledge,2.1,,,,,Eukaryote feature visible in diagram,,,
+June 2025,3,1,1(c)(ii),1,1,Knowledge,2.1,,,,,Feature showing yeast is not a plant,Y,Home,Classification could make it 3.1
+June 2025,3,2,2(a)(i),1,1,Knowledge,9.5,,,,,Direction of impulse across synapse,,,
+June 2025,3,2,2(a)(ii),3,3,Knowledge,9.5,,,,,Neurotransmitter sequence at a synapse,,,
+June 2025,3,2,2(a)(iii),1,1,Knowledge,9.5,,,,,Mitochondria supply ATP at synapse,Y,Home,ATP supply could go to 5.4 or 4.2
+June 2025,3,2,2(b),2,2,Knowledge,9.5,,,,,Myelin and saltatory conduction,,,
+June 2025,3,3,3(a),2,2,Data,5.6,,,,,Predicting bacteria positions from an action spectrum,Y,Detail,Knowledge of action spectra is the alternative type
+June 2025,3,3,3(b),5,5,Practical,PS,,5.6,,"CP10 apparatus, controls and method step",Designing a wavelength experiment on pondweed,,,
+June 2025,3,3,3(c),2,2,Knowledge,5.6,,,,,Why plants carry several pigments,,,
+June 2025,3,4,4(a)(i),1,1,Knowledge,8.2,,,,,Female genotypes for X-linked trait,,,
+June 2025,3,4,4(a)(ii),1,1,Knowledge,8.2,,,,,Male genotypes for X-linked trait,,,
+June 2025,3,4,4(a)(iii),4,4,Knowledge,8.2,,,,,Genotypes from a sex-linked pedigree,,,
+June 2025,3,4,4(b)(i),2,2,Knowledge,8.2,,,,,"Cross with X-linked alleles, phenotype ratio",,,
+June 2025,3,4,4(b)(ii),3,3,Knowledge,8.2,,,,,"Parent genotypes from offspring, genetic diagram",,,
+June 2025,3,4,4(b)(iii),1,1,Knowledge,3.2,,,,,Adaptive value of colour vision in forest,Y,Home,Could be filed with the genetics section 8.2
+June 2025,3,4,4(b)(iv),3,3,Knowledge,7.4,,,,,Transferring a gene into retina cells,,,
+June 2025,3,5,5(a),2,2,Practical,PS,,2.1,,CP2 method step,Calibrating eyepiece scale to measure a length,Y,Home,Microscope use and calibration could be 2.1 Knowledge
+June 2025,3,5,5(b)(i),2,2,Maths,2.5,,,,rate,Mean growth rate per minute from hourly data,,,
+June 2025,3,5,5(b)(ii),3,3,Data,2.5,,,,,Conclusions from germination and growth tables,,,
+June 2025,3,5,5(c),4,4,Practical,PS,,2.5,,CP4 controls and variables,Designing a valid pollen calcium investigation,,,
+June 2025,3,6,6(a)(i),2,2,Knowledge,10.1,,,,,Random quadrat placement using a grid,,,
+June 2025,3,6,6(a)(ii),4,1,Maths,10.1,,,,,Scaling counts to a common area,Y,Detail,"Five points share four marks, so allocation was trimmed"
+June 2025,3,6,6(a)(ii),4,2,Data,10.1,,,,,Judging which quadrat size is closest to the true count,Y,Detail,Three Data points received two marks under sharing rule
+June 2025,3,6,6(a)(ii),4,1,Knowledge,10.1,,,,,Smaller quadrat gives a more representative sample,Y,Detail,One point; mark won on tie with the Maths point
+June 2025,3,6,6(b),2,2,Knowledge,3.3,,,,,Data needed for a diversity index,,,
+June 2025,3,6,6(c)(i),1,1,Knowledge,3.1,,,,,Definition of species,,,
+June 2025,3,6,6(c)(ii),2,2,Knowledge,3.1,,,,,Comparing DNA to judge relatedness of plants,,,
+June 2025,3,7,7(a)(i),2,2,Practical,PS,,1.5,,controls,Standardising enzyme extract between students,Y,Detail,Bench method; topic is enzymes 1.5
+June 2025,3,7,7(a)(ii),2,2,Practical,PS,,1.5,,apparatus colorimeter use,Making colorimeter readings comparable,Y,Detail,Bench method; topic is enzymes 1.5
+June 2025,3,7,7(b)(i),3,3,Knowledge,1.5,,,,,Temperature effect on enzyme activity,,,
+June 2025,3,7,7(b)(ii),4,4,Practical,PS,,1.5,,error or improvement,Why method changes improve validity,Y,Detail,Why-a-step-was-done stays practical; the biology is enzymes 1.5
+June 2025,3,7,7(c),2,2,Knowledge,1.6,,,,,Uses of phosphate ions in plant cells,,,
+June 2025,3,8,8(a)(i),1,1,Maths,10.1,,,,statistics test,Writing a null hypothesis,Y,Home,"Context is air pollution on leaves, could be 10.4 or 6.5"
+June 2025,3,8,8(a)(ii),3,3,Maths,10.1,,,,statistics test,Calculating t with the given formula,Y,Home,Same context doubt: 10.4 or 6.5
+June 2025,3,8,8(a)(iii),3,3,Maths,10.1,,,,statistics test,"Comparing t with critical value, concluding",Y,Home,Same context doubt: 10.4 or 6.5
+June 2025,3,8,8(b),2,2,Practical,PS,,10.1,,error or improvement,Improving sampling in tar spot survey,,,
+June 2025,3,9,9(a),2,2,Knowledge,4.7,,,,,Xylem vessel adaptation,,,
+June 2025,3,9,9(b)(i),1,1,Maths,4.7,,,,graph read,Mean rate of change read from graph,,,
+June 2025,3,9,9(b)(ii),3,3,Knowledge,4.7,,,,,Explaining daily pattern of transpiration,Y,Detail,Could be Data since it explains a graph
+June 2025,3,9,9(c),5,5,Practical,PS,,4.7,,CP8 apparatus,Evaluating two potometer designs,Y,Detail,One point is photosynthesis water use; treated as apparatus evaluation
+June 2025,3,9,9(d)(i),1,1,Knowledge,4.7,,,,,Where labelled sugar is transported in stem,,,
+June 2025,3,9,9(d)(ii),1,1,Knowledge,4.7,,,,,Sugar transported in phloem,,,
+June 2025,3,10,10(a),4,4,Knowledge,3.3,,,,,Benefits and problems of protected marine sites,,,
+June 2025,3,10,10(b),9,1,Knowledge,10.4,,,,,Seagrass carbon storage and pollution points,Y,Home,Three of 25 points; could instead be 3.3 or 5.7
+June 2025,3,10,10(b),9,2,Data,3.3,,,,,"Judging project scale, success rate, decline figures",Y,Detail,Five Data points shared two marks
+June 2025,3,10,10(b),9,6,Knowledge,3.3,,,,,Seagrass habitat value and pilot project benefits,Y,Detail,Seventeen points shared six marks
+June 2025,3,11,11(a)(i),2,2,Maths,6.1,,,,dilution standard form,Viable count from serial dilution,,,
+June 2025,3,11,11(a)(ii),4,4,Knowledge,6.1,,,,,Phases of a bacterial growth curve,,,
+June 2025,3,11,11(a)(iii),2,2,Maths,6.1,,,,equation growth constant,Exponential growth rate constant calculation,,,
+June 2025,3,11,11(a)(iv),1,1,Maths,6.1,,,,equation generation time,Generation time from rate constant,,,
+June 2025,3,11,11(b),4,4,Knowledge,6.1,,,,,Comparing plate counts with turbidity,Y,Home,Evaluating methods could be PS
