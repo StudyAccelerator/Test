@@ -1,0 +1,42 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,3,1,1(a),2,2,Practical,PS,,54,,CP5,faults in how stretch data was tabulated,,,
+June 2024,3,1,1(b),3,3,Practical,PS,,54,,CP5,"accurate measurement of extension, parallax and loading",,,
+June 2024,3,1,1(c)(i),1,1,Knowledge,T4,55,,,,meaning of yield point,Y,Detail,Statement 56 stress-strain graphs is the other place yield point is taught; same topic.
+June 2024,3,1,1(c)(ii),2,2,Calculation,T4,54,,,,"strain from extension and original length, compare to yield strain",,,
+June 2024,3,2,2(a)(i),7,7,Calculation,T1,4,,,,coin volume plus percentage uncertainty,Y,Home,"Two marks are the volume step, which could go to T4 statement 49 as density work; kept whole as one uncertainty calculation."
+June 2024,3,2,2(a)(ii),4,4,Calculation,T1,4,,,,density with uncertainty compared against gold,Y,Home,"Density calculation could be T4 statement 49, but the assessment turns on uncertainty range, so T1 statement 4."
+June 2024,3,2,2(b),4,4,Practical,PS,,4,,,"two method improvements: stacking, repeats, zero error",,,
+June 2024,3,3,3,6,5,Knowledge,T3,36,,,,bulb brightness change with parallel branch added,Y,Detail,Five of six points are series and parallel sharing; one is power and brightness (statement 37). Split by largest remainder.
+June 2024,3,3,3,6,1,Knowledge,T3,37,,,,power determines bulb brightness,Y,Detail,Single power point; alternative was folding it into statement 36.
+June 2024,3,4,4(a),5,5,Calculation,T9,150,,,,mass of gas from pV=NkT and sphere volume,Y,Detail,Could be statement 149 kinetic theory; ideal gas equation is the one used.
+June 2024,3,4,4(b),4,4,Knowledge,T4,50,,,,upthrust versus weight when gas is released,,,
+June 2024,3,5,5(a),6,6,Practical,PS,,183,,CP16,improving timing of oscillation period,Y,Detail,Core practical number is a best fit for an oscillation timing experiment; may belong with no core practical.
+June 2024,3,5,5(b),4,4,Knowledge,T13,183,,,,using T squared against m graph to find M,Y,Detail,Could be Maths or Calculation (gradient and intercept use); kept as explanation of the physics.
+June 2024,3,6,6(a),3,3,Knowledge,T5,67,,,,sand gathering at nodes of standing wave,,,
+June 2024,3,6,6(b),5,5,Calculation,T5,60,,,,wave speed from scope period and wavelength,,,
+June 2024,3,6,6(c),3,3,Knowledge,T5,67,,,,graph method for speed of sound from air column,Y,Home,Describing an experimental analysis could be PS; kept in stationary waves since it uses node and antinode relation.
+June 2024,3,7,7(a),2,2,Knowledge,T11,170,,,,completing an alpha decay equation,,,
+June 2024,3,7,7(b),2,2,Knowledge,T11,169,,,,why radon is hazardous: ionising alpha inside body,Y,Home,Could be T1 statement 6 risks; content tested is alpha ionisation.
+June 2024,3,7,7(c)(i),2,2,Knowledge,T11,169,,,,ionisation of air gives current in chamber,,,
+June 2024,3,7,7(c)(ii),3,3,Calculation,T11,173,,,,activity fraction after time from half-life,,,
+June 2024,3,8,8(a),6,3,Knowledge,T2,28,,,,energy transfers from spring to bob height,,,
+June 2024,3,8,8(a),6,2,Knowledge,T2,22,,,,momentum before and conserved in collision,,,
+June 2024,3,8,8(a),6,1,Knowledge,T6,101,,,,"collision is inelastic, kinetic energy lost",Y,Home,Inelastic point could be T2 statement 22 or 28 instead of T6.
+June 2024,3,8,8(b)(i),3,3,Calculation,T13,183,,,,quarter period of a pendulum swing,,,
+June 2024,3,8,8(b)(ii),2,2,Calculation,T13,183,,,,bob mass from spring period,,,
+June 2024,3,9,9(a)(i),3,1,Knowledge,T5,70,,,,light intensity follows inverse square law,Y,Home,Sharing by largest remainder gave this point a mark; alternative was all three marks to practical.
+June 2024,3,9,9(a)(i),3,2,Practical,PS,,70,,,interval and range choices in data collection plan,Y,Home,Same sharing; the remainder moved a mark to statement 70.
+June 2024,3,9,9(a)(ii),2,2,Practical,PS,,48,,,precaution to keep readings accurate,,,
+June 2024,3,9,9(b),3,2,Knowledge,T3,48,,,,more conduction electrons when illuminated,,,
+June 2024,3,9,9(b),3,1,Knowledge,T3,41,,,,"current rises with carrier number, I=nqvA",Y,Detail,Could stay with statement 48.
+June 2024,3,10,10(a),3,3,Calculation,T13,182,,,,maximum speed from acceleration graph and amplitude,,,
+June 2024,3,10,10(b),3,1,Knowledge,T13,186,,,,driving frequency matches natural frequency,,,
+June 2024,3,10,10(b),3,2,Knowledge,T13,183,,,,heavier mass lengthens period so lower frequency,Y,Detail,"Could all be resonance, statement 186."
+June 2024,3,11,11(a),3,3,Knowledge,T3,43,,,,slider position and output voltage,,,
+June 2024,3,11,11(b),2,2,Knowledge,T3,38,,,,filament I-V curve flattens as it heats,Y,Detail,Statement 47 resistance and temperature is the alternative.
+June 2024,3,11,11(c)(i),2,2,Maths,T3,38,,,,taking logs to give a straight line,Y,Detail,No statement owns log-linear graphs; filed with the filament experiment.
+June 2024,3,11,11(c)(ii),5,5,Maths,T3,38,,,,plotting log graph with scales and best fit,,,
+June 2024,3,11,11(c)(iii),2,2,Maths,T3,38,,,,gradient of log graph for constant b,Y,Detail,Could be Calculation if read as using the gradient in the equation.
+June 2024,3,12,12(a)(i),5,5,Calculation,T4,51,,,,viscosity from terminal velocity timing data,,,
+June 2024,3,12,12(a)(ii),2,2,Practical,PS,,51,,CP4,reason falling ball result may be inaccurate,,,
+June 2024,3,12,12(b),6,6,Calculation,T9,144,,,,heating plus melting energy compared with 15 percent,,,

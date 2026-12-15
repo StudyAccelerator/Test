@@ -1,0 +1,41 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,2,1,1,1,1,Knowledge,T2,17,,,,acceleration of faller reaching terminal velocity under drag,Y,Home,"Paper 1 topic Newton second law and terminal velocity; alternative T4 statement 51 viscous drag, but air flow here is not Stokes-type"
+June 2022,2,2,2,1,1,Knowledge,T5,72,,,,critical angle expression for glass to water boundary,,,
+June 2022,2,3,3,1,1,Knowledge,T5,83,,,,what affects the size of diffraction of sound,,,
+June 2022,2,4,4,1,1,Knowledge,T1,1,,,,valid unit for luminosity,Y,Home,Part asks for a unit alone so T1 statement 1; alternative T10 statement 156 luminosity
+June 2022,2,5,5,1,1,Knowledge,T10,159,,,,red giant temperature and size against the Sun,Y,Detail,Alternative statement 160 life cycle of stars
+June 2022,2,6,6,1,1,Calculation,T11,164,,,,converting a mass decrease in u to energy in MeV,Y,Detail,Alternative statement 165 atomic mass unit; MeV conversion 138 is a Paper 1 topic
+June 2022,2,7,7,1,1,Knowledge,T9,149,,,,why squeezing gas raises wall pressure,Y,Detail,Alternative statement 150 ideal gas equation
+June 2022,2,8,8,1,1,Knowledge,T5,73,,,,conditions for total internal reflection,,,
+June 2022,2,9,9,1,1,Knowledge,T5,77,,,,lens focal length and power when put in water,Y,Detail,Alternative statement 71 refraction
+June 2022,2,10,10,1,1,Knowledge,T11,172,,,,why background counts vary,Y,Detail,Alternative statement 168 background radiation
+June 2022,2,11,11(a),4,4,Calculation,T5,80,,,,lens displacement to refocus using lens equation,,,
+June 2022,2,11,11(b),1,1,Knowledge,T5,80,,,,why camera lens can sit at fixed spacing,Y,Detail,Alternative statement 75 focal length
+June 2022,2,12,12,3,3,Calculation,T12,178,,,,change in gravitational potential energy using potential of Mars,,,
+June 2022,2,13,13,4,4,Calculation,T11,173,,,,equal activity after ten days from half-lives,Y,Detail,Marked as quantitative demonstration so Calculation; Knowledge possible since question says explain
+June 2022,2,14,14(a),2,2,Knowledge,T10,162,,,,why redshift is larger at long wavelength,Y,Detail,Alternative statement 161 Doppler effect
+June 2022,2,14,14(b),4,4,Calculation,T10,162,,,,speed and direction of star from line shift,Y,Detail,Alternative statement 161; graph reading and conclusion kept inside the one calculation
+June 2022,2,15,15,6,4,Calculation,T9,144,,,,"heating and melting energy, saving share, claim check",Y,Home,Alternative is to keep all six marks here as one calculation; phone energy points split to T3 by marking point
+June 2022,2,15,15,6,2,Calculation,T3,37,,,,phone energy over a week from power and time,Y,Home,Electrical power points are T3 (other paper topic); alternative T9 144 whole
+June 2022,2,16,16(a),4,2,Maths,T5,93,,,,line of best fit and gradient from the graph,Y,Detail,Alternative statement 95 photoelectric evidence
+June 2022,2,16,16(a),4,2,Calculation,T5,93,,,,convert gradient to joule seconds and state Planck constant,Y,Detail,Alternative statement 94 for the eV conversion
+June 2022,2,16,16(b),3,1,Maths,T5,93,,,,finding the intercept on the graph,,,
+June 2022,2,16,16(b),3,2,Calculation,T5,93,,,,work function from threshold frequency and metal identified,,,
+June 2022,2,17,17(a)(i),2,2,Knowledge,T5,80,,,,why lens separation equals sum of focal lengths,Y,Detail,Alternative statement 76 ray diagrams
+June 2022,2,17,17(a)(ii),1,1,Knowledge,T5,76,,,,why final telescope image is inverted,Y,Detail,Alternative statement 79 real and virtual image
+June 2022,2,17,17(b)(i),4,4,Calculation,T5,66,,,,minimum anti-reflection coating thickness,Y,Detail,Alternative statements 65 interference or 71 refractive index
+June 2022,2,17,17(b)(ii),1,1,Knowledge,T5,65,,,,why coated lens reflects purple light,,,
+June 2022,2,18,18(a)(i),2,2,Calculation,T5,68,,,,mass per unit length of string from density and diameter,Y,Home,Quantity found is mu from statement 68; alternative T4 statement 49 density
+June 2022,2,18,18(a)(ii),4,4,Calculation,T5,68,,,,string tension from frequency and length,Y,Detail,Alternative statement 67 stationary waves
+June 2022,2,18,18(b),3,2,Knowledge,T4,54,,,,Young modulus fall lowers tension in string,Y,Home,Chain of reasoning shared by marking point; alternative all three marks in T5 68
+June 2022,2,18,18(b),3,1,Knowledge,T5,68,,,,lower tension lowers wave speed and frequency,Y,Home,Alternative all three marks in T4 54
+June 2022,2,19,19(a),4,4,Calculation,T9,150,,,,number of gas atoms from sphere volume and gas law,,,
+June 2022,2,19,19(b),6,6,Knowledge,T5,96,,,,neon spectrum from excitation and de-excitation of energy levels,Y,Detail,All six content points are line spectra; photon energy statement 91 possible for the hf point
+June 2022,2,20,20(a),5,5,Calculation,T13,183,,,,spring oscillation frequency of hung figure and claim check,Y,Home,Whole calculation owned by mass-spring period; alternative T4 53 Hooke law for the stiffness step
+June 2022,2,20,20(b),2,2,Knowledge,T13,191,,,,why oscillation dies away through damping,Y,Detail,Alternative statement 188 energy in oscillations
+June 2022,2,20,20(c)(i),2,2,Calculation,T13,183,,,,pendulum period from length,,,
+June 2022,2,20,20(c)(ii),3,3,Calculation,T13,182,,,,maximum speed from amplitude and angular frequency,,,
+June 2022,2,21,21(a),2,2,Knowledge,T11,170,,,,complete beta minus decay equation,Y,Home,Alternative T8 statement 143 particle equations because of the antineutrino
+June 2022,2,21,21(b),5,5,Calculation,T11,173,,,,rock age from decay ratio and comparison with Earth,,,
+June 2022,2,21,21(c),1,1,Knowledge,T11,173,,,,why very long half-life is hard to measure,Y,Detail,Alternative statement 172 random decay
+June 2022,2,21,21(d),2,2,Knowledge,T11,173,,,,effect of larger half-life on dating ages,,,

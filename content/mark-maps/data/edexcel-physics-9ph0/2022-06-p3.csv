@@ -1,0 +1,44 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,3,1,1(a),2,2,Practical,PS,,53,,,Faults in how extension data were tabulated,,,
+June 2022,3,1,1(b),3,3,Practical,PS,,53,,,Reading spring extension accurately; averaging; setup checks,,,
+June 2022,3,2,2(a),2,2,Practical,PS,,49,,,Measuring a stack to cut percentage uncertainty,Y,Home,Method change to reduce uncertainty so PS per rule 3.2; alternative T1 statement 4
+June 2022,3,2,2(b),4,4,Knowledge,T1,4,,,,"Precision, accuracy, resolution and random error ideas",,,
+June 2022,3,3,3(a),5,5,Calculation,T9,144,,,,"Slap energy versus heating energy for chicken, concluding",Y,Home,"One calculation filed by quantity found (heating, specific heat); alternative T2 statement 26 or 30"
+June 2022,3,3,3(b),2,2,Knowledge,T9,144,,,,Why no heat loss assumption is unrealistic,Y,Home,Heat loss to surroundings; alternative T2 statement 28 energy conservation
+June 2022,3,4,4,5,5,Practical,PS,,183,,,Better way to time pendulum period,Y,Detail,Context chosen as pendulum period 183; could be T1 statement 4 but all points are method
+June 2022,3,5,5,6,3,Knowledge,T7,124,,,,Moving magnet induces emf and current in coil,Y,Detail,IC1 to IC3 together; alternative 127 Faraday or 121 flux linkage
+June 2022,3,5,5,6,1,Knowledge,T3,38,,,,Diode passes current one way only,Y,Home,Diode behaviour placed in I-V components statement 38; alternative T7 statement 116 charging circuit
+June 2022,3,5,5,6,2,Knowledge,T7,116,,,,Capacitor charges up then discharges through LED,Y,Detail,IC5 and IC6; alternative 117 or 118
+June 2022,3,6,6(a),2,2,Practical,PS,,60,,CP6,Improving wavelength measurement by repeated in-phase positions,,,
+June 2022,3,6,6(b),5,5,Calculation,T5,60,,,,"Period from trace, frequency, then speed of sound",,,
+June 2022,3,7,7(a),6,6,Calculation,T2,28,,,,Energy lost in embedded projectile collision,Y,Detail,Quantity found is energy dissipated (28); alternative 22 momentum conservation
+June 2022,3,7,7(b),2,2,Knowledge,T2,28,,,,Energy conserved but kinetic energy lost in collision,,,
+June 2022,3,8,8(a),2,2,Knowledge,T11,169,,,,Penetrating power identifies radiation type,,,
+June 2022,3,8,8(b)(i),4,1,Maths,T11,173,,,,Drawing smooth curve through logged count data,,,
+June 2022,3,8,8(b)(i),4,3,Calculation,T11,173,,,,Half-life from repeated halving times on the graph,Y,Detail,Reading times off graph could count as Maths; kept as calculation of half-life
+June 2022,3,8,8(b)(ii),2,2,Knowledge,T11,168,,,,Background counts keep rate above zero,,,
+June 2022,3,9,9(a),6,1,Knowledge,T3,38,,,,Both circuits give lamp I-V readings,Y,Home,Circuit design could be PS experimental design; kept as electrical content
+June 2022,3,9,9(a),6,5,Knowledge,T3,43,,,,Potential divider versus variable resistor ranges of p.d.,Y,Home,IC4 variable resistor control could be statement 36 or PS design; shared by points
+June 2022,3,9,9(b)(i),2,2,Calculation,T3,35,,,,Lamp p.d. from supply minus resistor p.d.,Y,Detail,Alternative 33 Ohm law
+June 2022,3,9,9(b)(ii),3,3,Knowledge,T3,43,,,,Voltmeter lowers resistance so lamp share of p.d. falls,Y,Detail,Alternative 36 parallel resistance
+June 2022,3,10,10(a),2,2,Practical,PS,,51,,CP4,Criticising timing start position and terminal velocity check,,,
+June 2022,3,10,10(b)(i),3,3,Calculation,T2,9,,,,Mean time then speed from distance,Y,Home,Speed from distance and time; alternative T4 statement 51 as inside CP4
+June 2022,3,10,10(b)(ii),2,2,Calculation,T4,51,,,,Stokes viscosity value picks the honey,,,
+June 2022,3,11,11(a),3,2,Knowledge,T3,47,,,,Fewer charge carriers when cooled raises thermistor resistance,,,
+June 2022,3,11,11(a),3,1,Knowledge,T3,44,,,,Thermistor takes a larger share of supply p.d.,,,
+June 2022,3,11,11(b)(i),2,2,Knowledge,T3,47,,,,Linearising exponential voltage law for straight line,Y,Home,Log linearisation; alternative T7 statement 120 or T1 statement 4
+June 2022,3,11,11(b)(ii),5,5,Maths,T3,47,,,,"Processed data, axes, scale, plotting, best fit line",,,
+June 2022,3,11,11(b)(iii),4,2,Maths,T3,47,,,,Gradient by large triangle gives b with unit,Y,Detail,Gradient mark could be Calculation
+June 2022,3,11,11(b)(iii),4,2,Calculation,T3,47,,,,V0 from intercept via inverse log,,,
+June 2022,3,12,12(a)(i),2,2,Knowledge,T11,170,,,,Completing beta minus decay nuclear equation,Y,Home,Alternative T8 statement 143 particle equations
+June 2022,3,12,12(a)(ii),4,4,Calculation,T11,173,,,,Decay time to safe activity level,,,
+June 2022,3,12,12(b),6,6,Calculation,T9,150,,,,Xenon from decay then pressure by gas equation,Y,Home,One calculation filed by quantity found (pressure); alternative T11 statement 173
+June 2022,3,12,12(c),5,5,Calculation,T13,182,,,,Amplitude from acceleration graph tested against claim,,,
+June 2022,3,13,13(a),3,3,Knowledge,T5,67,,,,Antinode forms by reflection and constructive superposition,,,
+June 2022,3,13,13(b)(i),1,1,Practical,PS,,68,,CP7,Safety precaution for hanging masses and wire,,,
+June 2022,3,13,13(b)(ii),3,3,Knowledge,T5,68,,,,Algebraic derivation of graph gradient for string,,,
+June 2022,3,13,13(b)(iii),4,1,Maths,T5,68,,,,Gradient read from plotted graph,,,
+June 2022,3,13,13(b)(iii),4,3,Calculation,T5,68,,,,"Mass per length from gradient, matched to wire gauge",,,
+June 2022,3,13,13(c)(i),2,2,Practical,PS,,49,,,Micrometer technique for wire diameter,Y,Home,Zero error option could be T1 statement 4 systematic error
+June 2022,3,13,13(c)(ii),6,5,Calculation,T1,4,,,,Combining percentage uncertainties and testing agreement,,,
+June 2022,3,13,13(c)(ii),6,1,Calculation,T4,49,,,,Mass per length from density and cross-section,Y,Home,Single mark could stay with the uncertainty calculation in T1 statement 4

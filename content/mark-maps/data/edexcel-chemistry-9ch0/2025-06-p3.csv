@@ -1,0 +1,49 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,3,1,1(a),2,2,Knowledge,1,,,,,definition of first ionisation energy,,,
+June 2025,3,1,1(b),2,2,Knowledge,1,,,,,group from jump in successive ionisation energies,,,
+June 2025,3,1,1(c),3,3,Knowledge,1,,,,,trend in ionisation energy down a group,,,
+June 2025,3,2,2(a)(i),2,2,Knowledge,6,6C,,,,reagent and result for unsaturation test,,,
+June 2025,3,2,2(a)(ii),3,3,Knowledge,6,6C,,,,electrophilic addition mechanism with HBr,,,
+June 2025,3,2,2(b),2,2,Knowledge,6,6C,,,,addition polymer equation from alkene monomer,,,
+June 2025,3,2,2(c),2,2,Knowledge,6,6C,,,,orthogonal pi bonds in a cumulated diene,,,
+June 2025,3,2,2(d)(i),1,1,Knowledge,6,6A,,,,counting E/Z isomers of a polyene,,,
+June 2025,3,2,2(d)(ii),1,1,Knowledge,6,6A,,,,why E/Z isomerism is absent,,,
+June 2025,3,2,2(d)(iii),3,3,Knowledge,2,2A,,,,alcohol solubility compared via hydrogen bonding and chain length,,,
+June 2025,3,3,3,6,6,Knowledge,4,4C,,,,plan of tests to tell three salts apart,,,
+June 2025,3,4,4(a),2,2,Practical,PS,,16,,CP13a; method step,preparing a pipette to avoid dilution,,,
+June 2025,3,4,4(b)(i),2,2,Practical,PS,,16,,CP13a; method step,why samples are quenched,,,
+June 2025,3,4,4(b)(ii),2,1,Practical,PS,,16,,CP13a; method step,choice of quenching reagent,,,
+June 2025,3,4,4(b)(ii),2,1,Knowledge,12,,,,,acid-base equation for the quench,Y,Home,Equation of the quench could be seen as part of the practical point (PS); filed as acid-base chemistry.
+June 2025,3,4,4(c),2,2,Practical,PS,,16,,CP13a; safety (5.16),why a fume cupboard is not required,,,
+June 2025,3,4,4(d),4,2,Calculation,5,,,,moles,initial amounts of iodine and propanone,,,
+June 2025,3,4,4(d),4,2,Knowledge,16,,,,,excess reagent isolates order for iodine,Y,Home,Isolation reasoning could be PS (experimental design); filed as rate-order chemistry.
+June 2025,3,4,4(e)(i),2,2,Maths,16,,,,graph plot,plotting titre against time,,,
+June 2025,3,4,4(e)(ii),1,1,Practical,PS,,16,,CP13a; method choice (16.3),titre stands in for concentration,Y,Home,Could be Knowledge in Topic 16 (order from raw data); filed as technique choice under 16.3.
+June 2025,3,4,4(e)(iii),2,2,Knowledge,16,,,,,zero order from constant gradient,,,
+June 2025,3,5,5(a)(i),2,2,Calculation,5,,,,empirical formula,empirical and molecular formula from masses,,,
+June 2025,3,5,5(a)(ii),2,2,Calculation,5,,,,moles,chloride moles per mole of complex salt,,,
+June 2025,3,5,5(a)(iii),3,3,Knowledge,15,15A,,,,octahedral complex ion shape and charge,,,
+June 2025,3,5,5(b)(i),2,2,Knowledge,10,,,,,meaning of dynamic equilibrium,,,
+June 2025,3,5,5(b)(ii),3,3,Knowledge,15,15B,,,,stability of complexes via chelate entropy,Y,Detail,Entropy points could go to 13B but rulebook puts chelate effect in 15B; 15A also possible lettered part.
+June 2025,3,6,6(a),4,4,Knowledge,18,18C,,,,completing a Grignard synthesis route,Y,Home,"Route of several steps goes to 18C; individual steps could sit in 6D, 6E or 17B."
+June 2025,3,6,6(b),5,5,Knowledge,19,19B,,,,proton NMR shifts areas and splitting,,,
+June 2025,3,7,7(a),2,2,Practical,PS,,14,,method step,why warmth and long time are used,,,
+June 2025,3,7,7(b)(i),5,5,Calculation,14,,,,redox titration,back titration with iodine and thiosulfate,,,
+June 2025,3,7,7(b)(ii),3,3,Calculation,5,,,,moles,scaling dilution and converting to g per dm3,Y,Home,"Continuation of the redox titration sum (14) but the quantity found is a concentration, so 5."
+June 2025,3,7,7(c),2,2,Practical,PS,,14,,error or improvement,improving reliability of the method,,,
+June 2025,3,7,7(d),2,2,Practical,PS,,14,,method step,weighing reflux against suspended sample,,,
+June 2025,3,8,8(a),2,2,Calculation,12,,,,pH weak acid,Ka from pH and concentration,,,
+June 2025,3,8,8(b)(i),1,1,Calculation,12,,,,pH strong base,pH of dilute alkali using Kw,,,
+June 2025,3,8,8(b)(ii),3,3,Knowledge,12,,,,,sketch weak acid strong base curve,Y,Detail,Drawing a curve could be read as Maths graph work; chemistry shape is the point.
+June 2025,3,8,8(b)(iii),1,1,Knowledge,12,,,,,pH at half-equivalence from curve,Y,Detail,Could be Maths (reading a graph); chemistry needed to locate the point.
+June 2025,3,8,8(b)(iv),3,3,Calculation,12,,,,pH weak acid,Ka from half-neutralisation pH,,,
+June 2025,3,8,8(c),3,3,Practical,PS,,12,,apparatus; pH meter,benefits of data logger over manual readings,,,
+June 2025,3,8,8(d)(i),4,4,Calculation,12,,,,buffer,acid concentration in a buffer,,,
+June 2025,3,8,8(d)(ii),3,3,Knowledge,12,,,,,how a buffer resists added acid,,,
+June 2025,3,9,9(a),3,3,Knowledge,18,18A,,,,electrophilic substitution mechanism with SO3,,,
+June 2025,3,9,9(b)(i),3,3,Practical,PS,,18C,,recrystallisation (18C.22),how recrystallisation removes soluble impurities,,,
+June 2025,3,9,9(b)(ii),2,2,Practical,PS,,18C,,recrystallisation (18C.22),removing insoluble impurities by hot filtration,,,
+June 2025,3,9,9(c)(i),4,4,Practical,PS,,5,,CP2; method step,making up a diluted solution in a flask,,,
+June 2025,3,9,9(c)(ii),5,5,Calculation,5,,,,titration,water of crystallisation from back titration,,,
+June 2025,3,9,9(d)(i),1,1,Practical,PS,,5,,safety (5.16),safer burette filling,,,
+June 2025,3,9,9(d)(ii),3,3,Practical,PS,,5,,error or improvement,effect of stray acid drops on result,Y,Home,Could be Calculation reasoning in Topic 5; filed as effect of a procedural error.

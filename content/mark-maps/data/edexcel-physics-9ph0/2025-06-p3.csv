@@ -1,0 +1,43 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,3,1,1(a),3,3,Practical,PS,,38,,,judging a variable-p.d. circuit for a lamp investigation,,,
+June 2025,3,1,1(b),4,4,Knowledge,T1,4,,,,"defining precision and accuracy, judging a single reading",,,
+June 2025,3,2,2,5,2,Knowledge,T5,65,,,,reflection and superposition of microwaves,Y,Detail,"Could be 67 stationary waves, as the mark scheme allows a standing wave"
+June 2025,3,2,2,5,1,Knowledge,T5,66,,,,in-phase and antiphase conditions for max and min,,,
+June 2025,3,2,2,5,2,Calculation,T5,60,,,,"wavelength from v=f lambda, minima spacing check",,,
+June 2025,3,3,3(a)(i),2,2,Knowledge,T2,23,,,,"why balance reading differs, moments about pivot",,,
+June 2025,3,3,3(a)(ii),4,4,Calculation,T2,23,,,,weight of rule from principle of moments,,,
+June 2025,3,3,3(b),3,3,Knowledge,T1,4,,,,comparing percentage uncertainties after moving the support,Y,Home,Rule 3.2 puts uncertainty reasoning in T1 4; the moments set-up could argue for T2 23
+June 2025,3,4,4(a)(i),3,3,Knowledge,T1,4,,,,detector orientation and percentage uncertainty of count rate,Y,Home,Count rate and detector area could be T11 172 or practical technique (PS)
+June 2025,3,4,4(a)(ii),4,4,Practical,PS,,T11,,,"improving gamma count data: background, longer count or repeats",,,
+June 2025,3,4,4(b),2,1,Practical,PS,,169,,,placing an absorber to handle the other emissions,Y,Home,"Point 1 is a method change (PS), point 2 is physics of absorption (T11 169)"
+June 2025,3,4,4(b),2,1,Knowledge,T11,169,,,,absorber stops alpha and beta,Y,Home,Same split as above; whole part could be PS
+June 2025,3,5,5(a),4,4,Practical,PS,,T3,,,measuring wire diameter accurately and getting area,,,
+June 2025,3,5,5(b)(i),3,3,Knowledge,T3,47,,,,why heating raises resistance via lattice vibration,,,
+June 2025,3,5,5(b)(ii),2,2,Knowledge,T9,154,,,,"black body radiation depends on surface area, not length",,,
+June 2025,3,6,6,6,1,Knowledge,T9,152,,,,fall in mean molecular kinetic energy on cooling,,,
+June 2025,3,6,6,6,5,Knowledge,T9,149,,,,"molecular momentum, collisions, force and pressure",Y,Home,Momentum and force points could be T2 17 or 97
+June 2025,3,7,7(a),4,4,Practical,PS,,49,,,stacking discs to measure thickness and diameter,,,
+June 2025,3,7,7(b),6,3,Calculation,T4,49,,,,density of disc material from mass and volume,,,
+June 2025,3,7,7(b),6,3,Calculation,T1,4,,,,percentage uncertainty in density from combined uncertainties,,,
+June 2025,3,8,8(a),5,5,Calculation,T4,51,,,,bubble speed from Stokes drag balancing upthrust,Y,Detail,Upthrust part could sit with 50
+June 2025,3,8,8(b)(i),2,2,Knowledge,T4,51,,,,taking logs of a power law to give a linear form,Y,Detail,Linearising power law could be a maths skill with no statement of its own
+June 2025,3,8,8(b)(ii),5,5,Maths,T4,51,,,,"tabulating logs, axes, scales, plotting and best-fit line",Y,Detail,Gas viscosity versus temperature could be T9 148
+June 2025,3,8,8(b)(iii),4,2,Maths,T4,51,,,,gradient from a large triangle gives B,Y,Detail,Both gradient marks could be Calculation under rule 3.4
+June 2025,3,8,8(b)(iii),4,2,Calculation,T4,51,,,,intercept and inverse log give A,,,
+June 2025,3,9,9(a)(i),3,3,Practical,PS,,183,,,fiducial marker to improve timing of oscillations,,,
+June 2025,3,9,9(a)(ii),2,2,Practical,PS,,183,,,timing more oscillations to cut uncertainty,,,
+June 2025,3,9,9(b),6,6,Calculation,T4,54,,,,finding wood type via Young modulus ratio from periods,Y,Home,Period relation could put this in T13 183
+June 2025,3,10,10(a),2,2,Calculation,T3,37,,,,show power from r.m.s. p.d. and resistance,,,
+June 2025,3,10,10(b),4,4,Calculation,T9,144,,,,"heating time using density, specific heat and power",Y,Home,Electrical power step could make it T3 37
+June 2025,3,10,10(c),6,5,Practical,PS,,128,,,using an oscilloscope to find frequency and peak p.d.,,,
+June 2025,3,10,10(c),6,1,Knowledge,T7,129,,,,using peak over root two to compare with r.m.s.,Y,Home,Could stay in the practical (PS) as a method step
+June 2025,3,11,11(a)(i),2,2,Knowledge,T8,134,,,,why B must rise as proton energy rises,,,
+June 2025,3,11,11(a)(ii),4,4,Calculation,T8,134,,,,B needed for circular proton path in the LHC,Y,Detail,"Force on the charge could be 122, or T6 107 centripetal force"
+June 2025,3,11,11(a)(iii),3,3,Calculation,T8,137,,,,maximum new particle mass from collision energy,Y,Detail,GeV to joule step could be 138
+June 2025,3,11,11(b),6,3,Knowledge,T2,22,,,,momentum conservation in fixed target and colliding beams,Y,Home,Split of points between momentum (T2 22) and particle creation (T8 137)
+June 2025,3,11,11(b),6,3,Knowledge,T8,137,,,,energy to mass conversion limited by leftover kinetic energy,Y,Home,Point about particles having kinetic energy could be 28 conservation of energy
+June 2025,3,12,12(a)(i),2,2,Knowledge,T1,4,,,,judging whether a reading is anomalous,Y,Home,Treatment of anomalies could be counted as PS
+June 2025,3,12,12(a)(ii),3,3,Calculation,T1,4,,,,percentage uncertainty in mean time from half range,,,
+June 2025,3,12,12(a)(iii),1,1,Practical,PS,,9,,CP1,extra length measurement needed to get speed,,,
+June 2025,3,12,12(b)(i),2,2,Calculation,T2,9,,,,speed at gate from free fall equation,,,
+June 2025,3,12,12(b)(ii),3,3,Practical,PS,,9,,CP1,light gate versus stopwatch for a short fast event,,,

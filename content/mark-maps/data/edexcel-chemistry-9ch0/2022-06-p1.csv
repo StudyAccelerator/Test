@@ -1,0 +1,47 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,1,1,1(a),2,2,Knowledge,1,,,,,relative charge and mass of subatomic particles,,,
+June 2022,1,1,1(b),1,1,Knowledge,1,,,,,atomic emission spectra as evidence for shells,,,
+June 2022,1,1,1(c),1,1,Knowledge,1,,,,,shape of a p orbital,,,
+June 2022,1,1,1(d),3,3,Knowledge,1,,,,,Period 3 melting temperatures from structure and bonding,,,
+June 2022,1,2,2(a),2,2,Knowledge,4,4A,,,,"magnesium with water, observations after standing",Y,Home,"Apparatus-based observations; Practical skills was the alternative, but observations stay with the topic"
+June 2022,1,2,2(b),3,3,Knowledge,4,4A,,,,Group 2 reactivity trend via electron shells,,,
+June 2022,1,2,2(c),2,2,Knowledge,3,,,,,redox shown by electron loss and gain,,,
+June 2022,1,2,2(d),2,2,Calculation,5,,,,"moles, gas volume (CP1 context)",molar volume of gas from magnesium mass and volume,,,
+June 2022,1,3,3(a),1,1,Knowledge,4,4B,,,,colours of iodine solid and gas,,,
+June 2022,1,3,3(b),1,1,Knowledge,4,4B,,,,which halogen displacement reaction occurs,,,
+June 2022,1,3,3(c),1,1,Knowledge,1,,,,,electronic configuration of chloride ion,Y,Home,Configuration of an s and p ion is Topic 1 by rule; 4B was the alternative as the ion is a halide
+June 2022,1,3,3(d)(i),3,2,Knowledge,14,,,,,bromine disproportionation equation and feasibility verdict,Y,Home,Disproportionation judged from electrode potentials goes to 14; 4B was the alternative
+June 2022,1,3,3(d)(i),3,1,Calculation,14,,,,emf,cell emf for disproportionation,,,
+June 2022,1,3,3(d)(ii),1,1,Knowledge,10,,,,,why a feasibility-negative reaction still occurs slightly,Y,Home,Marking points centre on equilibrium; Topic 14 (non-standard conditions) was the alternative
+June 2022,1,3,3(e)(i),1,1,Knowledge,2,2A,,,,boiling temperature trend of hydrogen halides,,,
+June 2022,1,3,3(e)(ii),1,1,Knowledge,12,,,,,reaction type of ammonia with hydrogen chloride,Y,Home,Acid-base proton transfer chosen; 4C (ammonium) was the alternative
+June 2022,1,4,4(a),1,1,Knowledge,2,2A,,,,definition of ionic bonding,,,
+June 2022,1,4,4(b),2,2,Knowledge,15,15A,,,,colours of copper and chromate ions after electrolysis,Y,Home,Ion colours chosen; 2A (ion movement to electrodes) was the alternative
+June 2022,1,4,4(c),1,1,Knowledge,2,2A,,,,ionic charge and radius effect on bonding strength,,,
+June 2022,1,4,4(d)(i),1,1,Knowledge,2,2B,,,,which substance is a giant ionic lattice,,,
+June 2022,1,4,4(d)(ii),1,1,Knowledge,2,2B,,,,which substance is metallic from properties,,,
+June 2022,1,4,4(e),6,6,Knowledge,2,2A,,,,hydrogen bonding explains water anomalies,Y,Detail,All six points are hydrogen bonding and London forces (2A.18); ice structure could be read as 2B
+June 2022,1,5,5(a),1,1,Knowledge,8,,,,,heat change versus enthalpy change at constant volume,,,
+June 2022,1,5,5(b),3,3,Knowledge,8,,,,,definition of standard enthalpy of formation,,,
+June 2022,1,5,5(c)(i),2,2,Knowledge,13,13A,,,,ion properties that affect hydration enthalpy,,,
+June 2022,1,5,5(c)(ii),3,3,Calculation,13,13A,,,Born-Haber type cycle with hydration and lattice energy,energy cycle for hydration enthalpy of chloride,Y,Home,Cycle with hydration and lattice energy goes to 13A; 8 (Hess) was the alternative
+June 2022,1,6,6(a),1,1,Knowledge,12,,,,,definition of Bronsted-Lowry base,,,
+June 2022,1,6,6(b),2,2,Knowledge,12,,,,,ionic equation for oxide with acid,Y,Home,Acid-base equation chosen; 4A (Group 2 oxide) was the alternative
+June 2022,1,6,6(c),1,1,Calculation,12,,,,pH,hydrogen ion concentration from pH,,,
+June 2022,1,6,6(d),1,1,Knowledge,12,,,,,pH of salt solutions from parent acid and base,,,
+June 2022,1,6,6(e)(i),3,3,Maths,12,,,,graph plot and read-off,plot Kw against temperature and read value,,,
+June 2022,1,6,6(e)(ii),3,3,Calculation,12,,,,"Kw, pH",pH of water from Kw at higher temperature,,,
+June 2022,1,6,6(f)(i),2,2,Knowledge,12,,,,,choosing an indicator from the titration curve,,,
+June 2022,1,6,6(f)(ii),1,1,Knowledge,12,,,,,equation at second equivalence point,Y,Home,Acid with hydrogencarbonate in a titration chosen; 4C (carbonate test) was the alternative
+June 2022,1,6,6(f)(iii),3,3,Knowledge,12,,,,,how a carbonate mixture buffers,,,
+June 2022,1,7,7(a),1,1,Knowledge,15,15A,,,,why chromium has variable oxidation numbers,Y,Home,Spec 15A.3 chosen; 1 (ionisation energies) was the alternative
+June 2022,1,7,7(b),2,2,Knowledge,2,2A,,,,dot-and-cross diagram of chromate ion,Y,Home,Dot-and-cross bonding chosen; 15A was the alternative
+June 2022,1,7,7(c)(i),2,2,Knowledge,15,15B,,,,equation for dichromate reduced by zinc,Y,Home,Chromium reduction chain in 15B chosen; 14 (set on electrode potentials) was the alternative
+June 2022,1,7,7(c)(ii),1,1,Calculation,14,,,,emf,cell emf for dichromate with zinc,,,
+June 2022,1,7,7(c)(iii),1,1,Knowledge,15,15B,,,,whether zinc reduces chromium(III) further,Y,Home,Spec 15B.22 chosen; 14 (feasibility from emf) was the alternative
+June 2022,1,7,7(c)(iv),2,2,Knowledge,15,15A,,,,why chromium ions have different colours,,,
+June 2022,1,7,7(d),5,5,Calculation,14,,,,redox titration,iron nail percentage by dichromate titration,Y,Home,Redox titration table gives 14; 5 (moles and percentage) was the alternative
+June 2022,1,8,8(a),2,2,Calculation,14,,,,emf and ln K,equilibrium constant from cell emf,Y,Home,Spec 14 links emf and ln K; 11 or 13B was the alternative
+June 2022,1,8,8(b),1,1,Knowledge,14,,,,,other electrode reaction in a fuel cell,,,
+June 2022,1,8,8(c),3,3,Knowledge,14,,,,,half-equations of a lead-acid storage cell,,,
+June 2022,1,8,8(d),7,7,Calculation,11,,,,Kc,Kc and its units from silver titration data,Y,Home,One calculation finding Kc goes to 11; 5 (moles and titration steps) was the alternative

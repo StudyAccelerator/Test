@@ -1,0 +1,54 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,2,1,1(a),1,1,Knowledge,6,6D,,,,relative hydrolysis rates of bromoalkanes with silver nitrate,,,
+June 2024,2,1,1(b),1,1,Knowledge,17,17C,,,,acyl chloride plus amine gives substituted amide,Y,Home,Could be 18B (amide preparation from acyl chlorides); chose 17C as the reaction is acyl chloride with amine.
+June 2024,2,1,1(c)(i),3,3,Knowledge,6,6D,,,,ammonia as nucleophile then base in substitution,,,
+June 2024,2,1,1(c)(ii),1,1,Knowledge,6,6D,,,,conditions for ammonia with halogenoalkane,,,
+June 2024,2,1,1(d),2,2,Calculation,5,,,,atom economy,atom economy of bromobutane synthesis,,,
+June 2024,2,2,2(a),1,1,Knowledge,18,18C,,,,solvent for Grignard formation,,,
+June 2024,2,2,2(b),1,1,Knowledge,18,18C,,,,synthetic use of Grignard reagents,,,
+June 2024,2,2,2(c),1,1,Knowledge,18,18C,,,,Grignard reagent behaves as nucleophile,,,
+June 2024,2,2,2(d),2,2,Knowledge,18,18C,,,,"Grignard with water, product and polarity",,,
+June 2024,2,2,2(e),1,1,Knowledge,18,18C,,,,carbonyl giving tertiary alcohol with Grignard,,,
+June 2024,2,3,3(a),1,1,Knowledge,2,2A,,,,dot-and-cross diagram of hydrogen peroxide,,,
+June 2024,2,3,3(b),3,3,Knowledge,3,,,,,disproportionation shown by oxidation numbers,,,
+June 2024,2,3,3(c)(i),2,2,Calculation,16,,,,order,orders from initial rate data,,,
+June 2024,2,3,3(c)(ii),1,1,Knowledge,16,,,,,write rate equation from orders,Y,Detail,Could be Calculation type rather than Knowledge; home 16 either way.
+June 2024,2,3,3(c)(iii),2,2,Calculation,16,,,,rate constant,rate constant value and units,,,
+June 2024,2,3,3(d)(i),1,1,Knowledge,3,,,,,test for oxygen gas,Y,Home,No topic teaches this gas test; chose 3 (peroxide redox context). Alternatives: PS or 16.
+June 2024,2,3,3(d)(ii),2,2,Knowledge,3,,,,,iodine colour from peroxide oxidising iodide,Y,Home,Redox of iodide filed in 3; alternative 4B (halogen chemistry).
+June 2024,2,3,3(e)(i),3,3,Maths,16,,,,graph gradient,gradient from Arrhenius graph with units,,,
+June 2024,2,3,3(e)(ii),1,1,Calculation,16,,,,activation energy,activation energy from gradient,,,
+June 2024,2,3,3(f),2,2,Calculation,16,,,,activation energy,pre-exponential factor from Arrhenius equation,,,
+June 2024,2,4,4,6,6,Knowledge,6,6C,,,,sustainable handling of waste polymers,,,
+June 2024,2,5,5(a),1,1,Knowledge,6,6B,,,,type of reaction forming cyclopentane from alkane,,,
+June 2024,2,5,5(b),2,2,Calculation,8,,,,energy per volume,"energy density from mass, density and energy",Y,Home,Not in the calculation table; chose 8 (energy quantity). Alternative 5 (mass and volume).
+June 2024,2,5,5(c)(i),1,1,Knowledge,6,6B,,,,condition starting radical substitution,,,
+June 2024,2,5,5(c)(ii),3,3,Knowledge,6,6B,,,,"initiation, propagation, termination equations",,,
+June 2024,2,5,5(c)(iii),1,1,Knowledge,6,6B,,,,alternative termination product,,,
+June 2024,2,5,5(d)(i),2,1,Practical,PS,,6D,,"method step, drying with anhydrous salt, 6E.39 style",why solvent is dried before use,Y,Home,Drying point is practical; other point is chemistry (6D). Whole part could sit in 6D.
+June 2024,2,5,5(d)(i),2,1,Knowledge,6,6D,,,,water would cause substitution to alcohol,,,
+June 2024,2,5,5(d)(ii),1,1,Knowledge,6,6D,,,,name of elimination reaction,,,
+June 2024,2,5,5(d)(iii),1,1,Knowledge,6,6D,,,,elimination mechanism curly arrows,,,
+June 2024,2,6,6(a),1,1,Knowledge,19,19B,,,,radiation used in NMR,,,
+June 2024,2,6,6(b),2,2,Knowledge,19,19B,,,,reasons for using TMS reference,,,
+June 2024,2,6,6(c)(i),1,1,Knowledge,18,18B,,,,meaning of secondary amine,Y,Home,Alternative 6A (functional group terms); amines are taught in 18B.
+June 2024,2,6,6(c)(ii),1,1,Knowledge,19,19B,,,,amine structure from proton NMR peak count,Y,Home,Alternative 18B (amine structure); chose 19B as spectrum interpretation.
+June 2024,2,6,6(d),2,2,Knowledge,19,19B,,,,carbon-13 NMR distinguishing two diols,,,
+June 2024,2,7,7(a),1,1,Knowledge,6,6A,,,,IUPAC name of chloroprene,,,
+June 2024,2,7,7(b),5,5,Calculation,5,,,,ideal gas,gas volume from ideal gas equation,,,
+June 2024,2,7,7(c)(i),2,2,Knowledge,6,6C,,,,how chlorine becomes electrophilic via induced dipole,,,
+June 2024,2,7,7(c)(ii),3,3,Knowledge,6,6C,,,,electrophilic addition mechanism of chlorine,,,
+June 2024,2,7,7(c)(iii),1,1,Knowledge,6,6C,,,,polymerisation type of chloroprene,,,
+June 2024,2,7,7(d)(i),2,2,Knowledge,2,2A,,,,diol water solubility via hydrogen bonding,,,
+June 2024,2,7,7(d)(ii),2,2,Calculation,5,,,,"moles, Avogadro",number of polymer molecules from mass,,,
+June 2024,2,7,7(d)(iii),1,1,Knowledge,17,17C,,,,reaction of polyester with alkali,,,
+June 2024,2,8,8(a)(i),1,1,Knowledge,17,17A,,,,meaning of chiral carbon,,,
+June 2024,2,8,8(a)(ii),2,2,Knowledge,17,17A,,,,3D drawings of alanine enantiomers,,,
+June 2024,2,8,8(b),2,2,Knowledge,18,18B,,,,dipeptides from two amino acids,,,
+June 2024,2,8,8(c),1,1,Knowledge,18,18B,,,,zwitterion form of serine,,,
+June 2024,2,8,8(d)(i),1,1,Knowledge,6,6E,,,,sodium reacting with ethanol equation,,,
+June 2024,2,8,8(d)(ii),2,1,Knowledge,17,17C,,,,ester group in compound,Y,Home,"Functional group naming could be 6A; ester filed with 17C, amide with 18B."
+June 2024,2,8,8(d)(ii),2,1,Knowledge,18,18B,,,,amide group in compound,Y,Home,Functional group naming could be 6A; amide filed with 18B.
+June 2024,2,8,8(d)(iii),2,2,Knowledge,17,17C,,,,acid reagent and reflux for hydrolysis,Y,Home,Hydrolyses ester and amide; alternatives 18B or 18C (route step).
+June 2024,2,8,8(d)(iv),3,3,Calculation,5,,,,percentage yield,reacting mass with percentage yield,,,
+June 2024,2,8,8(e),2,2,Knowledge,18,18B,,,,amino acid charge and movement at pH 9,Y,Home,Alternative 19C (separation technique); chose 18B for acid-base charge.

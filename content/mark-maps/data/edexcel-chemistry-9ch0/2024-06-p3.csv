@@ -1,0 +1,50 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,3,1,1(a),2,2,Knowledge,1,,,,,definition of relative isotopic mass,,,
+June 2024,3,1,1(b),1,1,Knowledge,1,,,,,counting molecular ion peaks for diatomic isotopes,,,
+June 2024,3,2,2(a),3,3,Knowledge,2,2A,,,,how London forces arise,,,
+June 2024,3,2,2(b),2,2,Knowledge,2,2A,,,,boiling temperature link to branching and London forces,,,
+June 2024,3,2,2(c),3,3,Knowledge,2,2A,,,,molecular polarity and deflection of liquids,Y,Home,"Apparatus context could suggest PS, but the marks are for bond and molecular polarity, so 2A was kept."
+June 2024,3,3,3(a),1,1,Practical,PS,,5,,"method step, filtration of precipitate",crystal size and filter paper losses,Y,Home,Gravimetric method step; could be filed under the sulfate test (4C) but it is about technique.
+June 2024,3,3,3(b),2,2,Practical,PS,,5,,"method step, rinsing precipitate",why the precipitate is rinsed,,,
+June 2024,3,3,3(c),3,3,Calculation,5,,,,moles then formula mass and identify metal,"moles of precipitate, formula mass, identify metal",Y,Home,One moles-based calculation filed under 5; a formula mass on its own would be Topic 1.
+June 2024,3,3,3(d)(i),2,2,Practical,PS,,5,,"error analysis, loss of solution",effect of lost solution on calculated mass,,,
+June 2024,3,3,3(d)(ii),1,1,Practical,PS,,5,,"method improvement, rinsing the rod",amend procedure to avoid loss,,,
+June 2024,3,3,3(e)(i),2,2,Knowledge,4,4A,,,,electron transitions causing flame colour,,,
+June 2024,3,3,3(e)(ii),2,2,Practical,PS,,4A,,"choosing a method, flame test versus gravimetric (4A.8)",compare flame test with precipitation method,Y,Home,Comparison of methods filed as practical; flame test knowledge in 4A is the alternative.
+June 2024,3,4,4(a)(i),5,5,Calculation,13,13B,,,"entropy, total entropy change and stability",entropy changes showing stability at 298 K,,,
+June 2024,3,4,4(a)(ii),3,3,Calculation,13,13B,,,"free energy, minimum feasible temperature",minimum decomposition temperature in Celsius,,,
+June 2024,3,4,4(b),3,3,Knowledge,4,4A,,,,polarising power explaining nitrate thermal stability,,,
+June 2024,3,4,4(c)(i),1,1,Knowledge,3,,,,,balancing redox equation with oxidation numbers,Y,Home,Equation is for a nitrate test with no topic of its own; Topic 5 equations was the alternative.
+June 2024,3,4,4(c)(ii),1,1,Knowledge,4,4C,,,,test for ammonia gas,,,
+June 2024,3,5,5,6,4,Knowledge,18,18A,,,,"benzene bromination: catalyst, substitution, stability, products",Y,Home,Points shared by both reactions were assigned by subject; 6C addition to alkenes is the alternative home.
+June 2024,3,5,5,6,2,Knowledge,6,6C,,,,"cyclohexene bromine addition: electrophile, mild conditions",Y,Home,Shared electrophile point put with the alkene; could sit with 18A. Marks shared 4 to 2 by point count.
+June 2024,3,6,6(a),3,3,Calculation,5,,,,"moles, percentage yield and molar mass","moles of gas, yield, ester molar mass",,,
+June 2024,3,6,6(b)(i),2,2,Knowledge,19,19B,,,,singlet explained by no adjacent hydrogens,,,
+June 2024,3,6,6(b)(ii),1,1,Knowledge,19,19B,,,,labelling equivalent proton environments,,,
+June 2024,3,6,6(b)(iii),3,3,Knowledge,19,19B,,,,"predicting shifts, areas and splitting",,,
+June 2024,3,7,7(a),4,4,Knowledge,6,6C,,,,electrophilic addition mechanism of HBr to alkene,,,
+June 2024,3,7,7(b),5,5,Knowledge,18,18C,,,,two-step route from halogenoalkane to ketone,Y,Home,Devised two-step route so 18C; alternative is split between 6D substitution and 6E oxidation.
+June 2024,3,7,7(c)(i),1,1,Knowledge,18,18C,,,,solvent for Grignard formation,Y,Home,Grignard knowledge in 18C; could be read as a practical detail (PS).
+June 2024,3,7,7(c)(ii),2,2,Practical,PS,,18C,,"apparatus, drying tube purpose",why moisture is excluded in apparatus,Y,Home,Why-a-step-is-done is PS; Grignard chemistry in 18C is the alternative.
+June 2024,3,7,7(c)(iii),1,1,Practical,PS,,18C,,"apparatus, reflux condenser water flow",direction of condenser water,,,
+June 2024,3,7,7(d)(i),1,1,Knowledge,17,17B,,,,"colour of 2,4-DNPH derivative",,,
+June 2024,3,7,7(d)(ii),4,4,Knowledge,17,17B,,,,curly arrows for addition-elimination with carbonyl,,,
+June 2024,3,7,7(d)(iii),4,4,Practical,PS,,17B,,recrystallisation and drying method,purifying a solid by recrystallisation,,,
+June 2024,3,8,8(a)(i),3,3,Knowledge,12,,,,,weak acid weak base titration end point problem,Y,Home,"Question critiques a procedure; PS was the alternative, but the marks are about titration curves."
+June 2024,3,8,8(a)(ii),1,1,Knowledge,12,,,,,fix titration by using a strong base,Y,Home,Could be read as method improvement (PS).
+June 2024,3,8,8(a)(iii),3,3,Knowledge,12,,,,,showing Ka equals hydrogen ion concentration at half neutralisation,Y,Detail,Algebraic derivation filed as Knowledge; Calculation (Ka from half-neutralisation) was the alternative.
+June 2024,3,8,8(b),5,5,Calculation,12,,,,"buffer, mass of salt needed",salt mass for buffer of given pH,,,
+June 2024,3,8,8(c),5,5,Calculation,12,,,,pH of strong base after neutralisation,pH after mixing excess strong base with acid,,,
+June 2024,3,9,9(a)(i),2,2,Practical,PS,,5,,hazard and precaution,safety step when boiling wine,,,
+June 2024,3,9,9(a)(ii),2,2,Practical,PS,,5,,"error analysis, effect on titre",effect of omitting gas removal on titre,,,
+June 2024,3,9,9(a)(iii),3,3,Calculation,5,,,,"acid-base titration, concentration in g per dm3",acid concentration from titre,,,
+June 2024,3,9,9(a)(iv),2,2,Practical,PS,,5,,"error analysis, air bubble in burette",effect of burette air bubble on titre,,,
+June 2024,3,9,9(b)(i),4,4,Calculation,14,,,,"redox titration, iodine and sulfur dioxide",sulfur dioxide level from iodine titration,Y,Home,Redox titration so 14; Topic 5 amounts and concentrations is the alternative.
+June 2024,3,9,9(b)(ii),2,2,Practical,PS,,14,,"method step rationale, adding hydrogencarbonate",why a carbonate is added in the method,Y,Home,Why-a-step-is-done is PS; Topic 4C hydrogencarbonate with acid is the alternative.
+June 2024,3,10,10(a)(i),2,2,Practical,PS,,16,,"CP13a, quenching samples",why sample is added to ice,,,
+June 2024,3,10,10(a)(ii),2,2,Practical,PS,,16,,"CP13a, heating under reflux to finish reaction",why the mixture is refluxed before last sample,,,
+June 2024,3,10,10(b)(i),3,3,Maths,16,,,,graph plot,plotting titre difference against time,,,
+June 2024,3,10,10(b)(ii),2,2,Practical,PS,,16,,choosing measurement to follow reaction (16.3),why titre difference is plotted,,,
+June 2024,3,10,10(b)(iii),2,2,Calculation,16,,,,half-life from graph,reading two half-lives from curve,Y,Detail,"Could be Maths (graph reading), but chemistry is needed to define half-life; same home."
+June 2024,3,10,10(b)(iv),1,1,Knowledge,16,,,,,deducing order from constant half-lives,Y,Detail,Could be Calculation (order); same home.
+June 2024,3,10,10(c),2,2,Knowledge,16,,,,,rate equation from slow step of mechanism,,,

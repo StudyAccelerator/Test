@@ -144,7 +144,7 @@ def pages(cfg, topics, subs, rows, agg, T, foot, eyebrow, word):
             items.append(("grp", f'<div class="grp">{esc(g["label"])}</div>', 6.0))
             for tc in g["sections"]:
                 items.append(("card",) + card(pid, tc, vmax))
-        extra = [tc for tc in floating if tc not in listed and sec[pid][tc] > 0]
+        extra = [tc for tc in topics if tc not in listed and sec[pid][tc] > 0]
         for tc in extra:
             items.append(("grp", f'<div class="grp">Asked inside the topics above</div>', 6.0))
             items.append(("card",) + card(pid, tc, vmax, in_context=True))
