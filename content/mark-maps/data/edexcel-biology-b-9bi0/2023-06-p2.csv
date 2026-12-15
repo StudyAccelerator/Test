@@ -1,0 +1,54 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,2,1,1(a)(i),1,1,Knowledge,1.1,,,,,glycosidic bond in a disaccharide,,,
+June 2023,2,1,1(a)(ii),1,1,Knowledge,1.3,,,,,bonds holding protein tertiary structure,,,
+June 2023,2,1,1(a)(iii),1,1,Knowledge,1.1,,,,,bonding within cellulose microfibril,,,
+June 2023,2,1,1(b),3,3,Knowledge,1.3,,,,,"denaturation of globular protein, bonds and R-groups",,,
+June 2023,2,2,2(a),1,1,Knowledge,1.5,,,,,energy profile of enzyme-catalysed reaction,,,
+June 2023,2,2,2(b),3,3,Maths,1.5,,,,"volume, significant figures","volume of digested gelatine, cylinder formula",Y,Detail,Calculation set in an enzyme practical; could be Practical but the marks are for the maths only.
+June 2023,2,2,2(c)(i),2,2,Knowledge,1.5,,,,,"substrate concentration and rate, saturation",,,
+June 2023,2,2,2(c)(ii),2,2,Knowledge,1.5,,,,,non-competitive inhibition by copper,,,
+June 2023,2,3,3(a)(i),1,1,Knowledge,2.3,,,,,meiotic stage of primary spermatocyte,Y,Home,Stage of meiosis chosen as 2.3; spermatogenesis in 2.4 is the alternative.
+June 2023,2,3,3(a)(ii),2,2,Maths,2.4,,,,magnification,actual size from magnification,Y,Home,"Question set on testis tissue (2.4); magnification is taught in 2.1, the alternative."
+June 2023,2,3,3(b)(i),1,1,Maths,2.4,,,,"graph read, addition",sum bar counts from histogram,Y,Detail,Could be Data (reading a graph); filed Maths as a sum is needed. Section 2.4 nearest home for sperm DNA damage.
+June 2023,2,3,3(b)(ii),4,4,Data,2.4,,,,,evaluate claim about sperm DNA damage and pregnancy,Y,Home,"Study of sperm DNA damage has no exact home; 2.4 chosen, 1.4 (DNA damage) is the alternative."
+June 2023,2,4,4(a)(i),1,1,Knowledge,4.7,,,,,factors raising transpiration rate,,,
+June 2023,2,4,4(a)(ii),4,1,Knowledge,4.7,,,,,"small leaves, waxy cuticle cut water loss",Y,Detail,Two points here but sharing 4 marks from 6 points gave one mark.
+June 2023,2,4,4(a)(ii),4,1,Knowledge,5.7,,,,,photosynthesis in stem palisade cells,Y,Home,Stem as photosynthetic organ filed 5.7; 4.7 as plant adaptation is the alternative.
+June 2023,2,4,4(a)(ii),4,1,Knowledge,4.3,,,,,stem air spaces supply oxygen and carbon dioxide,,,
+June 2023,2,4,4(a)(ii),4,1,Knowledge,4.2,,,,,"salty cells lower water potential, osmosis",Y,Detail,Two points here but sharing gave one mark.
+June 2023,2,4,4(b)(i),2,2,Knowledge,10.1,,,,,limitations of ACFOR abundance scales,Y,Detail,Could be Practical (evaluating a method); ACFOR is taught content in 10.1 so kept there.
+June 2023,2,4,4(b)(ii),4,4,Knowledge,10.3,,,,,succession and pioneer species along a saltmarsh,,,
+June 2023,2,5,5(a)(i),1,1,Knowledge,9.7,,,,,rod cell response to light,,,
+June 2023,2,5,5(a)(ii),2,2,Knowledge,9.7,,,,,"cones less sensitive, retinal convergence",,,
+June 2023,2,5,5(b)(i),1,1,Knowledge,8.2,,,,,count carriers on sex-linked pedigree,,,
+June 2023,2,5,5(b)(ii),2,2,Knowledge,8.2,,,,,pedigree evidence for recessive allele,,,
+June 2023,2,5,5(c)(i),3,3,Knowledge,8.2,,,,,deduce autosomal recessive inheritance from pedigree,,,
+June 2023,2,5,5(c)(ii),2,2,Knowledge,8.3,,,,,founder effect and bottleneck raise allele frequency,,,
+June 2023,2,6,6(a)(i),1,1,Knowledge,9.5,,,,,ion movement in depolarisation,,,
+June 2023,2,6,6(a)(ii),2,2,Knowledge,9.5,,,,,channels and repolarisation,,,
+June 2023,2,6,6(b)(i),1,1,Knowledge,3.2,,,,,types of adaptation,,,
+June 2023,2,6,6(b)(ii),3,3,Knowledge,9.5,,,,,pump inhibition and loss of resting potential,Y,Home,Sodium-potassium pump filed with nerve impulses; 4.2 (active transport) is the alternative.
+June 2023,2,7,7(a)(i),1,1,Knowledge,1.4,,,,,features of the genetic code,,,
+June 2023,2,7,7(a)(ii),2,1,Knowledge,1.4,,,,,degenerate code and non-coding DNA,Y,Home,Two points in 1.4 but sharing gave one mark; 1.3 got the other. Introns could be 7.2.
+June 2023,2,7,7(a)(ii),2,1,Knowledge,1.3,,,,,amino acid change alters protein structure,Y,Home,Sharing by largest remainder gave this point a mark; alternative home 1.4.
+June 2023,2,7,7(a)(iii),2,2,Knowledge,3.1,,,,,sequencing to compare species,Y,Home,Comparing species follows the 3.1 ruling; 7.1 (sequencing) is the alternative.
+June 2023,2,7,7(b),6,3,Data,3.3,,,,,seed bank diversity data and validity,Y,Detail,"Levels part shared by points (20 points). Knowledge versus Data points in 3.3 split; 3.3 Data had 8 points, got 3."
+June 2023,2,7,7(b),6,2,Knowledge,3.3,,,,,reasons for diversity and role of seed banks,Y,Detail,"3.3 Knowledge had 7 points, got 2 by largest remainder."
+June 2023,2,7,7(b),6,1,Knowledge,8.3,,,,,"genetic drift, bottleneck, inbreeding in small populations",Y,Home,"Two points here, one mark. Sharing left out 8.1 meiosis variation, 3.2 selection and a stats-overlap point (Maths)."
+June 2023,2,8,8(a),2,2,Knowledge,4.4,,,,,double circulation and metabolic rate,,,
+June 2023,2,8,8(b)(i),2,2,Maths,4.4,,,,rate,heart rate from ECG trace,,,
+June 2023,2,8,8(b)(ii),2,2,Knowledge,4.4,,,,,ECG delay showing conduction damage,,,
+June 2023,2,8,8(b)(iii),3,3,Knowledge,9.8,,,,,atropine blocks acetylcholine at SAN,Y,Home,Drug and heart rate; 9.6 (drugs on nervous system) is the alternative.
+June 2023,2,8,8(b)(iv),4,4,Knowledge,9.8,,,,,chemoreceptors and baroreceptors signal cardiac centre,,,
+June 2023,2,9,9(a),3,1,Data,10.1,,,,,biomass pyramid changes between months,Y,Home,Shared by points (5): 10.1 Data one mark; alternative 10.2.
+June 2023,2,9,9(a),3,1,Knowledge,10.1,,,,,pyramid shapes and what they measure,Y,Detail,"Two points in 10.1 Knowledge, one mark by sharing."
+June 2023,2,9,9(a),3,1,Knowledge,10.2,,,,,energy loss along food chain,Y,Detail,"Two points in 10.2, one mark by sharing."
+June 2023,2,9,9(b)(i),2,2,Maths,10.2,,,,percentage efficiency,percentage efficiency of energy transfer,,,
+June 2023,2,9,9(b)(ii),3,2,Knowledge,9.9,,,,,endotherm heat loss and metabolic rate,Y,Home,Set on energy-transfer efficiency (10.2) but the biology is endotherms and ectotherms (9.9); three 9.9 points got two marks.
+June 2023,2,9,9(b)(ii),3,1,Knowledge,10.2,,,,,indigestible parts lower transfer efficiency,,,
+June 2023,2,9,9(c)(i),1,1,Knowledge,10.2,,,,,definition of net primary productivity,,,
+June 2023,2,9,9(c)(ii),6,2,Data,5.7,,,,,light and temperature effects on phytoplankton biomass,Y,Home,"Levels part, 27 points shared. Data about biomass could be 10.2 (NPP); limiting factors put it in 5.7. Close tie on remainders."
+June 2023,2,9,9(c)(ii),6,1,Knowledge,5.7,,,,,light and temperature limiting photosynthesis,Y,Home,Alternative 10.2; shared by largest remainder.
+June 2023,2,9,9(c)(ii),6,1,Knowledge,10.2,,,,,respiration and NPP link,Y,Detail,"Four points in 10.2, one mark by sharing."
+June 2023,2,9,9(c)(ii),6,1,Knowledge,10.3,,,,,food supply and orca population size,Y,Home,Four points here; alternative 10.2 for food-chain points.
+June 2023,2,9,9(c)(ii),6,1,Knowledge,10.4,,,,,"global warming, cloud cover, fossil fuel link",Y,Detail,Seven points in 10.4 but only one mark by sharing.

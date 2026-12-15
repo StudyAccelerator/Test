@@ -1,0 +1,48 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,1,1,1(a)(i),1,1,Knowledge,1.6,,,,,calcium compound in plant cell walls,,,
+June 2023,1,1,1(a)(ii),1,1,Knowledge,1.6,,,,,roles of phosphate and potassium ions,,,
+June 2023,1,1,1(b),4,2,Knowledge,4.2,,,,,ion uptake and loss across root cell membranes,Y,Home,Five points shared 3 transport and 2 respiration by largest remainder; transport got 2 of 3. Alternative 5.1
+June 2023,1,1,1(b),4,2,Knowledge,5.1,,,,,oxygen allows aerobic respiration making ATP,,,
+June 2023,1,2,2(a),2,2,Knowledge,3.1,,,,,why archaea form a separate domain,Y,Home,Three-domain model is 3.1; prokaryote and eukaryote structure points could be 2.1
+June 2023,1,2,2(b)(i),3,3,Data,1.5,,,,,why two similar enzymes exist from table,Y,Detail,"Deduction from a table, so Data; could be Knowledge of specificity. Same home"
+June 2023,1,2,2(b)(ii),2,2,Knowledge,1.5,,,,,enzyme with two substrates differs from others,Y,Home,"Mostly specificity and active site; one point is primary structure and base sequence, alternative 1.4"
+June 2023,1,3,3(a),1,1,Knowledge,2.1,,,,,definition of a tissue,,,
+June 2023,1,3,3(b),3,3,Knowledge,4.7,,,,,xylem and phloem structural features,Y,Home,Cellulose in walls could be 1.1 but the table is about the two tissues
+June 2023,1,3,3(c)(i),1,1,Knowledge,4.7,,,,,sugar carried in phloem,Y,Home,Disaccharide identity could be 1.1 but it is the phloem transport sugar
+June 2023,1,3,3(c)(ii),1,1,Maths,4.7,,,,rate,phloem flow rate from distance and time,,,
+June 2023,1,3,3(c)(iii),3,3,Knowledge,4.7,,,,,mass flow of sugars in phloem,,,
+June 2023,1,4,4(a),1,1,Knowledge,2.2,,,,,which viruses are enveloped RNA viruses,,,
+June 2023,1,4,4(b),1,1,Knowledge,6.5,,,,,main route of influenza transmission,,,
+June 2023,1,4,4(c),3,3,Knowledge,6.5,,,,,delay before flu symptoms from viral replication,Y,Home,Replication steps look like the viral cycle in 2.2; influenza disease is 6.5. Immune timing point 6.7
+June 2023,1,4,4(d)(i),1,1,Maths,6.4,,,,ratio,ratio from survey percentage,Y,Home,Set in antibiotic use; alternatives 6.3 or 6.5
+June 2023,1,4,4(d)(ii),2,1,Knowledge,6.3,,,,,antibiotics do nothing against viruses,Y,Home,Alternative 2.2 for viruses being non-cellular
+June 2023,1,4,4(d)(ii),2,1,Knowledge,6.4,,,,,misuse selects for resistant bacteria,,,
+June 2023,1,5,5(a),1,1,Knowledge,6.7,,,,,immunity type from injected antibodies,,,
+June 2023,1,5,5(b)(i),1,1,Maths,6.7,,,,units,cell number from volume and concentration,Y,Home,Set around antibodies and sperm; alternative 2.4
+June 2023,1,5,5(b)(ii),3,2,Data,6.7,,,,,trends in agglutination data,Y,Detail,"Five points, two on error bars; sharing gave Data 2 and Maths 1. Same section"
+June 2023,1,5,5(b)(ii),3,1,Maths,6.7,,,,statistics test,error bar comments on graphs,Y,Detail,Error bars and overlap count as statistics per rulebook; the alternative was Data
+June 2023,1,5,5(b)(iii),3,3,Knowledge,6.7,,,,,antibody binding sites explain joining patterns,,,
+June 2023,1,5,5(c),2,2,Knowledge,6.7,,,,,agglutination time at low and high sperm numbers,,,
+June 2023,1,6,6(a)(i),3,3,Knowledge,5.7,,,,,chloroplast structures to draw and label,,,
+June 2023,1,6,6(a)(ii),2,2,Maths,5.7,,,,magnification,magnification from drawing and real size,,,
+June 2023,1,6,6(b),4,4,Knowledge,5.7,,,,,thylakoid membrane role in light stage,,,
+June 2023,1,6,6(c)(i),1,1,Knowledge,5.7,,,,,carbon fixing enzyme name,,,
+June 2023,1,6,6(c)(ii),2,2,Knowledge,5.7,,,,,why keep thylakoids with enzymes together,Y,Home,"Why a step in a method is done could be PS, but the marks are photosynthesis biology"
+June 2023,1,7,7(a),1,1,Maths,3.2,,,,standard form,pressure at depth in standard form,Y,Home,No section of its own; took the biggest part of the question (3.2). Alternative 3.1
+June 2023,1,7,7(b)(i),2,2,Maths,1.4,,,,ratio,guanine count from base pairing,Y,Detail,Base pairing arithmetic; filed in 1.4 where the question content sits. Maths type is certain
+June 2023,1,7,7(b)(ii),2,2,Maths,3.1,,,,percentage,percentage of shared gene families,Y,Home,"Genome comparison between species, alternative 7.1"
+June 2023,1,7,7(b)(iii),3,3,Data,3.1,,,,,relatedness read from evolutionary tree,Y,Home,Tree reading fits 3.1 evolutionary relationships; alternative 3.2
+June 2023,1,7,7(b)(iv),6,5,Knowledge,3.2,,,,,allopatric speciation by isolation and selection,Y,Home,"Levels part: 23 bullets shared by largest remainder; 3.2 had 19, so some lost marks"
+June 2023,1,7,7(b)(iv),6,1,Knowledge,7.2,,,,,epigenetic change contributing to species split,Y,Home,Three epigenetics bullets got 1 mark; one mutation bullet (8.1) got none
+June 2023,1,8,8(a),4,2,Knowledge,6.7,,,,,antigen presentation on macrophage surface,Y,Home,"Five points shared 3 immune, 1 translation, 1 organelle; immune got 2 of 3. Whole story is arguably 6.7"
+June 2023,1,8,8(a),4,1,Knowledge,1.4,,,,,mRNA translated into antigen protein,Y,Home,Alternative 6.7 as part of antigen presentation
+June 2023,1,8,8(a),4,1,Knowledge,2.1,,,,,protein processed through rough ER and Golgi,Y,Home,Alternative 6.7 as part of antigen presentation
+June 2023,1,8,8(b),4,4,Knowledge,6.7,,,,,humoral versus cell-mediated response comparison,,,
+June 2023,1,8,8(c),4,4,Knowledge,6.7,,,,,how immune products destroy cancer cells,,,
+June 2023,1,9,9(a)(i),1,1,Knowledge,5.4,,,,,site of electron transport chain,,,
+June 2023,1,9,9(a)(ii),3,2,Knowledge,5.4,,,,,blocked electron transport chain effects on ATP,Y,Home,Four points shared 3 and 1 by largest remainder; 5.4 got 2 of 3. Alternative 5.5 or 5.1
+June 2023,1,9,9(a)(ii),3,1,Knowledge,5.5,,,,,cells forced into anaerobic respiration,Y,Home,Alternative 5.4 as consequence of blocked chain
+June 2023,1,9,9(b)(i),1,1,Knowledge,7.2,,,,,meaning of epigenetic modification,,,
+June 2023,1,9,9(b)(ii),1,1,Knowledge,7.2,,,,,another type of epigenetic modification,,,
+June 2023,1,9,9(c),6,4,Data,7.2,,,,,methylation results and their limits,Y,Detail,"Levels part, 28 points shared. Points on adaptation (3.2) and respiration (5.4) got no marks. Same home"
+June 2023,1,9,9(c),6,2,Knowledge,7.2,,,,,how DNA methylation silences genes,Y,Detail,Knowledge versus Data split is soft; same section

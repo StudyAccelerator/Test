@@ -1,0 +1,55 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,3,1,1(a),1,1,Knowledge,2.3,,,,,Where dividing cells are found in a root tip,Y,Home,"Root tip squash is CP3 so PS fits, but the mark is plain biology of the cell cycle"
+June 2024,3,1,1(b)(i),1,1,Practical,PS,,2.3,,CP3 method step,Why root tip is treated with acid,Y,Detail,Why-a-step-is-done stays PS; answer is cell biology of 2.3
+June 2024,3,1,1(b)(ii),1,1,Knowledge,2.1,,,,,Why a stain is added to the specimen,Y,Home,Staining is taught as content in 2.1; alternative is PS as step within CP3
+June 2024,3,1,1(b)(iii),1,1,Practical,PS,,2.3,,CP3 method step,Why the squash is pressed gently,Y,Detail,Why-a-step-is-done stays PS; topic is 2.3
+June 2024,3,1,1(c),2,2,Maths,2.3,,,,"percentage, mitotic index",Mitotic index from cell counts,,,
+June 2024,3,2,2(a)(i),2,2,Knowledge,9.9,,,,,How urea gets into the nephron by filtration,,,
+June 2024,3,2,2(a)(ii),3,3,Knowledge,9.9,,,,,"Sodium pumping, osmosis and concentrated urine formation",,,
+June 2024,3,2,2(b)(i),1,1,Maths,9.9,,,,ratio,Ratio of urine concentrations read from bars,,,
+June 2024,3,2,2(b)(ii),2,2,Knowledge,9.9,,,,,Kidney structural adaptation of a desert mammal,,,
+June 2024,3,2,2(b)(iii),1,1,Knowledge,9.9,,,,,Behaviour that saves water in a hot desert,,,
+June 2024,3,3,3(a)(i),2,2,Knowledge,2.1,,,,,Drawing plant cell and labelling membranes,,,
+June 2024,3,3,3(a)(ii),2,2,Knowledge,4.2,,,,,Structure of a cell membrane,Y,Home,Membrane as a whole is 4.2; bilayer alone could be 1.2
+June 2024,3,3,3(b)(i),2,2,Data,4.2,,,,CP5,Trend of pigment leakage against temperature,,,
+June 2024,3,3,3(b)(ii),2,2,Knowledge,4.2,,,,,Why heat increases pigment leakage,,,
+June 2024,3,3,3(c),4,4,Practical,PS,,4.2,,CP5 error or improvement,Possible method mistakes causing anomalous results,,,
+June 2024,3,4,4(a)(i),5,5,Practical,PS,,5.5,,CP9 method and apparatus,Designing a respirometer method with a rate calculation,,,
+June 2024,3,4,4(a)(ii),2,2,Practical,PS,,5.5,,"risk, ethics",One safety and one ethical issue with minimising,,,
+June 2024,3,4,4(b)(i),2,2,Maths,10.3,,,,statistics test,Choosing chi squared and giving the reason,Y,Home,Choice chamber habitat data; 10.1 (statistics on field data) is the alternative
+June 2024,3,4,4(b)(ii),2,1,Knowledge,10.3,,,,,"Why woodlice favour dry-avoiding dark conditions, water loss",,,
+June 2024,3,4,4(b)(ii),2,1,Knowledge,4.3,,,,,Damp gills needed for oxygen uptake,Y,Home,One point is gas exchange (4.3); the rest of the part is habitat 10.3
+June 2024,3,4,4(b)(iii),3,3,Practical,PS,,10.3,,error or improvement,Improvements so the habitat conclusion is valid,,,
+June 2024,3,5,5(a)(i),2,2,Maths,4.2,,,,dilution,Working out stock and water volumes for a dilution,Y,Home,Could be PS (how to make a dilution) rather than Maths
+June 2024,3,5,5(a)(ii),3,3,Maths,4.2,,,,graph plot,Plotting percentage plasmolysis against concentration,,,
+June 2024,3,5,5(a)(iii),1,1,Maths,4.2,,,,graph read,Reading 50 percent point from own graph,,,
+June 2024,3,5,5(a)(iv),1,1,Maths,4.2,,,,graph read,Reading osmotic potential from conversion graph,,,
+June 2024,3,5,5(a)(v),1,1,Knowledge,4.2,,,,,Recall of the water potential equation,Y,Detail,"Recall of equation, could be Maths; same section"
+June 2024,3,5,5(a)(vi),1,1,Knowledge,4.2,,,,,Water potential of sap at half plasmolysis,Y,Detail,Knowledge versus Data; same section
+June 2024,3,5,5(b),3,3,Practical,PS,,4.2,,CP6 error or improvement,Why method changes improve validity,Y,Detail,Improvements to a method are PS; the reasons use 4.2 biology
+June 2024,3,6,6(a)(i),2,2,Knowledge,5.6,,,,,"Light filters, pigment absorption and photosynthesis rate",Y,Home,Some points are photosynthesis products in 5.7
+June 2024,3,6,6(a)(ii),2,2,Knowledge,5.7,,,,,Factors that speed plant growth and photosynthesis,Y,Home,Limiting factors are 5.7 content; could be PS improvements to the method
+June 2024,3,6,6(a)(iii),1,1,Practical,PS,,5.7,,error or improvement,Why counting plants may be inaccurate,,,
+June 2024,3,6,6(a)(iv),2,2,Practical,PS,,5.7,,apparatus,Better way to measure plant growth,,,
+June 2024,3,6,6(b),3,3,Knowledge,1.6,,,,,"Roles of nitrate, phosphate and magnesium in growth",,,
+June 2024,3,6,6(c),4,4,Data,10.4,,,,,Weighing benefits and risks of growing duckweed on waste,Y,Home,Evaluation of pollution and sustainability; alternatives 10.2 or 1.6
+June 2024,3,7,7(a),6,3,Practical,PS,,6.1,,"controls, variables, method step","Designing controls, extract preparation and application",Y,Home,"Nine points for 6 marks; largest remainder shared 3 and 3, Maths statistics point got 0"
+June 2024,3,7,7(a),6,3,Knowledge,6.1,,,,,"Culturing bacteria, incubation, measuring growth, aseptic work",Y,Home,"Culturing is 6.1 content, but could be PS as steps in a method; shared by tie rule"
+June 2024,3,7,7(b),6,6,Data,2.2,,,,,Judging a drug trial design and its results,Y,Home,"No spec home for drug trials; nearest 2.2 (drug testing ethics), alternative 6.7"
+June 2024,3,8,8(a),1,1,Maths,10.1,,,,statistics test,Stating a null hypothesis for the transect study,Y,Home,Transect statistics; alternative section 10.3
+June 2024,3,8,8(b)(i),3,3,Maths,10.1,,,,statistics test,Calculating Spearman rank coefficient,Y,Home,Transect statistics; alternative section 10.3
+June 2024,3,8,8(b)(ii),3,3,Maths,10.1,,,,statistics test,Comparing coefficient with critical value and concluding,Y,Home,Transect statistics; alternative section 10.3
+June 2024,3,8,8(c)(i),1,1,Knowledge,10.3,,,,,Naming an abiotic factor affecting distribution,,,
+June 2024,3,8,8(c)(ii),3,3,Practical,PS,,10.3,,"CP16 method step, apparatus",Method to measure the abiotic factor along transect,,,
+June 2024,3,8,8(c)(iii),3,3,Knowledge,10.3,,,,,Why the factor changes and affects plant growth,Y,Home,Plant physiology points could go to 5.7 or other sections
+June 2024,3,9,9(a),4,4,Knowledge,3.2,,,,,Natural selection producing dark moth form,Y,Home,Allele frequency change could be 8.3; mutation could be 8.1
+June 2024,3,9,9(b),9,9,Data,3.2,,,,,Judging evidence for selection in moth populations,,,
+June 2024,3,10,10(a)(i),1,1,Maths,5.5,,,,"rate, graph read",Initial rate read from yeast gas graph,,,
+June 2024,3,10,10(a)(ii),3,2,Knowledge,5.5,,,,,"Yeast respires sucrose, stops when substrate used up",Y,Home,Four points for 3 marks; sharing gave 5.5 fewer marks than its points
+June 2024,3,10,10(a)(ii),3,1,Knowledge,1.5,,,,,Yeast lacks enzyme to break lactose down,Y,Home,Enzyme specificity point; rest of part is 5.5
+June 2024,3,10,10(a)(iii),3,2,Knowledge,5.5,,,,,"Respiration of one product sugar, then substrate runs out",Y,Home,Four points for 3 marks; sharing gave 5.5 fewer marks than its points
+June 2024,3,10,10(a)(iii),3,1,Knowledge,1.5,,,,,Lactase hydrolysing lactose into monosaccharides,Y,Home,Enzyme action point; alternative 1.1 for disaccharide hydrolysis
+June 2024,3,10,10(b),3,2,Knowledge,1.5,,,,,Lower temperature reduces enzyme collision frequency,Y,Home,"Four points for 3 marks, two homes tied; 5.5 got fewer marks than points"
+June 2024,3,10,10(b),3,1,Knowledge,5.5,,,,,Substrate still used up so same total gas,Y,Home,"Four points for 3 marks, two homes tied; 1.5 won tie by order"
+June 2024,3,10,10(c)(i),1,1,Data,5.5,,,,,Sketching expected slower curve to same plateau,Y,Detail,Graph drawing could be Maths; same section
+June 2024,3,10,10(c)(ii),3,3,Knowledge,5.5,,,,,"Yeast amount, rate and final gas volume",,,
