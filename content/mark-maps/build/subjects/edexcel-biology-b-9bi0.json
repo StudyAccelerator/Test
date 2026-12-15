@@ -1,0 +1,609 @@
+{
+ "key": "edexcel-biology-b-9bi0",
+ "board": "Edexcel",
+ "subject": "Biology B",
+ "spec_code": "9BI0",
+ "title": "Edexcel A-level Biology B",
+ "spec_label": "Pearson Edexcel A-level Biology B (9BI0)",
+ "edition": "December 2026",
+ "file_stem": "Mark-Maps-Edexcel-Biology-B",
+ "modules": {
+  "1": "Biological molecules",
+  "2": "Cells, viruses and reproduction of living things",
+  "3": "Classification and biodiversity",
+  "4": "Exchange and transport",
+  "5": "Energy for biological processes",
+  "6": "Microbiology and pathogens",
+  "7": "Modern genetics",
+  "8": "Origins of genetic variation",
+  "9": "Control systems",
+  "10": "Ecosystems"
+ },
+ "topics": [
+  {
+   "code": "1.1",
+   "module": "1",
+   "name": "Carbohydrates",
+   "spec": "Carbohydrates"
+  },
+  {
+   "code": "1.2",
+   "module": "1",
+   "name": "Lipids",
+   "spec": "Lipids"
+  },
+  {
+   "code": "1.3",
+   "module": "1",
+   "name": "Proteins",
+   "spec": "Proteins"
+  },
+  {
+   "code": "1.4",
+   "module": "1",
+   "name": "DNA and protein synthesis",
+   "spec": "DNA and protein synthesis"
+  },
+  {
+   "code": "1.5",
+   "module": "1",
+   "name": "Enzymes",
+   "spec": "Enzymes"
+  },
+  {
+   "code": "1.6",
+   "module": "1",
+   "name": "Inorganic ions",
+   "spec": "Inorganic ions"
+  },
+  {
+   "code": "1.7",
+   "module": "1",
+   "name": "Water",
+   "spec": "Water"
+  },
+  {
+   "code": "2.1",
+   "module": "2",
+   "name": "Cell structure and microscopy",
+   "spec": "Eukaryotic and prokaryotic cell structure and function"
+  },
+  {
+   "code": "2.2",
+   "module": "2",
+   "name": "Viruses",
+   "spec": "Viruses"
+  },
+  {
+   "code": "2.3",
+   "module": "2",
+   "name": "Cell cycle, mitosis and meiosis",
+   "spec": "Eukaryotic cell cycle and division"
+  },
+  {
+   "code": "2.4",
+   "module": "2",
+   "name": "Reproduction in mammals",
+   "spec": "Sexual reproduction in mammals"
+  },
+  {
+   "code": "2.5",
+   "module": "2",
+   "name": "Reproduction in plants",
+   "spec": "Sexual reproduction in plants"
+  },
+  {
+   "code": "3.1",
+   "module": "3",
+   "name": "Classification",
+   "spec": "Classification"
+  },
+  {
+   "code": "3.2",
+   "module": "3",
+   "name": "Natural selection and speciation",
+   "spec": "Natural selection"
+  },
+  {
+   "code": "3.3",
+   "module": "3",
+   "name": "Biodiversity and conservation",
+   "spec": "Biodiversity"
+  },
+  {
+   "code": "4.1",
+   "module": "4",
+   "name": "Surface area to volume ratio",
+   "spec": "Surface area to volume ratio"
+  },
+  {
+   "code": "4.2",
+   "module": "4",
+   "name": "Membranes and cell transport",
+   "spec": "Cell transport mechanisms"
+  },
+  {
+   "code": "4.3",
+   "module": "4",
+   "name": "Gas exchange",
+   "spec": "Gas exchange"
+  },
+  {
+   "code": "4.4",
+   "module": "4",
+   "name": "Heart, blood and circulation",
+   "spec": "Circulation"
+  },
+  {
+   "code": "4.5",
+   "module": "4",
+   "name": "Haemoglobin and gas transport",
+   "spec": "Transport of gases in the blood"
+  },
+  {
+   "code": "4.6",
+   "module": "4",
+   "name": "Tissue fluid and lymph",
+   "spec": "Transfer of materials between the circulatory system and cells"
+  },
+  {
+   "code": "4.7",
+   "module": "4",
+   "name": "Transport in plants",
+   "spec": "Transport in plants"
+  },
+  {
+   "code": "5.1",
+   "module": "5",
+   "name": "Aerobic respiration",
+   "spec": "Aerobic respiration"
+  },
+  {
+   "code": "5.2",
+   "module": "5",
+   "name": "Glycolysis",
+   "spec": "Glycolysis"
+  },
+  {
+   "code": "5.3",
+   "module": "5",
+   "name": "Link reaction and Krebs cycle",
+   "spec": "Link reaction and Krebs cycle"
+  },
+  {
+   "code": "5.4",
+   "module": "5",
+   "name": "Oxidative phosphorylation",
+   "spec": "Oxidative phosphorylation"
+  },
+  {
+   "code": "5.5",
+   "module": "5",
+   "name": "Anaerobic respiration",
+   "spec": "Anaerobic respiration"
+  },
+  {
+   "code": "5.6",
+   "module": "5",
+   "name": "Photosynthetic pigments",
+   "spec": "Photosynthetic pigments"
+  },
+  {
+   "code": "5.7",
+   "module": "5",
+   "name": "Photosynthesis",
+   "spec": "Photosynthesis"
+  },
+  {
+   "code": "6.1",
+   "module": "6",
+   "name": "Microbial techniques",
+   "spec": "Microbial techniques"
+  },
+  {
+   "code": "6.2",
+   "module": "6",
+   "name": "Bacteria as pathogens",
+   "spec": "Bacteria as pathogens"
+  },
+  {
+   "code": "6.3",
+   "module": "6",
+   "name": "Action of antibiotics",
+   "spec": "Action of antibiotics"
+  },
+  {
+   "code": "6.4",
+   "module": "6",
+   "name": "Antibiotic resistance",
+   "spec": "Antibiotic resistance"
+  },
+  {
+   "code": "6.5",
+   "module": "6",
+   "name": "Other pathogens",
+   "spec": "Other pathogenic agents"
+  },
+  {
+   "code": "6.6",
+   "module": "6",
+   "name": "Controlling endemic disease",
+   "spec": "Problems of controlling endemic diseases"
+  },
+  {
+   "code": "6.7",
+   "module": "6",
+   "name": "Immune response",
+   "spec": "Response to infection"
+  },
+  {
+   "code": "7.1",
+   "module": "7",
+   "name": "Gene sequencing, PCR and profiling",
+   "spec": "Using gene sequencing"
+  },
+  {
+   "code": "7.2",
+   "module": "7",
+   "name": "Gene expression and epigenetics",
+   "spec": "Factors affecting gene expression"
+  },
+  {
+   "code": "7.3",
+   "module": "7",
+   "name": "Stem cells",
+   "spec": "Stem cells"
+  },
+  {
+   "code": "7.4",
+   "module": "7",
+   "name": "Gene technology",
+   "spec": "Gene technology"
+  },
+  {
+   "code": "8.1",
+   "module": "8",
+   "name": "Origins of genetic variation",
+   "spec": "Origins of genetic variation"
+  },
+  {
+   "code": "8.2",
+   "module": "8",
+   "name": "Inheritance and genetic crosses",
+   "spec": "Transfer of genetic information"
+  },
+  {
+   "code": "8.3",
+   "module": "8",
+   "name": "Gene pools and Hardy-Weinberg",
+   "spec": "Gene pools"
+  },
+  {
+   "code": "9.1",
+   "module": "9",
+   "name": "Homeostasis",
+   "spec": "Homeostasis"
+  },
+  {
+   "code": "9.2",
+   "module": "9",
+   "name": "Hormones in mammals",
+   "spec": "Chemical control in mammals"
+  },
+  {
+   "code": "9.3",
+   "module": "9",
+   "name": "Plant growth substances",
+   "spec": "Chemical control in plants"
+  },
+  {
+   "code": "9.4",
+   "module": "9",
+   "name": "Nervous system structure",
+   "spec": "Structure and function of the mammalian nervous system"
+  },
+  {
+   "code": "9.5",
+   "module": "9",
+   "name": "Nerve impulses and synapses",
+   "spec": "Nervous transmission"
+  },
+  {
+   "code": "9.6",
+   "module": "9",
+   "name": "Drugs and the nervous system",
+   "spec": "Effects of drugs on the nervous system"
+  },
+  {
+   "code": "9.7",
+   "module": "9",
+   "name": "Retina and light detection",
+   "spec": "Detection of light by mammals"
+  },
+  {
+   "code": "9.8",
+   "module": "9",
+   "name": "Control of heart rate",
+   "spec": "Control of heart rate in mammals"
+  },
+  {
+   "code": "9.9",
+   "module": "9",
+   "name": "Kidney and temperature control",
+   "spec": "Osmoregulation and temperature regulation"
+  },
+  {
+   "code": "10.1",
+   "module": "10",
+   "name": "Ecosystems and sampling",
+   "spec": "The nature of ecosystems"
+  },
+  {
+   "code": "10.2",
+   "module": "10",
+   "name": "Energy transfer and productivity",
+   "spec": "Energy transfer through ecosystems"
+  },
+  {
+   "code": "10.3",
+   "module": "10",
+   "name": "Succession and population size",
+   "spec": "Changes in ecosystems"
+  },
+  {
+   "code": "10.4",
+   "module": "10",
+   "name": "Human effects on ecosystems",
+   "spec": "Human effects on ecosystems"
+  }
+ ],
+ "paper_types": {
+  "1": {
+   "total": 90,
+   "covers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "covers_label": "Topics 1 to 7"
+  },
+  "2": {
+   "total": 90,
+   "covers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "8",
+    "9",
+    "10"
+   ],
+   "covers_label": "Topics 1 to 4 and 8 to 10"
+  },
+  "3": {
+   "total": 120,
+   "covers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "covers_label": "the whole specification",
+   "open": true
+  }
+ },
+ "papers": [
+  {
+   "file": "2022-06-p1.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "1",
+   "qp": "June 2022 QP - Paper 1 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2022 MS - Paper 1 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p2.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "2",
+   "qp": "June 2022 QP - Paper 2 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2022 MS - Paper 2 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p3.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "3",
+   "qp": "June 2022 QP - Paper 3 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2022 MS - Paper 3 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p1.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "1",
+   "qp": "June 2023 QP - Paper 1 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2023 MS - Paper 1 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p2.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "2",
+   "qp": "June 2023 QP - Paper 2 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2023 MS - Paper 2 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p3.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "3",
+   "qp": "June 2023 QP - Paper 3 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2023 MS - Paper 3 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p1.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "1",
+   "qp": "June 2024 QP - Paper 1 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2024 MS - Paper 1 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p2.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "2",
+   "qp": "June 2024 QP - Paper 2 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2024 MS - Paper 2 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p3.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "3",
+   "qp": "June 2024 QP - Paper 3 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2024 MS - Paper 3 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p1.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "1",
+   "qp": "June 2025 QP - Paper 1 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2025 MS - Paper 1 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p2.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "2",
+   "qp": "June 2025 QP - Paper 2 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2025 MS - Paper 2 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p3.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "3",
+   "qp": "June 2025 QP - Paper 3 Edexcel (B) Biology A-level.pdf",
+   "ms": "June 2025 MS - Paper 3 Edexcel (B) Biology A-level.pdf",
+   "note": ""
+  }
+ ],
+ "source_note": "Question papers and mark schemes are Pearson Edexcel's own, for A-level Biology B 9BI0, downloaded from the Physics & Maths Tutor public archive (physicsandmathstutor.com), December 2026. The specification (Issue 4) is from Pearson's own website.",
+ "special": [
+  {
+   "code": "PS",
+   "name": "Practical skills",
+   "type": "Practical",
+   "context": true,
+   "skill": true,
+   "short": "practical"
+  }
+ ],
+ "topic_mark_types": [
+  "Knowledge",
+  "Data",
+  "Maths"
+ ],
+ "aos": [
+  "AO1",
+  "AO2",
+  "AO3"
+ ],
+ "method_rules": [
+  [
+   "Only papers we could open",
+   "Every question paper and mark scheme here is Pearson Edexcel's own, downloaded from the Physics &amp; Maths Tutor public archive (physicsandmathstutor.com) in December 2026. The specification is from Pearson's own website. A paper we could not open is not in the map. Nothing is estimated."
+  ],
+  [
+   "One home per mark",
+   "Every mark on a paper is given exactly one home, so each map adds up to the paper total. Check it: the bars on a Paper 1 map add up to 90, and on a Paper 3 map to 120."
+  ],
+  [
+   "The home is a spec section",
+   "A mark goes to the specification section its marking point belongs to, using Pearson's own numbering (6.7 is the response to infection). That is the same list your RAG sheet is built from."
+  ],
+  [
+   "Maths marks stay with their topic",
+   "A mark earned by doing maths (a calculation, a graph, a statistics test) is filed under the topic the question was set in, because revising that topic is how you get the question in the first place. Maths marks are shaded teal on every bar, so you can see how much of a topic is maths. A maths mark with no topic of its own takes the topic of the rest of its question."
+  ],
+  [
+   "Practical skills is its own row",
+   "A mark earned by knowing how to run, design or improve an experiment goes to Practical skills, including the method marks on the 16 core practicals. Techniques the spec teaches as content (microscopy, gel electrophoresis, PCR, aseptic technique and measuring bacterial growth, quadrats and transects) stay with their topic."
+  ],
+  [
+   "Data marks stay with their topic",
+   "A mark for reading or judging data is filed under the topic the data is about. You still need that topic to earn it."
+  ],
+  [
+   "Synoptic questions are split",
+   "When one question draws on more than one section, its marks are split by mark-scheme point. When the mark scheme lists more points than marks, the marks are shared in proportion to the points each section has, in whole marks. The six-mark answers marked by levels are shared the same way, using the points in the indicative content."
+  ],
+  [
+   "Multiple choice counts too",
+   "Each multiple-choice question on Papers 1 and 2 is one mark, filed under the section it tests."
+  ],
+  [
+   "Topics 1 to 4 are on every paper",
+   "Paper 1 is set on Topics 1 to 7, Paper 2 on Topics 1 to 4 and 8 to 10, and Paper 3 on everything. A mark that is really biology from outside a paper's topics is still filed where it belongs, and flagged."
+  ],
+  [
+   "Our own tallies only",
+   "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."
+  ]
+ ],
+ "texts": {
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a specification section or Practical skills. Maths marks sit inside their topic, with mark type Maths.",
+  "xlsx_mark_type": "Mark type: Knowledge (recall, explain or apply biology), Data (reading or judging data, filed under the topic the data is about), Maths, Practical.",
+  "xlsx_mark_type_note": "Knowledge versus Data is the softest call in the file. It never changes a mark's home, so the maps are not affected, but treat the Data counts as a rough guide.",
+  "skill_tile_label": "Practical marks",
+  "skill_tile_note": "Experiment design and method, not a topic.",
+  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is set on Topics 1 to 7, Paper 2 on Topics 1 to 4 and 8 to 10, Paper 3 on everything). Gold bars are skill rows, not topics. The teal end of a bar is the maths marks inside that topic.",
+  "modules_lede": "The same {grand} marks grouped by the {n} topics of the specification, with the practical skills row alongside."
+ },
+ "blocked": [
+  {
+   "series": "June 2026",
+   "paper": "1, 2, 3",
+   "reason": "Not public when this map was made (December 2026). To be added when the June 2026 papers and mark schemes are released."
+  }
+ ],
+ "blocked_why": "not yet public when this was made",
+ "emphasis": {
+  "types": [
+   "Maths"
+  ],
+  "legend": "Maths marks inside the topic",
+  "short": "Maths marks"
+ },
+ "type_tile": {
+  "type": [
+   "Maths"
+  ],
+  "label": "Maths marks",
+  "note": "Calculations, graphs and statistics, counted inside the topic bars above."
+ }
+}

@@ -1,0 +1,1234 @@
+{
+ "key": "edexcel-physics-9ph0",
+ "board": "Edexcel",
+ "subject": "Physics",
+ "spec_code": "9PH0",
+ "title": "Edexcel A-level Physics",
+ "spec_label": "Pearson Edexcel A-level Physics (9PH0)",
+ "edition": "December 2026",
+ "file_stem": "Mark-Maps-Edexcel-Physics",
+ "modules": {
+  "T1": "Working as a Physicist (Topic 1, on every paper)",
+  "AS": "First-year (AS) content: Topics 2 to 5",
+  "A2": "Second-year content: Topics 6 to 13"
+ },
+ "topics": [
+  {
+   "code": "T1",
+   "name": "Working as a Physicist",
+   "spec": "Topic 1: Working as a Physicist",
+   "module": "T1",
+   "subs": [
+    {
+     "code": "1",
+     "name": "Base and derived SI units",
+     "spec": "Statement 1: Base and derived SI units"
+    },
+    {
+     "code": "3",
+     "name": "Estimating physical quantities",
+     "spec": "Statement 3: Estimating physical quantities"
+    },
+    {
+     "code": "4",
+     "name": "Limitations of measurement",
+     "spec": "Statement 4: Limitations of measurement"
+    },
+    {
+     "code": "6",
+     "name": "Applications, benefits and risks",
+     "spec": "Statement 6: Applications, benefits and risks"
+    },
+    {
+     "code": "7",
+     "name": "Scientific community and validation",
+     "spec": "Statement 7: Scientific community and validation"
+    },
+    {
+     "code": "8",
+     "name": "Science in decision making",
+     "spec": "Statement 8: Science in decision making"
+    }
+   ]
+  },
+  {
+   "code": "T2",
+   "name": "Mechanics",
+   "spec": "Topic 2: Mechanics",
+   "module": "AS",
+   "subs": [
+    {
+     "code": "9",
+     "name": "Uniform acceleration equations",
+     "spec": "Statement 9: Uniform acceleration equations"
+    },
+    {
+     "code": "10",
+     "name": "Motion graphs",
+     "spec": "Statement 10: Motion graphs"
+    },
+    {
+     "code": "11",
+     "name": "Slopes and areas of motion graphs",
+     "spec": "Statement 11: Slopes and areas of motion graphs"
+    },
+    {
+     "code": "12",
+     "name": "Scalars and vectors",
+     "spec": "Statement 12: Scalars and vectors"
+    },
+    {
+     "code": "13",
+     "name": "Resolving vectors",
+     "spec": "Statement 13: Resolving vectors"
+    },
+    {
+     "code": "14",
+     "name": "Adding vectors",
+     "spec": "Statement 14: Adding vectors"
+    },
+    {
+     "code": "15",
+     "name": "Projectile motion",
+     "spec": "Statement 15: Projectile motion"
+    },
+    {
+     "code": "16",
+     "name": "Free-body force diagrams",
+     "spec": "Statement 16: Free-body force diagrams"
+    },
+    {
+     "code": "17",
+     "name": "Newton's first and second laws",
+     "spec": "Statement 17: Newton's first and second laws"
+    },
+    {
+     "code": "18",
+     "name": "Weight and field strength",
+     "spec": "Statement 18: Weight and field strength"
+    },
+    {
+     "code": "20",
+     "name": "Newton's third law",
+     "spec": "Statement 20: Newton's third law"
+    },
+    {
+     "code": "21",
+     "name": "Momentum",
+     "spec": "Statement 21: Momentum"
+    },
+    {
+     "code": "22",
+     "name": "Conservation of momentum",
+     "spec": "Statement 22: Conservation of momentum"
+    },
+    {
+     "code": "23",
+     "name": "Moments",
+     "spec": "Statement 23: Moments"
+    },
+    {
+     "code": "24",
+     "name": "Centre of gravity and equilibrium",
+     "spec": "Statement 24: Centre of gravity and equilibrium"
+    },
+    {
+     "code": "25",
+     "name": "Work done",
+     "spec": "Statement 25: Work done"
+    },
+    {
+     "code": "26",
+     "name": "Kinetic energy",
+     "spec": "Statement 26: Kinetic energy"
+    },
+    {
+     "code": "27",
+     "name": "Gravitational potential energy",
+     "spec": "Statement 27: Gravitational potential energy"
+    },
+    {
+     "code": "28",
+     "name": "Conservation of energy",
+     "spec": "Statement 28: Conservation of energy"
+    },
+    {
+     "code": "29",
+     "name": "Power",
+     "spec": "Statement 29: Power"
+    },
+    {
+     "code": "30",
+     "name": "Efficiency",
+     "spec": "Statement 30: Efficiency"
+    }
+   ]
+  },
+  {
+   "code": "T3",
+   "name": "Electric circuits",
+   "spec": "Topic 3: Electric Circuits",
+   "module": "AS",
+   "subs": [
+    {
+     "code": "31",
+     "name": "Current and charge",
+     "spec": "Statement 31: Current and charge"
+    },
+    {
+     "code": "32",
+     "name": "Potential difference",
+     "spec": "Statement 32: Potential difference"
+    },
+    {
+     "code": "33",
+     "name": "Resistance and Ohm's law",
+     "spec": "Statement 33: Resistance and Ohm's law"
+    },
+    {
+     "code": "34",
+     "name": "Current and charge conservation",
+     "spec": "Statement 34: Current and charge conservation"
+    },
+    {
+     "code": "35",
+     "name": "P.d. and energy conservation",
+     "spec": "Statement 35: P.d. and energy conservation"
+    },
+    {
+     "code": "36",
+     "name": "Resistors in series and parallel",
+     "spec": "Statement 36: Resistors in series and parallel"
+    },
+    {
+     "code": "37",
+     "name": "Electrical power and energy",
+     "spec": "Statement 37: Electrical power and energy"
+    },
+    {
+     "code": "38",
+     "name": "I-V graphs of components",
+     "spec": "Statement 38: I-V graphs of components"
+    },
+    {
+     "code": "39",
+     "name": "Resistivity",
+     "spec": "Statement 39: Resistivity"
+    },
+    {
+     "code": "41",
+     "name": "Charge carriers, I = nqvA",
+     "spec": "Statement 41: Charge carriers, I = nqvA"
+    },
+    {
+     "code": "42",
+     "name": "Potential along a uniform wire",
+     "spec": "Statement 42: Potential along a uniform wire"
+    },
+    {
+     "code": "43",
+     "name": "Potential dividers",
+     "spec": "Statement 43: Potential dividers"
+    },
+    {
+     "code": "44",
+     "name": "Potential dividers with sensors",
+     "spec": "Statement 44: Potential dividers with sensors"
+    },
+    {
+     "code": "45",
+     "name": "E.m.f. and internal resistance",
+     "spec": "Statement 45: E.m.f. and internal resistance"
+    },
+    {
+     "code": "47",
+     "name": "Resistance and temperature",
+     "spec": "Statement 47: Resistance and temperature"
+    },
+    {
+     "code": "48",
+     "name": "Resistance and light",
+     "spec": "Statement 48: Resistance and light"
+    }
+   ]
+  },
+  {
+   "code": "T4",
+   "name": "Materials",
+   "spec": "Topic 4: Materials",
+   "module": "AS",
+   "subs": [
+    {
+     "code": "49",
+     "name": "Density",
+     "spec": "Statement 49: Density"
+    },
+    {
+     "code": "50",
+     "name": "Upthrust",
+     "spec": "Statement 50: Upthrust"
+    },
+    {
+     "code": "51",
+     "name": "Viscous drag and Stokes' law",
+     "spec": "Statement 51: Viscous drag and Stokes' law"
+    },
+    {
+     "code": "53",
+     "name": "Hooke's law",
+     "spec": "Statement 53: Hooke's law"
+    },
+    {
+     "code": "54",
+     "name": "Stress, strain and Young modulus",
+     "spec": "Statement 54: Stress, strain and Young modulus"
+    },
+    {
+     "code": "55",
+     "name": "Force-extension graphs",
+     "spec": "Statement 55: Force-extension graphs"
+    },
+    {
+     "code": "56",
+     "name": "Stress-strain graphs",
+     "spec": "Statement 56: Stress-strain graphs"
+    },
+    {
+     "code": "58",
+     "name": "Elastic strain energy",
+     "spec": "Statement 58: Elastic strain energy"
+    }
+   ]
+  },
+  {
+   "code": "T5",
+   "name": "Waves and particle nature of light",
+   "spec": "Topic 5: Waves and Particle Nature of Light",
+   "module": "AS",
+   "subs": [
+    {
+     "code": "59",
+     "name": "Wave terms",
+     "spec": "Statement 59: Wave terms"
+    },
+    {
+     "code": "60",
+     "name": "The wave equation",
+     "spec": "Statement 60: The wave equation"
+    },
+    {
+     "code": "61",
+     "name": "Longitudinal waves",
+     "spec": "Statement 61: Longitudinal waves"
+    },
+    {
+     "code": "62",
+     "name": "Transverse waves",
+     "spec": "Statement 62: Transverse waves"
+    },
+    {
+     "code": "63",
+     "name": "Graphs of waves",
+     "spec": "Statement 63: Graphs of waves"
+    },
+    {
+     "code": "65",
+     "name": "Superposition and interference",
+     "spec": "Statement 65: Superposition and interference"
+    },
+    {
+     "code": "66",
+     "name": "Phase and path difference",
+     "spec": "Statement 66: Phase and path difference"
+    },
+    {
+     "code": "67",
+     "name": "Stationary waves",
+     "spec": "Statement 67: Stationary waves"
+    },
+    {
+     "code": "68",
+     "name": "Speed of a wave on a string",
+     "spec": "Statement 68: Speed of a wave on a string"
+    },
+    {
+     "code": "70",
+     "name": "Intensity of radiation",
+     "spec": "Statement 70: Intensity of radiation"
+    },
+    {
+     "code": "71",
+     "name": "Refraction and refractive index",
+     "spec": "Statement 71: Refraction and refractive index"
+    },
+    {
+     "code": "72",
+     "name": "Critical angle",
+     "spec": "Statement 72: Critical angle"
+    },
+    {
+     "code": "73",
+     "name": "Total internal reflection",
+     "spec": "Statement 73: Total internal reflection"
+    },
+    {
+     "code": "74",
+     "name": "Measuring refractive index",
+     "spec": "Statement 74: Measuring refractive index"
+    },
+    {
+     "code": "75",
+     "name": "Focal length",
+     "spec": "Statement 75: Focal length"
+    },
+    {
+     "code": "76",
+     "name": "Ray diagrams for lenses",
+     "spec": "Statement 76: Ray diagrams for lenses"
+    },
+    {
+     "code": "77",
+     "name": "Power of a lens",
+     "spec": "Statement 77: Power of a lens"
+    },
+    {
+     "code": "78",
+     "name": "Lenses in combination",
+     "spec": "Statement 78: Lenses in combination"
+    },
+    {
+     "code": "79",
+     "name": "Real and virtual images",
+     "spec": "Statement 79: Real and virtual images"
+    },
+    {
+     "code": "80",
+     "name": "The lens equation",
+     "spec": "Statement 80: The lens equation"
+    },
+    {
+     "code": "81",
+     "name": "Magnification",
+     "spec": "Statement 81: Magnification"
+    },
+    {
+     "code": "82",
+     "name": "Plane polarisation",
+     "spec": "Statement 82: Plane polarisation"
+    },
+    {
+     "code": "83",
+     "name": "Diffraction",
+     "spec": "Statement 83: Diffraction"
+    },
+    {
+     "code": "84",
+     "name": "Diffraction grating",
+     "spec": "Statement 84: Diffraction grating"
+    },
+    {
+     "code": "86",
+     "name": "Electron diffraction",
+     "spec": "Statement 86: Electron diffraction"
+    },
+    {
+     "code": "87",
+     "name": "De Broglie wavelength",
+     "spec": "Statement 87: De Broglie wavelength"
+    },
+    {
+     "code": "88",
+     "name": "Transmission and reflection",
+     "spec": "Statement 88: Transmission and reflection"
+    },
+    {
+     "code": "89",
+     "name": "Pulse-echo technique",
+     "spec": "Statement 89: Pulse-echo technique"
+    },
+    {
+     "code": "90",
+     "name": "Wave and photon models",
+     "spec": "Statement 90: Wave and photon models"
+    },
+    {
+     "code": "91",
+     "name": "Photon energy",
+     "spec": "Statement 91: Photon energy"
+    },
+    {
+     "code": "92",
+     "name": "Photoelectric emission",
+     "spec": "Statement 92: Photoelectric emission"
+    },
+    {
+     "code": "93",
+     "name": "Threshold frequency and work function",
+     "spec": "Statement 93: Threshold frequency and work function"
+    },
+    {
+     "code": "94",
+     "name": "The electronvolt",
+     "spec": "Statement 94: The electronvolt"
+    },
+    {
+     "code": "95",
+     "name": "Photoelectric effect as evidence",
+     "spec": "Statement 95: Photoelectric effect as evidence"
+    },
+    {
+     "code": "96",
+     "name": "Line spectra and energy levels",
+     "spec": "Statement 96: Line spectra and energy levels"
+    }
+   ]
+  },
+  {
+   "code": "T6",
+   "name": "Further mechanics",
+   "spec": "Topic 6: Further Mechanics",
+   "module": "A2",
+   "subs": [
+    {
+     "code": "97",
+     "name": "Impulse",
+     "spec": "Statement 97: Impulse"
+    },
+    {
+     "code": "99",
+     "name": "Momentum in two dimensions",
+     "spec": "Statement 99: Momentum in two dimensions"
+    },
+    {
+     "code": "101",
+     "name": "Elastic and inelastic collisions",
+     "spec": "Statement 101: Elastic and inelastic collisions"
+    },
+    {
+     "code": "102",
+     "name": "Kinetic energy from momentum",
+     "spec": "Statement 102: Kinetic energy from momentum"
+    },
+    {
+     "code": "103",
+     "name": "Radians",
+     "spec": "Statement 103: Radians"
+    },
+    {
+     "code": "104",
+     "name": "Angular velocity",
+     "spec": "Statement 104: Angular velocity"
+    },
+    {
+     "code": "105",
+     "name": "Centripetal acceleration",
+     "spec": "Statement 105: Centripetal acceleration"
+    },
+    {
+     "code": "106",
+     "name": "Need for a centripetal force",
+     "spec": "Statement 106: Need for a centripetal force"
+    },
+    {
+     "code": "107",
+     "name": "Centripetal force equations",
+     "spec": "Statement 107: Centripetal force equations"
+    }
+   ]
+  },
+  {
+   "code": "T7",
+   "name": "Electric and magnetic fields",
+   "spec": "Topic 7: Electric and Magnetic Fields",
+   "module": "A2",
+   "subs": [
+    {
+     "code": "108",
+     "name": "Electric fields",
+     "spec": "Statement 108: Electric fields"
+    },
+    {
+     "code": "109",
+     "name": "Electric field strength",
+     "spec": "Statement 109: Electric field strength"
+    },
+    {
+     "code": "110",
+     "name": "Coulomb's law",
+     "spec": "Statement 110: Coulomb's law"
+    },
+    {
+     "code": "111",
+     "name": "Field of a point charge",
+     "spec": "Statement 111: Field of a point charge"
+    },
+    {
+     "code": "112",
+     "name": "Field and potential",
+     "spec": "Statement 112: Field and potential"
+    },
+    {
+     "code": "113",
+     "name": "Uniform field between plates",
+     "spec": "Statement 113: Uniform field between plates"
+    },
+    {
+     "code": "114",
+     "name": "Potential in a radial field",
+     "spec": "Statement 114: Potential in a radial field"
+    },
+    {
+     "code": "115",
+     "name": "Field lines and equipotentials",
+     "spec": "Statement 115: Field lines and equipotentials"
+    },
+    {
+     "code": "116",
+     "name": "Capacitance",
+     "spec": "Statement 116: Capacitance"
+    },
+    {
+     "code": "117",
+     "name": "Energy stored by a capacitor",
+     "spec": "Statement 117: Energy stored by a capacitor"
+    },
+    {
+     "code": "118",
+     "name": "Charge and discharge curves",
+     "spec": "Statement 118: Charge and discharge curves"
+    },
+    {
+     "code": "120",
+     "name": "Exponential discharge equations",
+     "spec": "Statement 120: Exponential discharge equations"
+    },
+    {
+     "code": "121",
+     "name": "Flux density, flux and flux linkage",
+     "spec": "Statement 121: Flux density, flux and flux linkage"
+    },
+    {
+     "code": "122",
+     "name": "Force on a moving charge",
+     "spec": "Statement 122: Force on a moving charge"
+    },
+    {
+     "code": "123",
+     "name": "Force on a current in a field",
+     "spec": "Statement 123: Force on a current in a field"
+    },
+    {
+     "code": "124",
+     "name": "Induction by a moving magnet",
+     "spec": "Statement 124: Induction by a moving magnet"
+    },
+    {
+     "code": "125",
+     "name": "Induction by a changing current",
+     "spec": "Statement 125: Induction by a changing current"
+    },
+    {
+     "code": "126",
+     "name": "Lenz's law",
+     "spec": "Statement 126: Lenz's law"
+    },
+    {
+     "code": "127",
+     "name": "Faraday's law",
+     "spec": "Statement 127: Faraday's law"
+    },
+    {
+     "code": "128",
+     "name": "Alternating current terms",
+     "spec": "Statement 128: Alternating current terms"
+    },
+    {
+     "code": "129",
+     "name": "Root mean square values",
+     "spec": "Statement 129: Root mean square values"
+    }
+   ]
+  },
+  {
+   "code": "T8",
+   "name": "Nuclear and particle physics",
+   "spec": "Topic 8: Nuclear and Particle Physics",
+   "module": "A2",
+   "subs": [
+    {
+     "code": "130",
+     "name": "Nucleon and proton number",
+     "spec": "Statement 130: Nucleon and proton number"
+    },
+    {
+     "code": "131",
+     "name": "Alpha scattering and the nucleus",
+     "spec": "Statement 131: Alpha scattering and the nucleus"
+    },
+    {
+     "code": "132",
+     "name": "Thermionic emission",
+     "spec": "Statement 132: Thermionic emission"
+    },
+    {
+     "code": "133",
+     "name": "Accelerators and detectors",
+     "spec": "Statement 133: Accelerators and detectors"
+    },
+    {
+     "code": "134",
+     "name": "Charged particle path radius",
+     "spec": "Statement 134: Charged particle path radius"
+    },
+    {
+     "code": "135",
+     "name": "Conservation in interactions",
+     "spec": "Statement 135: Conservation in interactions"
+    },
+    {
+     "code": "136",
+     "name": "Why high energies are needed",
+     "spec": "Statement 136: Why high energies are needed"
+    },
+    {
+     "code": "137",
+     "name": "Creation and annihilation",
+     "spec": "Statement 137: Creation and annihilation"
+    },
+    {
+     "code": "138",
+     "name": "MeV and GeV units",
+     "spec": "Statement 138: MeV and GeV units"
+    },
+    {
+     "code": "139",
+     "name": "Relativistic particle lifetimes",
+     "spec": "Statement 139: Relativistic particle lifetimes"
+    },
+    {
+     "code": "140",
+     "name": "The quark-lepton model",
+     "spec": "Statement 140: The quark-lepton model"
+    },
+    {
+     "code": "141",
+     "name": "Antiparticles",
+     "spec": "Statement 141: Antiparticles"
+    },
+    {
+     "code": "142",
+     "name": "Charge, baryon and lepton number",
+     "spec": "Statement 142: Charge, baryon and lepton number"
+    },
+    {
+     "code": "143",
+     "name": "Particle equations",
+     "spec": "Statement 143: Particle equations"
+    }
+   ]
+  },
+  {
+   "code": "T9",
+   "name": "Thermodynamics",
+   "spec": "Topic 9: Thermodynamics",
+   "module": "A2",
+   "subs": [
+    {
+     "code": "144",
+     "name": "Specific heat and latent heat",
+     "spec": "Statement 144: Specific heat and latent heat"
+    },
+    {
+     "code": "147",
+     "name": "Internal energy",
+     "spec": "Statement 147: Internal energy"
+    },
+    {
+     "code": "148",
+     "name": "Absolute zero and temperature",
+     "spec": "Statement 148: Absolute zero and temperature"
+    },
+    {
+     "code": "149",
+     "name": "Kinetic theory equation",
+     "spec": "Statement 149: Kinetic theory equation"
+    },
+    {
+     "code": "150",
+     "name": "Ideal gas equation",
+     "spec": "Statement 150: Ideal gas equation"
+    },
+    {
+     "code": "152",
+     "name": "Molecular kinetic energy",
+     "spec": "Statement 152: Molecular kinetic energy"
+    },
+    {
+     "code": "153",
+     "name": "Black body radiation",
+     "spec": "Statement 153: Black body radiation"
+    },
+    {
+     "code": "154",
+     "name": "Stefan-Boltzmann law",
+     "spec": "Statement 154: Stefan-Boltzmann law"
+    },
+    {
+     "code": "155",
+     "name": "Wien's law",
+     "spec": "Statement 155: Wien's law"
+    }
+   ]
+  },
+  {
+   "code": "T10",
+   "name": "Space",
+   "spec": "Topic 10: Space",
+   "module": "A2",
+   "subs": [
+    {
+     "code": "156",
+     "name": "Intensity and luminosity",
+     "spec": "Statement 156: Intensity and luminosity"
+    },
+    {
+     "code": "157",
+     "name": "Trigonometric parallax",
+     "spec": "Statement 157: Trigonometric parallax"
+    },
+    {
+     "code": "158",
+     "name": "Standard candles",
+     "spec": "Statement 158: Standard candles"
+    },
+    {
+     "code": "159",
+     "name": "Hertzsprung-Russell diagram",
+     "spec": "Statement 159: Hertzsprung-Russell diagram"
+    },
+    {
+     "code": "160",
+     "name": "Life cycle of stars",
+     "spec": "Statement 160: Life cycle of stars"
+    },
+    {
+     "code": "161",
+     "name": "Doppler effect",
+     "spec": "Statement 161: Doppler effect"
+    },
+    {
+     "code": "162",
+     "name": "Redshift and Hubble's law",
+     "spec": "Statement 162: Redshift and Hubble's law"
+    },
+    {
+     "code": "163",
+     "name": "Age and fate of the universe",
+     "spec": "Statement 163: Age and fate of the universe"
+    }
+   ]
+  },
+  {
+   "code": "T11",
+   "name": "Nuclear radiation",
+   "spec": "Topic 11: Nuclear Radiation",
+   "module": "A2",
+   "subs": [
+    {
+     "code": "164",
+     "name": "Binding energy and mass deficit",
+     "spec": "Statement 164: Binding energy and mass deficit"
+    },
+    {
+     "code": "165",
+     "name": "Atomic mass unit",
+     "spec": "Statement 165: Atomic mass unit"
+    },
+    {
+     "code": "166",
+     "name": "Fusion, fission and binding energy",
+     "spec": "Statement 166: Fusion, fission and binding energy"
+    },
+    {
+     "code": "167",
+     "name": "Conditions for fusion",
+     "spec": "Statement 167: Conditions for fusion"
+    },
+    {
+     "code": "168",
+     "name": "Background radiation",
+     "spec": "Statement 168: Background radiation"
+    },
+    {
+     "code": "169",
+     "name": "Alpha, beta and gamma",
+     "spec": "Statement 169: Alpha, beta and gamma"
+    },
+    {
+     "code": "170",
+     "name": "Nuclear equations",
+     "spec": "Statement 170: Nuclear equations"
+    },
+    {
+     "code": "172",
+     "name": "Random nature of decay",
+     "spec": "Statement 172: Random nature of decay"
+    },
+    {
+     "code": "173",
+     "name": "Half-life and decay equations",
+     "spec": "Statement 173: Half-life and decay equations"
+    }
+   ]
+  },
+  {
+   "code": "T12",
+   "name": "Gravitational fields",
+   "spec": "Topic 12: Gravitational Fields",
+   "module": "A2",
+   "subs": [
+    {
+     "code": "174",
+     "name": "Gravitational fields",
+     "spec": "Statement 174: Gravitational fields"
+    },
+    {
+     "code": "175",
+     "name": "Gravitational field strength",
+     "spec": "Statement 175: Gravitational field strength"
+    },
+    {
+     "code": "176",
+     "name": "Newton's law of gravitation",
+     "spec": "Statement 176: Newton's law of gravitation"
+    },
+    {
+     "code": "177",
+     "name": "Field of a point mass",
+     "spec": "Statement 177: Field of a point mass"
+    },
+    {
+     "code": "178",
+     "name": "Gravitational potential",
+     "spec": "Statement 178: Gravitational potential"
+    },
+    {
+     "code": "179",
+     "name": "Comparing electric and gravity fields",
+     "spec": "Statement 179: Comparing electric and gravity fields"
+    },
+    {
+     "code": "180",
+     "name": "Orbital motion",
+     "spec": "Statement 180: Orbital motion"
+    }
+   ]
+  },
+  {
+   "code": "T13",
+   "name": "Oscillations",
+   "spec": "Topic 13: Oscillations",
+   "module": "A2",
+   "subs": [
+    {
+     "code": "181",
+     "name": "Condition for SHM",
+     "spec": "Statement 181: Condition for SHM"
+    },
+    {
+     "code": "182",
+     "name": "SHM equations",
+     "spec": "Statement 182: SHM equations"
+    },
+    {
+     "code": "183",
+     "name": "Mass-spring and pendulum periods",
+     "spec": "Statement 183: Mass-spring and pendulum periods"
+    },
+    {
+     "code": "184",
+     "name": "SHM displacement-time graphs",
+     "spec": "Statement 184: SHM displacement-time graphs"
+    },
+    {
+     "code": "185",
+     "name": "SHM velocity-time graphs",
+     "spec": "Statement 185: SHM velocity-time graphs"
+    },
+    {
+     "code": "186",
+     "name": "Resonance",
+     "spec": "Statement 186: Resonance"
+    },
+    {
+     "code": "188",
+     "name": "Energy in oscillations",
+     "spec": "Statement 188: Energy in oscillations"
+    },
+    {
+     "code": "189",
+     "name": "Free and forced oscillations",
+     "spec": "Statement 189: Free and forced oscillations"
+    },
+    {
+     "code": "190",
+     "name": "Forced oscillations and damping",
+     "spec": "Statement 190: Forced oscillations and damping"
+    },
+    {
+     "code": "191",
+     "name": "Damping and plastic deformation",
+     "spec": "Statement 191: Damping and plastic deformation"
+    }
+   ]
+  }
+ ],
+ "special": [
+  {
+   "code": "PS",
+   "name": "Practical skills",
+   "type": "Practical",
+   "context": true,
+   "skill": true,
+   "short": "practical"
+  }
+ ],
+ "topic_mark_types": [
+  "Knowledge",
+  "Calculation",
+  "Maths"
+ ],
+ "aos": [
+  "AO1",
+  "AO2",
+  "AO3"
+ ],
+ "emphasis": {
+  "types": [
+   "Calculation",
+   "Maths"
+  ],
+  "legend": "Calculation and maths marks inside the topic",
+  "short": "Calculation and maths"
+ },
+ "type_tile": {
+  "type": [
+   "Calculation",
+   "Maths"
+  ],
+  "label": "Calculation and maths marks",
+  "note": "Counted inside the topic bars above, under the topic the question was set in."
+ },
+ "xlsx_type_col": {
+  "type": [
+   "Calculation",
+   "Maths"
+  ],
+  "label": "Calculation and maths marks within it"
+ },
+ "sub_ranking": {
+  "title": "One level down: the statements with the most marks",
+  "lede": "Each topic of the specification is a list of numbered statements (84 is the diffraction grating, 173 is half-life). These are the same {grand} marks ranked one level down.",
+  "top": 30,
+  "code_label": "Statement"
+ },
+ "paper_types": {
+  "1": {
+   "total": 90,
+   "covers": [
+    "T1",
+    "T2",
+    "T3",
+    "T6",
+    "T7",
+    "T8"
+   ],
+   "covers_label": "Topics 1, 2, 3, 6, 7 and 8"
+  },
+  "2": {
+   "total": 90,
+   "covers": [
+    "T1",
+    "T4",
+    "T5",
+    "T9",
+    "T10",
+    "T11",
+    "T12",
+    "T13"
+   ],
+   "covers_label": "Topics 1, 4, 5 and 9 to 13"
+  },
+  "3": {
+   "total": 120,
+   "covers": [
+    "T1",
+    "AS",
+    "A2"
+   ],
+   "covers_label": "every topic, with the core practicals",
+   "open": true
+  }
+ },
+ "papers": [
+  {
+   "file": "2022-06-p1.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "1",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-1/QP/June 2022 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-1/MS/June 2022 MS.pdf"
+  },
+  {
+   "file": "2022-06-p2.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "2",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-2/QP/June 2022 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-2/MS/June 2022 MS.pdf"
+  },
+  {
+   "file": "2022-06-p3.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "3",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-3/QP/June 2022 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-3/MS/June 2022 MS.pdf"
+  },
+  {
+   "file": "2023-06-p1.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "1",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-1/QP/June 2023 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-1/MS/June 2023 MS.pdf"
+  },
+  {
+   "file": "2023-06-p2.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "2",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-2/QP/June 2023 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-2/MS/June 2023 MS.pdf"
+  },
+  {
+   "file": "2023-06-p3.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "3",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-3/QP/June 2023 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-3/MS/June 2023 MS.pdf"
+  },
+  {
+   "file": "2024-06-p1.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "1",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-1/QP/June 2024 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-1/MS/June 2024 MS.pdf"
+  },
+  {
+   "file": "2024-06-p2.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "2",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-2/QP/June 2024 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-2/MS/June 2024 MS.pdf"
+  },
+  {
+   "file": "2024-06-p3.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "3",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-3/QP/June 2024 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-3/MS/June 2024 MS.pdf"
+  },
+  {
+   "file": "2025-06-p1.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "1",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-1/QP/June 2025 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-1/MS/June 2025 MS.pdf"
+  },
+  {
+   "file": "2025-06-p2.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "2",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-2/QP/June 2025 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-2/MS/June 2025 MS.pdf"
+  },
+  {
+   "file": "2025-06-p3.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "3",
+   "qp": "Physics/A-level/Past-Papers/Edexcel/Paper-3/QP/June 2025 QP.pdf",
+   "ms": "Physics/A-level/Past-Papers/Edexcel/Paper-3/MS/June 2025 MS.pdf"
+  }
+ ],
+ "blocked": [
+  {
+   "series": "June 2026",
+   "paper": "1, 2, 3",
+   "reason": "Not public in December 2026: not in the Physics & Maths Tutor archive when the papers were downloaded. To be added when the papers and mark schemes are public."
+  }
+ ],
+ "source_note": "Question papers and mark schemes are Pearson Edexcel's own, downloaded from the Physics & Maths Tutor public archive (physicsandmathstutor.com), December 2026. Specification (9PH0, Issue 3) from Pearson's own website (qualifications.pearson.com).",
+ "method_rules": [
+  [
+   "Only papers we could open",
+   "The question papers and mark schemes are Pearson Edexcel's own. Our copies were downloaded from the Physics & Maths Tutor public archive (physicsandmathstutor.com) in December 2026, and the specification from Pearson's own website. A paper we could not open is not in the map. Nothing is estimated."
+  ],
+  [
+   "One home per mark",
+   "Every mark on a paper is given exactly one home, so each map adds up to the paper total. Check it: the bars on a Paper 1 map add up to 90, on a Paper 3 map to 120."
+  ],
+  [
+   "The home is a spec topic",
+   "A mark goes to the specification topic its marking point belongs to, using Pearson's own numbering (Topic 7 is electric and magnetic fields). The numbered statement inside the topic is recorded too (84 is the diffraction grating). That is the same list your RAG sheet is built from."
+  ],
+  [
+   "Calculations stay with their topic",
+   "A calculation is filed under the topic the physics comes from: a capacitor discharge under Topic 7, a half-life under Topic 11. Calculation and maths marks are shaded teal on every bar, so you can see how much of a topic is maths."
+  ],
+  [
+   "Uncertainties and graphs too",
+   "Uncertainties, units and estimates are taught in Topic 1 and filed there when that is what the mark is for. Plotting and reading a graph is filed under the topic the experiment is about, shaded teal."
+  ],
+  [
+   "Practical skills is its own row",
+   "A mark earned by knowing how to carry out, design or improve an experiment goes to Practical skills: apparatus, method steps and the reasons for them, safety, sources of error. Much of Paper 3 sits in this row and in Topic 1."
+  ],
+  [
+   "Synoptic and six mark questions are split",
+   "When one question draws on more than one topic, its marks are split by mark-scheme point. When the mark scheme lists more points than marks, the marks are shared in proportion to the points each topic has, in whole marks. On questions marked with an asterisk, the marks for a linked, logical answer go with the content they link."
+  ],
+  [
+   "Multiple choice counts too",
+   "Each of the ten multiple-choice questions on Papers 1 and 2 is one mark, filed under the topic it tests."
+  ],
+  [
+   "Papers 1 and 2 keep to their topics",
+   "Paper 1 is set on Topics 1, 2, 3, 6, 7 and 8 and Paper 2 on Topics 1, 4, 5 and 9 to 13. A mark that is really physics from the other paper's topics is filed under that topic and flagged, so you can see how often it happens. Paper 3 can draw on any topic."
+  ],
+  [
+   "No assessment objective split",
+   "Pearson's mark schemes for these papers do not give an assessment objective for each mark, so these maps do not show one."
+  ],
+  [
+   "Our own tallies only",
+   "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."
+  ]
+ ],
+ "texts": {
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a specification topic (with its numbered statement) or Practical skills. Calculation and maths marks sit inside their topic.",
+  "xlsx_mark_type": "Mark type: Knowledge (recall, explain or apply physics), Calculation (a calculation, filed under the topic the physics comes from), Maths (graph work, filed under the topic the question was set in), Practical.",
+  "xlsx_mark_type_note": "Knowledge versus Calculation never changes a mark's home, so the maps do not depend on it.",
+  "skill_tile_label": "Practical marks",
+  "skill_tile_note": "Experiment method and design, not a topic.",
+  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is Topics 1, 2, 3, 6, 7 and 8, Paper 2 is Topics 1, 4, 5 and 9 to 13, Paper 3 is everything). Gold bars are skill rows, not topics. The teal end of a bar is the calculation and maths marks inside that topic.",
+  "modules_lede": "The same {grand} marks grouped into the {n} parts of the specification: Topic 1, the first-year topics and the second-year topics, with the practical skills row alongside."
+ }
+}

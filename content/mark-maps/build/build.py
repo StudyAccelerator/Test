@@ -799,17 +799,19 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
 
     yhead = "".join(f'<th class="num">{y}</th>' for y in years)
     thead = f'<tr><th></th><th>Section</th><th>Topic</th><th></th><th class="num">Marks</th><th class="num">% of all</th>{yhead}<th class="c">Papers</th></tr>'
-    half = (len(ranked) + 1) // 2
+    npg = max(2, -(-len(ranked) // 26))
+    half = -(-len(ranked) // npg)
     P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "Ranked by total marks")}
 <h1>{years_word}: <em>where {grand} marks went</em></h1>
 <p class="lede">Every topic ranked by the marks it carried across {span}. The percentage is its share of all {grand} marks: that is how much of the exam it has been.{esc(emph_note)}</p>
 <table style="--th:9mm">{thead}{rank_rows(ranked[:half], 1)}</table>
 <p class="small" style="margin-top:3mm">{esc(T["papers_note"])}</p>
 {foot()}</section>''')
-    P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "Total marks, continued")}
+    for k in range(half, len(ranked), half):
+        P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "Total marks, continued")}
 <h1>The rest of the <em>ranking</em></h1>
 <p class="lede">Lower totals are not safe to skip. One long question can move a topic ten places in a single summer.</p>
-<table style="--th:9mm">{thead}{rank_rows(ranked[half:], half + 1)}</table>
+<table style="--th:9mm">{thead}{rank_rows(ranked[k:k + half], k + 1)}</table>
 {foot()}</section>''')
 
     # ---- optional: ranking one level down (content statements or sub-sections)
@@ -872,18 +874,19 @@ def build_html(cfg, topics, subs, rows, agg, missing, fl):
 
     ghead = (f'<tr class="yr"><th></th><th></th>{yr_head}<th></th><th></th><th></th></tr>'
              f'<tr><th>Section</th><th>Topic</th>{pp_head}<th class="c">Papers</th><th class="c">Years</th><th class="num">Marks</th></tr>')
-    fh = (len(freq) + 1) // 2
+    fh = -(-len(freq) // max(2, -(-len(freq) // 26)))
     cw = max(4.8, min(8.4, 76.0 / npap))
     P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "Ranked by how often it appears")}
 <h1>How often each topic <em>shows up</em></h1>
 <p class="lede">The same marks, ranked by how reliably a topic appears. Each square is one paper and the number is the marks it carried there. Shaded blanks are papers that are not set on that section.</p>
 <table class="grid" style="--th:9mm;--cw:{cw:.2f}mm">{ghead}{freq_rows(freq[:fh])}</table>
 {foot()}</section>''')
-    P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "How often, continued")}
-<h1>Topics that appear <em>less often</em></h1>
-<p class="lede">Appearing less often is not the same as never. Every section on this page is examinable next summer.</p>
-<table class="grid" style="--th:9mm;--cw:{cw:.2f}mm">{ghead}{freq_rows(freq[fh:])}</table>
-{foot()}</section>''')
+    for k in range(fh, len(freq), fh):
+        P.append(f'''<section class="page">{eyebrow(cfg["title"], f"{years_word} summary", "How often, continued")}
+    <h1>Topics that appear <em>less often</em></h1>
+    <p class="lede">Appearing less often is not the same as never. Every section on this page is examinable next summer.</p>
+    <table class="grid" style="--th:9mm;--cw:{cw:.2f}mm">{ghead}{freq_rows(freq[k:k + fh])}</table>
+    {foot()}</section>''')
 
     # ---- modules + skills breakdown
     mod_rows = []

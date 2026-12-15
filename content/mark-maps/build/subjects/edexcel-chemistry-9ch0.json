@@ -1,0 +1,534 @@
+{
+ "key": "edexcel-chemistry-9ch0",
+ "board": "Edexcel",
+ "subject": "Chemistry",
+ "spec_code": "9CH0",
+ "title": "Edexcel A-level Chemistry",
+ "spec_label": "Pearson Edexcel A-level Chemistry (9CH0)",
+ "edition": "December 2026",
+ "file_stem": "Mark-Maps-Edexcel-Chemistry",
+ "modules": {
+  "Phys": "Physical chemistry (Topics 1, 2, 3, 5, 8 to 14 and 16)",
+  "Inorg": "Inorganic chemistry (Topics 4 and 15)",
+  "Org": "Organic chemistry and analysis (Topics 6, 7 and 17 to 19)"
+ },
+ "topics": [
+  {
+   "code": "1",
+   "name": "Atomic structure and the Periodic Table",
+   "spec": "Topic 1: Atomic Structure and the Periodic Table",
+   "module": "Phys"
+  },
+  {
+   "code": "2",
+   "name": "Bonding and structure",
+   "spec": "Topic 2: Bonding and Structure",
+   "module": "Phys",
+   "subs": [
+    {
+     "code": "2A",
+     "name": "Bonding",
+     "spec": "Topic 2A: Bonding"
+    },
+    {
+     "code": "2B",
+     "name": "Structure",
+     "spec": "Topic 2B: Structure"
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "name": "Redox I",
+   "spec": "Topic 3: Redox I",
+   "module": "Phys"
+  },
+  {
+   "code": "4",
+   "name": "Inorganic chemistry and the Periodic Table",
+   "spec": "Topic 4: Inorganic Chemistry and the Periodic Table",
+   "module": "Inorg",
+   "subs": [
+    {
+     "code": "4A",
+     "name": "Groups 1 and 2",
+     "spec": "Topic 4A: The elements of Groups 1 and 2"
+    },
+    {
+     "code": "4B",
+     "name": "Group 7 (halogens)",
+     "spec": "Topic 4B: The elements of Group 7 (halogens)"
+    },
+    {
+     "code": "4C",
+     "name": "Analysis of inorganic compounds",
+     "spec": "Topic 4C: Analysis of inorganic compounds"
+    }
+   ]
+  },
+  {
+   "code": "5",
+   "name": "Formulae, equations and amounts of substance",
+   "spec": "Topic 5: Formulae, Equations and Amounts of Substance",
+   "module": "Phys"
+  },
+  {
+   "code": "6",
+   "name": "Organic chemistry I",
+   "spec": "Topic 6: Organic Chemistry I",
+   "module": "Org",
+   "subs": [
+    {
+     "code": "6A",
+     "name": "Introduction to organic chemistry",
+     "spec": "Topic 6A: Introduction to organic chemistry"
+    },
+    {
+     "code": "6B",
+     "name": "Alkanes",
+     "spec": "Topic 6B: Alkanes"
+    },
+    {
+     "code": "6C",
+     "name": "Alkenes",
+     "spec": "Topic 6C: Alkenes"
+    },
+    {
+     "code": "6D",
+     "name": "Halogenoalkanes",
+     "spec": "Topic 6D: Halogenoalkanes"
+    },
+    {
+     "code": "6E",
+     "name": "Alcohols",
+     "spec": "Topic 6E: Alcohols"
+    }
+   ]
+  },
+  {
+   "code": "7",
+   "name": "Modern analytical techniques I",
+   "spec": "Topic 7: Modern Analytical Techniques I",
+   "module": "Org",
+   "subs": [
+    {
+     "code": "7A",
+     "name": "Mass spectrometry",
+     "spec": "Topic 7A: Mass spectrometry"
+    },
+    {
+     "code": "7B",
+     "name": "Infrared spectroscopy",
+     "spec": "Topic 7B: Infrared (IR) spectroscopy"
+    }
+   ]
+  },
+  {
+   "code": "8",
+   "name": "Energetics I",
+   "spec": "Topic 8: Energetics I",
+   "module": "Phys"
+  },
+  {
+   "code": "9",
+   "name": "Kinetics I",
+   "spec": "Topic 9: Kinetics I",
+   "module": "Phys"
+  },
+  {
+   "code": "10",
+   "name": "Equilibrium I",
+   "spec": "Topic 10: Equilibrium I",
+   "module": "Phys"
+  },
+  {
+   "code": "11",
+   "name": "Equilibrium II",
+   "spec": "Topic 11: Equilibrium II",
+   "module": "Phys"
+  },
+  {
+   "code": "12",
+   "name": "Acid-base equilibria",
+   "spec": "Topic 12: Acid-base Equilibria",
+   "module": "Phys"
+  },
+  {
+   "code": "13",
+   "name": "Energetics II",
+   "spec": "Topic 13: Energetics II",
+   "module": "Phys",
+   "subs": [
+    {
+     "code": "13A",
+     "name": "Lattice energy",
+     "spec": "Topic 13A: Lattice energy"
+    },
+    {
+     "code": "13B",
+     "name": "Entropy",
+     "spec": "Topic 13B: Entropy"
+    }
+   ]
+  },
+  {
+   "code": "14",
+   "name": "Redox II",
+   "spec": "Topic 14: Redox II",
+   "module": "Phys"
+  },
+  {
+   "code": "15",
+   "name": "Transition metals",
+   "spec": "Topic 15: Transition Metals",
+   "module": "Inorg",
+   "subs": [
+    {
+     "code": "15A",
+     "name": "Principles of transition metal chemistry",
+     "spec": "Topic 15A: Principles of transition metal chemistry"
+    },
+    {
+     "code": "15B",
+     "name": "Reactions of transition metal elements",
+     "spec": "Topic 15B: Reactions of transition metal elements"
+    }
+   ]
+  },
+  {
+   "code": "16",
+   "name": "Kinetics II",
+   "spec": "Topic 16: Kinetics II",
+   "module": "Phys"
+  },
+  {
+   "code": "17",
+   "name": "Organic chemistry II",
+   "spec": "Topic 17: Organic Chemistry II",
+   "module": "Org",
+   "subs": [
+    {
+     "code": "17A",
+     "name": "Chirality",
+     "spec": "Topic 17A: Chirality"
+    },
+    {
+     "code": "17B",
+     "name": "Carbonyl compounds",
+     "spec": "Topic 17B: Carbonyl compounds"
+    },
+    {
+     "code": "17C",
+     "name": "Carboxylic acids and derivatives",
+     "spec": "Topic 17C: Carboxylic acids"
+    }
+   ]
+  },
+  {
+   "code": "18",
+   "name": "Organic chemistry III",
+   "spec": "Topic 18: Organic Chemistry III",
+   "module": "Org",
+   "subs": [
+    {
+     "code": "18A",
+     "name": "Arenes (benzene)",
+     "spec": "Topic 18A: Arenes (benzene)"
+    },
+    {
+     "code": "18B",
+     "name": "Amines, amides, amino acids and proteins",
+     "spec": "Topic 18B: Amines, amides, amino acids and proteins"
+    },
+    {
+     "code": "18C",
+     "name": "Organic synthesis",
+     "spec": "Topic 18C: Organic Synthesis"
+    }
+   ]
+  },
+  {
+   "code": "19",
+   "name": "Modern analytical techniques II",
+   "spec": "Topic 19: Modern Analytical Techniques II",
+   "module": "Org",
+   "subs": [
+    {
+     "code": "19A",
+     "name": "Accurate mass spectrometry",
+     "spec": "Topic 19A: Mass Spectrometry"
+    },
+    {
+     "code": "19B",
+     "name": "NMR spectroscopy",
+     "spec": "Topic 19B: Nuclear magnetic resonance (NMR)"
+    },
+    {
+     "code": "19C",
+     "name": "Chromatography",
+     "spec": "Topic 19C: Chromatography"
+    }
+   ]
+  }
+ ],
+ "special": [
+  {
+   "code": "PS",
+   "name": "Practical skills",
+   "type": "Practical",
+   "context": true,
+   "skill": true,
+   "short": "practical"
+  }
+ ],
+ "topic_mark_types": [
+  "Knowledge",
+  "Calculation",
+  "Maths"
+ ],
+ "aos": [
+  "AO1",
+  "AO2",
+  "AO3"
+ ],
+ "type_tile": {
+  "type": [
+   "Calculation",
+   "Maths"
+  ],
+  "label": "Calculation and maths marks",
+  "note": "Counted inside the topic bars above, under the topic the question was set in."
+ },
+ "paper_types": {
+  "1": {
+   "total": 90,
+   "covers": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "8",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ],
+   "covers_label": "inorganic and physical chemistry"
+  },
+  "2": {
+   "total": 90,
+   "covers": [
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "9",
+    "16",
+    "17",
+    "18",
+    "19"
+   ],
+   "covers_label": "organic and physical chemistry"
+  },
+  "3": {
+   "total": 120,
+   "covers": [
+    "Phys",
+    "Inorg",
+    "Org"
+   ],
+   "covers_label": "the whole specification",
+   "open": true
+  }
+ },
+ "papers": [
+  {
+   "file": "2022-06-p1.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "1",
+   "qp": "June 2022 QP - Paper 1 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2022 MS - Paper 1 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p2.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "2",
+   "qp": "June 2022 QP - Paper 2 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2022 MS - Paper 2 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p3.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "3",
+   "qp": "June 2022 QP - Paper 3 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2022 MS - Paper 3 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p1.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "1",
+   "qp": "June 2023 QP - Paper 1 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2023 MS - Paper 1 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p2.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "2",
+   "qp": "June 2023 QP - Paper 2 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2023 MS - Paper 2 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p3.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "3",
+   "qp": "June 2023 QP - Paper 3 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2023 MS - Paper 3 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p1.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "1",
+   "qp": "June 2024 QP - Paper 1 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2024 MS - Paper 1 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p2.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "2",
+   "qp": "June 2024 QP - Paper 2 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2024 MS - Paper 2 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p3.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "3",
+   "qp": "June 2024 QP - Paper 3 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2024 MS - Paper 3 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p1.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "1",
+   "qp": "June 2025 QP - Paper 1 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2025 MS - Paper 1 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p2.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "2",
+   "qp": "June 2025 QP - Paper 2 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2025 MS - Paper 2 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p3.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "3",
+   "qp": "June 2025 QP - Paper 3 Edexcel Chemistry A-level.pdf",
+   "ms": "June 2025 MS - Paper 3 Edexcel Chemistry A-level.pdf",
+   "note": ""
+  }
+ ],
+ "blocked": [
+  {
+   "series": "June 2026",
+   "paper": "1, 2, 3",
+   "short": "June 2026",
+   "reason": "Not publicly available when this map was made (December 2026): the latest Edexcel Chemistry papers and mark schemes in the Physics & Maths Tutor archive are June 2025. To be added when they are public."
+  }
+ ],
+ "blocked_why": "not yet public when this map was made",
+ "source_note": "Question papers and mark schemes are Pearson Edexcel's own, downloaded from the Physics & Maths Tutor public archive (physicsandmathstutor.com), December 2026. Specification (9CH0, Issue 3) from Pearson's own website (qualifications.pearson.com).",
+ "method_rules": [
+  [
+   "Where the papers came from",
+   "The question papers and mark schemes are Pearson Edexcel's own, downloaded from the Physics & Maths Tutor public archive (physicsandmathstutor.com) in December 2026. The specification is from Pearson's own website. A paper we could not open is not in the map. Nothing is estimated."
+  ],
+  [
+   "One home per mark",
+   "Every mark on a paper is given exactly one home, so each map adds up to the paper total. Check it: the bars on a Paper 1 map add up to 90."
+  ],
+  [
+   "The home is a spec topic",
+   "A mark goes to the specification topic its marking point belongs to, using Pearson's own numbering (Topic 12 is acid-base equilibria). Where Pearson splits a topic into lettered parts (6C is alkenes), the biggest part is named under the bar. That is the same list your RAG sheet is built from."
+  ],
+  [
+   "Calculations stay with their topic",
+   "A calculation is filed whole under the topic that teaches it: an acid-base titration under Topic 5, a buffer pH under Topic 12, a Kp under Topic 11, a redox titration under Topic 14. Calculation marks are shaded teal on every bar, so you can see how much of a topic is maths."
+  ],
+  [
+   "Graph and uncertainty marks too",
+   "Graph work (scales, plotting, a line of best fit, a tangent) and uncertainty sums are filed under the topic the question was set in, also shaded teal. Pearson lists uncertainty in Topic 5, but you earn these marks inside a rates, titration or enthalpy question, so they stay with that question's topic."
+  ],
+  [
+   "Practical skills is its own row",
+   "A mark earned by knowing how to carry out, design or improve an experiment goes to Practical skills: apparatus, method steps and the reasons for them, safety, sources of error. Pearson writes some of these into its topics (hazards in Topic 5, purification methods in 6E and 18C), and they still go to Practical skills, so the row means the same on every board's map. Reagents, conditions and observations stay with their topic."
+  ],
+  [
+   "Synoptic questions are split",
+   "When one question draws on more than one topic, its marks are split by mark-scheme point. When the mark scheme lists more points than marks, the marks are shared in proportion to the points each topic has, in whole marks."
+  ],
+  [
+   "Multiple choice counts too",
+   "Papers 1 and 2 each carry ten one-mark multiple-choice questions inside the longer questions. Each is filed under the topic it tests."
+  ],
+  [
+   "The three groups are ours",
+   "Pearson numbers its topics 1 to 19 without grouping them. The physical, inorganic and organic groups on the summary page are our own, chosen to match the paper titles."
+  ],
+  [
+   "Our own tallies only",
+   "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."
+  ]
+ ],
+ "texts": {
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a specification topic or Practical skills. Calculation and maths marks sit inside their topic.",
+  "xlsx_mark_type": "Mark type: Knowledge (recall, explain or apply chemistry), Calculation (a calculation, filed under the topic that teaches it), Maths (graph work or an uncertainty, filed under the topic the question was set in), Practical.",
+  "xlsx_mark_type_note": "Knowledge versus Calculation never changes a mark's home, so the maps do not depend on it.",
+  "skill_tile_label": "Practical marks",
+  "skill_tile_note": "Experiment method and design, not a topic.",
+  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is inorganic and physical, Paper 2 is organic and physical, Paper 3 is everything). Gold bars are skill rows, not topics. The teal end of a bar is the calculation and maths marks inside that topic.",
+  "modules_lede": "The same {grand} marks grouped into {n} branches of chemistry (our grouping, since Pearson numbers its topics without one), with the practical skills row alongside."
+ },
+ "xlsx_type_col": {
+  "type": [
+   "Calculation",
+   "Maths"
+  ],
+  "label": "Calculation and maths marks within it"
+ },
+ "emphasis": {
+  "types": [
+   "Calculation",
+   "Maths"
+  ],
+  "legend": "Calculation and maths marks inside the topic",
+  "short": "Calculation and maths"
+ }
+}

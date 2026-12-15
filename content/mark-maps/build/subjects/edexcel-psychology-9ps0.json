@@ -1,0 +1,1089 @@
+{
+ "key": "edexcel-psychology-9ps0",
+ "board": "Pearson Edexcel",
+ "subject": "Psychology",
+ "spec_code": "9PS0",
+ "title": "Pearson Edexcel A-level Psychology",
+ "spec_label": "Pearson Edexcel A-level Psychology (9PS0)",
+ "edition": "December 2026",
+ "file_stem": "Mark-Maps-Edexcel-Psychology",
+ "layout": "sections",
+ "modules": {
+  "P1": "Paper 1: Foundations in psychology",
+  "P2": "Paper 2: Applications of psychology",
+  "P3": "Paper 3: Psychological skills"
+ },
+ "topics": [
+  {
+   "code": "1",
+   "name": "Social psychology",
+   "spec": "Social psychology",
+   "module": "P1",
+   "subs": [
+    {
+     "code": "1.1.1",
+     "name": "Theories of obedience: agency and social impact",
+     "spec": "Theories of obedience: agency and social impact"
+    },
+    {
+     "code": "1.1.2",
+     "name": "Milgram's research and three variations",
+     "spec": "Milgram's research and three variations"
+    },
+    {
+     "code": "1.1.3",
+     "name": "Factors affecting obedience and dissent",
+     "spec": "Factors affecting obedience and dissent"
+    },
+    {
+     "code": "1.1.4",
+     "name": "Prejudice: social identity and realistic conflict",
+     "spec": "Prejudice: social identity and realistic conflict"
+    },
+    {
+     "code": "1.1.5",
+     "name": "Factors affecting prejudice and discrimination",
+     "spec": "Factors affecting prejudice and discrimination"
+    },
+    {
+     "code": "1.1.6",
+     "name": "Individual differences: obedience and prejudice",
+     "spec": "Individual differences: obedience and prejudice"
+    },
+    {
+     "code": "1.1.7",
+     "name": "Development: obedience and prejudice",
+     "spec": "Development: obedience and prejudice"
+    },
+    {
+     "code": "1.3.1",
+     "name": "Classic study: Sherif et al., Robbers Cave",
+     "spec": "Classic study: Sherif et al., Robbers Cave"
+    },
+    {
+     "code": "1.3.2",
+     "name": "Your contemporary study (one of three)",
+     "spec": "Your contemporary study: one of 1.3.2 Burger, 1.3.3 Reicher and Haslam, 1.3.4 Cohrs et al."
+    },
+    {
+     "code": "1.4.1",
+     "name": "Key question",
+     "spec": "Key question"
+    },
+    {
+     "code": "1.5.1",
+     "name": "Practical investigation (questionnaire)",
+     "spec": "Practical investigation (questionnaire)"
+    },
+    {
+     "code": "1.6",
+     "name": "Issues and debates in social psychology",
+     "spec": "Issues and debates in social psychology"
+    }
+   ]
+  },
+  {
+   "code": "2",
+   "name": "Cognitive psychology",
+   "spec": "Cognitive psychology",
+   "module": "P1",
+   "subs": [
+    {
+     "code": "2.1.1",
+     "name": "Working memory model",
+     "spec": "Working memory model"
+    },
+    {
+     "code": "2.1.2",
+     "name": "Multi-store model",
+     "spec": "Multi-store model"
+    },
+    {
+     "code": "2.1.3",
+     "name": "Episodic and semantic memory",
+     "spec": "Episodic and semantic memory"
+    },
+    {
+     "code": "2.1.4",
+     "name": "Reconstructive memory and schema theory",
+     "spec": "Reconstructive memory and schema theory"
+    },
+    {
+     "code": "2.1.5",
+     "name": "Individual differences in memory",
+     "spec": "Individual differences in memory"
+    },
+    {
+     "code": "2.1.6",
+     "name": "Development of memory",
+     "spec": "Development of memory"
+    },
+    {
+     "code": "2.3.1",
+     "name": "Classic study: Baddeley (1966b)",
+     "spec": "Classic study: Baddeley (1966b)"
+    },
+    {
+     "code": "2.3.2",
+     "name": "Your contemporary study (one of three)",
+     "spec": "Your contemporary study: one of 2.3.2 Schmolck et al., 2.3.3 Steyvers and Hemmer, 2.3.4 Sebastian and Hernandez-Gil"
+    },
+    {
+     "code": "2.4.1",
+     "name": "Key question",
+     "spec": "Key question"
+    },
+    {
+     "code": "2.5.1",
+     "name": "Practical investigation (experiment)",
+     "spec": "Practical investigation (experiment)"
+    },
+    {
+     "code": "2.6",
+     "name": "Issues and debates in cognitive psychology",
+     "spec": "Issues and debates in cognitive psychology"
+    }
+   ]
+  },
+  {
+   "code": "3",
+   "name": "Biological psychology",
+   "spec": "Biological psychology",
+   "module": "P1",
+   "subs": [
+    {
+     "code": "3.1.1",
+     "name": "CNS, neurons and synaptic transmission",
+     "spec": "CNS, neurons and synaptic transmission"
+    },
+    {
+     "code": "3.1.2",
+     "name": "Recreational drugs and synaptic transmission",
+     "spec": "Recreational drugs and synaptic transmission"
+    },
+    {
+     "code": "3.1.3",
+     "name": "Brain structure and aggression",
+     "spec": "Brain structure and aggression"
+    },
+    {
+     "code": "3.1.4",
+     "name": "Evolution, natural selection and aggression",
+     "spec": "Evolution, natural selection and aggression"
+    },
+    {
+     "code": "3.1.5",
+     "name": "Freud's psychodynamic explanation of aggression",
+     "spec": "Freud's psychodynamic explanation of aggression"
+    },
+    {
+     "code": "3.1.6",
+     "name": "Hormones and aggression",
+     "spec": "Hormones and aggression"
+    },
+    {
+     "code": "3.1.7",
+     "name": "Individual differences",
+     "spec": "Individual differences"
+    },
+    {
+     "code": "3.1.8",
+     "name": "Developmental psychology",
+     "spec": "Developmental psychology"
+    },
+    {
+     "code": "3.3.1",
+     "name": "Classic study: Raine et al. (1997)",
+     "spec": "Classic study: Raine et al. (1997)"
+    },
+    {
+     "code": "3.3.2",
+     "name": "Your contemporary study (one of three)",
+     "spec": "Your contemporary study: one of 3.3.2 Li et al., 3.3.3 Brendgen et al., 3.3.4 Van den Oever et al."
+    },
+    {
+     "code": "3.4.1",
+     "name": "Key question",
+     "spec": "Key question"
+    },
+    {
+     "code": "3.5.1",
+     "name": "Practical investigation (correlation)",
+     "spec": "Practical investigation (correlation)"
+    },
+    {
+     "code": "3.6",
+     "name": "Issues and debates in biological psychology",
+     "spec": "Issues and debates in biological psychology"
+    }
+   ]
+  },
+  {
+   "code": "4",
+   "name": "Learning theories",
+   "spec": "Learning theories",
+   "module": "P1",
+   "subs": [
+    {
+     "code": "4.1.1",
+     "name": "Classical conditioning: main features",
+     "spec": "Classical conditioning: main features"
+    },
+    {
+     "code": "4.1.2",
+     "name": "Pavlov (1927)",
+     "spec": "Pavlov (1927)"
+    },
+    {
+     "code": "4.1.3",
+     "name": "Operant conditioning: reinforcement and punishment",
+     "spec": "Operant conditioning: reinforcement and punishment"
+    },
+    {
+     "code": "4.1.4",
+     "name": "Primary and secondary reinforcement, schedules",
+     "spec": "Primary and secondary reinforcement, schedules"
+    },
+    {
+     "code": "4.1.5",
+     "name": "Behaviour modification and shaping",
+     "spec": "Behaviour modification and shaping"
+    },
+    {
+     "code": "4.1.6",
+     "name": "Social learning theory: main features",
+     "spec": "Social learning theory: main features"
+    },
+    {
+     "code": "4.1.7",
+     "name": "Social learning stages",
+     "spec": "Social learning stages"
+    },
+    {
+     "code": "4.1.8",
+     "name": "Bandura (1961, 1963) Bobo doll",
+     "spec": "Bandura (1961, 1963) Bobo doll"
+    },
+    {
+     "code": "4.1.9",
+     "name": "Bandura (1965) vicarious reinforcement",
+     "spec": "Bandura (1965) vicarious reinforcement"
+    },
+    {
+     "code": "4.1.10",
+     "name": "Learning theories and phobias",
+     "spec": "Learning theories and phobias"
+    },
+    {
+     "code": "4.1.11",
+     "name": "Treatments for phobias",
+     "spec": "Treatments for phobias"
+    },
+    {
+     "code": "4.1.12",
+     "name": "Individual differences",
+     "spec": "Individual differences"
+    },
+    {
+     "code": "4.1.13",
+     "name": "Developmental psychology",
+     "spec": "Developmental psychology"
+    },
+    {
+     "code": "4.3.1",
+     "name": "Classic study: Watson and Rayner (1920)",
+     "spec": "Classic study: Watson and Rayner (1920)"
+    },
+    {
+     "code": "4.3.2",
+     "name": "Your contemporary study (one of three)",
+     "spec": "Your contemporary study: one of 4.3.2 Becker et al., 4.3.3 Bastian et al., 4.3.4 Capafons et al."
+    },
+    {
+     "code": "4.4.1",
+     "name": "Key question",
+     "spec": "Key question"
+    },
+    {
+     "code": "4.5.1",
+     "name": "Practical investigation (observation)",
+     "spec": "Practical investigation (observation)"
+    },
+    {
+     "code": "4.6",
+     "name": "Issues and debates in learning theories",
+     "spec": "Issues and debates in learning theories"
+    }
+   ]
+  },
+  {
+   "code": "5",
+   "name": "Clinical psychology",
+   "spec": "Clinical psychology",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "5.1.1",
+     "name": "Diagnosis: deviance, dysfunction, distress, danger",
+     "spec": "Diagnosis: deviance, dysfunction, distress, danger"
+    },
+    {
+     "code": "5.1.2",
+     "name": "DSM and ICD, reliability and validity",
+     "spec": "DSM and ICD, reliability and validity"
+    },
+    {
+     "code": "5.1.3a",
+     "name": "Schizophrenia: symptoms and explanations",
+     "spec": "Schizophrenia: symptoms and explanations"
+    },
+    {
+     "code": "5.1.3b",
+     "name": "Your other disorder: symptoms and explanations",
+     "spec": "Your other disorder: symptoms and explanations"
+    },
+    {
+     "code": "5.1.4a",
+     "name": "Treatments for schizophrenia",
+     "spec": "Treatments for schizophrenia"
+    },
+    {
+     "code": "5.1.4b",
+     "name": "Treatments for your other disorder",
+     "spec": "Treatments for your other disorder"
+    },
+    {
+     "code": "5.1.5",
+     "name": "Individual differences: culture",
+     "spec": "Individual differences: culture"
+    },
+    {
+     "code": "5.1.6",
+     "name": "Development: genes and mental health",
+     "spec": "Development: genes and mental health"
+    },
+    {
+     "code": "5.2.1",
+     "name": "HCPC guidelines for practitioners",
+     "spec": "HCPC guidelines for practitioners"
+    },
+    {
+     "code": "5.3.1",
+     "name": "Classic study: Rosenhan (1973)",
+     "spec": "Classic study: Rosenhan (1973)"
+    },
+    {
+     "code": "5.3.2",
+     "name": "Contemporary study: Carlsson et al. (2000)",
+     "spec": "Contemporary study: Carlsson et al. (2000)"
+    },
+    {
+     "code": "5.3.3",
+     "name": "Your study on the other disorder (one of six)",
+     "spec": "Your contemporary study on the other disorder: one of 5.3.3 to 5.3.8"
+    },
+    {
+     "code": "5.4.1",
+     "name": "Key question",
+     "spec": "Key question"
+    },
+    {
+     "code": "5.5.1",
+     "name": "Practical investigation (content analysis)",
+     "spec": "Practical investigation (content analysis)"
+    },
+    {
+     "code": "5.6",
+     "name": "Issues and debates in clinical psychology",
+     "spec": "Issues and debates in clinical psychology"
+    }
+   ]
+  },
+  {
+   "code": "6",
+   "name": "Criminological psychology",
+   "spec": "Criminological psychology",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "6.1.1",
+     "name": "Biological explanations of crime",
+     "spec": "Biological explanations of crime"
+    },
+    {
+     "code": "6.1.2",
+     "name": "Labelling and self-fulfilling prophecy",
+     "spec": "Labelling and self-fulfilling prophecy"
+    },
+    {
+     "code": "6.1.3",
+     "name": "Cognitive interview and ethical interview",
+     "spec": "Cognitive interview and ethical interview"
+    },
+    {
+     "code": "6.1.4",
+     "name": "Psychological formulation",
+     "spec": "Psychological formulation"
+    },
+    {
+     "code": "6.1.5",
+     "name": "Cognitive-behavioural treatment",
+     "spec": "Cognitive-behavioural treatment"
+    },
+    {
+     "code": "6.1.6",
+     "name": "Biological treatment",
+     "spec": "Biological treatment"
+    },
+    {
+     "code": "6.1.7",
+     "name": "Eye-witness testimony",
+     "spec": "Eye-witness testimony"
+    },
+    {
+     "code": "6.1.8",
+     "name": "Jury decision-making",
+     "spec": "Jury decision-making"
+    },
+    {
+     "code": "6.1.9",
+     "name": "Individual differences",
+     "spec": "Individual differences"
+    },
+    {
+     "code": "6.1.10",
+     "name": "Developmental psychology",
+     "spec": "Developmental psychology"
+    },
+    {
+     "code": "6.3.1",
+     "name": "Classic study: Loftus and Palmer (1974)",
+     "spec": "Classic study: Loftus and Palmer (1974)"
+    },
+    {
+     "code": "6.3.2",
+     "name": "Your contemporary study (one of three)",
+     "spec": "Your contemporary study: one of 6.3.2 Bradbury and Williams, 6.3.3 Valentine and Mesout, 6.3.4 Howells et al."
+    },
+    {
+     "code": "6.4.1",
+     "name": "Key question",
+     "spec": "Key question"
+    },
+    {
+     "code": "6.5.1",
+     "name": "Practical investigation",
+     "spec": "Practical investigation"
+    },
+    {
+     "code": "6.6",
+     "name": "Issues and debates in criminological psychology",
+     "spec": "Issues and debates in criminological psychology"
+    }
+   ]
+  },
+  {
+   "code": "7",
+   "name": "Child psychology",
+   "spec": "Child psychology",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "7.1.1",
+     "name": "Bowlby's work on attachment",
+     "spec": "Bowlby's work on attachment"
+    },
+    {
+     "code": "7.1.2",
+     "name": "Ainsworth: types and the Strange Situation",
+     "spec": "Ainsworth: types and the Strange Situation"
+    },
+    {
+     "code": "7.1.3",
+     "name": "Deprivation and reducing its effects",
+     "spec": "Deprivation and reducing its effects"
+    },
+    {
+     "code": "7.1.4",
+     "name": "Privation and whether effects reverse",
+     "spec": "Privation and whether effects reverse"
+    },
+    {
+     "code": "7.1.5",
+     "name": "Day care",
+     "spec": "Day care"
+    },
+    {
+     "code": "7.1.6",
+     "name": "Cross-cultural research into attachment",
+     "spec": "Cross-cultural research into attachment"
+    },
+    {
+     "code": "7.1.7",
+     "name": "Autism",
+     "spec": "Autism"
+    },
+    {
+     "code": "7.1.8",
+     "name": "Individual differences",
+     "spec": "Individual differences"
+    },
+    {
+     "code": "7.1.9",
+     "name": "Developmental psychology",
+     "spec": "Developmental psychology"
+    },
+    {
+     "code": "7.2.4",
+     "name": "Ethics of research with children (UNCRC)",
+     "spec": "Ethics of research with children (UNCRC)"
+    },
+    {
+     "code": "7.3.1",
+     "name": "Classic study: van IJzendoorn and Kroonenberg",
+     "spec": "Classic study: van IJzendoorn and Kroonenberg"
+    },
+    {
+     "code": "7.3.2",
+     "name": "Your contemporary study (one of three)",
+     "spec": "Your contemporary study: one of 7.3.2 Cassibba et al., 7.3.3 Gagnon-Oosterwaal et al., 7.3.4 Li et al."
+    },
+    {
+     "code": "7.4.1",
+     "name": "Key question",
+     "spec": "Key question"
+    },
+    {
+     "code": "7.5.1",
+     "name": "Practical investigation",
+     "spec": "Practical investigation"
+    },
+    {
+     "code": "7.6",
+     "name": "Issues and debates in child psychology",
+     "spec": "Issues and debates in child psychology"
+    }
+   ]
+  },
+  {
+   "code": "8",
+   "name": "Health psychology",
+   "spec": "Health psychology",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "8.1.1",
+     "name": "Addiction, tolerance, dependency, withdrawal",
+     "spec": "Addiction, tolerance, dependency, withdrawal"
+    },
+    {
+     "code": "8.1.2",
+     "name": "Biological explanations of addiction",
+     "spec": "Biological explanations of addiction"
+    },
+    {
+     "code": "8.1.3",
+     "name": "Learning explanations of addiction",
+     "spec": "Learning explanations of addiction"
+    },
+    {
+     "code": "8.1.4",
+     "name": "Treatments for addiction",
+     "spec": "Treatments for addiction"
+    },
+    {
+     "code": "8.1.5",
+     "name": "Anti-drug campaigns",
+     "spec": "Anti-drug campaigns"
+    },
+    {
+     "code": "8.1.6",
+     "name": "Individual differences",
+     "spec": "Individual differences"
+    },
+    {
+     "code": "8.1.7",
+     "name": "Developmental psychology",
+     "spec": "Developmental psychology"
+    },
+    {
+     "code": "8.3.1",
+     "name": "Classic study: Olds and Milner (1954)",
+     "spec": "Classic study: Olds and Milner (1954)"
+    },
+    {
+     "code": "8.3.2",
+     "name": "Your contemporary study (one of three)",
+     "spec": "Your contemporary study: one of 8.3.2 Mundt et al., 8.3.3 Dixit et al., 8.3.4 Pengpid et al."
+    },
+    {
+     "code": "8.4.1",
+     "name": "Key question",
+     "spec": "Key question"
+    },
+    {
+     "code": "8.5.1",
+     "name": "Practical investigation",
+     "spec": "Practical investigation"
+    },
+    {
+     "code": "8.6",
+     "name": "Issues and debates in health psychology",
+     "spec": "Issues and debates in health psychology"
+    }
+   ]
+  },
+  {
+   "code": "9.1",
+   "name": "Research methods",
+   "spec": "Research methods",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "9.1.1",
+     "name": "Types of data",
+     "spec": "Types of data"
+    },
+    {
+     "code": "9.1.2",
+     "name": "Sampling techniques",
+     "spec": "Sampling techniques"
+    },
+    {
+     "code": "9.1.3",
+     "name": "Experimental designs",
+     "spec": "Experimental designs"
+    },
+    {
+     "code": "9.1.4",
+     "name": "Hypotheses",
+     "spec": "Hypotheses"
+    },
+    {
+     "code": "9.1.5",
+     "name": "Questionnaires and interviews",
+     "spec": "Questionnaires and interviews"
+    },
+    {
+     "code": "9.1.6",
+     "name": "Experiments and variables",
+     "spec": "Experiments and variables"
+    },
+    {
+     "code": "9.1.7",
+     "name": "Observations",
+     "spec": "Observations"
+    },
+    {
+     "code": "9.1.8",
+     "name": "Other methods: case, twin, scans, correlation",
+     "spec": "Other methods: case, twin, scans, correlation"
+    },
+    {
+     "code": "9.1.9",
+     "name": "Control issues",
+     "spec": "Control issues"
+    },
+    {
+     "code": "9.1.10",
+     "name": "Descriptive statistics and graphs",
+     "spec": "Descriptive statistics and graphs"
+    },
+    {
+     "code": "9.1.11",
+     "name": "Inferential statistics",
+     "spec": "Inferential statistics"
+    },
+    {
+     "code": "9.1.12",
+     "name": "Validity, reliability and other issues",
+     "spec": "Validity, reliability and other issues"
+    },
+    {
+     "code": "9.1.13",
+     "name": "Qualitative analysis",
+     "spec": "Qualitative analysis"
+    },
+    {
+     "code": "9.1.14",
+     "name": "Conventions of research and peer review",
+     "spec": "Conventions of research and peer review"
+    },
+    {
+     "code": "9.1.15",
+     "name": "Ethics: research with humans",
+     "spec": "Ethics: research with humans"
+    },
+    {
+     "code": "9.1.16",
+     "name": "Ethics: research with animals",
+     "spec": "Ethics: research with animals"
+    }
+   ]
+  },
+  {
+   "code": "9.2",
+   "name": "Review of studies",
+   "spec": "Review of studies",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "9.2.1",
+     "name": "Comparing classic studies",
+     "spec": "Comparing classic studies"
+    },
+    {
+     "code": "9.2.2",
+     "name": "Classic studies and issues and debates",
+     "spec": "Classic studies and issues and debates"
+    },
+    {
+     "code": "9.2.3",
+     "name": "Applying psychology to unseen studies",
+     "spec": "Applying psychology to unseen studies"
+    }
+   ]
+  },
+  {
+   "code": "9.3",
+   "name": "Issues and debates",
+   "spec": "Issues and debates",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "9.3.1",
+     "name": "Ethical issues in research",
+     "spec": "Ethical issues in research"
+    },
+    {
+     "code": "9.3.2",
+     "name": "Practical issues in research design",
+     "spec": "Practical issues in research design"
+    },
+    {
+     "code": "9.3.3",
+     "name": "Reductionism",
+     "spec": "Reductionism"
+    },
+    {
+     "code": "9.3.4",
+     "name": "Comparing ways of explaining behaviour",
+     "spec": "Comparing ways of explaining behaviour"
+    },
+    {
+     "code": "9.3.5",
+     "name": "Psychology as a science",
+     "spec": "Psychology as a science"
+    },
+    {
+     "code": "9.3.6",
+     "name": "Culture and gender",
+     "spec": "Culture and gender"
+    },
+    {
+     "code": "9.3.7",
+     "name": "Nature and nurture",
+     "spec": "Nature and nurture"
+    },
+    {
+     "code": "9.3.8",
+     "name": "How understanding has developed over time",
+     "spec": "How understanding has developed over time"
+    },
+    {
+     "code": "9.3.9",
+     "name": "Psychology and social control",
+     "spec": "Psychology and social control"
+    },
+    {
+     "code": "9.3.10",
+     "name": "Psychological knowledge in society",
+     "spec": "Psychological knowledge in society"
+    },
+    {
+     "code": "9.3.11",
+     "name": "Socially sensitive research",
+     "spec": "Socially sensitive research"
+    }
+   ]
+  }
+ ],
+ "special": [],
+ "topic_mark_types": [
+  "Content",
+  "Maths"
+ ],
+ "emphasis": {
+  "types": [
+   "Maths"
+  ],
+  "legend": "Maths marks inside the topic",
+  "short": "Maths marks"
+ },
+ "aos": [
+  "AO1",
+  "AO2",
+  "AO3"
+ ],
+ "paper_types": {
+  "1": {
+   "total": 90,
+   "student_total": 90,
+   "covers": [
+    "P1",
+    "9.1",
+    "9.3"
+   ],
+   "covers_label": "Topics 1 to 4 plus issues and debates",
+   "groups": [
+    {
+     "label": "Sections A to D: one topic each, all compulsory",
+     "sections": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    {
+     "label": "Section E: Issues and debates, compulsory",
+     "sections": [
+      "9.3"
+     ]
+    },
+    {
+     "label": "Research methods asked inside these topics",
+     "sections": [
+      "9.1"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "total": 162,
+   "student_total": 90,
+   "covers": [
+    "P2",
+    "9.1"
+   ],
+   "covers_label": "Clinical psychology plus one option",
+   "groups": [
+    {
+     "label": "Section A: compulsory",
+     "sections": [
+      "5"
+     ]
+    },
+    {
+     "label": "Option: you answer one of the three",
+     "sections": [
+      "6",
+      "7",
+      "8"
+     ]
+    },
+    {
+     "label": "Research methods asked inside these topics",
+     "sections": [
+      "9.1"
+     ]
+    }
+   ]
+  },
+  "3": {
+   "total": 80,
+   "student_total": 80,
+   "covers": [
+    "P3"
+   ],
+   "covers_label": "Methods, studies, issues and debates",
+   "groups": [
+    {
+     "label": "Section A: Research methods",
+     "sections": [
+      "9.1"
+     ]
+    },
+    {
+     "label": "Section B: Review of studies",
+     "sections": [
+      "9.2"
+     ]
+    },
+    {
+     "label": "Section C: Issues and debates",
+     "sections": [
+      "9.3"
+     ]
+    }
+   ]
+  }
+ },
+ "papers": [
+  {
+   "file": "2022-06-p1.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "1",
+   "qp": "June 2022 QP - Paper 1 Edexcel Psychology A-level.pdf",
+   "ms": "June 2022 MS - Paper 1 Edexcel Psychology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p2.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "2",
+   "qp": "June 2022 QP - Paper 2 Edexcel Psychology A-level.pdf",
+   "ms": "June 2022 MS - Paper 2 Edexcel Psychology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p3.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "3",
+   "qp": "June 2022 QP - Paper 3 Edexcel Psychology A-level.pdf",
+   "ms": "June 2022 MS - Paper 3 Edexcel Psychology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p1.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "1",
+   "qp": "June 2023 QP - Paper 1 Edexcel Psychology A-level.pdf",
+   "ms": "June 2023 MS - Paper 1 Edexcel Psychology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p2.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "2",
+   "qp": "June 2023 QP - Paper 2 Edexcel Psychology A-level.pdf",
+   "ms": "June 2023 MS - Paper 2 Edexcel Psychology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p3.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "3",
+   "qp": "June 2023 QP - Paper 3 Edexcel Psychology A-level.pdf",
+   "ms": "June 2023 MS - Paper 3 Edexcel Psychology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p1.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "1",
+   "qp": "June 2024 QP - Paper 1 Edexcel Psychology A-level.pdf",
+   "ms": "June 2024 MS - Paper 1 Edexcel Psychology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p2.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "2",
+   "qp": "June 2024 QP - Paper 2 Edexcel Psychology A-level.pdf",
+   "ms": "June 2024 MS - Paper 2 Edexcel Psychology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p3.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "3",
+   "qp": "June 2024 QP - Paper 3 Edexcel Psychology A-level.pdf",
+   "ms": "June 2024 MS - Paper 3 Edexcel Psychology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p1.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "1",
+   "qp": "June 2025 QP - Paper 1 Edexcel Psychology A-level.pdf",
+   "ms": "June 2025 MS - Paper 1 Edexcel Psychology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p2.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "2",
+   "qp": "June 2025 QP - Paper 2 Edexcel Psychology A-level.pdf",
+   "ms": "June 2025 MS - Paper 2 Edexcel Psychology A-level.pdf",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p3.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "3",
+   "qp": "June 2025 QP - Paper 3 Edexcel Psychology A-level.pdf",
+   "ms": "June 2025 MS - Paper 3 Edexcel Psychology A-level.pdf",
+   "note": ""
+  }
+ ],
+ "blocked": [
+  {
+   "series": "June 2026",
+   "paper": "1, 2, 3",
+   "short": "June 2026",
+   "reason": "Not public when this map was made (December 2026). To be added when the June 2026 papers and mark schemes are published."
+  }
+ ],
+ "blocked_why": "not yet published when this was made",
+ "source_note": "Question papers and mark schemes are Pearson Edexcel's own, downloaded from the Physics & Maths Tutor public archive (physicsandmathstutor.com), December 2026. The specification (Issue 4) is from Pearson's own website.",
+ "big_question_min": 8,
+ "method_rules": [
+  [
+   "Only papers we could open",
+   "Every question paper and mark scheme here is Pearson Edexcel's own, downloaded from the Physics & Maths Tutor public archive (physicsandmathstutor.com), December 2026. The specification is from Pearson's own website. A paper we could not open is not in the map. Nothing is estimated."
+  ],
+  [
+   "Pearson's own numbers",
+   "Every mark is filed under a numbered statement of the specification, using Pearson's own numbers (2.1.4 is reconstructive memory, 9.1.2 is sampling). The two Clinical statements that cover two disorders are split by us into a and b: 5.1.3a and 5.1.4a are schizophrenia, 5.1.3b and 5.1.4b your other disorder. Where you study one contemporary study from a list, the map has one line for whichever you chose."
+  ],
+  [
+   "One home per mark",
+   "Every mark is given exactly one statement, so each topic adds up to its marks on the paper."
+  ],
+  [
+   "Research methods all live in Topic 9.1",
+   "Each topic lists the methods it uses, and Topic 9.1 collects them all in one place. A mark for a research method, a calculation, a graph or a statistical test is filed under 9.1, wherever it was asked, and the topic it was set in is recorded in the spreadsheet. So you can see how much of every paper is methods. Questions about your own practical investigation stay with the topic, under its practical statement."
+  ],
+  [
+   "Issues and debates",
+   "Paper 1 Section E and Paper 3 Section C are filed under the debate they ask about (9.3). An issues and debates question inside a topic section stays with that topic. Long answers are filed under what they ask about; when they ask about two statements, their marks are shared between them."
+  ],
+  [
+   "Paper 2 options",
+   "Paper 2 prints three options and you answer one: Criminological, Child or Health psychology. Every option is mapped, so find your own and ignore the rest."
+  ],
+  [
+   "Our own tallies only",
+   "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."
+  ]
+ ],
+ "texts": {
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a topic of the specification and a numbered statement within it. Research methods marks sit in Topic 9.1, with the topic they were asked in recorded in the context column.",
+  "xlsx_mark_type": "Mark type: Maths (a calculation, a graph or table to draw or complete, or a statistical test worked through or checked against a critical value) or Content (everything else). The assessment objectives are in the AO column.",
+  "xlsx_mark_type_note": "Mark type never changes a mark's home, so the maps do not depend on it.",
+  "ao_tile": "The mark schemes' own split: knowledge, application, and analysis and evaluation.",
+  "sections_paper_lede": "Each card is one topic. The bars show which statements of the specification carried its marks.",
+  "sections_summary_lede": "Each table shows a topic statement by statement across {span}, so you can see which parts of the topic carried its marks.",
+  "rag_step1": "Your topics should be listed by specification section, with a line for each numbered statement. The numbers on these maps are Pearson's own, with the topic number left off inside each topic (in Cognitive psychology, 1.4 is 2.1.4).",
+  "options_step": "Only your own Paper 2 option matters. On each Paper 2 map and in the topic tables, find Criminological, Child or Health psychology, whichever you take, and ignore the other two."
+ },
+ "xlsx_type_col": {
+  "type": [
+   "Maths"
+  ],
+  "label": "Maths marks within it"
+ }
+}
