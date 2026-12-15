@@ -1,0 +1,42 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,1,1,1,1,1,Knowledge,T8,141,,,,Identify the negative particle with proton mass,,,
+June 2022,1,2,2,1,1,Knowledge,T6,102,,,,Choose velocity expression from energy and momentum,Y,Detail,"Algebra only, no numbers; could be 26 kinetic energy (T2), kept with the p squared over 2m relationship."
+June 2022,1,3,3,1,1,Knowledge,T2,15,,,,Spot the false statement about projectile motion,,,
+June 2022,1,4,4,1,1,Knowledge,T8,132,,,,Name the process releasing electrons from hot metal,,,
+June 2022,1,5,5,1,1,Knowledge,T7,122,,,,Field direction from deflection of electron beam,,,
+June 2022,1,6,6,1,1,Knowledge,T7,112,,,,Field strength from potential-distance graph gradient,,,
+June 2022,1,7,7,1,1,Knowledge,T2,12,,,,Pick the vector quantity,,,
+June 2022,1,8,8,1,1,Knowledge,T7,115,,,,Equipotentials and field lines of a point charge,,,
+June 2022,1,9,9,1,1,Calculation,T8,131,,,,Closest approach of alpha to gold nucleus,Y,Detail,Closest approach is energy and Coulomb force in a radial field (T7 114 or 110); filed with the alpha scattering context it is set in.
+June 2022,1,10,10,1,1,Knowledge,T8,131,,,,Conclusion not drawn from alpha scattering,,,
+June 2022,1,11,11(a),4,4,Calculation,T2,29,,,,Power up a slope against resistance and weight,,,
+June 2022,1,11,11(b),2,2,Calculation,T3,37,,,,Resistance from heating power and current,,,
+June 2022,1,12,12(a),3,3,Knowledge,T2,16,,,,Labelling forces on a moving cyclist,,,
+June 2022,1,12,12(b)(i),2,2,Knowledge,T2,10,,,,Sketch constant deceleration velocity-time line with end time,,,
+June 2022,1,12,12(b)(ii),4,4,Calculation,T2,17,,,,Resistive force from stopping distance and time,Y,Detail,One calculation; owned by force from F=ma (17); alternatives were 9 uniform acceleration or 25/26 work and energy route.
+June 2022,1,13,13,5,5,Calculation,T6,107,,,,Check angle against speed and radius for circular motion,Y,Home,Part is set on circular motion (107) but needs resolving forces and an angle measured from a photo (T2 13/17).
+June 2022,1,14,14(a)(i),1,1,Calculation,T7,128,,,,Frequency from period of alternating supply,,,
+June 2022,1,14,14(a)(ii),1,1,Calculation,T7,129,,,,Root mean square p.d. from peak value,,,
+June 2022,1,14,14(b)(i),3,3,Knowledge,T3,38,,,,How diodes in a bridge rectify the input,Y,Home,Diode one-way behaviour is 38 (T3); rejected T7 128 alternating current terms because the circuit is about AC to DC.
+June 2022,1,14,14(b)(ii),3,3,Calculation,T7,120,,,,Capacitance from a discharge curve reading,,,
+June 2022,1,15,15(a),6,6,Knowledge,T8,133,,,,How a linac accelerates electrons,Y,Home,"Indicative points are all linac content (133); the field and alternating p.d. points could be T7 108 electric fields, but none are a separate topic question."
+June 2022,1,15,15(b),2,2,Knowledge,T8,136,,,,Why high energy gives short wavelength to probe protons,,,
+June 2022,1,15,15(c)(i),2,2,Knowledge,T1,1,,,,Show GeV/c has base units of momentum,Y,Home,Part asks for a unit check by base units (T1 1); rejected T8 138 GeV and MeV units.
+June 2022,1,15,15(c)(ii),3,3,Calculation,T6,99,,,,Two-dimensional momentum conservation check for collision,,,
+June 2022,1,15,15(c)(iii),1,1,Knowledge,T6,101,,,,Define an inelastic collision,,,
+June 2022,1,16,16(a)(i),2,2,Knowledge,T7,127,,,,Why rotating magnets induce current in a disc,,,
+June 2022,1,16,16(a)(ii),3,3,Knowledge,T7,126,,,,Direction of disc rotation using Lenz law,,,
+June 2022,1,16,16(b),2,2,Calculation,T6,104,,,,Angular speed from revolutions per minute,,,
+June 2022,1,16,16(c),4,3,Knowledge,T7,127,,,,Faster rotation means more flux change and induced current,Y,Detail,Four points split 3 to 1; the proportional-trend point was filed with the induction points.
+June 2022,1,16,16(c),4,1,Knowledge,T7,123,,,,Larger current gives larger force in field,Y,Detail,Force on a current in a field (123) versus keeping all four with induction (127).
+June 2022,1,17,17(a),2,2,Knowledge,T8,143,,,,Write a balanced particle equation with charges,,,
+June 2022,1,17,17(b),3,3,Knowledge,T8,140,,,,"Quark content of proton, neutron and pion",,,
+June 2022,1,17,17(c),3,3,Calculation,T8,138,,,,Convert pion mass from MeV over c squared to kg,,,
+June 2022,1,17,17(d),4,2,Knowledge,T8,137,,,,Mass-energy needed to create the extra particle,Y,Detail,Four points split two and two between 137 mass-energy and 135 conservation.
+June 2022,1,17,17(d),4,2,Knowledge,T8,135,,,,"Momentum conservation means products carry energy, so claim fails",Y,Detail,Momentum point and the conclusion filed with 135; alternative 22 or 99 momentum statements.
+June 2022,1,18,18(a),3,3,Calculation,T3,39,,,,Track thickness from resistivity and resistance,,,
+June 2022,1,18,18(b)(i),2,2,Calculation,T3,42,,,,P.d. across track from ratio of lengths,Y,Detail,Potential along a uniform track (42) versus potential divider (43).
+June 2022,1,18,18(b)(ii),3,3,Calculation,T3,43,,,,Series resistor value in potential divider,,,
+June 2022,1,18,18(b)(iii),3,3,Knowledge,T3,45,,,,Output lower than expected due to internal resistance,,,
+June 2022,1,18,18(b)(iv),4,3,Maths,T2,11,,,,"Draw tangent, big triangle and find gradient on graph",Y,Detail,Gradient attempt counted as graph work (Maths); could be Calculation.
+June 2022,1,18,18(b)(iv),4,1,Calculation,T2,11,,,,Final speed value and conclusion from gradient,,,

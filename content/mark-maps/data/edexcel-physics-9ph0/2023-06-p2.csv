@@ -1,0 +1,42 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,2,1,1,1,1,Knowledge,T4,50,,,,upthrust on an immersed sphere,,,
+June 2023,2,2,2,1,1,Knowledge,T5,82,,,,polarised light seen through a rotated filter,,,
+June 2023,2,3,3,1,1,Knowledge,T10,157,,,,parallax and intensity to compare distance and luminosity,Y,Detail,"Intensity-luminosity link could be 156; parallax-distance reasoning leads, so 157."
+June 2023,2,4,4,1,1,Knowledge,T4,54,,,,"extension of two joined wires, proportional reasoning",,,
+June 2023,2,5,5,1,1,Knowledge,T4,51,,,,forces on a falling raindrop with drag,Y,Detail,Could be 50 (upthrust) or Newton second law in T2; drag is the key idea.
+June 2023,2,6,6,1,1,Knowledge,T5,66,,,,path difference for adjacent maxima in double slit,,,
+June 2023,2,7,7,1,1,Knowledge,T11,173,,,,"age of fossil from decay constant, choose expression",,,
+June 2023,2,8,8,1,1,Calculation,T5,72,,,,ray path through prism using critical angle,Y,Detail,Needs the critical angle worked out so Calculation; could be 73 or Knowledge.
+June 2023,2,9,9,1,1,Knowledge,T13,188,,,,kinetic energy against displacement graph in SHM,,,
+June 2023,2,10,10,1,1,Knowledge,T11,169,,,,film darkening from beta radiation in badge,,,
+June 2023,2,11,11,4,2,Knowledge,T5,68,,,,string wave speed depends on mass per length,,,
+June 2023,2,11,11,4,2,Knowledge,T5,60,,,,wave equation with fixed wavelength gives lower frequency,Y,Detail,Final conclusion mark placed with the wave equation; could sit with 68.
+June 2023,2,12,12,5,5,Calculation,T9,144,,,,specific heat capacity of block from energy balance,,,
+June 2023,2,13,13(a),3,3,Knowledge,T11,167,,,,extreme conditions inside a fusion reactor,,,
+June 2023,2,13,13(b),3,3,Knowledge,T11,166,,,,fusion energy release using binding energy curve,Y,Detail,Mass deficit point could be 164; whole answer is about the curve so 166.
+June 2023,2,14,14(a),3,3,Knowledge,T9,147,,,,cooling of canister as liquid evaporates,Y,Detail,Latent heat 144 was the alternative; internal energy ideas dominate.
+June 2023,2,14,14(b)(i),4,4,Calculation,T9,150,,,,number of gas molecules from ideal gas equation,,,
+June 2023,2,14,14(b)(ii),2,2,Calculation,T9,152,,,,r.m.s. speed from molecular kinetic energy and temperature,Y,Detail,Alternative route uses pV=1/3Nm<c2> which is 149.
+June 2023,2,15,15(a)(i),1,1,Knowledge,T10,162,,,,derive age of universe from Hubble law,,,
+June 2023,2,15,15(a)(ii),1,1,Knowledge,T10,162,,,,assumption in the age derivation,Y,Detail,Could be 163 (age of the universe).
+June 2023,2,15,15(a)(iii),3,3,Calculation,T10,162,,,,Hubble constant from age compared with accepted range,Y,Detail,Could be 163 (age and Hubble constant controversy).
+June 2023,2,15,15(b)(i),3,3,Calculation,T10,162,,,,emitted wavelength from redshift,,,
+June 2023,2,15,15(b)(ii),2,2,Knowledge,T10,162,,,,stretching of wavelength by expanding space,,,
+June 2023,2,15,15(c),4,4,Calculation,T5,93,,,,photon energy compared with detector work function,Y,Detail,Single calculation; could be 91 (photon energy) or 94 (eV conversion).
+June 2023,2,16,16(a),1,1,Knowledge,T4,53,,,,meaning of elastic limit,Y,Detail,Could be 55 or 56 (force-extension or stress-strain graphs).
+June 2023,2,16,16(b)(i),3,3,Calculation,T4,53,,,,spring stiffness from weight and compression,,,
+June 2023,2,16,16(b)(ii),3,3,Calculation,T13,183,,,,oscillation frequency of car on springs,,,
+June 2023,2,16,16(c),2,2,Knowledge,T13,181,,,,conditions needed for simple harmonic motion,,,
+June 2023,2,16,16(d),3,3,Knowledge,T13,190,,,,heavy damping from high viscosity oil,Y,Home,Resistive force from viscous oil could be T4 statement 51; damping and energy dissipation dominate so T13.
+June 2023,2,17,17(a),6,1,Knowledge,T5,65,,,,superposition of waves from slits in grating question,,,
+June 2023,2,17,17(a),6,1,Knowledge,T5,66,,,,constructive interference needs path difference of whole wavelengths,,,
+June 2023,2,17,17(a),6,4,Knowledge,T5,84,,,,grating pattern of mixed red and blue light,,,
+June 2023,2,17,17(b)(i),4,4,Knowledge,T5,96,,,,dark lines from absorption at discrete energy levels,,,
+June 2023,2,17,17(b)(ii),4,2,Calculation,T9,155,,,,peak wavelength of star from Wien law,,,
+June 2023,2,17,17(b)(ii),4,2,Knowledge,T9,153,,,,sketch of black body intensity curve,Y,Detail,Peak placement depends on the Wien result so 155 was an alternative for all four.
+June 2023,2,17,17(b)(iii),2,2,Knowledge,T10,160,,,,why main sequence star is stable against collapse,,,
+June 2023,2,18,18(a),2,2,Knowledge,T5,75,,,,object distance when image forms at focal length,,,
+June 2023,2,18,18(b),2,2,Knowledge,T5,79,,,,meaning of virtual and upright image,,,
+June 2023,2,18,18(c),3,3,Knowledge,T5,76,,,,ray diagram for diverging lens,,,
+June 2023,2,18,18(d),2,2,Calculation,T5,78,,,,focal lengths of two lenses in a telescope,Y,Detail,Could be 81 (magnification) or 75.
+June 2023,2,18,18(e),5,5,Calculation,T12,180,,,,mass of Jupiter from a moon orbit,Y,Detail,Could be 177 (field of a point mass).

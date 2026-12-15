@@ -1,0 +1,42 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,1,1,1,1,1,Knowledge,T8,130,,,,neutron and proton counts from nuclide notation,,,
+June 2023,1,2,2,1,1,Knowledge,T8,140,,,,classify a quark pair as meson or baryon,,,
+June 2023,1,3,3,1,1,Knowledge,T7,120,,,,"time for charge to halve, from decay equation",Y,Detail,Algebra only so Knowledge; 118 curves was the alternative
+June 2023,1,4,4,1,1,Knowledge,T8,139,,,,relativistic effects on mass and lifetime of muons,,,
+June 2023,1,5,5,1,1,Knowledge,T6,106,,,,why circling car leaves track when friction too small,,,
+June 2023,1,6,6,1,1,Calculation,T2,30,,,,efficiency from power input and loss,,,
+June 2023,1,7,7,1,1,Knowledge,T6,97,,,,airbag effect on impulse quantities,,,
+June 2023,1,8,8,1,1,Knowledge,T8,131,,,,speed and potential energy at closest approach in scattering,Y,Home,Alpha scattering is statement 131 (T8); alternative was T7 114 or T2 28 for energy exchange
+June 2023,1,9,9,1,1,Knowledge,T8,131,,,,conclusion from a single deflected alpha particle,,,
+June 2023,1,10,10,1,1,Knowledge,T2,11,,,,velocity graph from an acceleration graph,Y,Detail,Statement 10 motion graphs was the alternative
+June 2023,1,11,11(a),4,4,Knowledge,T7,127,,,,induced emf and eddy current in a pan from changing flux,Y,Detail,Statement 125 (changing current in a linked coil) was the alternative
+June 2023,1,11,11(b),2,2,Knowledge,T7,127,,,,why higher frequency increases induced emf,,,
+June 2023,1,12,12(a),1,1,Knowledge,T2,12,,,,meaning of a vector quantity,,,
+June 2023,1,12,12(b),2,2,Knowledge,T3,41,,,,drift velocity when area shrinks at constant current,,,
+June 2023,1,12,12(c),4,4,Knowledge,T1,1,,,,show units match on both sides of resistivity relation,,,
+June 2023,1,13,13(a),6,5,Calculation,T3,44,,,,LDR potential divider threshold calculation and conclusion,Y,Detail,Split by type: reasoning point is Knowledge; statement 43 plain divider was the alternative
+June 2023,1,13,13(a),6,1,Knowledge,T3,44,,,,LDR resistance falls so p.d. rises,Y,Detail,"Counted as Knowledge, could stay with the calculation"
+June 2023,1,13,13(b),2,2,Knowledge,T3,48,,,,LDR resistance falls with light via free electrons,,,
+June 2023,1,14,14(a)(i),4,4,Calculation,T2,23,,,,moments about rod end to find force,,,
+June 2023,1,14,14(a)(ii),2,2,Knowledge,T2,16,,,,complete free-body diagram of rod,,,
+June 2023,1,14,14(b),3,3,Calculation,T7,111,,,,test whether field data follow inverse square law,,,
+June 2023,1,15,15(a)(i),1,1,Knowledge,T8,135,,,,neutral parent shown by absence of a track,,,
+June 2023,1,15,15(a)(ii),2,2,Knowledge,T8,135,,,,pion charge from charge conservation and track curvature,,,
+June 2023,1,15,15(a)(iii),1,1,Knowledge,T8,143,,,,write the decay equation,,,
+June 2023,1,15,15(a)(iv),1,1,Knowledge,T8,142,,,,baryon number conserved in the decay,,,
+June 2023,1,15,15(a)(v),3,3,Knowledge,T8,134,,,,compare momenta from path radii,Y,Detail,Statement 135 conservation of momentum was the alternative
+June 2023,1,15,15(b)(i),3,3,Calculation,T8,138,,,,convert MeV/c2 mass to kilograms,,,
+June 2023,1,15,15(b)(ii),3,3,Knowledge,T8,137,,,,missing mass becomes kinetic energy of products,Y,Detail,Statement 138 was the alternative
+June 2023,1,16,16(a),6,5,Knowledge,T7,123,,,,motor effect and split ring giving continuous rotation,,,
+June 2023,1,16,16(a),6,1,Knowledge,T2,23,,,,moment of force turns the coil,Y,Home,One point is about moment producing rotation; alternative was keeping it in 123
+June 2023,1,16,16(b),3,3,Calculation,T2,28,,,,work against resistive forces from motor energy and kinetic energy,,,
+June 2023,1,16,16(c),3,3,Knowledge,T3,45,,,,why higher internal resistance is a drawback,,,
+June 2023,1,17,17(a),5,5,Calculation,T2,15,,,,projectile height at fielder distance,,,
+June 2023,1,17,17(b)(i),1,1,Calculation,T2,21,,,,momentum of the ball from mass and speed,,,
+June 2023,1,17,17(b)(ii),5,5,Calculation,T6,99,,,,scale vector diagram for momentum after the hit,,,
+June 2023,1,18,18(a)(i),1,1,Calculation,T7,129,,,,r.m.s. p.d. from peak value,,,
+June 2023,1,18,18(a)(ii),3,3,Knowledge,T7,128,,,,why sine formula matches the graph period and peak,,,
+June 2023,1,18,18(b)(i),2,2,Knowledge,T7,116,,,,how spreadsheet charge cell is obtained,,,
+June 2023,1,18,18(b)(ii),1,1,Knowledge,T3,31,,,,formula for current cell from charge change,Y,Home,Current as rate of charge flow is 31 (T3); alternative was T7 116 or 118
+June 2023,1,18,18(b)(iii),2,2,Calculation,T7,117,,,,maximum energy stored on the capacitor,,,
+June 2023,1,18,18(c),4,4,Calculation,T3,37,,,,whether capacitor dissipates power over a cycle,Y,Home,Power from I and V is 37 (T3); alternative was T7 117 energy in a capacitor

@@ -1,0 +1,42 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,3,1,1(a),4,4,Calculation,T5,84,,,,grating spacing check from angle and distances,,,
+June 2023,3,1,1(b),3,3,Knowledge,T1,4,,,,resolution versus precision versus accuracy of a rule,,,
+June 2023,3,2,2(a),4,4,Calculation,T3,45,,,,terminal p.d. of battery with internal resistance,,,
+June 2023,3,2,2(b),3,3,Knowledge,T3,45,,,,lost volts and bulb brightness when switch closes,Y,Detail,Could be 36 (parallel resistance) but the argument runs through terminal p.d.
+June 2023,3,3,3(a),2,2,Practical,PS,,T3,,CP13,faulty ammeter connection and range in heater circuit,Y,Detail,Electrical circuit fault; context could be 144 instead of T3
+June 2023,3,3,3(b)(i),3,3,Knowledge,T9,144,,,,sketch of balance reading falling linearly with time,Y,Detail,"Sketch of known shape is Knowledge by rule; Maths (axes, line) was the alternative"
+June 2023,3,3,3(b)(ii),3,3,Calculation,T9,144,,,,latent heat from electrical energy and mass change,,,
+June 2023,3,3,3(b)(iii),2,2,Practical,PS,,144,,CP13,energy lost to surroundings makes L too large,Y,Home,Source of error in a core practical filed PS; alternative T9 144 (heat loss physics) or T1 4 (systematic error)
+June 2023,3,4,4,6,6,Knowledge,T8,131,,,,alpha scattering evidence for nuclear model (all six points),,,
+June 2023,3,5,5(a)(i),1,1,Practical,PS,,54,,CP5,benefit of a reference wire in Young modulus set-up,,,
+June 2023,3,5,5(a)(ii),1,1,Practical,PS,,54,,CP5,why reference wire carries a load,,,
+June 2023,3,5,5(b),3,3,Practical,PS,,54,,CP5,"why test wire is long and thin, to cut percentage uncertainty",Y,Home,Filed as experimental design; alternatives T1 4 (percentage uncertainty) or T4 54 (stress and extension)
+June 2023,3,5,5(c),5,1,Maths,T4,54,,,,gradient taken from force-extension graph,Y,Detail,Gradient mark could be read as part of the calculation (Calculation)
+June 2023,3,5,5(c),5,4,Calculation,T4,54,,,,"area, stress-strain substitution and Young modulus value",,,
+June 2023,3,6,6(a),4,4,Practical,PS,,183,,,"improving timing of oscillation period (multiple timings, marker)",,,
+June 2023,3,6,6(b),5,5,Calculation,T13,182,,,,maximum velocity from trace period and amplitude,,,
+June 2023,3,6,6(c)(i),4,4,Knowledge,T13,186,,,,resonance curve explained by natural frequency,Y,Detail,Could be 190 (amplitude near natural frequency)
+June 2023,3,6,6(c)(ii),2,2,Calculation,T13,183,,,,spring constant from mass-spring period,,,
+June 2023,3,7,7(a),6,1,Knowledge,T3,31,,,,electric current as electron movement,Y,Home,Point on current as moving electrons; alternative T5 96 like the rest of the part
+June 2023,3,7,7(a),6,5,Knowledge,T5,96,,,,"collisions excite atoms, de-excitation emits photons",Y,Detail,Collision and energy transfer points assigned to 96 with the excitation points
+June 2023,3,7,7(b),4,4,Calculation,T5,93,,,,work function from photon energy and electron kinetic energy,,,
+June 2023,3,8,8(a),5,3,Calculation,T7,120,,,,capacitance from discharge graph reading and exponential equation,Y,Home,Range-check marks split to T1 4 by rule 2; alternative is whole calculation in 120
+June 2023,3,8,8(a),5,2,Calculation,T1,4,,,,compare value with tolerance range and conclude,Y,Home,Rule 2 (agreement within uncertainty) used; alternative T7 120 by rule 3.1
+June 2023,3,8,8(b),3,3,Practical,PS,,118,,CP11,assessing data logger use for discharge readings,Y,Home,Method improvement filed PS; alternative T1 4 (accuracy)
+June 2023,3,9,9(a)(i),1,1,Knowledge,T7,113,,,,plate polarity to hold positive drop at rest,,,
+June 2023,3,9,9(a)(ii),6,6,Calculation,T7,113,,,,charge on drop from field balance and electron multiple,Y,Detail,Could be 109 (field strength); mass part uses density 49
+June 2023,3,9,9(b)(i),2,2,Knowledge,T4,51,,,,waiting for terminal velocity as forces balance,Y,Home,Alternative T2 17 (resultant force and acceleration)
+June 2023,3,9,9(b)(ii),3,3,Calculation,T4,51,,,,terminal velocity from scale positions and time,Y,Home,Alternative T2 9 (speed from displacement and time)
+June 2023,3,9,9(c),3,3,Knowledge,T7,113,,,,"bar chart evidence for quantised charge, partial support",Y,Home,No statement covers charge quantisation; alternative T1 4 (judging data against experimental variation)
+June 2023,3,10,10(a)(i),2,2,Calculation,T13,183,,,,pendulum length from period,,,
+June 2023,3,10,10(a)(ii),3,3,Knowledge,T13,188,,,,damping dissipates energy so amplitude falls,Y,Detail,Could be 190 or 191
+June 2023,3,10,10(b)(i),2,2,Knowledge,T13,190,,,,taking logs of exponential decay gives a linear graph,Y,Detail,No statement names logarithmic linearisation here; 188 also possible
+June 2023,3,10,10(b)(ii),5,5,Maths,T13,190,,,,"processed ln data, axes, scale, plotting and best-fit line",,,
+June 2023,3,10,10(b)(iii),4,1,Maths,T13,190,,,,gradient from large triangle on plotted line,Y,Detail,Could be Calculation
+June 2023,3,10,10(b)(iii),4,3,Calculation,T13,190,,,,initial amplitude from intercept and k from gradient,,,
+June 2023,3,11,11(a),3,2,Knowledge,T1,4,,,,rule resolution and percentage uncertainty too large,Y,Home,"Max 3 of 4 points shared by largest remainder, which put one mark on PS"
+June 2023,3,11,11(a),3,1,Practical,PS,,49,,,choose vernier calipers or micrometer instead,Y,Home,Sharing of 3 from 4 points gave PS one mark; alternative T1 4
+June 2023,3,11,11(b),3,3,Practical,PS,,49,,,stack washers to lower percentage uncertainty in thickness,,,
+June 2023,3,11,11(c)(i),4,4,Calculation,T1,4,,,,percentage uncertainty in washer area,,,
+June 2023,3,11,11(c)(ii),6,3,Calculation,T4,49,,,,"mean thickness, volume and density of washer",,,
+June 2023,3,11,11(c)(ii),6,3,Calculation,T1,4,,,,"uncertainty in t and density, range and metal conclusion",Y,Home,Rule 2 uncertainty marks split off; alternative whole calculation in T4 49

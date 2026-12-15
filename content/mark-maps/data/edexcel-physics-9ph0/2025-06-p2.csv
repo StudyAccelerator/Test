@@ -1,0 +1,39 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,2,1,1,1,1,Knowledge,T1,1,,,,base units of stress,,,
+June 2025,2,2,2,1,1,Knowledge,T5,95,,,,evidence for particle nature of light,,,
+June 2025,2,3,3,1,1,Knowledge,T5,73,,,,what happens beyond the critical angle,Y,Detail,Could be 72 (critical angle); the question is about total internal reflection.
+June 2025,2,4,4,1,1,Knowledge,T10,163,,,,which universe model ends in contraction,,,
+June 2025,2,5,5,1,1,Knowledge,T10,156,,,,intensity and distance for identical stars,,,
+June 2025,2,6,6,1,1,Knowledge,T13,188,,,,kinetic and potential energy in oscillation,,,
+June 2025,2,7,7,1,1,Knowledge,T4,51,,,,viscosity and terminal velocity with temperature,,,
+June 2025,2,8,8,1,1,Knowledge,T11,173,,,,graph of daughter atoms growing as parent decays,Y,Detail,Could be 172 (random nature of decay); chose the decay-curve statement.
+June 2025,2,9,9,1,1,Knowledge,T5,82,,,,crossed polarising filters and minimum intensity,,,
+June 2025,2,10,10,1,1,Knowledge,T5,66,,,,phase relationship from two wave graphs,Y,Detail,Could be 63 (graphs of waves).
+June 2025,2,11,11,3,3,Calculation,T10,161,,,,velocity of galaxy from shifted wavelength,Y,Detail,Could be 162 (redshift); direction mark kept inside the one calculation.
+June 2025,2,12,12,4,4,Calculation,T5,71,,,,"refractive index ratio from refraction angles, evaluate",,,
+June 2025,2,13,13,5,1,Knowledge,T5,93,,,,meaning of work function and threshold,Y,Detail,Could be 92 (photoelectric emission).
+June 2025,2,13,13,5,4,Calculation,T5,93,,,,threshold frequency or energy versus two radiations,Y,Detail,Could be 91 or 94 for the photon energy and eV steps; kept with threshold comparison.
+June 2025,2,14,14,6,6,Knowledge,T9,149,,,,gas pressure rise on compression via molecular collisions,Y,Detail,"Could be 150 (ideal gas equation, constant temperature); the reasoning is kinetic theory."
+June 2025,2,15,15(a),4,4,Calculation,T5,91,,,,wavelength of a gamma photon from its energy,Y,Detail,Could be 94 (electronvolt) or 60 (wave equation); quantity found comes from photon energy.
+June 2025,2,15,15(b),1,1,Knowledge,T10,161,,,,why recession speed barely shifts the wavelength,,,
+June 2025,2,16,16(a),1,1,Knowledge,T5,79,,,,type of image formed by corrective lens,,,
+June 2025,2,16,16(b),3,3,Calculation,T5,77,,,,lens power from near point distances,Y,Detail,Could be 80 (lens equation); the quantity found is power.
+June 2025,2,16,16(c),3,3,Knowledge,T5,76,,,,ray diagram for a diverging lens,,,
+June 2025,2,17,17(a)(i),3,3,Calculation,T4,49,,,,mass of asteroid from volume and density,,,
+June 2025,2,17,17(a)(ii),2,2,Calculation,T12,176,,,,gravitational force between two masses,,,
+June 2025,2,17,17(b),4,4,Calculation,T12,180,,,,mass of the Sun from orbital period,Y,Home,"Centripetal force step is T6 statement 107; kept whole under orbits, since one calculation."
+June 2025,2,18,18(a),2,2,Knowledge,T11,170,,,,completing a beta minus decay equation,Y,Home,Could be T8 statement 143 (particle equations with the antineutrino).
+June 2025,2,18,18(b)(i),3,3,Calculation,T11,173,,,,number of atoms from activity and half-life,,,
+June 2025,2,18,18(b)(ii),2,2,Calculation,T11,173,,,,time for ten percent of atoms to decay,,,
+June 2025,2,19,19(a),2,2,Calculation,T4,49,,,,mass of cuboid from density,,,
+June 2025,2,19,19(b)(i),6,6,Calculation,T9,144,,,,heat needed to melt part of sculpture versus solar input,Y,Home,Intensity step is T5 statement 70 and power-time step is T2 statement 29; kept whole under heating.
+June 2025,2,19,19(b)(ii),2,2,Knowledge,T9,144,,,,why the melting analysis may be unrealistic,Y,Home,Could be T1 statement 4 (limits of a model) or T5 statement 70 (reflected radiation).
+June 2025,2,20,20(a),5,5,Calculation,T4,54,,,,stress at base of supporting columns,,,
+June 2025,2,20,20(b)(i),3,3,Calculation,T13,182,,,,maximum speed of an oscillating tower,,,
+June 2025,2,20,20(b)(ii),3,2,Knowledge,T13,190,,,,"tower response with and without linking, damping",Y,Detail,Points shared by largest remainder: 3 points on 190 and 1 on 186; the leftover mark went to 186.
+June 2025,2,20,20(b)(ii),3,1,Knowledge,T13,186,,,,resonance of towers at natural frequency,Y,Detail,See other row: mark shared by remainder rule.
+June 2025,2,21,21(a),1,1,Knowledge,T9,148,,,,meaning of absolute zero,,,
+June 2025,2,21,21(b),4,2,Knowledge,T9,154,,,,higher radiated power at higher temperature,Y,Detail,Could be 153 (interpreting radiation curves) for the whole part.
+June 2025,2,21,21(b),4,2,Knowledge,T9,155,,,,peak shifts to shorter wavelength at higher temperature,Y,Detail,Could be 153 (interpreting radiation curves).
+June 2025,2,21,21(c),3,3,Calculation,T9,155,,,,testing Wien constant across three stars,,,
+June 2025,2,21,21(d),5,5,Calculation,T9,154,,,,radius of star from luminosity and temperature,Y,Home,Graph reading and luminosity comparison are T10 statements 159 and 156; one calculation kept under Stefan-Boltzmann.

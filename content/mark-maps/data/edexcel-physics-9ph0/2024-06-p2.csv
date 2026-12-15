@@ -1,0 +1,39 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,2,1,1,1,1,Knowledge,T10,160,,,,Sun path across HR diagram through life,,,
+June 2024,2,2,2,1,1,Knowledge,T12,180,,,,orbital speed independent of satellite mass,,,
+June 2024,2,3,3,1,1,Calculation,T11,170,,,,count alpha and beta emissions in decay chain,,,
+June 2024,2,4,4,1,1,Knowledge,T5,86,,,,electron diffraction angle and accelerating voltage,Y,Detail,De Broglie wavelength 87 also fits; same topic
+June 2024,2,5,5,1,1,Knowledge,T12,179,,,,compare gravitational and electric field dependence on distance,,,
+June 2024,2,6,6,1,1,Knowledge,T11,166,,,,energy release in fission and fusion on binding energy curve,,,
+June 2024,2,7,7,1,1,Knowledge,T5,71,,,,ordering light speeds from ray bending,,,
+June 2024,2,8,8,1,1,Knowledge,T4,58,,,,elastic strain energy of spring from weight,Y,Detail,Options need substituting numbers so Calculation possible; no value worked out so Knowledge
+June 2024,2,9,9,1,1,Knowledge,T13,185,,,,SHM velocity graph from acceleration graph,Y,Detail,Displacement-time graphs 184 also arguable
+June 2024,2,10,10,1,1,Knowledge,T4,54,,,,"extension scaling with force, length and diameter",Y,Detail,Hooke law 53 also fits; proportional reasoning so Knowledge
+June 2024,2,11,11,2,2,Calculation,T5,84,,,,wavelength from grating angle and spacing,,,
+June 2024,2,12,12(a)(i),1,1,Knowledge,T5,93,,,,define threshold frequency,,,
+June 2024,2,12,12(a)(ii),2,2,Knowledge,T5,95,,,,why threshold frequency contradicts wave theory,Y,Detail,Photoelectric emission 92 also fits
+June 2024,2,12,12(b),1,1,Knowledge,T5,90,,,,define a photon,,,
+June 2024,2,13,13,4,4,Calculation,T9,154,,,,luminosity via Wien then Stefan-Boltzmann,Y,Home,Luminosity quantity could sit in T10 statement 156; the equation used is 154 so T9 chosen
+June 2024,2,14,14(a),3,3,Calculation,T5,78,,,,combined power of two lenses,,,
+June 2024,2,14,14(b),2,2,Calculation,T5,80,,,,image distance from lens equation,,,
+June 2024,2,14,14(c),3,3,Calculation,T5,81,,,,image height from magnification,,,
+June 2024,2,14,14(d),1,1,Knowledge,T5,79,,,,virtual and upright image properties,,,
+June 2024,2,15,15(a),5,5,Knowledge,T5,67,,,,stationary wave formation on vibrated string,Y,Home,Alternative route in scheme uses resonance (T13 186) for two marks; T5 chosen as main route
+June 2024,2,15,15(b),5,5,Calculation,T5,68,,,,wave speed on string then frequency from loops,,,
+June 2024,2,16,16(a),4,4,Calculation,T13,183,,,,astronaut mass from oscillation period and spring,,,
+June 2024,2,16,16(b)(i),4,4,Calculation,T13,182,,,,maximum acceleration from amplitude and frequency,,,
+June 2024,2,16,16(b)(ii),2,2,Calculation,T13,182,,,,speed at given time in SHM,,,
+June 2024,2,17,17(a),6,6,Calculation,T9,150,,,,balloon lift using gas law and densities,Y,Home,Upthrust (T4 50) is given not calculated; gas law drives the work
+June 2024,2,17,17(b)(i),1,1,Knowledge,T9,149,,,,one kinetic theory assumption,,,
+June 2024,2,17,17(b)(ii),2,2,Knowledge,T9,152,,,,derive mean molecular kinetic energy from gas equations,,,
+June 2024,2,17,17(b)(iii),3,3,Calculation,T9,152,,,,rms speed from molecular kinetic energy,Y,Detail,Kinetic theory equation 149 also fits
+June 2024,2,18,18(a),6,5,Knowledge,T5,96,,,,absorption lines from discrete levels (five points),,,
+June 2024,2,18,18(a),6,1,Knowledge,T5,91,,,,photon energy proportional to frequency point,Y,Detail,Could be filed with 96 as part of one explanation
+June 2024,2,18,18(b),4,4,Calculation,T5,96,,,,identify energy level transition from wavelength,Y,Detail,Electronvolt 94 or photon energy 91 also used
+June 2024,2,18,18(c)(i),3,3,Knowledge,T10,161,,,,assess Doppler shift for star motion,Y,Detail,Redshift 162 also fits
+June 2024,2,18,18(c)(ii),2,2,Calculation,T10,162,,,,shifted wavelength from recession speed,,,
+June 2024,2,19,19(a)(i),2,2,Knowledge,T11,172,,,,meaning of spontaneous and random decay,,,
+June 2024,2,19,19(a)(ii),2,2,Knowledge,T11,172,,,,why decay constant measurable despite randomness,Y,Detail,Half-life and decay equations 173 also fits
+June 2024,2,19,19(b),4,4,Practical,PS,,T11,,,method to find beta share with GM tube,Y,Home,Absorption properties of radiations (T11 169) as Knowledge is the alternative; filed as method steps
+June 2024,2,19,19(c)(i),3,3,Calculation,T11,173,,,,remaining activity fraction after decades,,,
+June 2024,2,19,19(c)(ii),3,3,Knowledge,T11,173,,,,judge claim using decay chain and half-lives,Y,Detail,Nuclear equations 170 also arguable
