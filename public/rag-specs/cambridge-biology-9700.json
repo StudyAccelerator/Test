@@ -1,0 +1,216 @@
+{
+ "id": "cambridge-biology-9700",
+ "subject": "Biology",
+ "board": "Cambridge International",
+ "code": "9700",
+ "title": "Cambridge International AS and A Level Biology (9700), 2025 to 2027",
+ "source": "https://www.cambridgeinternational.org/Images/664560-2025-2027-syllabus.pdf",
+ "modules": [
+  {
+   "name": "1 Cell structure",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "1.1 The microscope in cell studies",
+    "1.2 Cells as the basic units of living organisms"
+   ]
+  },
+  {
+   "name": "2 Biological molecules",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "2.1 Testing for biological molecules",
+    "2.2 Carbohydrates and lipids",
+    "2.3 Proteins",
+    "2.4 Water"
+   ]
+  },
+  {
+   "name": "3 Enzymes",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "3.1 Mode of action of enzymes",
+    "3.2 Factors that affect enzyme action"
+   ]
+  },
+  {
+   "name": "4 Cell membranes and transport",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "4.1 Fluid mosaic membranes",
+    "4.2 Movement into and out of cells"
+   ]
+  },
+  {
+   "name": "5 The mitotic cell cycle",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "5.1 Replication and division of nuclei and cells",
+    "5.2 Chromosome behaviour in mitosis"
+   ]
+  },
+  {
+   "name": "6 Nucleic acids and protein synthesis",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "6.1 Structure of nucleic acids and replication of DNA",
+    "6.2 Protein synthesis"
+   ]
+  },
+  {
+   "name": "7 Transport in plants",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "7.1 Structure of transport tissues",
+    "7.2 Transport mechanisms"
+   ]
+  },
+  {
+   "name": "8 Transport in mammals",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "8.1 The circulatory system",
+    "8.2 Transport of oxygen and carbon dioxide",
+    "8.3 The heart"
+   ]
+  },
+  {
+   "name": "9 Gas exchange",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "9.1 The gas exchange system"
+   ]
+  },
+  {
+   "name": "10 Infectious diseases",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "10.1 Infectious diseases",
+    "10.2 Antibiotics"
+   ]
+  },
+  {
+   "name": "11 Immunity",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "11.1 The immune system",
+    "11.2 Antibodies and vaccination"
+   ]
+  },
+  {
+   "name": "12 Energy and respiration",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "12.1 Energy",
+    "12.2 Respiration"
+   ]
+  },
+  {
+   "name": "13 Photosynthesis",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "13.1 Photosynthesis as an energy transfer process",
+    "13.2 Investigation of limiting factors"
+   ]
+  },
+  {
+   "name": "14 Homeostasis",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "14.1 Homeostasis in mammals",
+    "14.2 Homeostasis in plants"
+   ]
+  },
+  {
+   "name": "15 Control and coordination",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "15.1 Control and coordination in mammals",
+    "15.2 Control and coordination in plants"
+   ]
+  },
+  {
+   "name": "16 Inheritance",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "16.1 Passage of information from parents to offspring",
+    "16.2 The roles of genes in determining the phenotype",
+    "16.3 Gene control"
+   ]
+  },
+  {
+   "name": "17 Selection and evolution",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "17.1 Variation",
+    "17.2 Natural and artificial selection",
+    "17.3 Evolution"
+   ]
+  },
+  {
+   "name": "18 Classification, biodiversity and conservation",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "18.1 Classification",
+    "18.2 Biodiversity",
+    "18.3 Conservation"
+   ]
+  },
+  {
+   "name": "19 Genetic technology",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "19.1 Principles of genetic technology",
+    "19.2 Genetic technology applied to medicine",
+    "19.3 Genetically modified organisms in agriculture"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (practical assessment, Papers 3 and 5)"
+   ]
+  }
+ ]
+}

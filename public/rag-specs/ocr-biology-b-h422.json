@@ -1,0 +1,86 @@
+{
+ "id": "ocr-biology-b-h422",
+ "subject": "Biology",
+ "board": "OCR",
+ "code": "H422",
+ "title": "OCR A-level Biology B Advancing Biology (H422)",
+ "variant": "B (Advancing Biology)",
+ "source": "https://www.ocr.org.uk/Images/171714-specification-accredited-a-level-biology-b-advancing-biology-h422.pdf",
+ "modules": [
+  {
+   "name": "Module 2: Cells, chemicals, transport, gas exchange",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "2.1.1 Cells and microscopy",
+    "2.1.2 Water and its importance in plants and animals",
+    "2.1.3 Proteins and enzymes",
+    "2.1.4 Nucleic acids",
+    "2.2.1 The heart and monitoring heart function",
+    "2.2.2 Transport systems in mammals",
+    "2.2.3 Gas exchange in mammals and plants",
+    "2.2.4 Transport systems in plants"
+   ]
+  },
+  {
+   "name": "Module 3: Cell division, development, disease control",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "3.1.1 The developing cell: cell division and cell differentiation",
+    "3.1.2 The developing individual: meiosis, growth and development",
+    "3.1.3 The development of species: evolution and classification",
+    "3.2.1 Pathogenic microorganisms",
+    "3.2.2 The immune system",
+    "3.2.3 Controlling communicable diseases",
+    "3.3.1 The cellular basis of cancer and treatment",
+    "3.3.2 Respiratory diseases and treatment"
+   ]
+  },
+  {
+   "name": "Module 4: Energy, reproduction and populations",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "4.1.1 Cellular respiration",
+    "4.1.2 Metabolism and exercise",
+    "4.2.1 Fertility and assisted reproduction",
+    "4.2.2 The effects of ageing on the reproductive system",
+    "4.3.1 Photosynthesis, food production and management of the environment",
+    "4.3.2 The impact of population increase",
+    "4.4.1 Plant reproduction (from flowers to food)"
+   ]
+  },
+  {
+   "name": "Module 5: Genetics, control and homeostasis",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "5.1.1 Patterns of inheritance",
+    "5.1.2 Population genetics and epigenetics",
+    "5.1.3 Gene technologies",
+    "5.2.1 The nervous system and the identification and consequences of damage",
+    "5.2.2 Monitoring visual function",
+    "5.2.3 The effect of ageing on the nervous system",
+    "5.3.1 The principles and importance of homeostasis",
+    "5.3.2 Hormonal control of blood glucose and diabetes",
+    "5.3.3 Kidney functions and malfunctions"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Planning, implementing, analysis and evaluation (Module 1.1)",
+    "Practical techniques (practical endorsement / PAGs, Module 1.2)"
+   ]
+  }
+ ]
+}

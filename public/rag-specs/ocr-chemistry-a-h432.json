@@ -1,0 +1,100 @@
+{
+ "id": "ocr-chemistry-a-h432",
+ "subject": "Chemistry",
+ "board": "OCR",
+ "code": "H432",
+ "title": "OCR A-level Chemistry A (H432)",
+ "variant": "A",
+ "source": "https://www.ocr.org.uk/Images/171720-specification-accredited-a-level-gce-chemistry-a-h432.pdf",
+ "modules": [
+  {
+   "name": "Module 2: Foundations in chemistry",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Atomic structure and isotopes",
+    "Compounds, formulae and equations",
+    "Amount of substance (the mole, gas volumes, concentration, yields)",
+    "Acids (neutralisation, titration)",
+    "Redox (oxidation numbers, half-equations)",
+    "Electron structure (shells, orbitals, ionisation energy)",
+    "Bonding and structure (ionic, covalent, metallic, shapes, polarity, intermolecular forces)"
+   ]
+  },
+  {
+   "name": "Module 3: Periodic table and energy",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Periodicity (Period 3 trends, ionisation energy, structure)",
+    "Group 2",
+    "The halogens",
+    "Qualitative analysis (tests for ions)",
+    "Enthalpy changes (calorimetry, Hess's law, bond enthalpies)",
+    "Reaction rates (collision theory, catalysts, Boltzmann distribution)",
+    "Chemical equilibrium (Le Chatelier, Kc)"
+   ]
+  },
+  {
+   "name": "Module 4: Core organic chemistry",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Basic concepts of organic chemistry (nomenclature, isomerism, mechanisms)",
+    "Alkanes",
+    "Alkenes (addition reactions, polymers, stereoisomerism)",
+    "Alcohols",
+    "Haloalkanes",
+    "Organic synthesis (functional group conversions, reflux, distillation)",
+    "Analytical techniques (IR spectroscopy, mass spectrometry)"
+   ]
+  },
+  {
+   "name": "Module 5: Physical chemistry and transition elements",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "How fast? (rate equations, orders, rate-determining step, Arrhenius)",
+    "How far? (Kc, Kp, equilibrium calculations)",
+    "Acids, bases and buffers (pH, Ka, titration curves, buffers)",
+    "Lattice enthalpy (Born-Haber cycles)",
+    "Enthalpy and entropy (free energy)",
+    "Redox and electrode potentials (cells, fuel cells)",
+    "Transition elements (complexes, ligands, colour, catalysis)",
+    "Qualitative analysis of transition metal and other ions"
+   ]
+  },
+  {
+   "name": "Module 6: Organic chemistry and analysis",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Aromatic compounds (benzene, electrophilic substitution, phenols)",
+    "Carbonyl compounds (aldehydes and ketones)",
+    "Carboxylic acids and esters (including acyl chlorides)",
+    "Amines",
+    "Amino acids, amides and chirality",
+    "Polyesters and polyamides",
+    "Carbon-carbon bond formation (nitriles, Friedel-Crafts)",
+    "Organic synthesis (multi-step routes)",
+    "Chromatography and qualitative analysis (TLC, GC, tests)",
+    "Spectroscopy (NMR, IR and mass spectrometry)"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (practical endorsement / PAGs)"
+   ]
+  }
+ ]
+}

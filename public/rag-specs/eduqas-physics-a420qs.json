@@ -1,0 +1,159 @@
+{
+ "id": "eduqas-physics-a420qs",
+ "subject": "Physics",
+ "board": "Eduqas",
+ "code": "A420QS",
+ "title": "Eduqas A-level Physics (A420QS)",
+ "source": "https://www.eduqas.co.uk/media/1gjjlldz/eduqas-a-level-physics-spec-from-2015-e-2310.pdf",
+ "modules": [
+  {
+   "name": "Component 1: Newtonian Physics",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Basic physics: SI base units and homogeneity",
+    "Basic physics: scalars, vectors and resolving vectors",
+    "Basic physics: density, moments, centre of gravity and equilibrium",
+    "Kinematics: displacement, velocity, acceleration and motion graphs",
+    "Kinematics: equations of uniform acceleration and free fall",
+    "Kinematics: projectile motion",
+    "Dynamics: forces, free body diagrams and Newton's laws",
+    "Dynamics: momentum, impulse and conservation of momentum",
+    "Energy concepts: work, conservation of energy and power",
+    "Energy concepts: dissipative forces and efficiency",
+    "Circular motion (radians, angular velocity, centripetal force)",
+    "Vibrations: simple harmonic motion and its equations",
+    "Vibrations: SHM graphs, mass-spring and pendulum periods, energy interchange",
+    "Vibrations: damping, forced oscillations and resonance",
+    "Kinetic theory: ideal gas equation, moles and Avogadro constant",
+    "Kinetic theory: assumptions and pressure of a gas",
+    "Thermal physics: internal energy, absolute zero and thermal equilibrium",
+    "Thermal physics: first law of thermodynamics and p-V graphs",
+    "Thermal physics: specific heat capacity and latent heat"
+   ]
+  },
+  {
+   "name": "Component 2: Electricity and the Universe",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Conduction of electricity: charge, current and drift velocity (I = nAve)",
+    "Resistance: potential difference, I-V graphs and Ohm's law",
+    "Resistance: power, resistivity and temperature effects",
+    "Resistance: superconductivity and its uses",
+    "D.C. circuits: Kirchhoff's laws and resistors in series and parallel",
+    "D.C. circuits: potential dividers (LDRs, thermistors)",
+    "D.C. circuits: emf and internal resistance",
+    "Capacitance: parallel plate capacitors, dielectrics and energy stored",
+    "Capacitance: capacitors in series and parallel",
+    "Capacitance: charging and discharging through a resistor",
+    "Solids under stress: Hooke's law, stress, strain and the Young modulus",
+    "Solids under stress: force-extension graphs (metal, brittle, rubber), solid types",
+    "Electrostatic and gravitational fields: field strength, potential and field lines",
+    "Electrostatic and gravitational fields: equipotentials, net fields and potential energy",
+    "Using radiation to investigate stars (spectra, black bodies, Wien and Stefan laws)",
+    "Using radiation to investigate stars: multiwavelength astronomy",
+    "Orbits and the wider universe: Kepler's laws and Newton's law of gravitation",
+    "Orbits and the wider universe: dark matter and the centre of mass",
+    "Orbits and the wider universe: Doppler effect, Hubble constant and age of the universe",
+    "Orbits and the wider universe: critical density and fate of the universe"
+   ]
+  },
+  {
+   "name": "Component 3: Light, Nuclei and Options",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The nature of waves: progressive waves, polarisation and wave equation",
+    "Wave properties: diffraction and two-source interference (Young's experiment)",
+    "Wave properties: diffraction gratings and coherence",
+    "Wave properties: stationary waves and superposition",
+    "Refraction of light: refractive index and Snell's law",
+    "Refraction of light: total internal reflection and optical fibres",
+    "Photons: the photoelectric effect and Einstein's equation",
+    "Photons: line spectra and atomic energy levels",
+    "Photons: electron diffraction, wave-particle duality and radiation pressure",
+    "Lasers: stimulated emission and population inversion",
+    "Lasers: structure and uses of lasers",
+    "Nuclear decay: alpha, beta and gamma radiation and background",
+    "Nuclear decay: half-life, activity and the exponential decay law",
+    "Particles and nuclear structure: Rutherford scattering and nuclear size",
+    "Particles and nuclear structure: quarks, leptons and antiparticles",
+    "Particles and nuclear structure: fundamental forces and conservation laws",
+    "Nuclear energy: mass-energy and binding energy per nucleon",
+    "Nuclear energy: fission and fusion",
+    "Magnetic fields: forces on conductors and moving charges, Hall voltage",
+    "Magnetic fields: fields of wires and solenoids, charged particles in fields",
+    "Electromagnetic induction: magnetic flux and Faraday and Lenz laws",
+    "Electromagnetic induction: induced emf and rotating coils (transformers)"
+   ]
+  },
+  {
+   "name": "Option A: Alternating Currents",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option (your school chooses one)",
+   "topics": [
+    "Rotating coil and induced emf",
+    "Frequency, peak and rms values and power",
+    "Inductors and capacitors in a.c. circuits (reactance)",
+    "RCL circuits, phase angle and impedance",
+    "Resonance and Q factor"
+   ]
+  },
+  {
+   "name": "Option B: Medical Physics",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option (your school chooses one)",
+   "topics": [
+    "X-rays: production, properties and attenuation",
+    "X-ray imaging and CT scanning",
+    "Ultrasound and acoustic impedance",
+    "Doppler ultrasound",
+    "Magnetic resonance imaging",
+    "Comparing imaging techniques",
+    "Effects of radiation on living matter and dose",
+    "Radionuclide imaging (tracers, gamma camera, PET)"
+   ]
+  },
+  {
+   "name": "Option C: The Physics of Sports",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option (your school chooses one)",
+   "topics": [
+    "Stability, centre of gravity and moments",
+    "Impulse, momentum and coefficient of restitution",
+    "Moment of inertia and torque",
+    "Angular momentum and rotational kinetic energy",
+    "Projectile motion and energy in sport"
+   ]
+  },
+  {
+   "name": "Option D: Energy and the Environment",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option (your school chooses one)",
+   "topics": [
+    "Global warming and the Earth's energy balance",
+    "Renewable and non-renewable energy sources",
+    "Fuel cells",
+    "Thermal conduction and insulation"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (specified practical work)"
+   ]
+  }
+ ]
+}

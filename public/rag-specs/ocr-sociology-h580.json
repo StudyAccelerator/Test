@@ -1,0 +1,118 @@
+{
+ "id": "ocr-sociology-h580",
+ "subject": "Sociology",
+ "board": "OCR",
+ "code": "H580",
+ "title": "OCR A-level Sociology (H580)",
+ "source": "https://www.ocr.org.uk/Images/170212-specification-accredited-a-level-gce-sociology.pdf",
+ "modules": [
+  {
+   "name": "Component 01 Section A: Socialisation, culture, identity",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "What is culture?",
+    "What is socialisation?",
+    "What is identity?"
+   ]
+  },
+  {
+   "name": "Component 01 Section B: Families and relationships",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 01 Section B (your school chooses one of three)",
+   "topics": [
+    "How diverse are modern families?",
+    "To what extent are roles and relationships within families and households changing?"
+   ]
+  },
+  {
+   "name": "Component 01 Section B: Youth subcultures",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 01 Section B (your school chooses one of three)",
+   "topics": [
+    "How and why are youth culture and subcultures formed?",
+    "Why do young people participate in deviant subcultures?"
+   ]
+  },
+  {
+   "name": "Component 01 Section B: Media",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 01 Section B (your school chooses one of three)",
+   "topics": [
+    "How are different social groups represented in the media?",
+    "What effect do the media have on audiences?"
+   ]
+  },
+  {
+   "name": "Component 02 Section A: Research methods",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "What is the relationship between theory and methods?",
+    "What are the main stages of the research process?",
+    "Which methods are used in sociological research?"
+   ]
+  },
+  {
+   "name": "Component 02 Section B: Understanding social inequalities",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "What are the main patterns and trends in social inequality and difference?",
+    "How can patterns and trends in social inequality and difference be explained?"
+   ]
+  },
+  {
+   "name": "Component 03 Section A: Globalisation and digital world",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "What is the relationship between globalisation and digital forms of communication?",
+    "What is the impact of digital forms of communication in a global context?"
+   ]
+  },
+  {
+   "name": "Component 03 Section B: Crime and deviance",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 03 Section B (your school chooses one of three)",
+   "topics": [
+    "How are crime and deviance defined and measured?",
+    "What are the patterns and trends in crime?",
+    "How can crime and deviance be explained?",
+    "How can crime and deviance be reduced?"
+   ]
+  },
+  {
+   "name": "Component 03 Section B: Education",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 03 Section B (your school chooses one of three)",
+   "topics": [
+    "What is the role of education in society?",
+    "What are the patterns and trends of educational inequalities?",
+    "How can differential educational achievement be explained?",
+    "How has the UK education system changed?"
+   ]
+  },
+  {
+   "name": "Component 03 Section B: Religion, belief and faith",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 03 Section B (your school chooses one of three)",
+   "topics": [
+    "How are religion, belief and faith defined and measured?",
+    "What is the role of religion, belief and faith?",
+    "What are the patterns and trends of religion, belief and faith?",
+    "Is secularisation occurring?"
+   ]
+  }
+ ]
+}

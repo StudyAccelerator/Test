@@ -52,6 +52,17 @@ export function trackPopup(event: PopupEvent, params: Record<string, string | nu
   w.gtag?.('event', event, { page: window.location.pathname, ...params })
 }
 
+/* The RAG list maker (15 December 2026). Two plain GA4 events: the first
+   topic rated, and a sheet made (`method` google or download, `subjects` the
+   number of tabs). No sign-up on that page, so nothing here is a lead. */
+export type RagEvent = 'rag_list_start' | 'rag_list_created'
+
+export function trackRag(event: RagEvent, params: Record<string, string | number> = {}): void {
+  if (typeof window === 'undefined') return
+  const w = window as typeof window & { gtag?: TrackFn }
+  w.gtag?.('event', event, params)
+}
+
 export function trackLead(): void {
   if (typeof window === 'undefined') return
   const w = window as typeof window & { fbq?: TrackFn; gtag?: TrackFn }

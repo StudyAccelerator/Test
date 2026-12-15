@@ -1,0 +1,204 @@
+{
+ "id": "ocr-physics-b-h557",
+ "subject": "Physics",
+ "board": "OCR",
+ "code": "H557",
+ "title": "OCR A-level Physics B - Advancing Physics (H557)",
+ "variant": "B (Advancing Physics)",
+ "source": "https://www.ocr.org.uk/Images/171729-specification-accredited-a-level-gce-physics-b-advancing-physics-h557.pdf",
+ "modules": [
+  {
+   "name": "Module 2: Fundamental data analysis",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Accuracy, precision and sources of uncertainty",
+    "Graphs, dot-plots and uncertainty bars",
+    "Calculating uncertainties, best-fit gradients and intercepts"
+   ]
+  },
+  {
+   "name": "3.1.1 Imaging and signalling",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Real images and thin converging lenses (power, magnification)",
+    "Digital images and image processing",
+    "Digitising signals, sampling, bits and noise",
+    "Polarisation of electromagnetic waves"
+   ]
+  },
+  {
+   "name": "3.1.2 Sensing",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Current, potential difference and conservation of charge and energy",
+    "Resistance, conductance and resistivity",
+    "Current-potential difference characteristics",
+    "Internal resistance and e.m.f.",
+    "Power dissipation in circuits",
+    "Potential dividers and sensors",
+    "Electrical behaviour of metals and semiconductors"
+   ]
+  },
+  {
+   "name": "3.2 Mechanical properties of materials",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Elastic and plastic behaviour (Hooke's law)",
+    "Stress, strain and the Young modulus",
+    "Force-extension and stress-strain graphs",
+    "Structure and behaviour of classes of materials"
+   ]
+  },
+  {
+   "name": "4.1 Waves and quantum behaviour",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Standing waves",
+    "Interference of waves from two slits",
+    "Refraction and Snell's law",
+    "Diffraction and diffraction gratings",
+    "Photons, quanta and E = hf (photoelectric effect, line spectra)",
+    "Quantum behaviour and probability of arrival (phasors)",
+    "Electron diffraction and de Broglie wavelength"
+   ]
+  },
+  {
+   "name": "4.2 Space, time and motion",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Vectors: displacement, velocity and acceleration",
+    "Kinematics of constant acceleration",
+    "Projectile motion and independent components of force",
+    "Newton's laws of motion",
+    "Momentum and its conservation",
+    "Work, energy and power",
+    "Computational modelling of motion in time steps"
+   ]
+  },
+  {
+   "name": "5.1.1 Creating models",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Capacitance, energy stored and exponential discharge",
+    "Exponential radioactive decay",
+    "Simple harmonic motion",
+    "Energy changes in SHM",
+    "Free and forced vibrations, damping and resonance"
+   ]
+  },
+  {
+   "name": "5.1.2 Out into space",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Gravitational fields and potential of a point mass",
+    "Motion in a uniform gravitational field and energy changes",
+    "Angular velocity and circular motion",
+    "Circular gravitational orbits"
+   ]
+  },
+  {
+   "name": "5.1.3 Our place in the universe",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Radar measurements of distance and relative velocity",
+    "Relativistic time dilation",
+    "Cosmological red-shift, Hubble's law and the hot big bang",
+    "Cosmic microwave background"
+   ]
+  },
+  {
+   "name": "5.2 Matter",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Specific thermal capacity",
+    "Ideal gases and kinetic theory",
+    "Temperature and average energy per particle",
+    "Random walk of molecules",
+    "Quantum states at different temperatures",
+    "Processes with an activation energy"
+   ]
+  },
+  {
+   "name": "6.1.1 Electromagnetism",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Transformers and induced e.m.f.",
+    "Dynamos and flux linkage",
+    "Electromagnetic forces on current-carrying wires",
+    "Linked electric and magnetic circuits"
+   ]
+  },
+  {
+   "name": "6.1.2 Charge and field",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Uniform electric fields",
+    "Electric field and inverse square law for a point charge",
+    "Electric potential energy and potential",
+    "Discreteness of charge",
+    "Force on a moving charge in a magnetic field",
+    "Electric and gravitational fields compared"
+   ]
+  },
+  {
+   "name": "6.2.1 Probing deep into matter",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Particle accelerators and high-energy beams",
+    "Scattering and the nucleus",
+    "Discrete energy levels in atoms",
+    "Quantum model of the atom",
+    "Quark structure of protons and neutrons",
+    "Conservation laws in nuclear equations",
+    "Relativistic calculations for fast particles"
+   ]
+  },
+  {
+   "name": "6.2.2 Ionising radiation and risk",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Nature and effects of ionising radiation",
+    "Nuclear stability and binding energy",
+    "Nuclear fission and fusion"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (practical endorsement / PAGs)"
+   ]
+  }
+ ]
+}

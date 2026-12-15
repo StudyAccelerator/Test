@@ -1,0 +1,266 @@
+{
+ "id": "edexcel-economics-a-9ec0",
+ "subject": "Economics",
+ "board": "Edexcel",
+ "code": "9EC0",
+ "title": "Pearson Edexcel A-level Economics A (9EC0)",
+ "variant": "A",
+ "source": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Economics/2015/specification-and-sample-assessment-materials/A_Level_Econ_A_Spec.pdf",
+ "modules": [
+  {
+   "name": "Theme 1: 1.1 Nature of economics",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Economics as a social science",
+    "Positive and normative economic statements",
+    "The economic problem",
+    "Production possibility frontiers",
+    "Specialisation and the division of labour",
+    "Free market economies, mixed economy and command economy"
+   ]
+  },
+  {
+   "name": "Theme 1: 1.2 How markets work",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Rational decision making",
+    "Demand",
+    "Price, income and cross elasticities of demand",
+    "Supply",
+    "Elasticity of supply",
+    "Price determination",
+    "Price mechanism",
+    "Consumer and producer surplus",
+    "Indirect taxes and subsidies",
+    "Alternative views of consumer behaviour"
+   ]
+  },
+  {
+   "name": "Theme 1: 1.3 Market failure",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Types of market failure",
+    "Externalities",
+    "Public goods",
+    "Information gaps"
+   ]
+  },
+  {
+   "name": "Theme 1: 1.4 Government intervention",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Government intervention in markets",
+    "Government failure"
+   ]
+  },
+  {
+   "name": "Theme 2: 2.1 Measures of economic performance",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Economic growth",
+    "Inflation",
+    "Employment and unemployment",
+    "Balance of payments"
+   ]
+  },
+  {
+   "name": "Theme 2: 2.2 Aggregate demand (AD)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The characteristics of AD",
+    "Consumption (C)",
+    "Investment (I)",
+    "Government expenditure (G)",
+    "Net trade (X-M)"
+   ]
+  },
+  {
+   "name": "Theme 2: 2.3 Aggregate supply (AS)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The characteristics of AS",
+    "Short-run AS",
+    "Long-run AS"
+   ]
+  },
+  {
+   "name": "Theme 2: 2.4 National income",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "National income",
+    "Injections and withdrawals",
+    "Equilibrium levels of real national output",
+    "The multiplier"
+   ]
+  },
+  {
+   "name": "Theme 2: 2.5 Economic growth",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Causes of growth",
+    "Output gaps",
+    "Trade (business) cycle",
+    "The impact of economic growth"
+   ]
+  },
+  {
+   "name": "Theme 2: 2.6 Macroeconomic objectives and policies",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Possible macroeconomic objectives",
+    "Demand-side policies",
+    "Supply-side policies",
+    "Conflicts and trade-offs between objectives and policies"
+   ]
+  },
+  {
+   "name": "Theme 3: 3.1 Business growth",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Sizes and types of firms",
+    "Business growth",
+    "Demergers"
+   ]
+  },
+  {
+   "name": "Theme 3: 3.2 Business objectives",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Business objectives"
+   ]
+  },
+  {
+   "name": "Theme 3: 3.3 Revenues, costs and profits",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Revenue",
+    "Costs",
+    "Economies and diseconomies of scale",
+    "Normal profits, supernormal profits and losses"
+   ]
+  },
+  {
+   "name": "Theme 3: 3.4 Market structures",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Efficiency",
+    "Perfect competition",
+    "Monopolistic competition",
+    "Oligopoly",
+    "Monopoly",
+    "Monopsony",
+    "Contestability"
+   ]
+  },
+  {
+   "name": "Theme 3: 3.5 Labour market",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Demand for labour",
+    "Supply of labour",
+    "Wage determination in competitive and non-competitive markets"
+   ]
+  },
+  {
+   "name": "Theme 3: 3.6 Government intervention",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Government intervention (mergers, monopolies, competition, protecting suppliers)",
+    "The impact of government intervention"
+   ]
+  },
+  {
+   "name": "Theme 4: 4.1 International economics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Globalisation",
+    "Specialisation and trade",
+    "Pattern of trade",
+    "Terms of trade",
+    "Trading blocs and the World Trade Organisation (WTO)",
+    "Restrictions on free trade",
+    "Balance of payments",
+    "Exchange rates",
+    "International competitiveness"
+   ]
+  },
+  {
+   "name": "Theme 4: 4.2 Poverty and inequality",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Absolute and relative poverty",
+    "Inequality"
+   ]
+  },
+  {
+   "name": "Theme 4: 4.3 Emerging and developing economies",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Measures of development",
+    "Factors influencing growth and development",
+    "Strategies influencing growth and development"
+   ]
+  },
+  {
+   "name": "Theme 4: 4.4 The financial sector",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Role of financial markets",
+    "Market failure in the financial sector",
+    "Role of central banks"
+   ]
+  },
+  {
+   "name": "Theme 4: 4.5 Role of the state in the macroeconomy",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Public expenditure",
+    "Taxation",
+    "Public sector finances",
+    "Macroeconomic policies in a global context"
+   ]
+  }
+ ]
+}

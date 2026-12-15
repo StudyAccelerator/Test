@@ -1,0 +1,160 @@
+{
+ "id": "eduqas-sociology-a200qs",
+ "subject": "Sociology",
+ "board": "Eduqas",
+ "code": "A200QS",
+ "title": "Eduqas A-level Sociology (A200QS)",
+ "source": "https://www.eduqas.co.uk/media/heonctwb/eduqas-a-level-sociology-spec-from-2015-e-290119.pdf",
+ "modules": [
+  {
+   "name": "Component 1 Section A: Culture and socialisation",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The social construction of culture",
+    "The process and agencies of socialisation",
+    "Examples of the influence of socialisation on identity"
+   ]
+  },
+  {
+   "name": "Component 1 Section B: Families and households",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 1 Section B (your school chooses one of two)",
+   "topics": [
+    "Family forms and diversity",
+    "Demographic changes: marriage, divorce, cohabitation, life expectancy, fertility",
+    "Relationships in families and households and social change",
+    "Theoretical perspectives of families and households"
+   ]
+  },
+  {
+   "name": "Component 1 Section B: Youth cultures",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 1 Section B (your school chooses one of two)",
+   "topics": [
+    "Factors influencing the formation of youth cultures",
+    "The changing nature of youth culture and neo tribes",
+    "Youth subcultures and deviance",
+    "Theoretical perspectives of youth cultures"
+   ]
+  },
+  {
+   "name": "Component 1 Section C: Education",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 1 Section C (your school chooses one of three)",
+   "topics": [
+    "Role and function of education",
+    "Patterns of differential attainment by class, gender and ethnicity",
+    "Contemporary social policy in education",
+    "Material and cultural factors and labelling in attainment",
+    "Theoretical perspectives of education"
+   ]
+  },
+  {
+   "name": "Component 1 Section C: Media",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 1 Section C (your school chooses one of three)",
+   "topics": [
+    "Role of the media, effects on audiences and models of media effects",
+    "Ownership and control of the media, news values and agenda setting",
+    "Representation of social groups",
+    "Contemporary social policy in the media",
+    "Theoretical perspectives of the media"
+   ]
+  },
+  {
+   "name": "Component 1 Section C: Religion",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 1 Section C (your school chooses one of three)",
+   "topics": [
+    "Role and function of religion",
+    "Patterns and trends of participation and religiosity",
+    "Religious structures and organisations, fundamentalism and secularisation",
+    "Contemporary social policy in religion",
+    "Theoretical perspectives of religion"
+   ]
+  },
+  {
+   "name": "Component 2: Methods of Sociological Enquiry",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Key concepts: validity, reliability, ethics, generalisability, objectivity",
+    "Primary quantitative and qualitative research methods",
+    "Methodological approaches: surveys, ethnography, longitudinal, triangulation",
+    "Secondary methods and data",
+    "Sampling",
+    "Ethical issues",
+    "Practical issues in research",
+    "Theories of research: positivist, interpretivist, realism"
+   ]
+  },
+  {
+   "name": "Component 3 Section A: Inequality and stratification",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Evidence of inequality by class, gender, ethnicity and age",
+    "Changing patterns of inequality: income, wealth, social mobility",
+    "Theories of inequality and stratification"
+   ]
+  },
+  {
+   "name": "Component 3 Section B: Crime and deviance",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 Section B (your school chooses one of four)",
+   "topics": [
+    "Social distribution of crime and deviance",
+    "Measuring crime and the impact of social policy",
+    "Crime and deviance as social constructs",
+    "Theories and explanations of crime and deviance"
+   ]
+  },
+  {
+   "name": "Component 3 Section B: Health and disability",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 Section B (your school chooses one of four)",
+   "topics": [
+    "Social distribution of health and illness",
+    "Explanations for patterns of health and illness",
+    "Social construction of health, illness and disability, and medicalisation",
+    "Impact of social policies on health",
+    "Theories and explanations of health and disability"
+   ]
+  },
+  {
+   "name": "Component 3 Section B: Politics",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 Section B (your school chooses one of four)",
+   "topics": [
+    "Social distribution of political participation",
+    "Explanations of political participation",
+    "Political organisations and the democratic process",
+    "Theories of power and politics"
+   ]
+  },
+  {
+   "name": "Component 3 Section B: World sociology",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 Section B (your school chooses one of four)",
+   "topics": [
+    "Patterns of inequality in health, education, employment and poverty",
+    "Explanations for patterns of inequality",
+    "Globalisation, TNCs, world trade and NGOs",
+    "Theories of development"
+   ]
+  }
+ ]
+}

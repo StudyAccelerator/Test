@@ -1,0 +1,121 @@
+{
+ "id": "cambridge-chemistry-9701",
+ "subject": "Chemistry",
+ "board": "Cambridge International",
+ "code": "9701",
+ "title": "Cambridge International AS and A Level Chemistry (9701), 2025 to 2027",
+ "source": "https://www.cambridgeinternational.org/Images/664563-2025-2027-syllabus.pdf",
+ "modules": [
+  {
+   "name": "Physical chemistry: AS Level (topics 1 to 8)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "1 Atomic structure (particles, isotopes, orbitals, ionisation energy)",
+    "2 Atoms, molecules and stoichiometry (relative masses, the mole, formulas, reacting masses)",
+    "3 Chemical bonding (ionic, metallic, covalent, shapes, intermolecular forces)",
+    "4 States of matter (ideal and real gases, bonding and structure)",
+    "5 Chemical energetics (enthalpy change, Hess's law)",
+    "6 Electrochemistry (redox, oxidation numbers)",
+    "7 Equilibria (dynamic equilibrium, Kc, Bronsted-Lowry acids and bases)",
+    "8 Reaction kinetics (rate, activation energy, catalysts)"
+   ]
+  },
+  {
+   "name": "Inorganic chemistry: AS Level (topics 9 to 12)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "9 The Periodic Table: chemical periodicity (Period 3 trends)",
+    "10 Group 2",
+    "11 Group 17 (halogens, halide reactions, reactions of chlorine)",
+    "12 Nitrogen and sulfur"
+   ]
+  },
+  {
+   "name": "Organic chemistry: AS Level (topics 13 to 21)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "13 An introduction to AS Level organic chemistry (naming, reactions, shapes, isomerism)",
+    "14 Hydrocarbons (alkanes and alkenes)",
+    "15 Halogen compounds",
+    "16 Hydroxy compounds",
+    "17 Carbonyl compounds",
+    "18 Carboxylic acids and derivatives",
+    "19 Nitrogen compounds (amines, nitriles)",
+    "20 Polymerisation (addition)",
+    "21 Organic synthesis"
+   ]
+  },
+  {
+   "name": "Analysis: AS Level (topic 22)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "22 Analytical techniques (infrared spectroscopy, mass spectrometry)"
+   ]
+  },
+  {
+   "name": "Physical chemistry: A Level (topics 23 to 26)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "23 Chemical energetics (lattice energy, Born-Haber, entropy, Gibbs free energy)",
+    "24 Electrochemistry (electrolysis, electrode potentials, Nernst equation)",
+    "25 Equilibria (Kc, Kp, acids and bases, buffers, solubility, partition coefficients)",
+    "26 Reaction kinetics (rate equations, orders, rate constant, catalysts)"
+   ]
+  },
+  {
+   "name": "Inorganic chemistry: A Level (topics 27 to 28)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "27 Group 2 (carbonates, nitrates, solubility trends)",
+    "28 Chemistry of transition elements (complexes, colour, stereoisomerism, stability constants)"
+   ]
+  },
+  {
+   "name": "Organic chemistry: A Level (topics 29 to 36)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "29 An introduction to A Level organic chemistry (aromatic shapes, optical isomerism)",
+    "30 Hydrocarbons (arenes)",
+    "31 Halogen compounds",
+    "32 Hydroxy compounds (alcohols and phenol)",
+    "33 Carboxylic acids and derivatives (esters, acyl chlorides)",
+    "34 Nitrogen compounds (amines, azo compounds, amides, amino acids)",
+    "35 Polymerisation (condensation, predicting type, degradable polymers)",
+    "36 Organic synthesis"
+   ]
+  },
+  {
+   "name": "Analysis: A Level (topic 37)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "37 Analytical techniques (chromatography, carbon-13 NMR, proton NMR)"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (practical assessment)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "edexcel-biology-a-9bn0",
+ "subject": "Biology",
+ "board": "Edexcel",
+ "code": "9BN0",
+ "title": "Pearson Edexcel A-level Biology A Salters-Nuffield (9BN0)",
+ "variant": "A (Salters-Nuffield)",
+ "source": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/biology-a/2015/specification-and-sample-assessment-materials/9781446930885-gce2015-a-bioa-spec.pdf",
+ "modules": [
+  {
+   "name": "Topic 1: Lifestyle, Health and Risk",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Heart, circulation and blood vessels (cardiac cycle, water as a solvent)",
+    "Cardiovascular disease: atherosclerosis, blood clotting, risk factors, treatments",
+    "Health risk data: correlation and causation, study design, risk perception",
+    "Energy budgets, diet and obesity",
+    "Carbohydrates (monosaccharides to polysaccharides)",
+    "Lipids and cholesterol (triglycerides, HDL and LDL)",
+    "Daphnia, caffeine and ethics of invertebrate research"
+   ]
+  },
+  {
+   "name": "Topic 2: Genes and Health",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Gas exchange surfaces and Fick's law",
+    "Cell membranes (fluid mosaic model, permeability)",
+    "Transport across membranes (osmosis, diffusion, active transport)",
+    "Nucleotides, DNA and RNA structure",
+    "Protein synthesis and the genetic code",
+    "Amino acids and protein structure (globular and fibrous)",
+    "Enzymes",
+    "DNA replication and mutation",
+    "Monohybrid inheritance and cystic fibrosis",
+    "Genetic screening and its social and ethical issues"
+   ]
+  },
+  {
+   "name": "Topic 3: Voice of the Genome",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Cell ultrastructure (eukaryotes, prokaryotes, electron microscopy)",
+    "Gametes and fertilisation",
+    "Meiosis and genetic variation",
+    "Mitosis and the cell cycle",
+    "Stem cells, differential gene expression, differentiation and tissues",
+    "Genotype, environment, epigenetics and polygenic inheritance"
+   ]
+  },
+  {
+   "name": "Topic 4: Biodiversity and Natural Resources",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Biodiversity and endemism",
+    "Adaptation, niche and natural selection",
+    "Hardy-Weinberg equation",
+    "Classification",
+    "Plant cells, cellulose and starch",
+    "Plant tissues, fibres, water and inorganic ions",
+    "Drug testing, plant antibacterials and bacterial growth",
+    "Plant fibres and starch for sustainability",
+    "Conservation: zoos and seed banks"
+   ]
+  },
+  {
+   "name": "Topic 5: On the Wild Side",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Ecosystems, populations, niche and sampling",
+    "Succession",
+    "Photosynthesis: light-dependent and light-independent reactions, chloroplasts",
+    "Productivity, biomass and energy transfer",
+    "Climate change: evidence, causes, models and effects",
+    "Temperature and enzyme activity in organisms",
+    "Evolution, isolation and speciation",
+    "Scientific debate, carbon cycle and sustainable resources"
+   ]
+  },
+  {
+   "name": "Topic 6: Immunity, Infection and Forensics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Time of death and decomposition",
+    "DNA profiling and PCR",
+    "Bacteria and viruses (TB and HIV)",
+    "Non-specific responses to infection",
+    "Immune response: antigens, antibodies, B cells and T cells",
+    "Pathogen entry, immunity and vaccination",
+    "Post-transcriptional changes to mRNA (one gene, more than one protein)",
+    "Antibiotics, the evolutionary race and hospital acquired infections"
+   ]
+  },
+  {
+   "name": "Topic 7: Run for your Life",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Skeletal muscle: skeleton, contraction, fibre structure",
+    "Aerobic and anaerobic respiration (glycolysis, Krebs cycle, oxidative phosphorylation)",
+    "Cardiac muscle, heart rate control and cardiac output",
+    "Homeostasis and negative and positive feedback",
+    "Exercise: benefits, risks, medical technology and ethics",
+    "Gene switching by transcription factors and hormones"
+   ]
+  },
+  {
+   "name": "Topic 8: Grey Matter",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Neurones and nerve impulses (action potentials)",
+    "Synapses",
+    "Reflexes, effectors and sensory receptors (including the eye)",
+    "Plant responses (phytochrome and IAA)",
+    "Nervous and hormonal co-ordination",
+    "Brain structure and imaging (MRI, fMRI, PET)",
+    "Brain development, critical period and learning (habituation)",
+    "Animal models and ethics of research",
+    "Brain chemicals, imbalance and effects of drugs",
+    "Genome sequencing, GM organisms and nature versus nurture"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (core practicals)"
+   ]
+  }
+ ]
+}

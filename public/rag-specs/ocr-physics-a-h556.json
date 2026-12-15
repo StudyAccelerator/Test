@@ -1,0 +1,128 @@
+{
+ "id": "ocr-physics-a-h556",
+ "subject": "Physics",
+ "board": "OCR",
+ "code": "H556",
+ "title": "OCR A-level Physics A (H556)",
+ "variant": "A",
+ "source": "https://www.ocr.org.uk/Images/171726-specification-accredited-a-level-gce-physics-a-h556.pdf",
+ "modules": [
+  {
+   "name": "Module 2: Foundations of physics",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Physical quantities and S.I. units",
+    "Measurements and uncertainties",
+    "Scalars and vectors"
+   ]
+  },
+  {
+   "name": "Module 3: Forces and motion",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Kinematics (displacement, speed, velocity, acceleration)",
+    "Linear motion (equations of motion, graphs, g)",
+    "Projectile motion",
+    "Dynamics (drag, terminal velocity)",
+    "Motion with non-uniform acceleration",
+    "Equilibrium (moments, couples)",
+    "Density and pressure",
+    "Work and conservation of energy",
+    "Kinetic and potential energies",
+    "Power and efficiency",
+    "Springs (Hooke's law)",
+    "Mechanical properties of matter (Young modulus, stress, strain)",
+    "Newton's laws of motion",
+    "Collisions and momentum"
+   ]
+  },
+  {
+   "name": "Module 4: Electrons, waves and photons",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Charge",
+    "Mean drift velocity",
+    "Circuit symbols",
+    "E.m.f. and p.d.",
+    "Resistance",
+    "Resistivity",
+    "Electrical power",
+    "Series and parallel circuits",
+    "Internal resistance",
+    "Potential dividers",
+    "Wave motion",
+    "Electromagnetic waves",
+    "Superposition (interference, diffraction)",
+    "Stationary waves",
+    "Photons",
+    "The photoelectric effect",
+    "Wave-particle duality"
+   ]
+  },
+  {
+   "name": "Module 5: Newtonian world and astrophysics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Temperature",
+    "Solid, liquid and gas",
+    "Thermal properties of materials (specific heat capacity, latent heat)",
+    "Ideal gases",
+    "Kinematics of circular motion",
+    "Centripetal force",
+    "Simple harmonic oscillations",
+    "Energy of a simple harmonic oscillator",
+    "Damping",
+    "Point and spherical masses (gravitational fields)",
+    "Newton's law of gravitation",
+    "Planetary motion",
+    "Gravitational potential and energy",
+    "Stars",
+    "Electromagnetic radiation from stars",
+    "Cosmology"
+   ]
+  },
+  {
+   "name": "Module 6: Particles and medical physics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Capacitors",
+    "Energy stored in capacitors",
+    "Charging and discharging capacitors",
+    "Point and spherical charges",
+    "Coulomb's law",
+    "Uniform electric field",
+    "Electric potential and energy",
+    "Magnetic fields",
+    "Motion of charged particles",
+    "Electromagnetism (induction, transformers)",
+    "The nuclear atom",
+    "Fundamental particles",
+    "Radioactivity",
+    "Nuclear fission and fusion",
+    "Using X-rays",
+    "Diagnostic methods in medicine",
+    "Using ultrasound"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (practical endorsement / PAGs)"
+   ]
+  }
+ ]
+}

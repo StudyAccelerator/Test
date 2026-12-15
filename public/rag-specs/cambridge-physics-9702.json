@@ -1,0 +1,296 @@
+{
+ "id": "cambridge-physics-9702",
+ "subject": "Physics",
+ "board": "Cambridge International",
+ "code": "9702",
+ "title": "Cambridge International AS and A Level Physics (9702)",
+ "source": "https://www.cambridgeinternational.org/Images/664565-2025-2027-syllabus.pdf",
+ "modules": [
+  {
+   "name": "1 Physical quantities and units",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Physical quantities",
+    "SI units",
+    "Errors and uncertainties",
+    "Scalars and vectors"
+   ]
+  },
+  {
+   "name": "2 Kinematics",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Equations of motion (including projectile motion)"
+   ]
+  },
+  {
+   "name": "3 Dynamics",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Momentum and Newton's laws of motion",
+    "Non-uniform motion",
+    "Linear momentum and its conservation"
+   ]
+  },
+  {
+   "name": "4 Forces, density and pressure",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Turning effects of forces",
+    "Equilibrium of forces",
+    "Density and pressure"
+   ]
+  },
+  {
+   "name": "5 Work, energy and power",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Energy conservation",
+    "Gravitational potential energy and kinetic energy"
+   ]
+  },
+  {
+   "name": "6 Deformation of solids",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Stress and strain",
+    "Elastic and plastic behaviour"
+   ]
+  },
+  {
+   "name": "7 Waves",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Progressive waves",
+    "Transverse and longitudinal waves",
+    "Doppler effect for sound waves",
+    "Electromagnetic spectrum",
+    "Polarisation"
+   ]
+  },
+  {
+   "name": "8 Superposition",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Stationary waves",
+    "Diffraction",
+    "Interference",
+    "The diffraction grating"
+   ]
+  },
+  {
+   "name": "9 Electricity",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Electric current",
+    "Potential difference and power",
+    "Resistance and resistivity"
+   ]
+  },
+  {
+   "name": "10 Electrical circuits",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Practical circuits",
+    "Kirchhoff's laws",
+    "Potential dividers"
+   ]
+  },
+  {
+   "name": "11 Particle physics",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Atoms, nuclei and radiation",
+    "Fundamental particles"
+   ]
+  },
+  {
+   "name": "12 Motion in a circle",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Kinematics of uniform circular motion",
+    "Centripetal acceleration and force"
+   ]
+  },
+  {
+   "name": "13 Gravitational fields",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Gravitational field",
+    "Gravitational force between point masses",
+    "Gravitational field of a point mass",
+    "Gravitational potential"
+   ]
+  },
+  {
+   "name": "14 Temperature",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Thermal equilibrium",
+    "Temperature scales",
+    "Specific heat capacity and specific latent heat"
+   ]
+  },
+  {
+   "name": "15 Ideal gases",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The mole",
+    "Equation of state",
+    "Kinetic theory of gases"
+   ]
+  },
+  {
+   "name": "16 Thermodynamics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Internal energy",
+    "The first law of thermodynamics"
+   ]
+  },
+  {
+   "name": "17 Oscillations",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Simple harmonic oscillations",
+    "Energy in simple harmonic motion",
+    "Damped and forced oscillations, resonance"
+   ]
+  },
+  {
+   "name": "18 Electric fields",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Electric fields and field lines",
+    "Uniform electric fields",
+    "Electric force between point charges",
+    "Electric field of a point charge",
+    "Electric potential"
+   ]
+  },
+  {
+   "name": "19 Capacitance",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Capacitors and capacitance",
+    "Energy stored in a capacitor",
+    "Discharging a capacitor"
+   ]
+  },
+  {
+   "name": "20 Magnetic fields",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Concept of a magnetic field",
+    "Force on a current-carrying conductor",
+    "Force on a moving charge",
+    "Magnetic fields due to currents",
+    "Electromagnetic induction"
+   ]
+  },
+  {
+   "name": "21 Alternating currents",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Characteristics of alternating currents",
+    "Rectification and smoothing"
+   ]
+  },
+  {
+   "name": "22 Quantum physics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Energy and momentum of a photon",
+    "Photoelectric effect",
+    "Wave-particle duality",
+    "Energy levels in atoms and line spectra"
+   ]
+  },
+  {
+   "name": "23 Nuclear physics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Mass defect and nuclear binding energy",
+    "Radioactive decay"
+   ]
+  },
+  {
+   "name": "24 Medical physics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Production and use of ultrasound",
+    "Production and use of X-rays",
+    "PET scanning"
+   ]
+  },
+  {
+   "name": "25 Astronomy and cosmology",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Standard candles",
+    "Stellar radii",
+    "Hubble's law and the Big Bang theory"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (practical assessment, Papers 3 and 5)"
+   ]
+  }
+ ]
+}

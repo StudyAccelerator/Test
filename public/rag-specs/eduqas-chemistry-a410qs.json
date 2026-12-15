@@ -1,0 +1,153 @@
+{
+ "id": "eduqas-chemistry-a410qs",
+ "subject": "Chemistry",
+ "board": "Eduqas",
+ "code": "A410QS",
+ "title": "Eduqas A-level Chemistry (A410QS)",
+ "source": "https://www.eduqas.co.uk/media/1adby0gf/eduqas-a-level-chemistry-spec-from-2015-e.pdf",
+ "modules": [
+  {
+   "name": "Topic C1: Language of chemistry, structure of matter",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "C1.1 Formulae and equations",
+    "C1.2 Basic ideas about atoms (structure, ionisation energy, electron configuration)",
+    "C1.3 Chemical calculations (the mole, concentration, gas volumes, yields)",
+    "C1.4 Bonding (ionic, covalent, metallic, shapes, polarity, intermolecular forces)",
+    "C1.5 Solid structures",
+    "C1.6 The Periodic Table (trends, Groups 1, 2 and 7)"
+   ]
+  },
+  {
+   "name": "Topic C2: Chemical change",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "C2.1 Simple equilibria and acid-base reactions",
+    "C2.2 Thermochemistry (enthalpy changes, Hess's law, bond enthalpies)",
+    "C2.3 Rates of reaction (collision theory, catalysts)",
+    "C2.4 The wider impact of chemistry"
+   ]
+  },
+  {
+   "name": "Topic C3: Chemistry of carbon compounds",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "C3.1 Organic compounds (nomenclature, isomerism, mechanisms)",
+    "C3.2 Hydrocarbons (alkanes and alkenes)",
+    "C3.3 Halogenoalkanes",
+    "C3.4 Alcohols and carboxylic acids",
+    "C3.5 Instrumental analysis (mass spectrometry, IR, NMR)"
+   ]
+  },
+  {
+   "name": "Topic PI1: Electrochemistry",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "PI1.1 Redox and standard electrode potential (cells, feasibility)",
+    "PI1.2 Redox reactions (half-equations, redox titrations)"
+   ]
+  },
+  {
+   "name": "Topic PI2: More complex patterns of the Periodic Table",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "PI2.1 Chemistry of the p-block",
+    "PI2.2 Chemistry of the d-block transition metals"
+   ]
+  },
+  {
+   "name": "Topic PI3: Chemical kinetics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Measuring rates, reaction order and the rate equation",
+    "Rate-determining step and reaction mechanism",
+    "The Arrhenius equation and activation energy"
+   ]
+  },
+  {
+   "name": "Topic PI4: Energy changes",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "PI4.1 Enthalpy changes for solids and solutions (Born-Haber cycles, lattice enthalpy)",
+    "PI4.2 Entropy and feasibility of reactions (free energy)"
+   ]
+  },
+  {
+   "name": "Topic PI5: Equilibria",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "PI5.1 Equilibrium constants (Kc, Kp)",
+    "PI5.2 Acid-base equilibria (pH, Ka, titration curves, buffers)"
+   ]
+  },
+  {
+   "name": "Topic OA1: Higher concepts in organic chemistry",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "OA1.1 Stereoisomerism (optical isomerism)",
+    "OA1.2 Aromaticity (benzene, electrophilic substitution)"
+   ]
+  },
+  {
+   "name": "Topic OA2: Organic compounds containing oxygen",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "OA2.1 Alcohols and phenols",
+    "OA2.2 Aldehydes and ketones",
+    "OA2.3 Carboxylic acids and their derivatives"
+   ]
+  },
+  {
+   "name": "Topic OA3: Organic compounds containing nitrogen",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "OA3.1 Amines",
+    "OA3.2 Amino acids, peptides and proteins"
+   ]
+  },
+  {
+   "name": "Topic OA4: Organic synthesis and analysis",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Organic synthesis (reaction sequences, separation, purification, melting temperature)",
+    "Condensation polymers (polyesters and polyamides)",
+    "Structure determination (high resolution NMR with other spectral data)",
+    "Chromatography (TLC, paper, GC and HPLC)"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (specified practical work)"
+   ]
+  }
+ ]
+}

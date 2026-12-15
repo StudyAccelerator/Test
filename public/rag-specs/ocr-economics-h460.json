@@ -1,0 +1,139 @@
+{
+ "id": "ocr-economics-h460",
+ "subject": "Economics",
+ "board": "OCR",
+ "code": "H460",
+ "title": "OCR A-level Economics (H460)",
+ "source": "https://www.ocr.org.uk/Images/536455-specification-accredited-a-level-gce-economics-h460.pdf",
+ "modules": [
+  {
+   "name": "Micro 1: Introduction to microeconomics",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The economic problem",
+    "The allocation of resources",
+    "Opportunity cost"
+   ]
+  },
+  {
+   "name": "Micro 2: The role of markets",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Specialisation and trade",
+    "Demand",
+    "Supply",
+    "Consumer and producer surplus",
+    "The interaction of markets",
+    "Elasticity",
+    "The concept of the margin",
+    "Market failure and externalities",
+    "Information failure",
+    "Public goods",
+    "Government intervention"
+   ]
+  },
+  {
+   "name": "Micro 3: Business objectives",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Business objectives",
+    "Costs and economies of scale",
+    "Revenue and profit"
+   ]
+  },
+  {
+   "name": "Micro 4: Market structures",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Perfect competition",
+    "Monopoly",
+    "Monopolistic competition",
+    "Oligopoly",
+    "Contestable markets"
+   ]
+  },
+  {
+   "name": "Micro 5: The labour market",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Demand for labour",
+    "Supply of labour",
+    "The interaction of labour markets"
+   ]
+  },
+  {
+   "name": "Macro 1: Aggregate demand and aggregate supply",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Circular flow of income",
+    "Aggregate demand",
+    "Aggregate supply",
+    "The interaction of aggregate demand and aggregate supply",
+    "The multiplier and the accelerator"
+   ]
+  },
+  {
+   "name": "Macro 2: Economic policy objectives",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Economic growth",
+    "Development",
+    "Employment",
+    "Inflation",
+    "Balance of payments",
+    "Trends in macroeconomic indicators",
+    "Income distribution and welfare",
+    "The Phillips curve"
+   ]
+  },
+  {
+   "name": "Macro 3: Implementing policy",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Fiscal policy",
+    "Monetary policy",
+    "Supply side policy",
+    "Policy conflicts"
+   ]
+  },
+  {
+   "name": "Macro 4: The global context",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "International trade",
+    "Exchange rates",
+    "Globalisation",
+    "Trade policies and negotiations"
+   ]
+  },
+  {
+   "name": "Macro 5: The financial sector",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Money and interest rates",
+    "The financial sector",
+    "Financial regulation"
+   ]
+  }
+ ]
+}

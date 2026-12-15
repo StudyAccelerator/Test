@@ -1,0 +1,102 @@
+{
+ "id": "aqa-chemistry-7405",
+ "subject": "Chemistry",
+ "board": "AQA",
+ "code": "7405",
+ "title": "AQA A-level Chemistry (7405)",
+ "source": "https://www.aqa.org.uk/subjects/chemistry/a-level/chemistry-7405/specification/subject-content",
+ "modules": [
+  {
+   "name": "3.1 Physical chemistry (Year 1)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Atomic structure (particles, isotopes, electron configuration, ionisation energy)",
+    "Amount of substance (the mole, ideal gas equation, empirical formulae, equations)",
+    "Bonding (ionic, covalent, metallic, shapes, polarity, intermolecular forces)",
+    "Energetics (enthalpy change, calorimetry, Hess's law, bond enthalpies)",
+    "Kinetics (collision theory, Maxwell-Boltzmann distribution, catalysts)",
+    "Chemical equilibria, Le Chatelier's principle and Kc",
+    "Oxidation, reduction and redox equations"
+   ]
+  },
+  {
+   "name": "3.1 Physical chemistry (Year 2)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Thermodynamics (Born-Haber cycles, Gibbs free-energy change, entropy)",
+    "Rate equations (orders, rate constant, determining the rate equation, mechanisms)",
+    "Equilibrium constant Kp for homogeneous systems",
+    "Electrode potentials and electrochemical cells (including commercial cells)",
+    "Acids and bases (pH, Kw, Ka, titration curves, indicators, buffers)"
+   ]
+  },
+  {
+   "name": "3.2 Inorganic chemistry (Year 1)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Periodicity (classification, trends in Period 3 properties)",
+    "Group 2, the alkaline earth metals",
+    "Group 7(17), the halogens (trends, uses of chlorine and chlorate(I))"
+   ]
+  },
+  {
+   "name": "3.2 Inorganic chemistry (Year 2)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Properties of Period 3 elements and their oxides",
+    "Transition metals (properties, complex ions, colour, oxidation states, catalysts)",
+    "Reactions of ions in aqueous solution"
+   ]
+  },
+  {
+   "name": "3.3 Organic chemistry (Year 1)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Introduction to organic chemistry (nomenclature, mechanisms, isomerism)",
+    "Alkanes (crude oil, cracking, combustion, chlorination)",
+    "Halogenoalkanes (nucleophilic substitution, elimination, ozone depletion)",
+    "Alkenes (structure, addition reactions, addition polymers)",
+    "Alcohols (production, oxidation, elimination)",
+    "Organic analysis (test-tube reactions, mass spectrometry, infrared spectroscopy)"
+   ]
+  },
+  {
+   "name": "3.3 Organic chemistry (Year 2)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Optical isomerism",
+    "Aldehydes and ketones",
+    "Carboxylic acids and derivatives (esters, acylation)",
+    "Aromatic chemistry (benzene bonding, electrophilic substitution)",
+    "Amines (preparation, base and nucleophilic properties)",
+    "Polymers (condensation polymers, biodegradability and disposal)",
+    "Amino acids, proteins and DNA (enzymes, anticancer drugs)",
+    "Organic synthesis",
+    "Nuclear magnetic resonance spectroscopy",
+    "Chromatography"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (required practicals)"
+   ]
+  }
+ ]
+}

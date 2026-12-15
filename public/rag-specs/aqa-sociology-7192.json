@@ -1,0 +1,155 @@
+{
+ "id": "aqa-sociology-7192",
+ "subject": "Sociology",
+ "board": "AQA",
+ "code": "7192",
+ "title": "AQA A-level Sociology (7192)",
+ "source": "https://www.aqa.org.uk/subjects/sociology/a-level/sociology-7192/specification/subject-content",
+ "modules": [
+  {
+   "name": "3.1 Education with Theory and Methods",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Role and functions of the education system",
+    "Differential educational achievement by class, gender and ethnicity",
+    "Relationships and processes within schools",
+    "Educational policies: selection, marketisation, privatisation, equality and globalisation",
+    "Methods in context: applying research methods to education",
+    "Quantitative and qualitative methods, research design and sources of data",
+    "Primary and secondary data, positivism, interpretivism and social facts",
+    "Theoretical, practical and ethical considerations in research",
+    "Consensus, conflict, structural and social action theories",
+    "Modernity and post-modernity",
+    "Sociology as a science, subjectivity, objectivity and value freedom",
+    "Sociology and social policy"
+   ]
+  },
+  {
+   "name": "3.3 Crime and Deviance with Theory and Methods",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Crime, deviance, social order and social control",
+    "Social distribution of crime and deviance by ethnicity, gender and class",
+    "Globalisation, the media, green crime and state crimes",
+    "Crime control, surveillance, prevention, punishment and victims",
+    "Methods in context: applying research methods to crime and deviance",
+    "Quantitative and qualitative methods, research design and sources of data",
+    "Primary and secondary data, positivism, interpretivism and social facts",
+    "Theoretical, practical and ethical considerations in research",
+    "Consensus, conflict, structural and social action theories",
+    "Modernity and post-modernity",
+    "Sociology as a science, subjectivity, objectivity and value freedom",
+    "Sociology and social policy"
+   ]
+  },
+  {
+   "name": "3.2.1 Culture and Identity",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 2 option 1 (your school chooses one)",
+   "topics": [
+    "Conceptions of culture and subculture",
+    "Socialisation and the agencies of socialisation",
+    "The self, identity and difference",
+    "Identity and age, disability, ethnicity, gender, nationality, sexuality and class",
+    "Identity, production, consumption and globalisation"
+   ]
+  },
+  {
+   "name": "3.2.2 Families and Households",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 2 option 1 (your school chooses one)",
+   "topics": [
+    "The family, social structure and social change",
+    "Marriage, cohabitation, divorce, childbearing and family diversity",
+    "Gender roles, domestic labour and power in the family",
+    "The nature of childhood",
+    "Demographic trends in the UK since 1900"
+   ]
+  },
+  {
+   "name": "3.2.3 Health",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 2 option 1 (your school chooses one)",
+   "topics": [
+    "Social construction of health, illness, disability and the body",
+    "Social distribution of health chances in the UK",
+    "Inequalities in health care provision and access",
+    "Nature and social distribution of mental illness",
+    "Medicine, health professions and the health industry"
+   ]
+  },
+  {
+   "name": "3.2.4 Work, Poverty and Welfare",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 2 option 1 (your school chooses one)",
+   "topics": [
+    "Nature, existence and persistence of poverty",
+    "Distribution of poverty, wealth and income",
+    "Responses to poverty: state, private, voluntary and informal welfare",
+    "Organisation and control of the labour process",
+    "Work and worklessness and life chances"
+   ]
+  },
+  {
+   "name": "3.2.5 Beliefs in Society",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 2 option 2 (your school chooses one)",
+   "topics": [
+    "Ideology, science and religion",
+    "Social change, social stability and religion",
+    "Religious organisations: cults, sects, denominations, churches, New Age",
+    "Social groups and religious movements and practices",
+    "Religiosity, secularisation and globalisation of religion"
+   ]
+  },
+  {
+   "name": "3.2.6 Global Development",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 2 option 2 (your school chooses one)",
+   "topics": [
+    "Development, underdevelopment and global inequality",
+    "Globalisation and relationships between societies",
+    "Transnational corporations, NGOs and international agencies",
+    "Aid, trade, industrialisation, urbanisation, environment, war and conflict",
+    "Employment, education, health, demographic change and gender"
+   ]
+  },
+  {
+   "name": "3.2.7 The Media",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 2 option 2 (your school chooses one)",
+   "topics": [
+    "New media and their significance",
+    "Ownership and control of the media",
+    "The media, globalisation and popular culture",
+    "Selection and presentation of the news",
+    "Media representations of social groups",
+    "Media, content and audiences"
+   ]
+  },
+  {
+   "name": "3.2.8 Stratification and Differentiation",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 2 option 2 (your school chooses one)",
+   "topics": [
+    "Stratification by class, gender, ethnicity and age",
+    "Dimensions of inequality and life chances",
+    "Defining and measuring social class",
+    "Changes in structures of inequality and globalisation",
+    "Social mobility"
+   ]
+  }
+ ]
+}

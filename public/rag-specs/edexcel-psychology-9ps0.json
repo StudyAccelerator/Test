@@ -1,0 +1,162 @@
+{
+ "id": "edexcel-psychology-9ps0",
+ "subject": "Psychology",
+ "board": "Edexcel",
+ "code": "9PS0",
+ "title": "Pearson Edexcel A-level Psychology (9PS0)",
+ "source": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Psychology/2015/specification-and-sample-assessments/al-specification-psychology.pdf",
+ "modules": [
+  {
+   "name": "Topic 1: Social psychology",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Obedience: theories, Milgram and variations, factors affecting obedience and dissent",
+    "Prejudice: social identity theory, realistic conflict theory, factors affecting prejudice",
+    "Individual differences and developmental psychology in obedience and prejudice",
+    "Methods: questionnaires, interviews, sampling, data analysis, thematic analysis, BPS ethics",
+    "Studies: Sherif (Robbers Cave) and one contemporary study",
+    "Key question in social psychology",
+    "Practical investigation: questionnaire",
+    "Issues and debates in social psychology"
+   ]
+  },
+  {
+   "name": "Topic 2: Cognitive psychology",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Memory models: working memory, multi-store, episodic and semantic memory",
+    "Reconstructive memory and schema theory",
+    "Individual differences and developmental psychology in memory",
+    "Methods: experiments, variables, designs, inferential statistics, brain-damaged patient case study",
+    "Studies: Baddeley (1966b) and one contemporary study",
+    "Key question in cognitive psychology",
+    "Practical investigation: laboratory experiment",
+    "Issues and debates in cognitive psychology"
+   ]
+  },
+  {
+   "name": "Topic 3: Biological psychology",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The CNS, neurotransmitters, synaptic transmission and effects of recreational drugs",
+    "Brain structure and functioning, evolution and hormones as explanations of aggression",
+    "Freud's psychodynamic explanation of aggression versus biological explanation",
+    "Individual differences and developmental psychology in biological psychology",
+    "Methods: correlation, Spearman's rho, brain scanning, twin and adoption studies",
+    "Studies: Raine et al. (1997) and one contemporary study",
+    "Key question in biological psychology",
+    "Practical investigation: correlation",
+    "Issues and debates in biological psychology"
+   ]
+  },
+  {
+   "name": "Topic 4: Learning theories",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Classical conditioning and Pavlov",
+    "Operant conditioning, reinforcement and behaviour modification",
+    "Social learning theory and Bandura's Bobo doll studies",
+    "Learning theories applied to phobias and their treatments",
+    "Individual differences and developmental psychology in learning theories",
+    "Methods: observation, content analysis, animal research, chi-squared, scientific status of psychology",
+    "Studies: Watson and Rayner (Little Albert) and one contemporary study",
+    "Key question in learning theories",
+    "Practical investigation: observation",
+    "Issues and debates in learning theories"
+   ]
+  },
+  {
+   "name": "Topic 5: Clinical psychology",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Diagnosis and classification of mental disorders (DSM and ICD), reliability and validity",
+    "Schizophrenia: symptoms, explanations and treatments",
+    "One other disorder (anorexia nervosa, OCD or unipolar depression): symptoms, explanations, treatments",
+    "Individual differences and developmental psychology in clinical psychology",
+    "Methods: HCPC guidelines, longitudinal and cross-cultural methods, case studies, interviews, statistics",
+    "Studies: Rosenhan (1973) and contemporary studies for your chosen disorder",
+    "Key question in clinical psychology",
+    "Practical investigation: clinical psychology",
+    "Issues and debates in clinical psychology"
+   ]
+  },
+  {
+   "name": "Topic 6: Criminological psychology",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 2 option (your school chooses one)",
+   "topics": [
+    "Biological and social explanations of crime and anti-social behaviour",
+    "Offender analysis: interview techniques and psychological formulation",
+    "Treatments for offenders: cognitive-behavioural and biological",
+    "Eye-witness testimony and jury decision-making",
+    "Individual differences and developmental psychology in criminological psychology",
+    "Methods: eye-witness research, sampling, data analysis, BPS and HCPC ethics",
+    "Studies: classic and contemporary studies in criminological psychology",
+    "Key question in criminological psychology",
+    "Practical investigation: criminological psychology",
+    "Issues and debates in criminological psychology"
+   ]
+  },
+  {
+   "name": "Topic 7: Child psychology",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 2 option (your school chooses one)",
+   "topics": [
+    "Attachment, deprivation and privation: Bowlby, Ainsworth and research",
+    "Day care and cross-cultural research into attachment",
+    "Autism: features, explanations and therapies",
+    "Individual differences and developmental psychology in child psychology",
+    "Methods: observation, questionnaires, cross-cultural research, ethics with children, statistics",
+    "Studies: classic and contemporary studies in child psychology",
+    "Key question in child psychology",
+    "Practical investigation: child psychology",
+    "Issues and debates in child psychology"
+   ]
+  },
+  {
+   "name": "Topic 8: Health psychology",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 2 option (your school chooses one)",
+   "topics": [
+    "Issues around drug taking: addiction, tolerance, dependency and withdrawal",
+    "Biological and learning explanations of alcohol, heroin and nicotine addiction",
+    "Treatments for drug addiction and anti-drug campaigns",
+    "Individual differences and developmental psychology in health psychology",
+    "Methods: animal and human drug studies, cross-cultural research, data analysis",
+    "Studies: classic and contemporary studies in health psychology",
+    "Key question in health psychology",
+    "Practical investigation: health psychology",
+    "Issues and debates in health psychology"
+   ]
+  },
+  {
+   "name": "Topic 9: Psychological skills",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Methods: data types, sampling, designs, hypotheses, questionnaires and experiments",
+    "Observations, other research methods and control issues",
+    "Descriptive statistics",
+    "Inferential statistics: choosing and interpreting tests",
+    "Methodological issues, qualitative analysis and reporting conventions",
+    "Ethical issues in research with humans and animals",
+    "Synoptic review of the classic studies",
+    "Issues and debates across psychology"
+   ]
+  }
+ ]
+}

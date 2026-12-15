@@ -1,0 +1,293 @@
+{
+ "id": "ocr-maths-b-mei-h640",
+ "subject": "Maths",
+ "board": "OCR",
+ "code": "H640",
+ "title": "OCR A-level Mathematics B (MEI) (H640)",
+ "variant": "B (MEI)",
+ "source": "https://www.ocr.org.uk/Images/308740-specification-accredited-a-level-gce-mathematics-b-mei-h640.pdf",
+ "modules": [
+  {
+   "name": "Pure: Proof",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Proof by deduction and exhaustion",
+    "Disproof by counter example",
+    "Proof by contradiction"
+   ]
+  },
+  {
+   "name": "Pure: Algebra",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Algebraic language, linear equations and changing the subject",
+    "Quadratic equations and the discriminant",
+    "Simultaneous equations (linear, and linear with quadratic)",
+    "Inequalities: linear and quadratic, set notation",
+    "Surds and indices",
+    "Proportion",
+    "Partial fractions",
+    "Rational expressions and algebraic division",
+    "Polynomials: factor theorem"
+   ]
+  },
+  {
+   "name": "Pure: Functions",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The language of functions: domain, range, mapping, one-one and many-one",
+    "The modulus function: graphs, equations and inequalities",
+    "Composite and inverse functions",
+    "Modelling with functions"
+   ]
+  },
+  {
+   "name": "Pure: Graphs",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Sketching graphs of standard functions, polynomials and reciprocals",
+    "Transformations of graphs",
+    "Sketching curves and using intersection points"
+   ]
+  },
+  {
+   "name": "Pure: Coordinate geometry",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Straight lines: equations, parallel and perpendicular gradients",
+    "Circles: equation, centre, radius, tangents and circle properties",
+    "Parametric equations: conversion to Cartesian form and modelling"
+   ]
+  },
+  {
+   "name": "Pure: Sequences and series",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Binomial expansion for positive integers",
+    "Binomial expansion for rational powers and its validity",
+    "Sequences: nth term, recurrence relations, periodic, increasing, decreasing",
+    "Arithmetic sequences and series",
+    "Geometric sequences and series, sum to infinity",
+    "Sigma notation and modelling with series"
+   ]
+  },
+  {
+   "name": "Pure: Trigonometry",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Basic trigonometry: sine and cosine rules, area of a triangle",
+    "Trigonometric functions of any angle, graphs, exact values",
+    "Radians: arc length, sector area, small angle approximations",
+    "Secant, cosecant, cotangent and inverse trigonometric functions",
+    "Trigonometric identities and solving equations",
+    "Compound angle and double angle formulae, R cos(x + a)",
+    "Proofs and modelling with trigonometry"
+   ]
+  },
+  {
+   "name": "Pure: Exponentials and logarithms",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Exponential functions a^x and e^x and their gradients",
+    "Logarithms: definition, laws and ln x",
+    "Solving exponential equations",
+    "Reducing exponential and power relationships to linear form",
+    "Exponential growth and decay in modelling"
+   ]
+  },
+  {
+   "name": "Pure: Calculus (differentiation)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Differentiation from first principles and the gradient function",
+    "Differentiating standard functions: powers, e^kx, sin kx, cos kx, tan kx, ln x",
+    "Tangents, normals and stationary points",
+    "Second derivatives, concavity and points of inflection",
+    "Product, quotient and chain rules",
+    "Implicit and parametric differentiation",
+    "Rates of change and applications of differentiation"
+   ]
+  },
+  {
+   "name": "Pure: Calculus (integration)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Integration as the reverse of differentiation",
+    "Integration to find areas: definite integrals",
+    "Integration by substitution",
+    "Integration by parts",
+    "Integration using partial fractions",
+    "Differential equations: forming and solving separable equations",
+    "Integration and the trapezium rule"
+   ]
+  },
+  {
+   "name": "Pure: Numerical methods",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Locating roots by change of sign",
+    "Iterative methods, cobweb and staircase diagrams",
+    "Newton-Raphson method",
+    "Numerical methods in context"
+   ]
+  },
+  {
+   "name": "Pure: Vectors",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Vectors in two and three dimensions: notation, magnitude and basic operations",
+    "Position vectors and distance between points",
+    "Using vectors to solve problems in geometry and context"
+   ]
+  },
+  {
+   "name": "Statistics: Sampling",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Populations, samples and sampling techniques",
+    "Large data set and sampling in context"
+   ]
+  },
+  {
+   "name": "Statistics: Data presentation and interpretation",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Single variable data: tables, histograms and other diagrams",
+    "Bivariate data: scatter diagrams, correlation and regression lines",
+    "Summary statistics: measures of centre and spread, standard deviation",
+    "Outliers, cleaning data and critiquing presentation"
+   ]
+  },
+  {
+   "name": "Statistics: Probability",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Probability of events: mutually exclusive and independent events",
+    "Conditional probability, tree diagrams and Venn diagrams",
+    "Modelling situations with probability"
+   ]
+  },
+  {
+   "name": "Statistics: Probability distributions",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Discrete random variables and their distributions",
+    "The binomial distribution and its calculations",
+    "The Normal distribution",
+    "Choosing a suitable distribution for a context"
+   ]
+  },
+  {
+   "name": "Statistics: Statistical hypothesis testing",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The language of hypothesis testing and the binomial test",
+    "Hypothesis test for the mean of a Normal distribution",
+    "Correlation and hypothesis tests using the correlation coefficient"
+   ]
+  },
+  {
+   "name": "Mechanics: Models and quantities",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Mechanical models, modelling assumptions and standard S.I. units"
+   ]
+  },
+  {
+   "name": "Mechanics: Kinematics in 1 dimension",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Motion graphs: displacement-time and velocity-time",
+    "Constant acceleration (suvat) equations and motion under gravity",
+    "Calculus in kinematics (variable acceleration)"
+   ]
+  },
+  {
+   "name": "Mechanics: Kinematics in 2 dimensions",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Motion in 2 dimensions using vectors",
+    "Calculus in 2 dimensions"
+   ]
+  },
+  {
+   "name": "Mechanics: Projectiles",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Projectile motion: horizontal and vertical components, range, time of flight, path"
+   ]
+  },
+  {
+   "name": "Mechanics: Forces",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Identifying and representing forces, force diagrams",
+    "Vector addition of forces, resolving forces and equilibrium",
+    "Frictional forces and the coefficient of friction"
+   ]
+  },
+  {
+   "name": "Mechanics: Newton's laws of motion",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Newton's laws and F = ma, including in two dimensions",
+    "Connected particles, pulleys and Newton's third law"
+   ]
+  },
+  {
+   "name": "Mechanics: Rigid bodies",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Moments: rods and static equilibrium"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "id": "wjec-maths",
+ "subject": "Maths",
+ "board": "WJEC (Wales)",
+ "code": "",
+ "title": "WJEC GCE A-level Mathematics (Wales)",
+ "source": "https://www.wjec.co.uk/media/lm3fegtu/wjec-gce-maths-spec-from-2017-e.pdf",
+ "modules": [
+  {
+   "name": "AS Unit 1: 2.1.1 Proof",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Proof by deduction, exhaustion and counter example"
+   ]
+  },
+  {
+   "name": "AS Unit 1: 2.1.2 Algebra and functions",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Indices and surds",
+    "Quadratic functions: discriminant, completing the square, solving",
+    "Simultaneous equations (linear and quadratic)",
+    "Inequalities: linear and quadratic, graphical and set notation",
+    "Polynomials: expanding, factorising, factor theorem and division",
+    "Graphs of functions: cubics, quartics, reciprocals and asymptotes",
+    "Intersection of graphs and proportional relationships",
+    "Transformations of graphs"
+   ]
+  },
+  {
+   "name": "AS Unit 1: 2.1.3 Coordinate geometry",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Straight lines: equations, parallel and perpendicular, models",
+    "Circles: equation, centre and radius, circle properties"
+   ]
+  },
+  {
+   "name": "AS Unit 1: 2.1.4 Binomial theorem",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Binomial expansion of (a + bx)^n for positive integer n, nCr"
+   ]
+  },
+  {
+   "name": "AS Unit 1: 2.1.5 Trigonometry",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Sine and cosine rules and area of a triangle",
+    "Trigonometric functions of any angle: graphs, exact values",
+    "Trigonometric identities: tan = sin/cos and sin^2 + cos^2 = 1",
+    "Solving simple trigonometric equations"
+   ]
+  },
+  {
+   "name": "AS Unit 1: 2.1.6 Exponentials and logarithms",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Exponential functions a^x and e^x and their gradients",
+    "Logarithms and the laws of logarithms, solving a^x = b",
+    "Reducing exponential and power relationships to linear form",
+    "Exponential models"
+   ]
+  },
+  {
+   "name": "AS Unit 1: 2.1.7 Differentiation",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The derivative as gradient, differentiation from first principles",
+    "Differentiating powers of x, tangents, normals and stationary points",
+    "Second derivatives and sketching gradient functions",
+    "Applications of differentiation to problems in context"
+   ]
+  },
+  {
+   "name": "AS Unit 1: 2.1.8 Integration",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Fundamental theorem of calculus and integrating powers of x",
+    "Definite integrals and the area under a curve"
+   ]
+  },
+  {
+   "name": "AS Unit 1: 2.1.9 Vectors",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Vectors in two dimensions: magnitude, direction, addition, position vectors",
+    "Vectors to solve problems in geometry and mechanics"
+   ]
+  },
+  {
+   "name": "AS Unit 2: 2.2.1 Statistical sampling",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Populations, samples, sampling techniques and large data set"
+   ]
+  },
+  {
+   "name": "AS Unit 2: 2.2.2 Data presentation and interpretation",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Histograms and other diagrams for single-variable data",
+    "Scatter diagrams, correlation and regression lines",
+    "Measures of central tendency and variation, standard deviation",
+    "Outliers and cleaning data"
+   ]
+  },
+  {
+   "name": "AS Unit 2: 2.2.3 Probability",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Mutually exclusive and independent events, Venn diagrams",
+    "Probability and the binomial context"
+   ]
+  },
+  {
+   "name": "AS Unit 2: 2.2.4 Statistical distributions",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Discrete distributions: binomial, Poisson and discrete uniform",
+    "Selecting a suitable distribution for a context"
+   ]
+  },
+  {
+   "name": "AS Unit 2: 2.2.5 Statistical hypothesis testing",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Language of hypothesis testing and the binomial test"
+   ]
+  },
+  {
+   "name": "AS Unit 2: 2.2.6 Quantities and units in mechanics",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "S.I. units and modelling assumptions"
+   ]
+  },
+  {
+   "name": "AS Unit 2: 2.2.7 Kinematics",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Motion graphs and constant acceleration (suvat)",
+    "Variable acceleration using calculus",
+    "Motion under gravity"
+   ]
+  },
+  {
+   "name": "AS Unit 2: 2.2.8 Forces and Newton's laws",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Force diagrams and Newton's laws",
+    "Connected particles and pulleys",
+    "Resolving forces in one dimension, weight and equilibrium"
+   ]
+  },
+  {
+   "name": "AS Unit 2: 2.2.9 Vectors in mechanics",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Using vectors in two dimensions in mechanics"
+   ]
+  },
+  {
+   "name": "A2 Unit 3: 2.3.1 Proof",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Proof by contradiction"
+   ]
+  },
+  {
+   "name": "A2 Unit 3: 2.3.2 Algebra and functions",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Rational expressions and algebraic division",
+    "The modulus function",
+    "Composite and inverse functions",
+    "Combinations of transformations of graphs",
+    "Partial fractions",
+    "Functions in modelling"
+   ]
+  },
+  {
+   "name": "A2 Unit 3: 2.3.3 Coordinate geometry",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Parametric equations: conversion to Cartesian form",
+    "Parametric equations in modelling"
+   ]
+  },
+  {
+   "name": "A2 Unit 3: 2.3.4 Sequences and series",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Binomial expansion for any rational n and its validity",
+    "Sequences: nth term, recurrence, increasing, decreasing, periodic",
+    "Sigma notation",
+    "Arithmetic sequences and series",
+    "Geometric sequences and series, sum to infinity",
+    "Sequences and series in modelling"
+   ]
+  },
+  {
+   "name": "A2 Unit 3: 2.3.5 Trigonometry",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Radians: arc length, sector and segment area, small angles",
+    "Reciprocal and inverse trigonometric functions, sec2 and cosec2 identities",
+    "Double angle formulae and addition formulae",
+    "Harmonic form a cos x + b sin x",
+    "Proofs involving trigonometric identities"
+   ]
+  },
+  {
+   "name": "A2 Unit 3: 2.3.6 Differentiation",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Second derivative, concavity and points of inflection",
+    "Differentiating e^kx, a^kx, trigonometric functions and ln x",
+    "Product, quotient and chain rules, connected rates of change",
+    "Implicit and parametric differentiation",
+    "Constructing differential equations in pure mathematics"
+   ]
+  },
+  {
+   "name": "A2 Unit 3: 2.3.7 Integration",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Integrating e^kx, 1/x, sin kx, cos kx",
+    "Area between two curves and integration as the limit of a sum",
+    "Integration by substitution and by parts",
+    "Integration using partial fractions",
+    "Separable first order differential equations"
+   ]
+  },
+  {
+   "name": "A2 Unit 3: 2.3.8 Numerical methods",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Locating roots by change of sign",
+    "Iteration, cobweb and staircase diagrams, Newton-Raphson",
+    "Numerical integration: the trapezium rule",
+    "Numerical methods in context"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: 2.4.1 Probability",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Conditional probability: tree diagrams, Venn diagrams, two-way tables",
+    "Modelling with probability"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: 2.4.2 Statistical distributions",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Continuous uniform and Normal distributions as models",
+    "Selecting a distribution: binomial, uniform or Normal"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: 2.4.3 Statistical hypothesis testing",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Hypothesis tests using correlation coefficients",
+    "Hypothesis test for the mean of a Normal distribution"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: 2.4.4 Trigonometry in context",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Trigonometric functions in problems with vectors, kinematics and forces"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: 2.4.5 Differentiation (differential equations)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Constructing differential equations in context"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: 2.4.6 Integration (differential equations)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Solving separable differential equations and interpreting solutions"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: 2.4.7 Quantities and units in mechanics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Derived quantities and units for moments"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: 2.4.8 Kinematics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Constant acceleration in two dimensions using vectors",
+    "Calculus in kinematics in two dimensions",
+    "Projectiles"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: 2.4.9 Forces and Newton's laws",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Resolving forces in two dimensions and equilibrium of a particle",
+    "Addition of forces, resultant forces, dynamics in a plane",
+    "Friction: F is at most mu R, rough surfaces, limiting friction"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: 2.4.10 Moments",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Moments in simple static contexts"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: 2.4.11 Vectors",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Vectors in three dimensions and solving problems in context"
+   ]
+  }
+ ]
+}

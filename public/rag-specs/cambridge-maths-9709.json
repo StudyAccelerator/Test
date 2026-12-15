@@ -1,0 +1,82 @@
+{
+ "id": "cambridge-maths-9709",
+ "subject": "Maths",
+ "board": "Cambridge International",
+ "code": "9709",
+ "title": "Cambridge International AS and A Level Mathematics (9709)",
+ "source": "https://www.cambridgeinternational.org/Images/697427-2026-2027-syllabus.pdf",
+ "modules": [
+  {
+   "name": "Pure 1: Paper 1 content",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "1.1 Quadratics (completing the square, discriminant, simultaneous equations)",
+    "1.2 Functions (domain, range, inverse, composite, transformations)",
+    "1.3 Coordinate geometry (lines and circles)",
+    "1.4 Circular measure (radians, arc length, sector area)",
+    "1.5 Trigonometry (graphs, exact values, identities, equations)",
+    "1.6 Series (binomial, arithmetic and geometric)",
+    "1.7 Differentiation",
+    "1.8 Integration"
+   ]
+  },
+  {
+   "name": "Pure 2 and 3: Paper 3 content",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "3.1 Algebra (modulus, factor theorem, partial fractions, binomial)",
+    "3.2 Logarithmic and exponential functions",
+    "3.3 Trigonometry (further identities and equations)",
+    "3.4 Differentiation (product, quotient, chain, implicit and parametric)",
+    "3.5 Integration (standard integrals and methods)",
+    "3.6 Numerical solution of equations (iteration)",
+    "3.7 Vectors (lines and planes, scalar product)",
+    "3.8 Differential equations",
+    "3.9 Complex numbers"
+   ]
+  },
+  {
+   "name": "Mechanics: Paper 4",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Applied papers (your school's route)",
+   "topics": [
+    "4.1 Forces and equilibrium (including friction)",
+    "4.2 Kinematics of motion in a straight line",
+    "4.3 Momentum",
+    "4.4 Newton's laws of motion",
+    "4.5 Energy, work and power"
+   ]
+  },
+  {
+   "name": "Probability and Statistics 1: Paper 5",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Applied papers (your school's route)",
+   "topics": [
+    "5.1 Representation of data",
+    "5.2 Permutations and combinations",
+    "5.3 Probability",
+    "5.4 Discrete random variables (including binomial and geometric)",
+    "5.5 The normal distribution"
+   ]
+  },
+  {
+   "name": "Probability and Statistics 2: Paper 6",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Applied papers (your school's route)",
+   "topics": [
+    "6.1 The Poisson distribution",
+    "6.2 Linear combinations of random variables",
+    "6.3 Continuous random variables",
+    "6.4 Sampling and estimation (including confidence intervals)",
+    "6.5 Hypothesis tests"
+   ]
+  }
+ ]
+}

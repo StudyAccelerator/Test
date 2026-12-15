@@ -1,0 +1,236 @@
+{
+ "id": "aqa-psychology-7182",
+ "subject": "Psychology",
+ "board": "AQA",
+ "code": "7182",
+ "title": "AQA A-level Psychology (7182)",
+ "source": "https://www.aqa.org.uk/subjects/psychology/a-level/psychology-7182/specification/subject-content",
+ "modules": [
+  {
+   "name": "3.1.1 Social influence",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Conformity: types and explanations (informational and normative), variables affecting it (Asch)",
+    "Obedience: agentic state, legitimacy of authority, situational variables (Milgram), authoritarian personality",
+    "Resistance to social influence: social support and locus of control",
+    "Minority influence: consistency, commitment, flexibility"
+   ]
+  },
+  {
+   "name": "3.1.2 Memory",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Multi-store model of memory (sensory register, STM, LTM)",
+    "Working memory model",
+    "Explanations for forgetting: interference and retrieval failure",
+    "Eyewitness testimony: leading questions, post-event discussion, anxiety, cognitive interview"
+   ]
+  },
+  {
+   "name": "3.1.3 Attachment",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Animal studies of attachment (Lorenz and Harlow)",
+    "Explanations of attachment: learning theory and Bowlby's monotropic theory",
+    "Ainsworth's Strange Situation, attachment types and cultural variations",
+    "Maternal deprivation and institutionalisation (Romanian orphans)",
+    "Influence of early attachment on later relationships"
+   ]
+  },
+  {
+   "name": "3.1.4 Clinical Psychology and Mental Health",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Definitions in mental health (ideal mental health, norms, functioning, statistical infrequency)",
+    "Characteristics of phobias, depression and OCD",
+    "Behavioural approach to phobias: two-process model and treatments",
+    "Cognitive approach to depression: Beck, Ellis and CBT",
+    "Biological approach to OCD: genetic and neural explanations, drug therapy"
+   ]
+  },
+  {
+   "name": "3.2.1 Approaches in Psychology",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Learning approaches: behaviourist and social learning theory",
+    "The cognitive approach",
+    "The biological approach",
+    "The psychodynamic approach",
+    "Humanistic psychology",
+    "Comparison of approaches"
+   ]
+  },
+  {
+   "name": "3.2.2 Biopsychology",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Divisions of the nervous system",
+    "Neurons and synaptic transmission",
+    "The endocrine system and the fight or flight response",
+    "Ways of studying the brain (fMRI, EEG, ERPs, post-mortems)",
+    "Localisation of function, lateralisation, plasticity and functional recovery"
+   ]
+  },
+  {
+   "name": "3.2.3 Research methods",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Research methods: experiments, observations, self-report, correlations, content analysis, case studies",
+    "Scientific processes: aims, hypotheses, sampling, design and control",
+    "Ethics, peer review and the economy",
+    "Reliability and validity",
+    "Features of science and reporting investigations",
+    "Data handling: descriptive statistics, graphs and distributions",
+    "Qualitative and quantitative data, primary and secondary data, meta-analysis",
+    "Inferential testing: sign test, significance, choosing a test"
+   ]
+  },
+  {
+   "name": "3.3.1 Issues and debates in Psychology",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Gender and culture in Psychology: universality and bias",
+    "Free will and determinism",
+    "The nature-nurture debate",
+    "Holism and reductionism",
+    "Idiographic and nomothetic approaches",
+    "Social sensitivity in psychological research"
+   ]
+  },
+  {
+   "name": "3.3.2 Relationships",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 3 option 1 (your school chooses one)",
+   "topics": [
+    "Attraction in romantic relationships",
+    "Theories of romantic relationships and relationship breakdown",
+    "Online relationships",
+    "Parasocial relationships"
+   ]
+  },
+  {
+   "name": "3.3.3 Gender",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 3 option 1 (your school chooses one)",
+   "topics": [
+    "Chromosomes, hormones and diversity in sex development",
+    "Gender identities and the Bem Sex Role Inventory",
+    "Biological explanations of gender development",
+    "Cognitive explanations of gender development",
+    "Social learning theory, culture and media",
+    "Gender incongruence"
+   ]
+  },
+  {
+   "name": "3.3.4 Cognition and development",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 3 option 1 (your school chooses one)",
+   "topics": [
+    "Piaget's theory of cognitive development",
+    "Vygotsky's theory of cognitive development",
+    "Baillargeon's explanation of early infant abilities",
+    "Development of social cognition"
+   ]
+  },
+  {
+   "name": "3.3.5 Schizophrenia",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 3 option 2 (your school chooses one)",
+   "topics": [
+    "Symptoms and issues in diagnosis",
+    "Biological explanations for schizophrenia",
+    "Psychological explanations for schizophrenia",
+    "Drug therapy",
+    "CBT and family therapy",
+    "Interactionist approach and diathesis-stress model"
+   ]
+  },
+  {
+   "name": "3.3.6 Eating behaviour",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 3 option 2 (your school chooses one)",
+   "topics": [
+    "Explanations for food preferences",
+    "Neural and hormonal control of eating",
+    "Biological explanations for anorexia nervosa",
+    "Psychological explanations for anorexia nervosa",
+    "Biological explanations for obesity",
+    "Psychological explanations for obesity"
+   ]
+  },
+  {
+   "name": "3.3.7 Stress",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 3 option 2 (your school chooses one)",
+   "topics": [
+    "The physiology of stress",
+    "Stress and illness",
+    "Sources of stress",
+    "Measuring stress",
+    "Individual differences in stress",
+    "Managing and coping with stress"
+   ]
+  },
+  {
+   "name": "3.3.8 Aggression",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 3 option 3 (your school chooses one)",
+   "topics": [
+    "Neural, hormonal and genetic mechanisms in aggression",
+    "Ethological and evolutionary explanations of aggression",
+    "Social psychological explanations of aggression",
+    "Institutional aggression in prisons",
+    "Media influences on aggression"
+   ]
+  },
+  {
+   "name": "3.3.9 Forensic Psychology",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 3 option 3 (your school chooses one)",
+   "topics": [
+    "Offender profiling",
+    "Biological explanations of offending",
+    "Psychological explanations of offending",
+    "Dealing with offending behaviour"
+   ]
+  },
+  {
+   "name": "3.3.10 Addiction",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Paper 3 option 3 (your school chooses one)",
+   "topics": [
+    "Describing addiction",
+    "Risk factors in the development of addiction",
+    "Explanations for nicotine addiction",
+    "Explanations for gambling addiction",
+    "Reducing addiction",
+    "Prochaska's six-stage model of behaviour change"
+   ]
+  }
+ ]
+}

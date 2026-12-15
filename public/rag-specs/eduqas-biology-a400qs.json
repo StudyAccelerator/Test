@@ -1,0 +1,108 @@
+{
+ "id": "eduqas-biology-a400qs",
+ "subject": "Biology",
+ "board": "Eduqas",
+ "code": "A400QS",
+ "title": "Eduqas A-level Biology (A400QS)",
+ "source": "https://www.eduqas.co.uk/media/ezzdb40f/eduqas-a-level-biology-spec-from-2015-e.pdf",
+ "modules": [
+  {
+   "name": "Core concepts",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Chemical elements joined to form biological compounds",
+    "Cell structure and organisation",
+    "Cell membranes and transport",
+    "Biological reactions regulated by enzymes",
+    "Nucleic acids and their functions"
+   ]
+  },
+  {
+   "name": "Component 1: Energy for Life",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Importance of ATP",
+    "Photosynthesis uses light energy to synthesise organic molecules",
+    "Respiration releases chemical energy in biological processes",
+    "Microbiology",
+    "Population size and ecosystems",
+    "Human impact on the environment"
+   ]
+  },
+  {
+   "name": "Component 2: Continuity of Life",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "All organisms are related through their evolutionary history",
+    "Genetic information is copied and passed on to daughter cells",
+    "Sexual reproduction in humans",
+    "Sexual reproduction in plants",
+    "Inheritance",
+    "Variation and evolution",
+    "Application of reproduction and genetics"
+   ]
+  },
+  {
+   "name": "Component 3: Requirements for Life",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Adaptations for gas exchange",
+    "Adaptations for transport",
+    "Adaptations for nutrition",
+    "Homeostasis and the kidney",
+    "The nervous system"
+   ]
+  },
+  {
+   "name": "Component 3 Option A: Immunology and Disease",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 option (choose one of three)",
+   "topics": [
+    "Disease",
+    "Antibiotics",
+    "Immune response"
+   ]
+  },
+  {
+   "name": "Component 3 Option B: Human Musculoskeletal Anatomy",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 option (choose one of three)",
+   "topics": [
+    "Skeletal tissues",
+    "Structure and function of the human skeleton",
+    "Joints"
+   ]
+  },
+  {
+   "name": "Component 3 Option C: Neurobiology and Behaviour",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 option (choose one of three)",
+   "topics": [
+    "The brain",
+    "Neuroscience",
+    "Behaviour"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (specified practical work)"
+   ]
+  }
+ ]
+}

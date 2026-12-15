@@ -1,0 +1,134 @@
+{
+ "id": "eduqas-psychology-a290qs",
+ "subject": "Psychology",
+ "board": "Eduqas",
+ "code": "A290QS",
+ "title": "Eduqas A-level Psychology (A290QS)",
+ "source": "https://www.eduqas.co.uk/media/t3xf3yae/eduqas-a-level-psychology-spec-from-2015-e.pdf",
+ "modules": [
+  {
+   "name": "Component 1: Past to Present",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Biological approach: assumptions, drug therapy or psychosurgery, Raine et al. (1997)",
+    "Psychodynamic approach: assumptions, dream analysis or psychodrama, Bowlby (1944)",
+    "Behaviourist approach: assumptions, aversion therapy or systematic desensitisation, Watson and Rayner (1920)",
+    "Cognitive approach: assumptions, CBT or REBT, Loftus and Palmer (1974)",
+    "Positive approach: assumptions, mindfulness or quality of life therapy, Myers and Diener (1995)",
+    "Contemporary debates linked to each approach"
+   ]
+  },
+  {
+   "name": "Component 2: Investigating Behaviour",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Classic studies: Milgram (1963) and Kohlberg (1968)",
+    "Deciding on a research question: aims, hypotheses and variables",
+    "Methodologies and location of research",
+    "Participants, sampling and experimental design",
+    "Levels of measurement, graphs and descriptive statistics",
+    "Inferential statistics: choosing and interpreting tests",
+    "Reliability and validity",
+    "Ethics",
+    "Peer review and reporting investigations",
+    "Personal investigations",
+    "Applying research methods to a novel scenario"
+   ]
+  },
+  {
+   "name": "Component 3: Addictive behaviours",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 behaviours (your school chooses three of six)",
+   "topics": [
+    "Characteristics of addictive behaviours",
+    "Biological explanations",
+    "Individual differences explanations",
+    "Social psychological explanations",
+    "Methods of modifying the behaviour"
+   ]
+  },
+  {
+   "name": "Component 3: Autistic spectrum behaviours",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 behaviours (your school chooses three of six)",
+   "topics": [
+    "Characteristics of autistic spectrum behaviours",
+    "Biological explanations",
+    "Individual differences explanations",
+    "Social psychological explanations",
+    "Methods of modifying the behaviour"
+   ]
+  },
+  {
+   "name": "Component 3: Bullying behaviours",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 behaviours (your school chooses three of six)",
+   "topics": [
+    "Characteristics of bullying behaviours",
+    "Biological explanations",
+    "Individual differences explanations",
+    "Social psychological explanations",
+    "Methods of modifying the behaviour"
+   ]
+  },
+  {
+   "name": "Component 3: Criminal behaviours",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 behaviours (your school chooses three of six)",
+   "topics": [
+    "Characteristics of criminal behaviours",
+    "Biological explanations",
+    "Individual differences explanations",
+    "Social psychological explanations",
+    "Methods of modifying the behaviour"
+   ]
+  },
+  {
+   "name": "Component 3: Schizophrenia",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 behaviours (your school chooses three of six)",
+   "topics": [
+    "Characteristics of schizophrenia",
+    "Biological explanations",
+    "Individual differences explanations",
+    "Social psychological explanations",
+    "Methods of modifying the behaviour"
+   ]
+  },
+  {
+   "name": "Component 3: Stress",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 3 behaviours (your school chooses three of six)",
+   "topics": [
+    "Characteristics of stress",
+    "Biological explanations",
+    "Individual differences explanations",
+    "Social psychological explanations",
+    "Methods of modifying the behaviour"
+   ]
+  },
+  {
+   "name": "Component 3: Controversies in psychology",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Cultural bias",
+    "Ethical costs of conducting research",
+    "Non-human animals",
+    "Scientific status",
+    "Sexism"
+   ]
+  }
+ ]
+}

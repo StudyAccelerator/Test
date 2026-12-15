@@ -1,0 +1,176 @@
+{
+ "id": "ocr-chemistry-b-h433",
+ "subject": "Chemistry",
+ "board": "OCR",
+ "code": "H433",
+ "title": "OCR A-level Chemistry B (Salters) (H433)",
+ "variant": "B (Salters)",
+ "source": "https://www.ocr.org.uk/Images/171723-specification-accredited-a-level-gce-chemistry-b-salters-h433.pdf",
+ "modules": [
+  {
+   "name": "Elements of life (EL)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Atomic structure, atomic spectra and electron configurations",
+    "Fusion reactions",
+    "Mass spectrometry and isotopes",
+    "The periodic table and Group 2 chemistry",
+    "Bonding and the shapes of molecules",
+    "Chemical equations and amount of substance (moles)",
+    "Ions: formulae, charge density, tests",
+    "Titrations and titration calculations"
+   ]
+  },
+  {
+   "name": "Developing fuels (DF)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Thermochemistry",
+    "Organic chemistry: names and combustion of alkanes, alkenes, alcohols",
+    "Heterogeneous catalysis",
+    "Reactions of alkenes",
+    "Addition polymers",
+    "Electrophilic addition",
+    "Gas volume calculations",
+    "Shapes of organic molecules, sigma and pi bonds",
+    "Structural and E/Z isomers",
+    "Dealing with polluting gases"
+   ]
+  },
+  {
+   "name": "Elements from the sea (ES)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Halogen chemistry",
+    "Redox chemistry and electrolysis",
+    "Equilibrium",
+    "Atom economy"
+   ]
+  },
+  {
+   "name": "The ozone story (OZ)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Composition by volume of gases",
+    "The electromagnetic spectrum and the interaction of radiation with matter",
+    "Rates of reaction",
+    "Radical reactions",
+    "Intermolecular bonding",
+    "Haloalkanes",
+    "Nucleophilic substitution reactions",
+    "The sustainability of the ozone layer"
+   ]
+  },
+  {
+   "name": "What's in a medicine? (WM)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The chemistry of the -OH group, phenols and alcohols",
+    "Carboxylic acids and esters",
+    "Mass spectrometry and IR spectroscopy",
+    "Organic synthesis, preparative techniques and thin layer chromatography",
+    "Green chemistry"
+   ]
+  },
+  {
+   "name": "The chemical industry (CI)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Aspects of nitrogen chemistry",
+    "Kinetics (rate equations, orders, half-lives)",
+    "Equilibrium and equilibrium constant calculations",
+    "Effects of factors on rate and equilibrium yield, best conditions for an industrial process",
+    "Analysis of costs, benefits and risks of industrial processes"
+   ]
+  },
+  {
+   "name": "Polymers and life (PL)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Condensation polymers",
+    "Organic functional groups",
+    "Amines and amides",
+    "Acid-base equilibria",
+    "Amino acid and protein chemistry",
+    "Optical isomerism",
+    "Enzyme catalysis and molecular recognition",
+    "The structure and function of DNA and RNA",
+    "Structural analysis"
+   ]
+  },
+  {
+   "name": "Oceans (O)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Dissolving and associated enthalpy changes",
+    "The greenhouse effect",
+    "Acid-base equilibria and pH",
+    "Solubility products",
+    "Entropy"
+   ]
+  },
+  {
+   "name": "Developing metals (DM)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Redox titrations",
+    "Cells and electrode potentials",
+    "d-block chemistry",
+    "Colorimetry"
+   ]
+  },
+  {
+   "name": "Colour by design (CD)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The chemical origins of colour in organic compounds",
+    "Aromatic compounds and their reactions",
+    "Dyes and dyeing",
+    "Diazonium compounds",
+    "Fats and oils",
+    "Gas-liquid chromatography",
+    "Carbonyl compounds and their reactions",
+    "Organic synthesis and polyfunctional compounds"
+   ]
+  },
+  {
+   "name": "Chemical literacy (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Chemical literacy (extracting and using data, reading scientific articles, Advance Notice)"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (practical endorsement / PAGs)"
+   ]
+  }
+ ]
+}

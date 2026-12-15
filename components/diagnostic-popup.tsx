@@ -35,6 +35,8 @@ const EXCLUDED = [
   '/academy',
   '/free-workshop',
   '/kcl',
+  /* A student is mid-way through rating a hundred topics: never interrupt */
+  '/rag-list',
   '/parents',
   '/newsletter',
   '/contact',

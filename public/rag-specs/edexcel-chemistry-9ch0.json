@@ -1,0 +1,236 @@
+{
+ "id": "edexcel-chemistry-9ch0",
+ "subject": "Chemistry",
+ "board": "Edexcel",
+ "code": "9CH0",
+ "title": "Pearson Edexcel A-level Chemistry (9CH0)",
+ "source": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Chemistry/2015/Specification%20and%20sample%20assessments/a-level-chemistry-2015-specification.pdf",
+ "modules": [
+  {
+   "name": "Topic 1: Atomic structure and periodic table",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Atomic structure, isotopes and relative masses",
+    "Mass spectrometry",
+    "Ionisation energies",
+    "Electronic configuration (shells, orbitals, subshells)",
+    "Periodicity and the periodic table (s, p, d blocks)"
+   ]
+  },
+  {
+   "name": "Topic 2: Bonding and structure",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "2A Bonding (ionic, covalent, metallic, shapes, polarity, intermolecular forces)",
+    "2B Structure (giant and simple structures, properties)"
+   ]
+  },
+  {
+   "name": "Topic 3: Redox I",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Oxidation numbers",
+    "Oxidation, reduction and disproportionation",
+    "Ionic half-equations and full ionic equations"
+   ]
+  },
+  {
+   "name": "Topic 4: Inorganic chemistry and periodic table",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "4A The elements of Groups 1 and 2",
+    "4B The elements of Group 7 (halogens)",
+    "4C Analysis of inorganic compounds (tests for ions)"
+   ]
+  },
+  {
+   "name": "Topic 5: Formulae, equations, amounts of substance",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The mole, molar mass and the Avogadro constant",
+    "Empirical and molecular formulae",
+    "Balanced equations and reacting masses",
+    "Gas volumes and solution concentrations",
+    "Titrations, percentage yield and atom economy"
+   ]
+  },
+  {
+   "name": "Topic 6: Organic chemistry I",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "6A Introduction to organic chemistry (nomenclature, isomerism, mechanisms)",
+    "6B Alkanes",
+    "6C Alkenes",
+    "6D Halogenoalkanes",
+    "6E Alcohols"
+   ]
+  },
+  {
+   "name": "Topic 7: Modern analytical techniques I",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "7A Mass spectrometry",
+    "7B Infrared (IR) spectroscopy"
+   ]
+  },
+  {
+   "name": "Topic 8: Energetics I",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Enthalpy changes and enthalpy level diagrams",
+    "Experimental enthalpy measurements (calorimetry)",
+    "Hess's law and enthalpy cycles",
+    "Bond enthalpies"
+   ]
+  },
+  {
+   "name": "Topic 9: Kinetics I",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Collision theory and rate of reaction",
+    "Maxwell-Boltzmann distribution",
+    "Catalysts and reaction profiles"
+   ]
+  },
+  {
+   "name": "Topic 10: Equilibrium I",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Reversible reactions and Le Chatelier's principle",
+    "Equilibrium constant Kc",
+    "Industrial processes and equilibrium"
+   ]
+  },
+  {
+   "name": "Topic 11: Equilibrium II",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Equilibrium constant Kp and partial pressures",
+    "Effect of temperature and conditions on equilibrium constants"
+   ]
+  },
+  {
+   "name": "Topic 12: Acid-base equilibria",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Bronsted-Lowry acids, bases and conjugate pairs",
+    "pH, strong acids and bases, Kw",
+    "Weak acids, Ka and pKa",
+    "Titration curves and indicators",
+    "Buffer solutions"
+   ]
+  },
+  {
+   "name": "Topic 13: Energetics II",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "13A Lattice energy (Born-Haber cycles)",
+    "13B Entropy (total entropy change, feasibility)"
+   ]
+  },
+  {
+   "name": "Topic 14: Redox II",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Standard electrode potentials and the hydrogen electrode",
+    "Electrochemical cells and cell diagrams",
+    "Feasibility of reactions and the electrochemical series",
+    "Storage cells and fuel cells",
+    "Redox titrations"
+   ]
+  },
+  {
+   "name": "Topic 15: Transition metals",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "15A Principles of transition metal chemistry (complexes, ligands, colour, catalysis)",
+    "15B Reactions of transition metal elements"
+   ]
+  },
+  {
+   "name": "Topic 16: Kinetics II",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Rate equations and orders of reaction",
+    "Rate data and half-lives",
+    "Rate-determining step and reaction mechanisms",
+    "Activation energy and the Arrhenius equation"
+   ]
+  },
+  {
+   "name": "Topic 17: Organic chemistry II",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "17A Chirality",
+    "17B Carbonyl compounds",
+    "17C Carboxylic acids and derivatives"
+   ]
+  },
+  {
+   "name": "Topic 18: Organic chemistry III",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "18A Arenes: benzene",
+    "18B Amines, amides, amino acids and proteins",
+    "18C Organic synthesis"
+   ]
+  },
+  {
+   "name": "Topic 19: Modern analytical techniques II",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "19A Mass spectrometry",
+    "19B Nuclear magnetic resonance (NMR)",
+    "19C Chromatography"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (core practicals)"
+   ]
+  }
+ ]
+}
