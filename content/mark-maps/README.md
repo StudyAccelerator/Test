@@ -47,7 +47,7 @@ Waleed approved the pilot on 9 December 2026 and widened the job to six subjects
 | Edexcel Physics 9PH0 | Phase 1 done: 12 papers, 1,200 marks, 21 page PDF. Homes are Pearson's 13 topics with numbered statements underneath and a statements ranking page (as AQA Maths); no AO split (Pearson's mark schemes give none) | Papers from the PMT archive, specification from Pearson. Two-model check on June 2023 Paper 1: 90 of 90 at topic level, 82 of 90 at statement level |
 | Edexcel Chemistry 9CH0 | Phase 1 done: 12 papers, 1,200 marks, 20 page PDF. Homes are Pearson's 19 topics with their lettered parts; three groups (physical, inorganic, organic) are ours | Two-model check on June 2023 Paper 1: 87 of 90 at topic level. 270 of 1,200 marks carry a Home flag |
 | Edexcel Biology B 9BI0 | Phase 1 done: 12 papers, 1,200 marks, 22 page PDF. Homes are Pearson's 56 numbered sections (1.1 to 10.4) grouped into its 10 topics | 358 of 1,200 marks carry a Home flag (neighbouring sections overlap a lot in this specification) |
-| Edexcel Psychology 9PS0 | Set up (sections layout, all Paper 2 options printed); being tallied | |
+| Edexcel Psychology 9PS0 | Phase 1 done: 12 papers, 1,328 marks (Paper 2 prints all three options, 162 marks), 25 page PDF in the sections layout. Homes are Pearson's numbered statements; every research methods mark lives in Topic 9.1 with the topic recorded | Two-model check on June 2023 Paper 1: 90 of 90 marks agreed down to the statement |
 
 Phase 2 availability, AQA Biology (older mark schemes are named `-W-MS-`): public are June 2017 Papers 2 and 3, June 2018 Paper 2, June 2019 Papers 2 and 3, November 2020 and November 2021 all three papers. Not public: June 2017 Paper 1, June 2018 Papers 1 and 3, June 2019 Paper 1.
 
