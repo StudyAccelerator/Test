@@ -1,0 +1,736 @@
+{
+ "key": "aqa-sociology-7192",
+ "board": "AQA",
+ "subject": "Sociology",
+ "spec_code": "7192",
+ "title": "AQA A-level Sociology",
+ "spec_label": "AQA A-level Sociology (7192)",
+ "edition": "December 2026",
+ "file_stem": "Mark-Maps-AQA-Sociology",
+ "layout": "sections",
+ "modules": {
+  "P1": "Paper 1: Education with Theory and Methods",
+  "P2": "Paper 2: Topics in Sociology",
+  "P3": "Paper 3: Crime and Deviance with Theory and Methods"
+ },
+ "topics": [
+  {
+   "code": "4.1.1",
+   "name": "Education",
+   "spec": "Education",
+   "module": "P1",
+   "subs": [
+    {
+     "code": "4.1.1a",
+     "name": "Role and functions of education",
+     "spec": "Role and functions of education"
+    },
+    {
+     "code": "4.1.1b",
+     "name": "Achievement by social class",
+     "spec": "Achievement by social class"
+    },
+    {
+     "code": "4.1.1c",
+     "name": "Achievement by gender",
+     "spec": "Achievement by gender"
+    },
+    {
+     "code": "4.1.1d",
+     "name": "Achievement by ethnicity",
+     "spec": "Achievement by ethnicity"
+    },
+    {
+     "code": "4.1.1e",
+     "name": "Relationships and processes within schools",
+     "spec": "Relationships and processes within schools"
+    },
+    {
+     "code": "4.1.1f",
+     "name": "Educational policy and globalisation",
+     "spec": "Educational policy and globalisation"
+    }
+   ]
+  },
+  {
+   "code": "4.1.2",
+   "name": "Methods in Context",
+   "spec": "Methods in Context",
+   "module": "P1",
+   "subs": [
+    {
+     "code": "4.1.2a",
+     "name": "Questionnaires",
+     "spec": "Questionnaires"
+    },
+    {
+     "code": "4.1.2b",
+     "name": "Structured interviews",
+     "spec": "Structured interviews"
+    },
+    {
+     "code": "4.1.2c",
+     "name": "Unstructured and group interviews",
+     "spec": "Unstructured and group interviews"
+    },
+    {
+     "code": "4.1.2d",
+     "name": "Participant observation",
+     "spec": "Participant observation"
+    },
+    {
+     "code": "4.1.2e",
+     "name": "Non-participant observation",
+     "spec": "Non-participant observation"
+    },
+    {
+     "code": "4.1.2f",
+     "name": "Experiments",
+     "spec": "Experiments"
+    },
+    {
+     "code": "4.1.2g",
+     "name": "Official statistics",
+     "spec": "Official statistics"
+    },
+    {
+     "code": "4.1.2h",
+     "name": "Documents",
+     "spec": "Documents"
+    }
+   ]
+  },
+  {
+   "code": "4.1.3",
+   "name": "Theory and Methods",
+   "spec": "Theory and Methods",
+   "module": "P1",
+   "subs": [
+    {
+     "code": "4.1.3a",
+     "name": "Quantitative and qualitative methods; research design",
+     "spec": "Quantitative and qualitative methods; research design"
+    },
+    {
+     "code": "4.1.3b",
+     "name": "Sources of data",
+     "spec": "Sources of data"
+    },
+    {
+     "code": "4.1.3c",
+     "name": "Primary and secondary, quantitative and qualitative data",
+     "spec": "Primary and secondary, quantitative and qualitative data"
+    },
+    {
+     "code": "4.1.3d",
+     "name": "Positivism, interpretivism and social facts",
+     "spec": "Positivism, interpretivism and social facts"
+    },
+    {
+     "code": "4.1.3e",
+     "name": "Theoretical, practical and ethical considerations",
+     "spec": "Theoretical, practical and ethical considerations"
+    },
+    {
+     "code": "4.1.3f",
+     "name": "Consensus, conflict, structural and action theories",
+     "spec": "Consensus, conflict, structural and action theories"
+    },
+    {
+     "code": "4.1.3g",
+     "name": "Modernity and post-modernity",
+     "spec": "Modernity and post-modernity"
+    },
+    {
+     "code": "4.1.3h",
+     "name": "Is Sociology a science?",
+     "spec": "Is Sociology a science?"
+    },
+    {
+     "code": "4.1.3i",
+     "name": "Theory and methods",
+     "spec": "Theory and methods"
+    },
+    {
+     "code": "4.1.3j",
+     "name": "Subjectivity, objectivity and value freedom",
+     "spec": "Subjectivity, objectivity and value freedom"
+    },
+    {
+     "code": "4.1.3k",
+     "name": "Sociology and social policy",
+     "spec": "Sociology and social policy"
+    }
+   ]
+  },
+  {
+   "code": "4.2.1",
+   "name": "Culture and Identity",
+   "spec": "Culture and Identity",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "4.2.1a",
+     "name": "Conceptions of culture",
+     "spec": "Conceptions of culture"
+    },
+    {
+     "code": "4.2.1b",
+     "name": "Socialisation and its agencies",
+     "spec": "Socialisation and its agencies"
+    },
+    {
+     "code": "4.2.1c",
+     "name": "Self, identity and difference",
+     "spec": "Self, identity and difference"
+    },
+    {
+     "code": "4.2.1d",
+     "name": "Identity: age, disability, ethnicity, gender, nationality, sexuality, class",
+     "spec": "Identity: age, disability, ethnicity, gender, nationality, sexuality, class"
+    },
+    {
+     "code": "4.2.1e",
+     "name": "Identity, production, consumption and globalisation",
+     "spec": "Identity, production, consumption and globalisation"
+    }
+   ]
+  },
+  {
+   "code": "4.2.2",
+   "name": "Families and Households",
+   "spec": "Families and Households",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "4.2.2a",
+     "name": "Family, social structure, economy and state policy",
+     "spec": "Family, social structure, economy and state policy"
+    },
+    {
+     "code": "4.2.2b",
+     "name": "Marriage, divorce, childbearing and family diversity",
+     "spec": "Marriage, divorce, childbearing and family diversity"
+    },
+    {
+     "code": "4.2.2c",
+     "name": "Gender roles, domestic labour and power",
+     "spec": "Gender roles, domestic labour and power"
+    },
+    {
+     "code": "4.2.2d",
+     "name": "Childhood",
+     "spec": "Childhood"
+    },
+    {
+     "code": "4.2.2e",
+     "name": "Demographic trends since 1900",
+     "spec": "Demographic trends since 1900"
+    }
+   ]
+  },
+  {
+   "code": "4.2.3",
+   "name": "Health",
+   "spec": "Health",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "4.2.3a",
+     "name": "Social construction of health, illness and the body",
+     "spec": "Social construction of health, illness and the body"
+    },
+    {
+     "code": "4.2.3b",
+     "name": "Health chances by class, gender, ethnicity and region",
+     "spec": "Health chances by class, gender, ethnicity and region"
+    },
+    {
+     "code": "4.2.3c",
+     "name": "Inequalities in health care",
+     "spec": "Inequalities in health care"
+    },
+    {
+     "code": "4.2.3d",
+     "name": "Mental illness",
+     "spec": "Mental illness"
+    },
+    {
+     "code": "4.2.3e",
+     "name": "Medicine, health professions and the health industry",
+     "spec": "Medicine, health professions and the health industry"
+    }
+   ]
+  },
+  {
+   "code": "4.2.4",
+   "name": "Work, Poverty and Welfare",
+   "spec": "Work, Poverty and Welfare",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "4.2.4a",
+     "name": "Nature and persistence of poverty",
+     "spec": "Nature and persistence of poverty"
+    },
+    {
+     "code": "4.2.4b",
+     "name": "Distribution of poverty, wealth and income",
+     "spec": "Distribution of poverty, wealth and income"
+    },
+    {
+     "code": "4.2.4c",
+     "name": "Responses and solutions to poverty",
+     "spec": "Responses and solutions to poverty"
+    },
+    {
+     "code": "4.2.4d",
+     "name": "Organisation and control of the labour process",
+     "spec": "Organisation and control of the labour process"
+    },
+    {
+     "code": "4.2.4e",
+     "name": "Work, worklessness and life chances",
+     "spec": "Work, worklessness and life chances"
+    }
+   ]
+  },
+  {
+   "code": "4.2.5",
+   "name": "Beliefs in Society",
+   "spec": "Beliefs in Society",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "4.2.5a",
+     "name": "Ideology, science and religion",
+     "spec": "Ideology, science and religion"
+    },
+    {
+     "code": "4.2.5b",
+     "name": "Religion, social change and stability",
+     "spec": "Religion, social change and stability"
+    },
+    {
+     "code": "4.2.5c",
+     "name": "Religious organisations and New Age movements",
+     "spec": "Religious organisations and New Age movements"
+    },
+    {
+     "code": "4.2.5d",
+     "name": "Social groups and religion",
+     "spec": "Social groups and religion"
+    },
+    {
+     "code": "4.2.5e",
+     "name": "Secularisation and religion in a global context",
+     "spec": "Secularisation and religion in a global context"
+    }
+   ]
+  },
+  {
+   "code": "4.2.6",
+   "name": "Global Development",
+   "spec": "Global Development",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "4.2.6a",
+     "name": "Development, underdevelopment and global inequality",
+     "spec": "Development, underdevelopment and global inequality"
+    },
+    {
+     "code": "4.2.6b",
+     "name": "Globalisation",
+     "spec": "Globalisation"
+    },
+    {
+     "code": "4.2.6c",
+     "name": "TNCs, NGOs and international agencies",
+     "spec": "TNCs, NGOs and international agencies"
+    },
+    {
+     "code": "4.2.6d",
+     "name": "Aid, trade, industrialisation, urbanisation, environment, war",
+     "spec": "Aid, trade, industrialisation, urbanisation, environment, war"
+    },
+    {
+     "code": "4.2.6e",
+     "name": "Employment, education, health, demography, gender",
+     "spec": "Employment, education, health, demography, gender"
+    }
+   ]
+  },
+  {
+   "code": "4.2.7",
+   "name": "The Media",
+   "spec": "The Media",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "4.2.7a",
+     "name": "New media",
+     "spec": "New media"
+    },
+    {
+     "code": "4.2.7b",
+     "name": "Ownership and control",
+     "spec": "Ownership and control"
+    },
+    {
+     "code": "4.2.7c",
+     "name": "Media, globalisation and popular culture",
+     "spec": "Media, globalisation and popular culture"
+    },
+    {
+     "code": "4.2.7d",
+     "name": "Selection and presentation of the news",
+     "spec": "Selection and presentation of the news"
+    },
+    {
+     "code": "4.2.7e",
+     "name": "Media representations",
+     "spec": "Media representations"
+    },
+    {
+     "code": "4.2.7f",
+     "name": "Media and audiences",
+     "spec": "Media and audiences"
+    }
+   ]
+  },
+  {
+   "code": "4.2.8",
+   "name": "Stratification and Differentiation",
+   "spec": "Stratification and Differentiation",
+   "module": "P2",
+   "subs": [
+    {
+     "code": "4.2.8a",
+     "name": "Stratification by class, gender, ethnicity and age",
+     "spec": "Stratification by class, gender, ethnicity and age"
+    },
+    {
+     "code": "4.2.8b",
+     "name": "Dimensions of inequality and life chances",
+     "spec": "Dimensions of inequality and life chances"
+    },
+    {
+     "code": "4.2.8c",
+     "name": "Defining and measuring social class",
+     "spec": "Defining and measuring social class"
+    },
+    {
+     "code": "4.2.8d",
+     "name": "Changing structures of inequality and globalisation",
+     "spec": "Changing structures of inequality and globalisation"
+    },
+    {
+     "code": "4.2.8e",
+     "name": "Social mobility",
+     "spec": "Social mobility"
+    }
+   ]
+  },
+  {
+   "code": "4.3.1",
+   "name": "Crime and Deviance",
+   "spec": "Crime and Deviance",
+   "module": "P3",
+   "subs": [
+    {
+     "code": "4.3.1a",
+     "name": "Crime, deviance, social order and social control",
+     "spec": "Crime, deviance, social order and social control"
+    },
+    {
+     "code": "4.3.1b",
+     "name": "Crime and ethnicity",
+     "spec": "Crime and ethnicity"
+    },
+    {
+     "code": "4.3.1c",
+     "name": "Crime and gender",
+     "spec": "Crime and gender"
+    },
+    {
+     "code": "4.3.1d",
+     "name": "Crime and social class; patterns and trends",
+     "spec": "Crime and social class; patterns and trends"
+    },
+    {
+     "code": "4.3.1e",
+     "name": "Globalisation and crime",
+     "spec": "Globalisation and crime"
+    },
+    {
+     "code": "4.3.1f",
+     "name": "Media and crime",
+     "spec": "Media and crime"
+    },
+    {
+     "code": "4.3.1g",
+     "name": "Green crime",
+     "spec": "Green crime"
+    },
+    {
+     "code": "4.3.1h",
+     "name": "Human rights and state crimes",
+     "spec": "Human rights and state crimes"
+    },
+    {
+     "code": "4.3.1i",
+     "name": "Control, surveillance, prevention and punishment",
+     "spec": "Control, surveillance, prevention and punishment"
+    },
+    {
+     "code": "4.3.1j",
+     "name": "Victims",
+     "spec": "Victims"
+    },
+    {
+     "code": "4.3.1k",
+     "name": "Criminal justice system and other agencies",
+     "spec": "Criminal justice system and other agencies"
+    }
+   ]
+  }
+ ],
+ "special": [],
+ "topic_mark_types": [
+  "Content"
+ ],
+ "aos": [
+  "AO1",
+  "AO2",
+  "AO3"
+ ],
+ "paper_types": {
+  "1": {
+   "total": 80,
+   "student_total": 80,
+   "covers": [
+    "P1"
+   ],
+   "covers_label": "Education, Methods in Context, Theory and Methods",
+   "groups": [
+    {
+     "label": "All three sections are compulsory",
+     "sections": [
+      "4.1.1",
+      "4.1.2",
+      "4.1.3"
+     ]
+    }
+   ]
+  },
+  "2": {
+   "total": 320,
+   "student_total": 80,
+   "covers": [
+    "P2"
+   ],
+   "covers_label": "Two option topics from eight",
+   "groups": [
+    {
+     "label": "Option A: you answer one",
+     "sections": [
+      "4.2.1",
+      "4.2.2",
+      "4.2.3",
+      "4.2.4"
+     ]
+    },
+    {
+     "label": "Option B: you answer one",
+     "sections": [
+      "4.2.5",
+      "4.2.6",
+      "4.2.7",
+      "4.2.8"
+     ]
+    }
+   ]
+  },
+  "3": {
+   "total": 80,
+   "student_total": 80,
+   "covers": [
+    "P3",
+    "4.1.3"
+   ],
+   "covers_label": "Crime and Deviance, Theory and Methods",
+   "groups": [
+    {
+     "label": "Both sections are compulsory",
+     "sections": [
+      "4.3.1",
+      "4.1.3"
+     ]
+    }
+   ]
+  }
+ },
+ "papers": [
+  {
+   "file": "2022-06-p1.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "1",
+   "qp": "AQA-71921-QP-JUN22.PDF",
+   "ms": "AQA-71921-MS-JUN22.PDF",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p2.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "2",
+   "qp": "AQA-71922-QP-JUN22.PDF",
+   "ms": "AQA-71922-MS-JUN22.PDF",
+   "note": ""
+  },
+  {
+   "file": "2022-06-p3.csv",
+   "series": "June 2022",
+   "year": 2022,
+   "paper": "3",
+   "qp": "AQA-71923-QP-JUN22.PDF",
+   "ms": "AQA-71923-MS-JUN22.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p1.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "1",
+   "qp": "AQA-71921-QP-JUN23.PDF",
+   "ms": "AQA-71921-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p2.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "2",
+   "qp": "AQA-71922-QP-JUN23.PDF",
+   "ms": "AQA-71922-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2023-06-p3.csv",
+   "series": "June 2023",
+   "year": 2023,
+   "paper": "3",
+   "qp": "AQA-71923-QP-JUN23.PDF",
+   "ms": "AQA-71923-MS-JUN23.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p1.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "1",
+   "qp": "AQA-71921-QP-JUN24.PDF",
+   "ms": "AQA-71921-MS-JUN24.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p2.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "2",
+   "qp": "AQA-71922-QP-JUN24.PDF",
+   "ms": "AQA-71922-MS-JUN24.PDF",
+   "note": ""
+  },
+  {
+   "file": "2024-06-p3.csv",
+   "series": "June 2024",
+   "year": 2024,
+   "paper": "3",
+   "qp": "AQA-71923-QP-JUN24.PDF",
+   "ms": "AQA-71923-MS-JUN24.PDF",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p1.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "1",
+   "qp": "AQA-71921-QP-JUN25.PDF",
+   "ms": "AQA-71921-MS-JUN25.PDF",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p2.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "2",
+   "qp": "AQA-71922-QP-JUN25.PDF",
+   "ms": "AQA-71922-MS-JUN25.PDF",
+   "note": ""
+  },
+  {
+   "file": "2025-06-p3.csv",
+   "series": "June 2025",
+   "year": 2025,
+   "paper": "3",
+   "qp": "AQA-71923-QP-JUN25.PDF",
+   "ms": "AQA-71923-MS-JUN25.PDF",
+   "note": ""
+  }
+ ],
+ "blocked": [
+  {
+   "series": "June 2026",
+   "paper": "1, 2, 3",
+   "short": "June 2026",
+   "reason": "Not on AQA's public assessment resources page when this map was made (December 2026). To be added when AQA publishes the papers and mark schemes."
+  }
+ ],
+ "source_note": "Question papers and mark schemes downloaded from AQA's public assessment resources page for A-level Sociology 7192 (aqa.org.uk), December 2026.",
+ "big_question_min": 20,
+ "method_rules": [
+  [
+   "Only papers we could open",
+   "Every paper and mark scheme here was downloaded from {board}'s own website. A paper we could not open is not in the map. Nothing is estimated."
+  ],
+  [
+   "The sections are fixed, the content is not",
+   "Each section of each paper carries the same marks every year (Education 50, Methods in Context 20 and Theory and Methods 10 on Paper 1; each option topic 40 on Paper 2; Crime and Deviance 50 and Theory and Methods 30 on Paper 3). So the useful question is which part of the topic the marks went to. Every mark is filed under a bullet point of the specification, lettered by us in the order the specification lists them."
+  ],
+  [
+   "Bullets that list separate topics are split",
+   "Where one bullet of the specification lists separate things to learn (achievement by class, gender and ethnicity; crime and ethnicity, gender and class; globalisation, media, green and state crime; punishment, victims and the justice system), each gets its own letter, so the map shows which one was asked."
+  ],
+  [
+   "Methods in Context is filed by method",
+   "The 20 mark Methods in Context question always pairs a research method with an education issue. Its marks are filed under the method (questionnaires, participant observation and so on), and the education bullet it was set on is recorded in the spreadsheet."
+  ],
+  [
+   "Theory and Methods is one topic",
+   "The specification prints Theory and Methods twice (4.1.3 for Paper 1 and 4.3.2 for Paper 3) with the same content, so it is mapped as one topic, 4.1.3, and its marks from both papers add together."
+  ],
+  [
+   "Essays are shared by their content",
+   "A 20 or 30 mark essay is filed under the bullet it asks about. When it asks about two bullets, its marks are shared between them."
+  ],
+  [
+   "Paper 2 options",
+   "Paper 2 prints eight topics and you answer two: one from Section A and one from Section B. Every option is mapped, so find your own two and ignore the rest."
+  ],
+  [
+   "Our own tallies only",
+   "These pages hold counts and analysis. No question text and no mark-scheme wording is reproduced. Use them next to the real papers, not instead of them."
+  ]
+ ],
+ "texts": {
+  "xlsx_homes": "Every mark on every paper listed in the Papers tab, given one home: a topic of the specification and a bullet within it.",
+  "xlsx_mark_type": "Mark type: Content for every row in this subject. The assessment objectives are in the AO column.",
+  "xlsx_mark_type_note": "",
+  "ao_tile": "The mark schemes' own split: knowledge, application, and analysis and evaluation.",
+  "sections_summary_lede": "Every section carries the same marks each year, so the question is which part of the topic they went to. Each table shows a topic bullet by bullet across {span}."
+ },
+ "xlsx_type_col": null
+}
