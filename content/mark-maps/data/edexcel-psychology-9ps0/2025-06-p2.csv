@@ -1,0 +1,30 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,2,1,1(a),3,3,Content,5,5.1.3b,,3xAO1,,state features of chosen disorder,Y,Detail,Prevalence and onset facts could sit under 5.1.1 diagnosis; kept with the chosen disorder statement.
+June 2025,2,1,1(b),4,4,Content,5,5.1.3b,,"2xAO1,2xAO3",,strengths of a biological explanation of chosen disorder,,,
+June 2025,2,2,2(a),2,2,Content,9.1,9.1.6,5,2xAO2,,identify IV and DV in scenario,,,
+June 2025,2,2,2(b),2,2,Content,9.1,9.1.2,5,2xAO2,,apply random sampling to scenario,,,
+June 2025,2,2,2(c),2,2,Content,9.1,9.1.11,5,2xAO2,,choose inferential test for frequency data and justify,,,
+June 2025,2,2,2(d),1,1,Content,9.1,9.1.11,5,1xAO2,,meaning of a stated significance level,,,
+June 2025,2,2,2(e),2,2,Content,9.1,9.1.12,5,"1xAO2,1xAO3",,"strength of the experiment, validity or bias",Y,Detail,"Accepted strengths include random sampling bias, which could be 9.1.2; same topic either way."
+June 2025,2,2,2(f),2,2,Content,9.1,9.1.12,5,"1xAO2,1xAO3",,"improve the experiment, reliability or generalisability",Y,Detail,Improvement about sample variety could be 9.1.2; same topic either way.
+June 2025,2,3,3,8,8,Content,9.1,9.1.8,5,"4xAO1,4xAO2",,discuss case studies applied to scenario,Y,Home,"Question sits in Clinical but marks credit the case study method, so 9.1.8 under rule 4; the alternative was a Topic 5 home."
+June 2025,2,4,4,8,8,Content,5,5.1.3a,,"4xAO1,4xAO3",,evaluate genetic explanation of schizophrenia,,,
+June 2025,2,5,5,20,20,Content,5,5.1.2,,"8xAO1,4xAO2,8xAO3",,usefulness of ICD in diagnosing a case,Y,Home,"Some content is about cultural translation, which could be 5.1.5, but the question names the ICD, so 5.1.2."
+June 2025,2,6,6(a),2,2,Content,6,6.3.1,,2xAO1,,describe results of Loftus and Palmer,,,
+June 2025,2,6,6(b),4,4,Content,6,6.3.1,,"2xAO1,2xAO3",,strength and weakness of Loftus and Palmer,,,
+June 2025,2,7,7(a)(i),4,4,Maths,9.1,9.1.10,6,4xAO2,,calculate sample standard deviation,,,
+June 2025,2,7,7(a)(ii),2,2,Content,9.1,9.1.10,6,"1xAO2,1xAO3",,compare two standard deviations in words,,,
+June 2025,2,8,8,8,8,Content,6,6.1.1,,"4xAO1,4xAO3",,assess a personality theory of crime,,,
+June 2025,2,9,9,16,16,Content,6,6.1.6,,"6xAO1,4xAO2,6xAO3",,evaluate drug treatment for offender case,,,
+June 2025,2,10,10(a),2,2,Content,7,7.3.1,,2xAO1,,describe results of van IJzendoorn and Kroonenberg,,,
+June 2025,2,10,10(b),4,4,Content,7,7.3.1,,"2xAO1,2xAO3",,strength and weakness of the cross-cultural study,,,
+June 2025,2,11,11(a)(i),4,4,Maths,9.1,9.1.10,7,4xAO2,,calculate sample standard deviation,,,
+June 2025,2,11,11(a)(ii),2,2,Content,9.1,9.1.10,7,"1xAO2,1xAO3",,compare two standard deviations in words,,,
+June 2025,2,12,12,8,8,Content,7,7.1.4,,"4xAO1,4xAO3",,assess usefulness of privation research,,,
+June 2025,2,13,13,16,16,Content,7,7.1.7,,"6xAO1,4xAO2,6xAO3",,evaluate a therapy for autism in scenario,,,
+June 2025,2,14,14(a),2,2,Content,8,8.3.1,,2xAO1,,describe results of Olds and Milner,,,
+June 2025,2,14,14(b),4,4,Content,8,8.3.1,,"2xAO1,2xAO3",,strength and weakness of Olds and Milner,,,
+June 2025,2,15,15(a)(i),4,4,Maths,9.1,9.1.10,8,4xAO2,,calculate sample standard deviation,,,
+June 2025,2,15,15(a)(ii),2,2,Content,9.1,9.1.10,8,"1xAO2,1xAO3",,compare two standard deviations in words,,,
+June 2025,2,16,16,8,8,Content,8,8.1.2,,"4xAO1,4xAO3",,assess biological explanation of heroin addiction,,,
+June 2025,2,17,17,16,16,Content,8,8.1.4,,"6xAO1,4xAO2,6xAO3",,evaluate aversion therapy for alcohol case,,,

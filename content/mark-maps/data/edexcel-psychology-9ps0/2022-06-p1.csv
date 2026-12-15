@@ -1,0 +1,23 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,1,1,1(a),2,2,Content,1,1.5.1,,2xAO2,,how qualitative data was gathered in own practical,,,
+June 2022,1,1,1(b),2,2,Content,1,1.5.1,,2xAO2,,how quantitative data was gathered in own practical,,,
+June 2022,1,1,1(c),2,2,Content,1,1.5.1,,"1xAO2,1xAO3",,"one improvement to own practical, with reason",,,
+June 2022,1,2,2,3,3,Maths,9.1,9.1.10,1,3xAO2,,draw bar chart from frequency table,,,
+June 2022,1,3,3,8,8,Content,1,1.1.5,,"4xAO1,4xAO3",,assess culture as influence on prejudice,Y,Detail,Evaluation leans on authoritarian personality (1.1.6) in one point; kept with the factors statement that names culture.
+June 2022,1,4,4(a),2,2,Content,9.1,9.1.6,2,2xAO2,,operationalise IV and DV in word-length study,,,
+June 2022,1,4,4(b),4,4,Maths,9.1,9.1.11,2,4xAO2,,rank totals and Mann-Whitney U calculation,,,
+June 2022,1,4,4(c),1,1,Maths,9.1,9.1.11,2,1xAO2,,compare U with critical value for significance,,,
+June 2022,1,5,5,3,3,Content,2,2.1.1,,3xAO1,,describe working memory model,,,
+June 2022,1,6,6,8,8,Content,2,2.3.2,,"4xAO1,4xAO3",,evaluate chosen contemporary cognitive study,,,
+June 2022,1,7,7(a),2,2,Content,9.1,9.1.2,3,2xAO2,,apply volunteer sampling to scenario,,,
+June 2022,1,7,7(b),3,3,Content,9.1,9.1.8,3,3xAO2,,apply PET scanning procedure to scenario,Y,Home,"Brain scanning is listed under 9.1.8, but the scenario is brain activity and aggression, so 3.1.3 (brain structure and aggression) is the rejected alternative."
+June 2022,1,7,7(c),2,2,Content,9.1,9.1.8,3,"1xAO2,1xAO3",,strength of PET scanning in scenario,Y,Home,Same call as 7(b): 9.1.8 chosen over 3.1.3.
+June 2022,1,7,7(d),2,2,Content,9.1,9.1.2,3,"1xAO2,1xAO3",,improve choice of participants for generalisability,Y,Detail,Mark scheme credits generalisability; could be 9.1.12 instead of sampling in 9.1.2.
+June 2022,1,8,8,8,8,Content,9.1,9.1.8,3,"4xAO1,4xAO2",,discuss correlational method applied to nicotine scenario,Y,Home,"Question is on the method itself in a scenario, so 9.1.8; rejected 3.5.1 (correlation practical) because it is not the student's own practical."
+June 2022,1,9,9,2,1,Content,4,4.1.3,,2xAO2,,reward points as positive reinforcement,,,
+June 2022,1,9,9,2,1,Content,4,4.1.4,,2xAO2,,points as secondary reinforcer for snack,Y,Detail,One mark per marking point; split between reinforcement (4.1.3) and primary/secondary reinforcement (4.1.4).
+June 2022,1,10,10(a),4,4,Content,4,4.1.1,,4xAO2,,apply classical conditioning to food aversion scenario,,,
+June 2022,1,10,10(b),4,4,Content,4,4.1.1,,"2xAO1,2xAO3",,two weaknesses of classical conditioning,Y,Detail,One credited point contrasts with social learning (4.1.6); kept whole in 4.1.1 as the theory being criticised.
+June 2022,1,11,11,8,8,Content,4,4.1.9,,"4xAO1,4xAO3",,evaluate Bandura 1965 vicarious reinforcement study,,,
+June 2022,1,12,12,8,8,Content,9.3,9.3.3,4,"4xAO1,4xAO3",,assess reductionism in learning theories,,,
+June 2022,1,13,13,12,12,Content,9.3,9.3.7,2+3,"6xAO1,6xAO3",,extent of nurture in cognitive and biological psychology,,,

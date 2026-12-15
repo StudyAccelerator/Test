@@ -1,0 +1,34 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,2,1,1(a),1,1,Content,5,5.1.2,,1xAO1,,define consistency of diagnosis across clinicians,Y,Home,Reliability of classification systems is named in 5.1.2; could be 9.1.12 (reliability as a method concept). Content statement wins by rule 7.
+June 2023,2,1,1(b),4,4,Content,5,5.1.2,,"2xAO1,2xAO3",,two reasons classification may lack validity,Y,Home,Validity of DSM/ICD is named in 5.1.2; alternative was 9.1.12 (validity).
+June 2023,2,2,2(a),1,1,Content,9.1,9.1.6,5,1xAO2,,name the outcome measure in the therapy comparison,,,
+June 2023,2,2,2(b),2,2,Content,9.1,9.1.2,5,"1xAO2,1xAO3",,weakness of self-selecting volunteer sample,,,
+June 2023,2,2,2(c),1,1,Content,9.1,9.1.11,5,1xAO2,,why the chi-squared test suits the data,Y,Detail,"Reason rests on nominal data (9.1.1), but the question is about test choice, so 9.1.11."
+June 2023,2,2,2(d),2,2,Maths,9.1,9.1.11,5,"1xAO2,1xAO3",,"compare chi-squared value with critical value, judge significance",,,
+June 2023,2,2,2(e),2,2,Content,9.1,9.1.9,5,"1xAO2,1xAO3",,improve study by controlling therapist variation,Y,Detail,"Could be 9.1.12 (validity) or 9.1.6; the improvement is a control, so 9.1.9."
+June 2023,2,3,3(a),3,3,Content,5,5.1.3a,,3xAO1,,describe neurotransmitter explanation of schizophrenia,,,
+June 2023,2,3,3(b),2,2,Content,5,5.1.3a,,"1xAO1,1xAO3",,strength of neurotransmitter explanation,Y,Detail,"Mark scheme example cites Carlsson et al. (5.3.2), but the question is on the explanation, so 5.1.3a."
+June 2023,2,4,4,8,8,Content,5,5.1.6,,"4xAO1,4xAO3",,evaluate genetic influence on mental health development,,,
+June 2023,2,5,5,8,8,Content,9.1,9.1.5,5,"4xAO1,4xAO2",,apply interview method in a mental health unit,,,
+June 2023,2,6,6,20,20,Content,5,5.1.4a,,"8xAO1,4xAO2,8xAO3",,evaluate CBT for a schizophrenia case,,,
+June 2023,2,7,7(a),2,2,Content,6,6.1.6,,2xAO1,,describe a biological treatment for offenders,,,
+June 2023,2,7,7(b),2,2,Content,6,6.1.6,,"1xAO1,1xAO3",,strength of a biological offender treatment,,,
+June 2023,2,8,8(a),2,2,Content,9.1,9.1.1,6,"1xAO2,1xAO3",,weakness of collecting only numerical ratings,,,
+June 2023,2,8,8(b),4,4,Maths,9.1,9.1.11,6,4xAO2,,"complete ranking table, work out Wilcoxon T",,,
+June 2023,2,8,8(c),2,2,Content,9.1,9.1.3,6,"1xAO2,1xAO3",,improve repeated-measures design to avoid prior exposure,Y,Detail,Improvement is a switch to independent groups (9.1.3); alternative 9.1.12 (validity).
+June 2023,2,9,9,8,8,Content,6,6.1.4,,"4xAO1,4xAO2",,apply psychological formulation to a prisoner,,,
+June 2023,2,10,10,16,16,Content,6,6.1.1,,"6xAO1,4xAO2,6xAO3",,evaluate XYY syndrome as explanation of offending,,,
+June 2023,2,11,11(a),2,2,Content,7,7.1.7,,2xAO1,,describe a therapy for children with autism,,,
+June 2023,2,11,11(b),2,2,Content,7,7.1.7,,"1xAO1,1xAO3",,strength of an autism therapy,,,
+June 2023,2,12,12(a),2,2,Content,9.1,9.1.1,7,"1xAO2,1xAO3",,weakness of collecting only numerical ratings,,,
+June 2023,2,12,12(b),4,4,Maths,9.1,9.1.11,7,4xAO2,,"complete ranking table, work out Wilcoxon T",,,
+June 2023,2,12,12(c),2,2,Content,9.1,9.1.3,7,"1xAO2,1xAO3",,improve repeated-measures design to avoid prior exposure,Y,Detail,Improvement is a switch to independent groups (9.1.3); alternative 9.1.12 (validity).
+June 2023,2,13,13,8,8,Content,7,7.1.3,,"4xAO1,4xAO2",,how to reduce effects of deprivation,,,
+June 2023,2,14,14,16,16,Content,7,7.1.6,,"6xAO1,4xAO2,6xAO3",,evaluate cross-cultural attachment research for nursery behaviour,Y,Detail,"Draws on Strange Situation (7.1.2) and van IJzendoorn study (7.3.1) but the question names cross-cultural research, so 7.1.6."
+June 2023,2,15,15(a),2,2,Content,8,8.1.4,,2xAO1,,describe a treatment for alcohol addiction,,,
+June 2023,2,15,15(b),2,2,Content,8,8.1.4,,"1xAO1,1xAO3",,strength of an alcohol addiction treatment,,,
+June 2023,2,16,16(a),2,2,Content,9.1,9.1.1,8,"1xAO2,1xAO3",,weakness of collecting only numerical ratings,,,
+June 2023,2,16,16(b),4,4,Maths,9.1,9.1.11,8,4xAO2,,"complete ranking table, work out Wilcoxon T",,,
+June 2023,2,16,16(c),2,2,Content,9.1,9.1.3,8,"1xAO2,1xAO3",,improve repeated-measures design to avoid prior exposure,Y,Detail,Improvement is a switch to independent groups (9.1.3); alternative 9.1.12 (validity).
+June 2023,2,17,17,8,8,Content,8,8.1.5,,"4xAO1,4xAO2",,apply psychological strategies in an anti-drug campaign,,,
+June 2023,2,18,18,16,16,Content,8,8.1.3,,"6xAO1,4xAO2,6xAO3",,evaluate operant conditioning for heroin addiction,Y,Detail,"Answers cite Olds and Milner (8.3.1) as evidence, but the question asks for a learning explanation, so 8.1.3."
