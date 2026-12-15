@@ -1,0 +1,14 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,3,1,1(a),4,4,Content,9.1,9.1.10,none,"2xAO2,2xAO3",,draw two conclusions from table of mean ratings,,,
+June 2024,3,1,1(b),4,4,Maths,9.1,9.1.11,none,4xAO2,,complete table and work out Wilcoxon T,,,
+June 2024,3,1,1(c),4,4,Content,9.1,9.1.5,none,"2xAO2,2xAO3",,strength and weakness of questionnaire in scenario,,,
+June 2024,3,2,2(a),2,2,Content,9.1,9.1.2,none,2xAO2,,describe stratified sampling for the scenario,,,
+June 2024,3,2,2(b),2,2,Content,9.1,9.1.10,none,"1xAO2,1xAO3",,one conclusion from table of group means,,,
+June 2024,3,2,2(c),2,2,Maths,9.1,9.1.11,none,"1xAO2,1xAO3",,"compare Mann-Whitney value to critical value, state meaning",,,
+June 2024,3,2,2(d),2,2,Content,9.1,9.1.6,none,"1xAO2,1xAO3",,strength of a field experiment,Y,Detail,"Answer rests on ecological validity, so 9.1.12 is the alternative; chose 9.1.6 because the question names the experiment type."
+June 2024,3,2,2(e),4,4,Content,9.1,9.1.12,none,"2xAO2,2xAO3",,two improvements to the study's design,Y,Detail,"Open improvements; sample examples would fit 9.1.2, but validity and generalisability led to 9.1.12."
+June 2024,3,3,3(a),2,2,Content,9.1,9.1.8,none,"1xAO2,1xAO3",,weakness of meta-analysis as a method,,,
+June 2024,3,3,3(b),6,6,Content,9.2,9.2.3,4,"3xAO2,3xAO3",,how far learning theories explain unseen study findings,,,
+June 2024,3,4,4,16,16,Content,9.2,9.2.2,2+5,"6xAO1,10xAO3",,evaluate two classic studies on scientific status,,,
+June 2024,3,5,5,12,12,Content,9.3,9.3.4,2,"4xAO1,4xAO2,4xAO3",,how far cognitive psychology explains scenario behaviour,,,
+June 2024,3,6,6,20,20,Content,9.3,9.3.9,none,"8xAO1,12xAO3",,assess psychology used for social control,,,

@@ -1,0 +1,24 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,1,1,1,2,2,Content,1,1.1.4,,2xAO2,,apply realistic conflict theory to sibling scenario,,,
+June 2024,1,2,2(a),1,1,Maths,9.1,9.1.10,1,1xAO2,,convert fraction to percentage,,,
+June 2024,1,2,2(b),1,1,Maths,9.1,9.1.10,1,1xAO2,,express findings as a simplest ratio,,,
+June 2024,1,2,2(c),1,1,Maths,9.1,9.1.10,1,1xAO2,,express count as simplest fraction,,,
+June 2024,1,3,3,4,4,Content,9.1,9.1.5,1,"2xAO2,2xAO3",,strength and weakness of interview in scenario,,,
+June 2024,1,4,4,8,8,Content,1,1.4.1,,"4xAO1,4xAO2",,discuss social key question on genocide prevention,,,
+June 2024,1,5,5,2,2,Content,2,2.1.6,,2xAO1,,describe a developmental influence on memory,,,
+June 2024,1,6,6,2,2,Content,2,2.1.5,,2xAO1,,describe an individual difference in memory,,,
+June 2024,1,7,7(a),2,2,Content,2,2.1.2,,2xAO2,,apply multi-store model to spelling learning,,,
+June 2024,1,7,7(b),2,2,Content,2,2.1.2,,"1xAO2,1xAO3",,weakness of multi-store model in scenario,,,
+June 2024,1,8,8,8,8,Content,9.1,9.1.6,2,"4xAO1,4xAO3",,evaluate experiments as a way to study memory,Y,Detail,"Method itself is marked so 9.1 by rule 4; 9.1.9 control issues and 2.1.x were the alternatives, but the question is about experiments generally."
+June 2024,1,9,9,2,2,Content,3,3.1.5,,2xAO2,,apply catharsis to kickboxing scenario,Y,Detail,Catharsis is listed under Freud in the specification; no other statement fits.
+June 2024,1,10,10,4,4,Content,3,3.1.6,,4xAO2,,apply hormones to aggression in football scenario,,,
+June 2024,1,11,11(a),4,4,Maths,9.1,9.1.11,3,4xAO2,,complete rank table and work out Spearman's rho,Y,Detail,Working a test through is 9.1.11; the table columns alone could be 9.1.10.
+June 2024,1,11,11(b),1,1,Maths,9.1,9.1.11,3,1xAO2,,compare rho with critical value for significance,,,
+June 2024,1,12,12,8,8,Content,3,3.1.2,,"4xAO1,4xAO2",,discuss recreational drugs and synaptic transmission with examples,,,
+June 2024,1,13,13(a),2,2,Content,9.1,9.1.7,4,2xAO2,,describe tallying in an observation scenario,,,
+June 2024,1,13,13(b),2,2,Content,9.1,9.1.2,4,2xAO2,,identify sampling method used in scenario,,,
+June 2024,1,13,13(c),4,4,Content,9.1,9.1.12,4,"2xAO2,2xAO3",,two improvements to a scenario investigation,Y,Detail,"Open improvements (generalisability, validity); 9.1.2 or 9.1.1 could fit the sample or data examples. Not the student's own practical so not 4.5.1."
+June 2024,1,14,14,2,2,Content,4,4.1.8,,"1xAO1,1xAO3",,strength of Bandura 1961 Bobo doll study,,,
+June 2024,1,15,15,8,8,Content,4,4.1.2,,"4xAO1,4xAO3",,evaluate Pavlov's salivation experiment,,,
+June 2024,1,16,16,8,8,Content,9.3,9.3.1,3,"4xAO1,4xAO3",,assess ethical issues in biological research,,,
+June 2024,1,17,17,12,12,Content,9.3,9.3.11,1+2,"6xAO1,6xAO3",,extent social and cognitive research is socially sensitive,,,
