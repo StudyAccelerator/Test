@@ -1,0 +1,82 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2025,3B,BA-01,BA-01.1,3,3,Knowledge,3.9.2,3.9.2.3,,"1xAO1,1xAO2,1xAO3",,sketch black-body curve with peak wavelength and scale,Y,Detail,Graph-sketch marks could be read as Maths type; kept Knowledge as it tests recalled curve shape and peak.
+June 2025,3B,BA-01,BA-01.2,1,1,Knowledge,3.9.2,3.9.2.2,,1xAO2,,"absolute magnitude of a Sun-sized, Sun-temperature star",Y,Detail,Could sit with the HR diagram (3.9.2.5) via the Sun position; same section.
+June 2025,3B,BA-01,BA-01.3,1,1,Knowledge,3.9.3,3.9.3.4,,1xAO3,,difficulty of detecting small planet around star,,,
+June 2025,3B,BA-02,BA-02.1,2,2,Knowledge,3.9.1,3.9.1.1,,2xAO1,,ray diagram of refracting telescope in normal adjustment,,,
+June 2025,3B,BA-02,BA-02.2,6,1,Knowledge,3.9.1,3.9.1.4,,"2xAO1,3xAO2,1xAO3",,relative brightness from collecting power of the two objectives,Y,Detail,"Level-marked, 11 points shared by largest remainder across four sub-sections; sharing changed the allocation."
+June 2025,3B,BA-02,BA-02.2,6,2,Knowledge,3.9.1,3.9.1.4,,"2xAO1,3xAO2,1xAO3",,resolving power and which features each telescope shows,Y,Detail,"Resolution points 1, 4, 5 grouped here; tie in remainders broken by earlier point."
+June 2025,3B,BA-02,BA-02.2,6,2,Knowledge,3.9.1,3.9.1.1,,"2xAO1,3xAO2,1xAO3",,angular size of Mars and magnified angle,Y,Detail,"Angular size and magnification points 2, 3, 6; could be merged with 3.9.1.4 resolution."
+June 2025,3B,BA-02,BA-02.2,6,1,Knowledge,3.9.1,3.9.1.2,,"2xAO1,3xAO2,1xAO3",,aberrations of lens versus mirror telescope,Y,Detail,"Aberration points placed with reflecting telescopes, where the spec compares merits."
+June 2025,3B,BA-02,BA-02.3,2,2,Knowledge,3.9.1,3.9.1.4,,2xAO1,,advantages of CCD detector over the eye,,,
+June 2025,3B,BA-03,BA-03.1,3,3,Calculation,3.9.3,3.9.3.2,,3xAO2,,recession speed from Hubble law with unit conversion,,,
+June 2025,3B,BA-03,BA-03.2,1,1,Knowledge,3.9.2,3.9.2.6,,1xAO1,,observation pointing to active galactic nucleus black hole,Y,Home,"Supermassive black holes are listed in 3.9.2.6; the observation is quasar-like, so 3.9.3.3 is the alternative."
+June 2025,3B,BA-03,BA-03.3,1,1,Knowledge,3.9.2,3.9.2.6,,1xAO1,,evidence for dark energy from standard candles,,,
+June 2025,3B,BA-04,BA-04.1,3,3,Calculation,3.9.2,3.9.2.2,,3xAO2,,distance modulus shows both stars equally distant,,,
+June 2025,3B,BA-04,BA-04.2,1,1,Knowledge,3.9.2,3.9.2.4,,1xAO1,,absorption lines dominating a B-class spectrum,,,
+June 2025,3B,BA-04,BA-04.3,1,1,Knowledge,3.9.2,3.9.2.4,,1xAO1,,spectral class links to temperature,Y,Detail,Could be 3.9.2.3 temperature; same section.
+June 2025,3B,BA-04,BA-04.4,3,3,Knowledge,3.9.3,3.9.3.1,,3xAO3,,explain light curve of an eclipsing binary,Y,Home,Spec only mentions binary stars under 3.9.3.1; alternative is 3.9.2.1 luminosity and apparent magnitude.
+June 2025,3B,BA-04,BA-04.5,2,2,Calculation,3.9.3,3.9.3.1,,2xAO2,,angular velocity of binary from period read off graph,Y,Detail,Core circular motion is not an option home; filed with binary star content.
+June 2025,3B,BA-05,BA-05,5,5,Calculation,3.9.2,3.9.2.1,,5xAO3,,"intensity, radius and distance reasoning for two student claims",Y,Detail,Discussion built on ratio calculations; could be Knowledge type.
+June 2025,3B,BB-01,BB-01.1,2,2,Knowledge,3.10.1,3.10.1.1,,2xAO1,,ray paths through an eye focusing distant object,,,
+June 2025,3B,BB-01,BB-01.2,1,1,Knowledge,3.10.1,3.10.1.1,,1xAO1,,part of eye responsible for accommodation,,,
+June 2025,3B,BB-01,BB-01.3,4,4,Calculation,3.10.1,3.10.1.1,,"2xAO2,2xAO3",,focal length at near point using accommodation amplitude and lens formula,Y,Detail,Lens formula is listed in 3.10.1.2; filed with eye accommodation.
+June 2025,3B,BB-01,BB-01.4,2,2,Knowledge,3.10.1,3.10.1.2,,"1xAO1,1xAO3",,link graph trend to hypermetropia,Y,Detail,Could be 3.10.1.1 accommodation; same section.
+June 2025,3B,BB-02,BB-02.1,2,2,Calculation,3.10.6,3.10.6.1,,2xAO2,,number of parent nuclei decaying from activity readings,Y,Detail,Generator content is 3.10.6.1; half-life section 3.10.6.2 is the alternative.
+June 2025,3B,BB-02,BB-02.2,3,3,Calculation,3.10.6,3.10.6.1,,"1xAO2,2xAO3",,daughter nuclei available at extraction time,Y,Detail,"As 02.1, 3.10.6.2 is the alternative."
+June 2025,3B,BB-02,BB-02.3,6,1,Knowledge,3.10.6,3.10.6.3,,"2xAO2,4xAO3",,how a gamma camera image of the tracer forms,Y,Detail,12 points shared by largest remainder; 3.10.6.1 tracer is an alternative home for the first point.
+June 2025,3B,BB-02,BB-02.3,6,5,Knowledge,3.10.6,3.10.6.6,,"2xAO2,4xAO3",,"compare MUGA and ultrasound: shared benefits, strengths, weaknesses",Y,Detail,Nine comparison points won the tied remainder; ultrasound facts could sit in 3.10.4.1.
+June 2025,3B,BB-03,BB-03.1,2,2,Knowledge,3.10.2,3.10.2.2,,2xAO1,,definition of threshold of hearing,,,
+June 2025,3B,BB-03,BB-03.2,3,3,Calculation,3.10.2,3.10.2.2,,3xAO2,,power at eardrum from intensity level read off graph,,,
+June 2025,3B,BB-03,BB-03.3,2,2,Knowledge,3.10.2,3.10.2.2,,2xAO2,,sketch equal loudness curve through a given point,Y,Detail,Graph sketch could be Maths type; kept Knowledge.
+June 2025,3B,BB-04,BB-04.1,2,2,Knowledge,3.10.5,3.10.5.1,,2xAO1,,effect of focal spot size on sharpness and heating,,,
+June 2025,3B,BB-04,BB-04.2,3,3,Knowledge,3.10.5,3.10.5.1,,3xAO1,,ways to reduce patient X-ray exposure,Y,Home,"Wording echoes 3.10.6.4 limiting exposure to healthy cells, but setting is diagnostic imaging."
+June 2025,3B,BB-04,BB-04.3,3,3,Calculation,3.10.5,3.10.5.3,,"1xAO2,2xAO3",,transmitted fraction of X-rays through bone using half-value thickness,,,
+June 2025,3B,BC-01,BC-01.1,2,2,Calculation,3.11.1,3.11.1.3,,2xAO2,,time to stop using constant angular acceleration,,,
+June 2025,3B,BC-01,BC-01.2,2,2,Calculation,3.11.1,3.11.1.3,,2xAO2,,revolutions from angular displacement,,,
+June 2025,3B,BC-01,BC-01.3,1,1,Calculation,3.11.1,3.11.1.5,,1xAO2,,angular impulse from change in angular momentum,,,
+June 2025,3B,BC-01,BC-01.4,3,3,Calculation,3.11.1,3.11.1.4,,3xAO3,,brake torque and deceleration compared with electrical reversal,,,
+June 2025,3B,BC-02,BC-02.1,3,3,Calculation,3.11.1,3.11.1.2,,"1xAO1,2xAO2",,derive rolling speed from energy conservation,,,
+June 2025,3B,BC-02,BC-02.2,1,1,Knowledge,3.11.1,3.11.1.1,,1xAO1,,why hollow sphere has larger moment of inertia,,,
+June 2025,3B,BC-02,BC-02.3,3,3,Calculation,3.11.1,3.11.1.2,,"2xAO2,1xAO3",,finish order of four rolling shapes from speed,Y,Detail,Could be filed with moment of inertia 3.11.1.1; same section.
+June 2025,3B,BC-03,BC-03.1,1,1,Knowledge,3.11.2,3.11.2.2,,1xAO1,,definition of isothermal change,,,
+June 2025,3B,BC-03,BC-03.2,2,2,Calculation,3.11.2,3.11.2.2,,2xAO1,,amount of gas from ideal gas equation,,,
+June 2025,3B,BC-03,BC-03.3,1,1,Calculation,3.11.2,3.11.2.2,,1xAO1,,work at constant pressure from volume change,,,
+June 2025,3B,BC-03,BC-03.4,3,3,Calculation,3.11.2,3.11.2.1,,"1xAO1,1xAO2,1xAO3",,complete first-law table for cycle,,,
+June 2025,3B,BC-03,BC-03.5,2,2,Knowledge,3.11.2,3.11.2.5,,"1xAO1,1xAO3",,which stages meet reversible heat transfer conditions,Y,Detail,Could be 3.11.2.2 non-flow processes; same section.
+June 2025,3B,BC-03,BC-03.6,6,4,Knowledge,3.11.2,3.11.2.5,,"1xAO1,2xAO2,3xAO3",,maximum efficiency and why a real engine falls short,Y,Detail,12 points shared by largest remainder; calculation points got no separate row because they lost the tie.
+June 2025,3B,BC-03,BC-03.6,6,2,Knowledge,3.11.2,3.11.2.4,,"1xAO1,2xAO2,3xAO3",,"overall efficiency, power and net work of the cycle",Y,Detail,Fewer points in this home; allocation set by remainder tie rule.
+June 2025,3B,BC-04,BC-04.1,1,1,Knowledge,3.11.2,3.11.2.6,,1xAO1,,definition of heat pump coefficient of performance,,,
+June 2025,3B,BC-04,BC-04.2,3,3,Knowledge,3.11.2,3.11.2.6,,"1xAO1,2xAO3",,assess claims about heat pump performance and temperature,Y,Detail,Involves COP calculations; could be Calculation type.
+June 2025,3B,BC-04,BC-04.3,1,1,Calculation,3.11.2,3.11.2.6,,1xAO2,,electrical energy used from COP and heat delivered,,,
+June 2025,3B,BD-01,BD-01.1,3,3,Knowledge,3.12.1,3.12.1.2,,3xAO1,,electron beam production by heated filament and accelerating pd,,,
+June 2025,3B,BD-01,BD-01.2,2,2,Calculation,3.12.1,3.12.1.3,,2xAO2,,electron speed when electric and magnetic forces balance,,,
+June 2025,3B,BD-01,BD-01.3,1,1,Calculation,3.12.1,3.12.1.3,,1xAO2,,vertical speed component from deflection angle,,,
+June 2025,3B,BD-01,BD-01.4,2,2,Calculation,3.12.1,3.12.1.3,,2xAO2,,vertical acceleration between the plates,,,
+June 2025,3B,BD-01,BD-01.5,3,3,Calculation,3.12.1,3.12.1.3,,3xAO2,,specific charge from deflection data,,,
+June 2025,3B,BD-01,BD-01.6,2,2,Knowledge,3.12.1,3.12.1.3,,2xAO1,,why the specific charge result mattered historically,,,
+June 2025,3B,BD-01,BD-01.7,3,3,Knowledge,3.12.1,3.12.1.3,,3xAO3,,compare two methods by uncertainty in angle,Y,Detail,Experimental-method judgement; no PS home on options map so stays with the experiment.
+June 2025,3B,BD-02,BD-02.1,3,3,Knowledge,3.12.2,3.12.2.4,,3xAO1,,compare experiment and theory in black-body spectrum,,,
+June 2025,3B,BD-02,BD-02.2,1,1,Knowledge,3.12.2,3.12.2.4,,1xAO1,,Planck proposal of quantised emission,,,
+June 2025,3B,BD-03,BD-03,6,3,Knowledge,3.12.2,3.12.2.1,,"4xAO1,2xAO2",,"particle and wave models, speed predictions, Foucault result",Y,Detail,9 points shared by largest remainder; leftover mark went to the larger fraction.
+June 2025,3B,BD-03,BD-03,6,3,Knowledge,3.12.2,3.12.2.3,,"4xAO1,2xAO2",,"Maxwell theory, Fizeau and Hertz significance",Y,Detail,Fizeau and Hertz points are listed under 3.12.2.3 in the spec.
+June 2025,3B,BD-04,BD-04.1,4,4,Calculation,3.12.3,3.12.3.3,,4xAO3,,journey time check using time dilation,Y,Detail,Answer may use length contraction (3.12.3.4) instead; mark scheme allows either frame.
+June 2025,3B,BD-04,BD-04.2,4,4,Calculation,3.12.3,3.12.3.4,,4xAO3,,whether cargo fits after length contraction,,,
+June 2025,3B,BD-04,BD-04.3,1,1,Knowledge,3.12.3,3.12.3.2,,1xAO2,,speed of light same for all observers,,,
+June 2025,3B,BE-01,BE-01.1,5,3,Knowledge,3.13.5,3.13.5.2,,"2xAO2,3xAO3",,"counter reset codes, linking and manual reset",Y,Detail,"Five points: three counter-related, two gate-related; exact shares, no rounding."
+June 2025,3B,BE-01,BE-01.1,5,2,Knowledge,3.13.5,3.13.5.1,,"2xAO2,3xAO3",,AND and OR gates for reset conditions,,,
+June 2025,3B,BE-01,BE-01.2,2,2,Knowledge,3.13.5,3.13.5.1,,2xAO2,,draw logic diagram for given expression,,,
+June 2025,3B,BE-01,BE-01.3,1,1,Knowledge,3.13.5,3.13.5.1,,1xAO2,,single gate equivalent to a gate network,,,
+June 2025,3B,BE-02,BE-02.1,1,1,Knowledge,3.13.5,3.13.5.3,,1xAO1,,RC network sets oscillation frequency,,,
+June 2025,3B,BE-02,BE-02.2,1,1,Knowledge,3.13.3,3.13.3.2,,1xAO2,,divider sets comparator reference voltages,Y,Home,Part of astable circuit (3.13.5.3) but about comparator thresholds.
+June 2025,3B,BE-02,BE-02.3,3,3,Calculation,3.13.3,3.13.3.2,,"2xAO2,1xAO3",,comparator input voltage for two output states,Y,Home,Astable section 3.13.5.3 is the alternative.
+June 2025,3B,BE-02,BE-02.4,2,2,Calculation,3.13.5,3.13.5.3,,2xAO3,,pulse rate and duty cycle from oscilloscope trace,,,
+June 2025,3B,BE-03,BE-03.1,1,1,Knowledge,3.13.1,3.13.1.3,,1xAO1,,benefit of photoconductive mode,,,
+June 2025,3B,BE-03,BE-03.2,1,1,Knowledge,3.13.4,3.13.4.1,,1xAO1,,meaning of virtual earth,Y,Home,Could be 3.13.3.2 ideal op-amp.
+June 2025,3B,BE-03,BE-03.3,2,1,Knowledge,3.13.4,3.13.4.2,,2xAO2,,non-inverting amplifier configuration with labelled inputs,,,
+June 2025,3B,BE-03,BE-03.3,2,1,Calculation,3.13.4,3.13.4.2,,2xAO2,,resistor values giving required gain,,,
+June 2025,3B,BE-03,BE-03.4,3,3,Calculation,3.13.1,3.13.1.3,,3xAO3,,"irradiance needed from comparator threshold, gains and datasheet",Y,Home,One chain ending in a photodiode reading; stages are 3.13.4.1/3.13.4.2.
+June 2025,3B,BE-03,BE-03.5,1,1,Knowledge,3.13.4,3.13.4.4,,1xAO2,,real op-amp output limit leaves LED partly on,,,
+June 2025,3B,BE-04,BE-04.1,2,2,Knowledge,3.13.6,3.13.6.4,,2xAO1,,carrier wave definition and role,,,
+June 2025,3B,BE-04,BE-04.2,2,2,Knowledge,3.13.3,3.13.3.1,,2xAO1,,LC circuit tuning in a receiver,,,
+June 2025,3B,BE-04,BE-04.3,2,2,Knowledge,3.13.3,3.13.3.1,,2xAO3,,choose LC circuit by bandwidth and selectivity,Y,Home,Bandwidth of AM signal is in 3.13.6.4.
+June 2025,3B,BE-05,BE-05,6,6,Knowledge,3.13.6,3.13.6.2,,6xAO1,,"ground, sky and space wave pathways",,,

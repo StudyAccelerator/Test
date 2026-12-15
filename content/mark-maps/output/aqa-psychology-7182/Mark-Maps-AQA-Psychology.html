@@ -9,7 +9,7 @@
 @font-face{font-family:'Open Sans';font-weight:600;font-style:normal;src:url(../../build/fonts/open-sans-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Open Sans';font-weight:700;font-style:normal;src:url(../../build/fonts/open-sans-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Open Sans';font-weight:400;font-style:italic;src:url(../../build/fonts/open-sans-latin-400-italic.woff2) format('woff2')}
-:root{--navy:#2E2557;--navy2:#3A3160;--cream:#FBF8F3;--gold:#C9A96E;--golddark:#9A7B3F;--lav:#C9C5D6;--lav2:#E6E3EE;--muted:#6B6685;--line:#E3DDCF}
+:root{--navy:#2E2557;--navy2:#3A3160;--cream:#FBF8F3;--gold:#C9A96E;--golddark:#9A7B3F;--lav:#C9C5D6;--lav2:#E6E3EE;--muted:#6B6685;--em:#3E8E87;--line:#E3DDCF}
 @page{size:A4;margin:0}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
@@ -48,8 +48,8 @@ p{font-size:9.6pt;line-height:1.5;margin:0 0 2.4mm}
 .bar-row .name small{display:block;font-size:6.9pt;font-weight:400;color:var(--muted);margin-top:.4mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bar-row.top .name{font-weight:700}
 .bar-row .track{height:var(--bh,3.3mm);display:flex;align-items:center}
-.bar-row .fill{height:100%;background:var(--lav);border-radius:0 1.2mm 1.2mm 0;min-width:.8mm}
-.bar-row.top .fill{background:var(--navy)}
+.bar-row .fill{height:100%;background:linear-gradient(to left,var(--em) var(--e,0%),var(--lav) var(--e,0%));border-radius:0 1.2mm 1.2mm 0;min-width:.8mm}
+.bar-row.top .fill{background:linear-gradient(to left,var(--em) var(--e,0%),var(--navy) var(--e,0%))}
 .bar-row.skill .fill{background:var(--gold)}
 .bar-row .val{font-size:9.6pt;font-weight:700;text-align:right;white-space:nowrap}
 .bar-row .val small{font-weight:400;color:var(--muted);font-size:7.6pt;margin-left:1.2mm}
@@ -82,8 +82,8 @@ td.code{font-size:7pt;color:var(--muted);font-weight:600}
 td.rank{font-size:7pt;color:var(--muted);width:6mm}
 td.nm{white-space:normal;line-height:1.1}
 tr.top td.nm,tr.top td.tot{font-weight:700}
-td .mini{display:inline-block;height:2.4mm;background:var(--lav);border-radius:0 .8mm .8mm 0;vertical-align:middle}
-tr.top td .mini{background:var(--navy)}
+td .mini{display:inline-block;height:2.4mm;background:linear-gradient(to left,var(--em) var(--e,0%),var(--lav) var(--e,0%));border-radius:0 .8mm .8mm 0;vertical-align:middle}
+tr.top td .mini{background:linear-gradient(to left,var(--em) var(--e,0%),var(--navy) var(--e,0%))}
 tr.skill td .mini{background:var(--gold)}
 tr.zero0 td{color:#A7A3B8}
 td.cell{text-align:center;font-size:7.8pt;width:var(--cw,8.4mm);min-width:var(--cw,8.4mm);border-left:.5mm solid var(--cream);border-bottom:.5mm solid var(--cream);padding:0}

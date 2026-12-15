@@ -539,16 +539,11 @@
   "2": {
    "total": 85,
    "covers": [
-    "3.1",
-    "3.2",
-    "3.3",
-    "3.4",
-    "3.5",
-    "3.6",
+    "3.6.2",
     "3.7",
     "3.8"
    ],
-   "covers_label": "thermal physics, fields and nuclear physics, assuming everything in Paper 1"
+   "covers_label": "thermal physics, fields and nuclear physics"
   },
   "3A": {
    "total": 45,
@@ -562,7 +557,7 @@
     "3.7",
     "3.8"
    ],
-   "covers_label": "practical skills and data analysis across the whole specification",
+   "covers_label": "practical skills and data analysis",
    "open": true,
    "label": "Paper 3 Section A"
   }
@@ -707,6 +702,10 @@
    "Each multiple-choice question on Papers 1 and 2 is one mark, filed under the section it tests."
   ],
   [
+   "Paper 2 can reach back",
+   "Paper 2 is set on thermal physics, fields and nuclear physics but may use anything from Paper 1. A Paper 2 mark that is really Paper 1 physics is filed under that Paper 1 section and flagged, so you can see how often it happens."
+  ],
+  [
    "Paper 3 Section B is in its own map",
    "You answer one of five options in Paper 3 Section B (35 marks). Those are mapped in the separate Physics options PDF, so this map covers the 215 marks every student sits."
   ],
@@ -722,7 +721,7 @@
   "skill_tile_label": "Practical marks",
   "skill_tile_note": "Experiment method and design, not a topic.",
   "ao_tile": "The mark scheme's own split: knowing it, applying it, analysing and evaluating.",
-  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is sections 3.1 to 3.6.1, Paper 2 is 3.6.2 to 3.8 but can use anything, Paper 3 Section A is everything). Gold bars are skill rows, not topics. The teal end of a bar is the calculation and maths marks inside that topic.",
+  "papers_note": "Papers: how many papers it carried marks on, out of the papers it could appear on (Paper 1 is sections 3.1 to 3.6.1, Paper 2 is 3.6.2 to 3.8, Paper 3 Section A is everything). Gold bars are skill rows, not topics. The teal end of a bar is the calculation and maths marks inside that topic.",
   "modules_lede": "The same {grand} marks grouped by the {n} sections of the specification, with the practical skills row alongside.",
   "ao_note": "The mark schemes' own split of the {grand} marks: {AO1} for knowing the physics (AO1, {p1}), {AO2} for applying it (AO2, {p2}) and {AO3} for analysing and evaluating (AO3, {p3})."
  }

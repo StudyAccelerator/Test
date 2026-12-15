@@ -1,0 +1,74 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2024,3B,BA-01,BA-01.1,2,2,Calculation,3.9.1,3.9.1.1,,2xAO2,,focal lengths from angular magnification,,,
+June 2024,3B,BA-01,BA-01.2,2,2,Calculation,3.9.1,3.9.1.1,,2xAO2,,object distance from angle subtended by image,Y,Detail,Small-angle distance work with a telescope; angular magnification fits best; no other astrophysics sub-section fits better.
+June 2024,3B,BA-01,BA-01.3,3,3,Knowledge,3.9.1,3.9.1.2,,"1xAO1,2xAO3",,chromatic aberration and effect of restricting aperture,,,
+June 2024,3B,BA-01,BA-01.4,4,4,Knowledge,3.9.1,3.9.1.4,,4xAO3,,aperture reduction: collecting power and resolving power,Y,Detail,"One alternative credited point is about spherical aberration, which would sit in 3.9.1.2; main points are 3.9.1.4."
+June 2024,3B,BA-02,BA-02.1,2,2,Calculation,3.9.2,3.9.2.2,,2xAO2,,parallax angle from baseline and distance,Y,Detail,Parsec and parallax sit in 3.9.2.2; no separate parallax sub-section; could be thought of as cosmology distance work in the same section.
+June 2024,3B,BA-02,BA-02.2,4,2,Calculation,3.9.2,3.9.2.2,,4xAO3,,magnitude-distance relation applied to find distance,,,
+June 2024,3B,BA-02,BA-02.2,4,2,Knowledge,3.9.2,3.9.2.2,,4xAO3,,comparing distances and judging the claim,Y,Detail,Split between calculation and discussion by marking point; the two comparison points are evaluative.
+June 2024,3B,BA-03,BA-03.1,2,2,Calculation,3.9.2,3.9.2.3,,"1xAO3,1xAO2",,Wien law check against graph peak,,,
+June 2024,3B,BA-03,BA-03.2,2,2,Calculation,3.9.2,3.9.2.3,,2xAO2,,Stefan law power from radius and temperature,,,
+June 2024,3B,BA-03,BA-03.3,1,1,Knowledge,3.9.2,3.9.2.5,,1xAO3,,identify star type and spectral class,Y,Detail,"Spectral class alternative would be 3.9.2.4; star type comes from the HR diagram, so chose 3.9.2.5."
+June 2024,3B,BA-03,BA-03.4,2,2,Knowledge,3.9.2,3.9.2.3,,2xAO3,,dust reddening effect on estimated temperature,,,
+June 2024,3B,BA-04,BA-04.1,2,2,Knowledge,3.9.3,3.9.3.2,,2xAO3,,whether approaching galaxy data gives age,Y,Detail,Doppler shift (3.9.3.1) is the other candidate; the age estimate is Hubble law.
+June 2024,3B,BA-04,BA-04.2,3,3,Calculation,3.9.2,3.9.2.6,,"2xAO2,1xAO1",,event horizon radius of black hole with unit,,,
+June 2024,3B,BA-04,BA-04.3,6,6,Knowledge,3.9.3,3.9.3.3,,6xAO1,,"quasar properties, evidence and formation via merger",,,
+June 2024,3B,BB-01,BB-01.1,1,1,Knowledge,3.10.1,3.10.1.2,,1xAO2,,name the defect from far point,,,
+June 2024,3B,BB-01,BB-01.2,2,2,Calculation,3.10.1,3.10.1.2,,2xAO2,,lens power to correct far point,,,
+June 2024,3B,BB-01,BB-01.3,1,1,Knowledge,3.10.1,3.10.1.2,,1xAO1,,meaning of astigmatism prescription terms,,,
+June 2024,3B,BB-02,BB-02.1,4,4,Calculation,3.10.2,3.10.2.2,,4xAO3,,intensity level change when sources reduced,,,
+June 2024,3B,BB-02,BB-02.2,2,2,Knowledge,3.10.2,3.10.2.3,,2xAO1,,effect of loud noise exposure on hearing,Y,Detail,Could sit in 3.10.2.2 (frequency response) since loss is across frequencies; same section.
+June 2024,3B,BB-03,BB-03.1,4,4,Knowledge,3.10.4,3.10.4.2,,"2xAO1,2xAO3",,coherent and non-coherent bundles and cladding need,,,
+June 2024,3B,BB-03,BB-03.2,6,6,Knowledge,3.10.4,3.10.4.2,,"2xAO1,2xAO2,2xAO3",,dispersion methods and their relevance to endoscopes,Y,Detail,Dispersion is core waves content (3.3.2.3) but the options map has no core home; kept with endoscope sub-section.
+June 2024,3B,BB-04,BB-04.1,2,2,Knowledge,3.10.6,3.10.6.2,,2xAO1,,meaning of biological half-life,,,
+June 2024,3B,BB-04,BB-04.2,3,3,Calculation,3.10.6,3.10.6.2,,3xAO2,,effective half-life and fraction remaining,,,
+June 2024,3B,BB-04,BB-04.3,1,1,Knowledge,3.10.6,3.10.6.1,,1xAO1,,particles emitted in positron emitter decay,Y,Detail,Nuclear decay is core 3.8.1.2 content but options need an option home; PET sits in 3.10.6.1.
+June 2024,3B,BB-04,BB-04.4,4,4,Calculation,3.10.6,3.10.6.1,,"1xAO1,3xAO3",,PET timing difference to locate annihilation square,,,
+June 2024,3B,BB-05,BB-05.1,2,2,Knowledge,3.10.4,3.10.4.1,,2xAO1,,role of backing material in ultrasound transducer,,,
+June 2024,3B,BB-05,BB-05.2,3,3,Calculation,3.10.4,3.10.4.1,,3xAO2,,transmitted intensity using acoustic impedance,,,
+June 2024,3B,BC-01,BC-01.1,3,3,Knowledge,3.11.1,3.11.1.5,,"1xAO1,2xAO2",,"angular momentum conservation, turntable versus propeller",,,
+June 2024,3B,BC-01,BC-01.2,6,6,Knowledge,3.11.1,3.11.1.1,,"1xAO1,3xAO2,2xAO3",,experiment to find moment of inertia via dropped mass,Y,Detail,Practical method with measurements and calculation; kept in one row. Angular momentum (3.11.1.5) could be the sub-section.
+June 2024,3B,BC-02,BC-02.1,3,3,Calculation,3.11.1,3.11.1.3,,3xAO2,,area under angular velocity graph gives displacement,Y,Detail,Graph area work could be typed Maths; kept as Calculation since it is a computation.
+June 2024,3B,BC-02,BC-02.2,3,3,Calculation,3.11.1,3.11.1.4,,"2xAO2,1xAO3",,torque from moment of inertia and angular acceleration,,,
+June 2024,3B,BC-02,BC-02.3,2,2,Knowledge,3.11.1,3.11.1.6,,2xAO3,,rotational power as torque times angular speed,Y,Detail,Answer can be done by calculation (Calculation type); chose reasoning route.
+June 2024,3B,BC-03,BC-03.1,5,5,Calculation,3.11.2,3.11.2.4,,"1xAO1,2xAO2,2xAO3",,indicated power from indicator diagram loop area,Y,Detail,p-V loop area (3.11.2.3) is the alternative sub-section; spec lists indicated power under engine cycles.
+June 2024,3B,BC-03,BC-03.2,2,2,Calculation,3.11.2,3.11.2.4,,2xAO1,,input power and brake power of engine,,,
+June 2024,3B,BC-03,BC-03.3,2,2,Knowledge,3.11.2,3.11.2.4,,2xAO3,,reasons for low engine output power,,,
+June 2024,3B,BC-03,BC-03.4,1,1,Knowledge,3.11.2,3.11.2.4,,1xAO1,,correct statement about engine efficiencies,,,
+June 2024,3B,BC-04,BC-04.1,2,2,Knowledge,3.11.2,3.11.2.1,,2xAO1,,meaning of terms in first law,,,
+June 2024,3B,BC-04,BC-04.2,3,3,Knowledge,3.11.2,3.11.2.1,,"2xAO3,1xAO2",,first law applied to insulated room with refrigerator,,,
+June 2024,3B,BC-04,BC-04.3,1,1,Knowledge,3.11.2,3.11.2.5,,1xAO1,,add cold sink to heat engine diagram,,,
+June 2024,3B,BC-04,BC-04.4,2,2,Knowledge,3.11.2,3.11.2.5,,2xAO1,,why ideal engine efficiency cannot reach 100%,,,
+June 2024,3B,BD-01,BD-01.1,2,2,Knowledge,3.12.1,3.12.1.3,,2xAO2,,why beam is undeflected: balanced forces,,,
+June 2024,3B,BD-01,BD-01.2,4,4,Calculation,3.12.1,3.12.1.3,,"1xAO1,3xAO2",,specific charge from crossed-field data,,,
+June 2024,3B,BD-02,BD-02.1,6,6,Knowledge,3.12.1,3.12.1.4,,6xAO1,,Millikan method to find droplet radius,,,
+June 2024,3B,BD-02,BD-02.2,3,3,Calculation,3.12.1,3.12.1.4,,3xAO2,,charge on a balanced oil droplet,,,
+June 2024,3B,BD-02,BD-02.3,3,2,Calculation,3.12.1,3.12.1.4,,"2xAO2,1xAO3",,combined percentage then absolute uncertainty,Y,Home,"Rule 3.2 would file uncertainties in 3.1.2, but the options map has no core home; kept with Millikan sub-section."
+June 2024,3B,BD-02,BD-02.3,3,1,Knowledge,3.12.1,3.12.1.4,,"2xAO2,1xAO3",,uncertainty versus charge quantisation judgement,,,
+June 2024,3B,BD-03,BD-03,5,5,Knowledge,3.12.2,3.12.2.3,,5xAO1,,Hertz radio wave speed experiment,,,
+June 2024,3B,BD-04,BD-04.1,1,1,Calculation,3.12.3,3.12.3.5,,1xAO1,,electron kinetic energy from accelerating pd,,,
+June 2024,3B,BD-04,BD-04.2,2,2,Calculation,3.12.3,3.12.3.5,,2xAO3,,consistency of temperature rise with energy,,,
+June 2024,3B,BD-04,BD-04.3,4,3,Calculation,3.12.3,3.12.3.5,,4xAO3,,classical and relativistic kinetic energy calculations,,,
+June 2024,3B,BD-04,BD-04.3,4,1,Knowledge,3.12.3,3.12.3.5,,4xAO3,,conclusion on which student is right,,,
+June 2024,3B,BD-04,BD-04.4,1,1,Knowledge,3.12.3,3.12.3.3,,1xAO2,,proper time versus measured time,,,
+June 2024,3B,BD-04,BD-04.5,4,4,Knowledge,3.12.3,3.12.3.5,,4xAO3,,speed and energy gain across acceleration stages,,,
+June 2024,3B,BE-01,BE-01.1,2,2,Knowledge,3.13.5,3.13.5.1,,2xAO2,,logic gate selection of output frequency,,,
+June 2024,3B,BE-01,BE-01.2,2,2,Knowledge,3.13.5,3.13.5.1,,2xAO2,,Boolean expression for gate network,,,
+June 2024,3B,BE-01,BE-01.3,1,1,Knowledge,3.13.5,3.13.5.1,,1xAO3,,switch and resistor wiring for logic input,Y,Home,Interface to a logic input; could instead be thought of as 3.13.2 (digital signals).
+June 2024,3B,BE-01,BE-01.4,1,1,Calculation,3.13.5,3.13.5.2,,1xAO2,,which counter output gives a given frequency,,,
+June 2024,3B,BE-01,BE-01.5,2,2,Knowledge,3.13.5,3.13.5.2,,2xAO3,,chip count comparison and design advantage,Y,Detail,Could be 3.13.5.1 (logic sub-system); same three-part section.
+June 2024,3B,BE-02,BE-02.1,2,2,Calculation,3.13.2,3.13.2.1,,2xAO2,,time to send message at given data rate,,,
+June 2024,3B,BE-02,BE-02.2,1,1,Knowledge,3.13.2,3.13.2.1,,1xAO1,,source of electrical noise,,,
+June 2024,3B,BE-02,BE-02.3,2,2,Knowledge,3.13.2,3.13.2.1,,2xAO1,,effects of noise on signal and system,,,
+June 2024,3B,BE-02,BE-02.4,2,2,Knowledge,3.13.2,3.13.2.1,,"1xAO2,1xAO3",,recovering digital output from noisy input,Y,Detail,Drawn graph could be typed Maths; kept as Knowledge since it is recall of threshold behaviour.
+June 2024,3B,BE-03,BE-03.1,1,1,Knowledge,3.13.3,3.13.3.1,,1xAO1,,LC analogue of mass in spring system,,,
+June 2024,3B,BE-03,BE-03.2,3,3,Calculation,3.13.3,3.13.3.1,,3xAO3,,quality factor from resonance curve,,,
+June 2024,3B,BE-03,BE-03.3,2,2,Knowledge,3.13.6,3.13.6.4,,2xAO2,,sketch frequency modulated wave,,,
+June 2024,3B,BE-03,BE-03.4,1,1,Calculation,3.13.6,3.13.6.4,,1xAO1,,information frequency from FM bandwidth,,,
+June 2024,3B,BE-04,BE-04.1,2,1,Knowledge,3.13.1,3.13.1.3,,2xAO3,,choose reverse bias for linear response,,,
+June 2024,3B,BE-04,BE-04.1,2,1,Calculation,3.13.1,3.13.1.3,,2xAO3,,photocurrent change from graph readings,,,
+June 2024,3B,BE-04,BE-04.2,2,2,Knowledge,3.13.1,3.13.1.3,,"1xAO1,1xAO2",,photodiode with scintillator in detector,,,
+June 2024,3B,BE-04,BE-04.3,3,2,Knowledge,3.13.4,3.13.4.2,,"1xAO1,2xAO3",,non-inverting op-amp layout and labels,,,
+June 2024,3B,BE-04,BE-04.3,3,1,Calculation,3.13.4,3.13.4.2,,"1xAO1,2xAO3",,resistor ratio for gain of ten,,,
+June 2024,3B,BE-05,BE-05,6,4,Knowledge,3.13.2,3.13.2.1,,6xAO1,,sampling rate and resolution in conversion,Y,Home,"Level-of-response shared by indicative points (8 conversion, 5 multiplexing of 13): largest remainder gives 4 and 2, moving a mark from the multiplexing home."
+June 2024,3B,BE-05,BE-05,6,2,Knowledge,3.13.6,3.13.6.3,,6xAO1,,time-division multiplexing of calls,Y,Home,Same sharing; the multiplexing share rounds to 2 of 6.

@@ -1,0 +1,81 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2022,3B,BA-01,BA-01.1,1,1,Knowledge,3.9.1,3.9.1.2,,1xAO1,,lens defect drawn as ray diagram,Y,Detail,Spherical aberration sits in reflectors versus refractors (3.9.1.2); 3.9.1.1 is the other candidate.
+June 2022,3B,BA-01,BA-01.2,3,3,Knowledge,3.9.1,3.9.1.1,,3xAO1,,"refracting telescope ray diagram, normal adjustment",,,
+June 2022,3B,BA-01,BA-01.3,2,2,Calculation,3.9.1,3.9.1.1,,2xAO2,,eyepiece focal length from magnification and separation,,,
+June 2022,3B,BA-01,BA-01.4,3,3,Knowledge,3.9.1,3.9.1.4,,3xAO3,,CCD against eye as detector for binary stars,,,
+June 2022,3B,BA-02,BA-02.1,2,2,Knowledge,3.9.3,3.9.3.1,,"1xAO2,1xAO3",,"eclipse light curve of binary, depth tied to temperature",Y,Home,Binary-star eclipse fits 3.9.3.1 but the depth/temperature point could be 3.9.2.3.
+June 2022,3B,BA-02,BA-02.2,1,1,Knowledge,3.9.3,3.9.3.1,,1xAO3,,"why mean wavelength differs from lab: system motion, Doppler",,,
+June 2022,3B,BA-02,BA-02.3,3,3,Calculation,3.9.3,3.9.3.1,,"2xAO2,1xAO3",,orbital speed of star from Doppler shift,,,
+June 2022,3B,BA-02,BA-02.4,2,2,Calculation,3.9.3,3.9.3.1,,"1xAO3,1xAO2",,orbital radius from speed and period of binary,Y,Detail,Circular-motion physics (core 3.6.1.1) is not an options home; kept with binary star Doppler work.
+June 2022,3B,BA-02,BA-02.5,1,1,Knowledge,3.9.2,3.9.2.4,,1xAO1,,absorption lines for a class B star,,,
+June 2022,3B,BA-02,BA-02.6,2,2,Knowledge,3.9.2,3.9.2.6,,2xAO3,,how to confirm white dwarf plus neutron star pairing,Y,Detail,Neutron star chosen; white dwarf/spectral properties could sit in 3.9.2.4 or 3.9.2.5.
+June 2022,3B,BA-03,BA-03.1,1,1,Knowledge,3.9.3,3.9.3.3,,1xAO1,,property that revealed quasars,,,
+June 2022,3B,BA-03,BA-03.2,2,2,Calculation,3.9.2,3.9.2.2,,"1xAO1,1xAO2",,absolute magnitude from apparent magnitude and distance,Y,Home,"Quasar context could point to 3.9.3.3, but the quantity found is absolute magnitude."
+June 2022,3B,BA-03,BA-03.3,3,1,Knowledge,3.9.2,3.9.2.2,,3xAO2,,brighter object from more negative absolute magnitude,Y,Detail,Explanation mark filed with absolute magnitude; could be 3.9.2.1.
+June 2022,3B,BA-03,BA-03.3,3,2,Calculation,3.9.2,3.9.2.1,,3xAO2,,brightness ratio from magnitude difference,Y,Detail,Ratio calculation uses the 2.51 step in 3.9.2.1; 3.9.2.2 is the alternative.
+June 2022,3B,BA-03,BA-03.4,3,3,Calculation,3.9.2,3.9.2.6,,"1xAO1,2xAO2",,density inside event horizon via Schwarzschild radius,,,
+June 2022,3B,BA-04,BA-04,6,6,Knowledge,3.9.3,3.9.3.2,,"4xAO1,2xAO3",,"Big Bang evidence: redshift, background radiation, abundances",Y,Home,Wien-law calculation point could belong to 3.9.2.3; sharing by points gave it no mark.
+June 2022,3B,BB-01,BB-01.1,1,1,Knowledge,3.10.1,3.10.1.2,,1xAO2,,eye defect corrected by converging lens,,,
+June 2022,3B,BB-01,BB-01.2,3,3,Calculation,3.10.1,3.10.1.2,,3xAO2,,image magnification with corrective lens,,,
+June 2022,3B,BB-01,BB-01.3,4,4,Knowledge,3.10.1,3.10.1.1,,4xAO1,,name and optical role of eye parts,,,
+June 2022,3B,BB-02,BB-02.1,4,4,Knowledge,3.10.5,3.10.5.2,,4xAO3,,choose X-ray detector and compare alternatives,,,
+June 2022,3B,BB-02,BB-02.2,5,5,Calculation,3.10.5,3.10.5.3,,"4xAO2,1xAO3",,energy absorbed by bone using attenuation,,,
+June 2022,3B,BB-02,BB-02.3,2,2,Knowledge,3.10.5,3.10.5.3,,2xAO3,,assumptions making absorption estimate too large,,,
+June 2022,3B,BB-03,BB-03.1,3,3,Knowledge,3.10.2,3.10.2.2,,3xAO1,,sketch equal loudness curve with frequency scale,Y,Detail,Sketch of a known curve treated as Knowledge; Maths is the alternative type.
+June 2022,3B,BB-03,BB-03.2,2,2,Knowledge,3.10.2,3.10.2.2,,2xAO1,,how equal loudness data are collected,,,
+June 2022,3B,BB-03,BB-03.3,2,2,Calculation,3.10.2,3.10.2.2,,2xAO2,,intensity from decibel level,,,
+June 2022,3B,BB-04,BB-04,6,1,Knowledge,3.10.4,3.10.4.3,,"5xAO3,1xAO2",,MR scan quality and drawbacks for stones,Y,Home,"Level answer shared by points across the three scans (MR 2, ultrasound 6, CT 4 of 12); some shared factors assigned by judgement."
+June 2022,3B,BB-04,BB-04,6,3,Knowledge,3.10.4,3.10.4.1,,"5xAO3,1xAO2",,"ultrasound quality, safety, speed and choice",Y,Home,Cost and safety bullets shared with MR were given to ultrasound; moving them would shift a mark.
+June 2022,3B,BB-04,BB-04,6,2,Knowledge,3.10.5,3.10.5.4,,"5xAO3,1xAO2",,"CT image quality, radiation risk and choice",Y,Home,CT points counted at 4 of 12; ionising-radiation points could be seen as general risk.
+June 2022,3B,BB-05,BB-05.1,1,1,Knowledge,3.10.4,3.10.4.3,,1xAO1,,purpose of field in MR scanner,,,
+June 2022,3B,BB-05,BB-05.2,2,2,Knowledge,3.10.4,3.10.4.3,,2xAO1,,role of radio pulses in MR scanner,,,
+June 2022,3B,BC-01,BC-01.1,2,2,Calculation,3.11.1,3.11.1.3,,2xAO2,,mean angular velocity from area under graph,Y,Detail,Graph-area work could be typed Maths.
+June 2022,3B,BC-01,BC-01.2,1,1,Calculation,3.11.1,3.11.1.6,,1xAO2,,rotor power from torque and angular speed,,,
+June 2022,3B,BC-01,BC-01.3,3,3,Calculation,3.11.1,3.11.1.4,,3xAO2,,"maximum torque from gradient, inertia and friction",,,
+June 2022,3B,BC-01,BC-01.4,1,1,Calculation,3.11.1,3.11.1.5,,1xAO2,,angular impulse over a time interval,,,
+June 2022,3B,BC-01,BC-01.5,1,1,Knowledge,3.11.1,3.11.1.4,,1xAO3,,pick torque graph matching angular velocity graph,,,
+June 2022,3B,BC-02,BC-02.1,3,3,Calculation,3.11.1,3.11.1.2,,3xAO2,,flywheel speed needed from energy required,,,
+June 2022,3B,BC-02,BC-02.2,2,2,Knowledge,3.11.1,3.11.1.2,,2xAO3,,flywheel as energy store during downhill running,,,
+June 2022,3B,BC-02,BC-02.3,6,2,Knowledge,3.11.1,3.11.1.1,,"4xAO1,1xAO2,1xAO3",,shape and mass distribution of flywheel,Y,Detail,Points shared by largest remainder (5 of 16); same section either way.
+June 2022,3B,BC-02,BC-02.3,6,4,Knowledge,3.11.1,3.11.1.2,,"4xAO1,1xAO2,1xAO3",,"energy storage, materials strength, bearings for high speed",Y,Detail,Materials and bearing points placed with energy storage; could sit under 3.11.1.1.
+June 2022,3B,BC-03,BC-03.1,1,1,Knowledge,3.11.2,3.11.2.2,,1xAO1,,meaning of adiabatic change,,,
+June 2022,3B,BC-03,BC-03.2,2,2,Calculation,3.11.2,3.11.2.2,,2xAO2,,compression ratio from adiabatic relation,Y,Detail,Diesel context could suggest 3.11.2.4.
+June 2022,3B,BC-03,BC-03.3,2,2,Knowledge,3.11.2,3.11.2.4,,2xAO1,,why diesel needs higher compression than petrol,,,
+June 2022,3B,BC-03,BC-03.4,2,2,Knowledge,3.11.2,3.11.2.4,,"1xAO1,1xAO3",,draw real diesel indicator diagram,Y,Detail,3.11.2.3 p-V diagram is the alternative sub-section.
+June 2022,3B,BC-03,BC-03.5,1,1,Knowledge,3.11.2,3.11.2.4,,1xAO1,,mark fuel injection point on diagram,,,
+June 2022,3B,BC-03,BC-03.6,2,2,Knowledge,3.11.2,3.11.2.4,,2xAO1,,differences between real and ideal engine cycle,,,
+June 2022,3B,BC-04,BC-04.1,4,4,Calculation,3.11.2,3.11.2.6,,4xAO3,,"refrigerator COP against ideal, judge claim",Y,Detail,Final verdict mark kept in the calculation; could be Knowledge.
+June 2022,3B,BC-04,BC-04.2,2,2,Knowledge,3.11.2,3.11.2.6,,2xAO3,,why low COP is acceptable for this use,,,
+June 2022,3B,BD-01,BD-01.1,2,2,Knowledge,3.12.2,3.12.2.1,,"1xAO1,1xAO2",,how sharp lines support corpuscle theory,,,
+June 2022,3B,BD-01,BD-01.2,6,1,Knowledge,3.12.2,3.12.2.1,,"4xAO1,2xAO3",,wavelet idea of Huygens theory,Y,Detail,Sharing by points (3 of 13) gave one mark to Huygens description.
+June 2022,3B,BD-01,BD-01.2,6,5,Knowledge,3.12.2,3.12.2.2,,"4xAO1,2xAO3",,slit changes and fringe explanation by interference,Y,Detail,Same section either way.
+June 2022,3B,BD-01,BD-01.3,3,3,Knowledge,3.12.2,3.12.2.1,,"1xAO2,2xAO3",,Newton versus Huygens predictions for aperture pattern,Y,Detail,Could be filed under 3.12.2.2.
+June 2022,3B,BD-02,BD-02.1,1,1,Knowledge,3.12.1,3.12.1.4,,1xAO1,,sign of charge on held oil drop,,,
+June 2022,3B,BD-02,BD-02.2,3,3,Calculation,3.12.1,3.12.1.4,,3xAO2,,oil drop mass from terminal speed and Stokes law,,,
+June 2022,3B,BD-02,BD-02.3,2,2,Calculation,3.12.1,3.12.1.4,,2xAO2,,derive speed ratio for rising and falling drop,,,
+June 2022,3B,BD-02,BD-02.4,3,3,Calculation,3.12.1,3.12.1.4,,"2xAO2,1xAO3",,drop charge and comparison with accepted e,Y,Detail,Final comparison mark kept inside the calculation.
+June 2022,3B,BD-02,BD-02.5,3,3,Knowledge,3.12.1,3.12.1.4,,3xAO3,,effect of wrong viscosity on measured charge,,,
+June 2022,3B,BD-03,BD-03.1,2,2,Knowledge,3.12.2,3.12.2.3,,2xAO1,,meaning of frequency in Fizeau equation,,,
+June 2022,3B,BD-03,BD-03.2,2,2,Calculation,3.12.2,3.12.2.3,,"1xAO1,1xAO3",,can Fizeau setup reach light speed,Y,Detail,Conclusion mark kept inside the calculation.
+June 2022,3B,BD-03,BD-03.3,2,2,Knowledge,3.12.2,3.12.2.3,,2xAO1,,link of permittivity and permeability to fields,,,
+June 2022,3B,BD-04,BD-04.1,1,1,Knowledge,3.12.3,3.12.3.5,,1xAO1,,kinetic energy against speed graph choice,,,
+June 2022,3B,BD-04,BD-04.2,3,3,Calculation,3.12.3,3.12.3.5,,3xAO2,,speed when kinetic energy equals rest energy,,,
+June 2022,3B,BD-04,BD-04.3,2,2,Knowledge,3.12.3,3.12.3.5,,2xAO3,,mass change of stretched spring,,,
+June 2022,3B,BE-01,BE-01.1,1,1,Knowledge,3.13.4,3.13.4.1,,1xAO1,,locate virtual earth on circuit,,,
+June 2022,3B,BE-01,BE-01.2,2,2,Knowledge,3.13.4,3.13.4.1,,2xAO1,,derive inverting gain and state assumptions,Y,Detail,Derivation could be typed Calculation.
+June 2022,3B,BE-01,BE-01.3,2,2,Calculation,3.13.4,3.13.4.1,,2xAO2,,"inverted, amplified, clipped output waveform",Y,Detail,Sketch could be typed Maths or Knowledge.
+June 2022,3B,BE-01,BE-01.4,3,1,Knowledge,3.13.4,3.13.4.3,,"1xAO1,1xAO2,1xAO3",,wire summing amplifier correctly,,,
+June 2022,3B,BE-01,BE-01.4,3,2,Calculation,3.13.4,3.13.4.3,,"1xAO1,1xAO2,1xAO3",,input resistor values and placement from required gains,Y,Detail,Split of connection versus values by mark-scheme points.
+June 2022,3B,BE-02,BE-02.1,2,2,Knowledge,3.13.5,3.13.5.1,,"1xAO1,1xAO2",,Boolean expression for logic output,,,
+June 2022,3B,BE-02,BE-02.2,1,1,Knowledge,3.13.5,3.13.5.1,,1xAO1,,name of logic gate,,,
+June 2022,3B,BE-02,BE-02.3,2,2,Knowledge,3.13.5,3.13.5.1,,2xAO2,,complete logic system truth table,,,
+June 2022,3B,BE-02,BE-02.4,1,1,Knowledge,3.13.5,3.13.5.1,,1xAO3,,single gate equivalent to combination,,,
+June 2022,3B,BE-02,BE-02.5,1,1,Knowledge,3.13.5,3.13.5.1,,1xAO2,,what the outputs indicate for comparator logic,,,
+June 2022,3B,BE-03,BE-03.1,1,1,Calculation,3.13.6,3.13.6.4,,1xAO3,,carrier frequency from signal period,,,
+June 2022,3B,BE-03,BE-03.2,2,2,Calculation,3.13.6,3.13.6.4,,"1xAO3,1xAO2",,tone frequency from half-period on graph,,,
+June 2022,3B,BE-03,BE-03.3,1,1,Knowledge,3.13.6,3.13.6.4,,1xAO1,,advantage of FM over AM,,,
+June 2022,3B,BE-03,BE-03.4,1,1,Calculation,3.13.6,3.13.6.4,,1xAO2,,number of FM stations in band,,,
+June 2022,3B,BE-03,BE-03.5,2,2,Calculation,3.13.6,3.13.6.4,,"1xAO1,1xAO3",,FM bandwidth against allocation,,,
+June 2022,3B,BE-04,BE-04.1,3,3,Knowledge,3.13.5,3.13.5.3,,3xAO2,,Schmitt oscillator cycle of charging and switching,,,
+June 2022,3B,BE-04,BE-04.2,4,4,Knowledge,3.13.5,3.13.5.3,,4xAO3,,slider effect on mark-to-space ratio and pulse rate,,,
+June 2022,3B,BE-05,BE-05,6,6,Knowledge,3.13.6,3.13.6.2,,"4xAO1,2xAO3",,choose fibre or satellite links for two sites,Y,Detail,Fibre receiver detail could touch 3.13.1.3; negligible share.

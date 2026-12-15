@@ -94,6 +94,15 @@ Rules:
 8. Paper 2 may use Paper 1 physics. A mark that is really Paper 1 physics (a circuit, a momentum calculation) goes to that Paper 1 section; the builder will flag it automatically.
 9. Whole marks only. The rows of a part must add up to `part_marks`.
 
+### Rulings on recurring cases (added after the first tally round, 15 December 2026)
+
+- Sketching the shape of a known graph or waveform (an isotherm, a decay curve, an op-amp output) is `Knowledge` in the section of the physics. `Maths` is only for plotting data, scales, lines of best fit, tangents and reading values or gradients off a plotted graph.
+- A multiple-choice question answered by algebra or proportional reasoning with no numbers is `Knowledge`; one that needs a numerical value worked out is `Calculation`.
+- A "show that" derivation with numbers is `Calculation`; a purely algebraic derivation is `Knowledge`.
+- A unit or significant-figure mark inside a calculation stays with that calculation and its section. 3.1.1 is only for a part that asks for units or base units on their own.
+- A scale drawing (vector diagram, ray diagram to scale) is `Calculation` in the section of the quantity found.
+- Options map: core physics that appears inside an option question (a decay equation, an uncertainty, circular motion) stays with the option sub-section the question is about, flagged Detail.
+
 ## 5. Flags
 
 Set `flag` to Y and give a short `flag_reason` whenever you were not sure. Name the alternative you rejected. Never pick quietly.

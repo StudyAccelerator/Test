@@ -368,7 +368,7 @@ def pages(cfg, topics, subs, rows, agg, T, foot, eyebrow, word):
 <div class="steps">
 <div class="step"><div><h3>Open the subject tab on your RAG list</h3><p>{esc(T.get("rag_step1", "Your topics should be listed by specification section, with a line for each bullet point. The letters on these maps follow the order of the bullets in the specification."))}</p></div></div>
 {opt_step}
-<div class="step"><div><h3>Fill in "Marks in past papers" for each bullet</h3><p>Use the Total column of the topic tables. Across the compulsory topics the three biggest have been {esc(eg)}.</p></div></div>
+<div class="step"><div><h3>Fill in "Marks in past papers" for each bullet</h3><p>Use the Total column of the topic tables.{(" Across the compulsory topics the three biggest have been " + esc(eg) + ".") if eg else " Each option is its own table, so compare bullets within your own option."}</p></div></div>
 <div class="step"><div><h3>Find your high marks and Red</h3><p>A bullet that is Red on your sheet and high on the map is where your next blurt goes. Check the big questions page too: a bullet that has carried a long question before can carry one again.</p></div></div>
 <div class="step"><div><h3>Use the paper maps when you sit a past paper</h3><p>After marking it, find that paper's map. Tick the bullets where you dropped marks. That is your error log sorted by topic, in two minutes.</p></div></div>
 </div>

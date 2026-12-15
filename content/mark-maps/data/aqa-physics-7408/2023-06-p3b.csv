@@ -1,0 +1,87 @@
+series,paper,question,part,part_marks,alloc_marks,mark_type,topic_code,subtopic_code,context_code,ao,skill_note,basis,flag,flag_level,flag_reason
+June 2023,3B,BA-01,BA-01.1,1,1,Knowledge,3.9.2,3.9.2.2,,1xAO1,,diagram defining the parsec,,,
+June 2023,3B,BA-01,BA-01.2,1,1,Knowledge,3.9.2,3.9.2.4,,1xAO1,,spectral class from temperature,,,
+June 2023,3B,BA-01,BA-01.3,2,2,Calculation,3.9.2,3.9.2.2,,2xAO2,,distance from magnitude difference,,,
+June 2023,3B,BA-01,BA-01.4,1,1,Knowledge,3.9.2,3.9.2.5,,1xAO1,,Sun evolution track on HR diagram,,,
+June 2023,3B,BA-01,BA-01.5,2,2,Knowledge,3.9.2,3.9.2.6,,"1xAO2,1xAO3",,when gamma ray bursts occur,,,
+June 2023,3B,BA-02,BA-02.1,1,1,Knowledge,3.9.1,3.9.1.1,,1xAO1,,normal adjustment of refractor,,,
+June 2023,3B,BA-02,BA-02.2,1,1,Knowledge,3.9.1,3.9.1.1,,1xAO1,,lens pair for largest magnification,,,
+June 2023,3B,BA-02,BA-02.3,2,2,Calculation,3.9.2,3.9.2.1,,2xAO2,,magnitude from brightness ratio,,,
+June 2023,3B,BA-02,BA-02.4,2,2,Calculation,3.9.1,3.9.1.4,,2xAO3,,collecting power ratio versus brightness ratio,Y,Home,Collecting power is 3.9.1.4; could instead sit with magnitudes in 3.9.2.1 (same section 3.9 but different three-part code 3.9.2). Kept with telescope diameter.
+June 2023,3B,BA-02,BA-02.5,3,3,Knowledge,3.9.1,3.9.1.4,,3xAO1,,CCD advantages for faint star observation,,,
+June 2023,3B,BA-03,BA-03.1,1,1,Knowledge,3.9.2,3.9.2.6,,1xAO1,,defining property of a black hole,,,
+June 2023,3B,BA-03,BA-03.2,4,4,Calculation,3.9.1,3.9.1.4,,4xAO3,,compare resolving power against event horizon size,Y,Home,"One multi-step comparison, so not split. Event horizon radius step is 3.9.2.6 and angle geometry could sit in 3.9.3; filed with the resolution decision it serves."
+June 2023,3B,BA-03,BA-03.3,3,3,Calculation,3.9.3,3.9.3.1,,3xAO2,,orbital speed from Doppler wavelength shift,,,
+June 2023,3B,BA-04,BA-04,6,2,Knowledge,3.9.2,3.9.2.4,,"4xAO2,2xAO3",,compare star colours via spectral class,Y,Detail,"Levels question shared by three areas, 2 points each; colour could be 3.9.2.3 (temperature)."
+June 2023,3B,BA-04,BA-04,6,2,Knowledge,3.9.2,3.9.2.1,,"4xAO2,2xAO3",,compare brightness via magnitude difference,Y,Detail,Brightness ratio step is a small calculation; kept as Knowledge with the magnitude scale.
+June 2023,3B,BA-04,BA-04,6,2,Calculation,3.9.2,3.9.2.3,,"4xAO2,2xAO3",,Stefan law powers to test binary link,,,
+June 2023,3B,BA-05,BA-05.1,3,1,Maths,3.9.3,3.9.3.2,,"1xAO2,2xAO3",,line of best fit through origin on graph,,,
+June 2023,3B,BA-05,BA-05.1,3,2,Calculation,3.9.3,3.9.3.2,,"1xAO2,2xAO3",,gradient to Hubble constant then age,,,
+June 2023,3B,BA-05,BA-05.2,2,2,Knowledge,3.9.2,3.9.2.6,,2xAO1,,accelerating expansion and dark energy,Y,Home,Spec files accelerating universe and dark energy under 3.9.2.6 (type 1a supernovae); question is set in cosmology so 3.9.3.2 is the alternative.
+June 2023,3B,BB-01,BB-01,2,2,Knowledge,3.10.6,3.10.6.5,,2xAO1,,beta versus gamma in implants,,,
+June 2023,3B,BB-02,BB-02.1,3,3,Calculation,3.10.1,3.10.1.1,,3xAO3,,eye resolution and pixel density,,,
+June 2023,3B,BB-02,BB-02.2,3,3,Knowledge,3.10.1,3.10.1.1,,3xAO2,,why dim light worsens resolution (rods),,,
+June 2023,3B,BB-02,BB-02.3,1,1,Calculation,3.10.1,3.10.1.1,,1xAO2,,compare cone responses from graph,Y,Detail,Reading values off a spectral response graph; could be marked Knowledge.
+June 2023,3B,BB-02,BB-02.4,3,3,Calculation,3.10.1,3.10.1.1,,3xAO3,,equivalent wavelength from cone responses,,,
+June 2023,3B,BB-03,BB-03.1,1,1,Knowledge,3.10.2,3.10.2.2,,1xAO1,,define sound intensity,,,
+June 2023,3B,BB-03,BB-03.2,1,1,Knowledge,3.10.2,3.10.2.2,,1xAO1,,level change when intensity doubles,Y,Detail,Recall of 3 dB; could be Calculation.
+June 2023,3B,BB-03,BB-03.3,2,2,Calculation,3.10.2,3.10.2.1,,2xAO2,,force ratio across ear ossicle system,,,
+June 2023,3B,BB-04,BB-04.1,1,1,Knowledge,3.10.4,3.10.4.1,,1xAO1,,identify B scan from image,,,
+June 2023,3B,BB-04,BB-04.2,3,3,Calculation,3.10.4,3.10.4.1,,"1xAO2,2xAO3",,heart rate from Doppler trace,Y,Home,Heart rate from an ultrasound trace; the ECG section 3.10.3.1 is the alternative.
+June 2023,3B,BB-04,BB-04.3,4,2,Knowledge,3.10.3,3.10.3.1,,"3xAO1,1xAO2",,units and peak marker on ECG,,,
+June 2023,3B,BB-04,BB-04.3,4,2,Maths,3.10.3,3.10.3.1,,"3xAO1,1xAO2",,choosing scales for ECG axes,Y,Detail,Axis scales counted as graph work; could be Knowledge of typical ECG values.
+June 2023,3B,BB-04,BB-04.4,3,3,Knowledge,3.10.3,3.10.3.1,,"2xAO1,1xAO2",,ECG pad gel and skin preparation,,,
+June 2023,3B,BB-05,BB-05.1,6,1,Knowledge,3.10.5,3.10.5.2,,"2xAO1,4xAO3",,film darkening and image brightness,Y,Detail,Points shared 3 to 9 giving 1.5 each; tie broke to 3.10.5.3. Film brightness could also be 3.10.5.3.
+June 2023,3B,BB-05,BB-05.1,6,5,Knowledge,3.10.5,3.10.5.3,,"2xAO1,4xAO3",,"thickness, half-value thickness and attenuation",Y,Detail,See sharing note on the brightness row.
+June 2023,3B,BB-05,BB-05.2,2,2,Knowledge,3.10.5,3.10.5.2,,2xAO2,,barium meal contrast enhancement,,,
+June 2023,3B,BC-01,BC-01.1,2,2,Knowledge,3.11.1,3.11.1.4,,2xAO1,,rotational form of force equals mass times acceleration,,,
+June 2023,3B,BC-01,BC-01.2,2,2,Knowledge,3.11.1,3.11.1.1,,2xAO1,,which plate has larger moment of inertia,,,
+June 2023,3B,BC-01,BC-01.3,2,2,Knowledge,3.11.1,3.11.1.2,,2xAO3,,sketch flywheel speed with larger inertia,Y,Detail,Sketch tests flywheel understanding; could be Maths for graph drawing.
+June 2023,3B,BC-01,BC-01.4,1,1,Knowledge,3.11.1,3.11.1.2,,1xAO3,,explain change in flywheel graph,,,
+June 2023,3B,BC-02,BC-02.1,2,2,Knowledge,3.11.1,3.11.1.4,,2xAO2,,why torque varies through pedal stroke,,,
+June 2023,3B,BC-02,BC-02.2,2,2,Knowledge,3.11.1,3.11.1.5,,2xAO2,,angular impulse and sudden stopping,,,
+June 2023,3B,BC-02,BC-02.3,2,2,Calculation,3.11.1,3.11.1.4,,2xAO2,,moment of inertia from frictional slowing,Y,Detail,Quantity found is moment of inertia (3.11.1.1) but method is torque and angular acceleration.
+June 2023,3B,BC-02,BC-02.4,2,2,Calculation,3.11.1,3.11.1.4,,2xAO2,,tangential force from net torque,,,
+June 2023,3B,BC-02,BC-02.5,3,3,Calculation,3.11.1,3.11.1.6,,3xAO3,,choose motor from torque-speed power,,,
+June 2023,3B,BC-03,BC-03.1,1,1,Knowledge,3.11.2,3.11.2.1,,1xAO1,,meaning of Q in first law,,,
+June 2023,3B,BC-03,BC-03.2,1,1,Knowledge,3.11.2,3.11.2.2,,1xAO1,,energy terms for adiabatic compression,,,
+June 2023,3B,BC-03,BC-03.3,3,3,Calculation,3.11.2,3.11.2.2,,3xAO2,,pressure and temperature after adiabatic change,,,
+June 2023,3B,BC-03,BC-03.4,2,1,Knowledge,3.11.2,3.11.2.2,,2xAO3,,slow compression is near isothermal,Y,Detail,Two points split between non-flow processes and p-V area.
+June 2023,3B,BC-03,BC-03.4,2,1,Knowledge,3.11.2,3.11.2.3,,2xAO3,,work from area under p-V curve,Y,Detail,See other row of this part.
+June 2023,3B,BC-04,BC-04,6,4,Knowledge,3.11.2,3.11.2.4,,"5xAO1,1xAO2",,real versus theoretical diesel indicator diagram,Y,Detail,"Points 1 to 10 of 14 here, 11 to 14 in 3.11.2.5; largest remainder gave 4 and 2."
+June 2023,3B,BC-04,BC-04,6,2,Knowledge,3.11.2,3.11.2.5,,"5xAO1,1xAO2",,reasons real engine efficiency is lower,Y,Detail,See other row of this part.
+June 2023,3B,BC-05,BC-05.1,1,1,Calculation,3.11.2,3.11.2.5,,1xAO1,,efficiency of ideal heat engine,,,
+June 2023,3B,BC-05,BC-05.2,3,3,Calculation,3.11.2,3.11.2.5,,3xAO3,,two stage engines compared with single engine,,,
+June 2023,3B,BD-01,BD-01.1,1,1,Knowledge,3.12.1,3.12.1.2,,1xAO1,,how electron beam is emitted,,,
+June 2023,3B,BD-01,BD-01.2,1,1,Calculation,3.12.1,3.12.1.2,,1xAO2,,electron speed from accelerating voltage,Y,Detail,Could sit in 3.12.1.3 (specific charge).
+June 2023,3B,BD-01,BD-01.3,3,2,Knowledge,3.12.2,3.12.2.5,,3xAO3,,diffraction needs gap near wavelength; verdict,Y,Detail,Electron wave properties; 3.12.2.6 electron microscopes is the near alternative (same section).
+June 2023,3B,BD-01,BD-01.3,3,1,Calculation,3.12.2,3.12.2.5,,3xAO3,,de Broglie wavelength of the electrons,,,
+June 2023,3B,BD-01,BD-01.4,6,6,Knowledge,3.12.1,3.12.1.3,,"4xAO1,1xAO2,1xAO3",,method for specific charge of electron,,,
+June 2023,3B,BD-02,BD-02.1,3,3,Calculation,3.12.1,3.12.1.4,,"2xAO2,1xAO3",,air viscosity from terminal speed,,,
+June 2023,3B,BD-02,BD-02.2,3,3,Calculation,3.12.1,3.12.1.4,,"2xAO2,1xAO3",,drop charge compared to electron charge,,,
+June 2023,3B,BD-03,BD-03.1,1,1,Knowledge,3.12.2,3.12.2.3,,1xAO1,,draw electric field of EM wave,,,
+June 2023,3B,BD-03,BD-03.2,1,1,Knowledge,3.12.2,3.12.2.3,,1xAO1,,who proposed EM wave model,,,
+June 2023,3B,BD-03,BD-03.3,3,3,Knowledge,3.12.2,3.12.2.1,,"2xAO1,1xAO2",,corpuscle explanation of refraction,,,
+June 2023,3B,BD-03,BD-03.4,3,3,Knowledge,3.12.2,3.12.2.2,,"2xAO1,1xAO3",,demonstration refuting Newton using diffraction,Y,Detail,Practical-style description kept in the option section; could be 3.12.2.1.
+June 2023,3B,BD-04,BD-04.1,2,2,Knowledge,3.12.3,3.12.3.2,,"1xAO1,1xAO3",,second postulate and link to c,,,
+June 2023,3B,BD-04,BD-04.2,2,2,Calculation,3.12.3,3.12.3.4,,2xAO2,,contracted length of path,,,
+June 2023,3B,BD-04,BD-04.3,3,3,Calculation,3.12.3,3.12.3.5,,3xAO2,,relativistic kinetic energy of proton,,,
+June 2023,3B,BD-04,BD-04.4,3,3,Knowledge,3.12.3,3.12.3.5,,3xAO3,,sketch relativistic energy against speed,Y,Detail,Sketch tests asymptote at c; could be Maths.
+June 2023,3B,BE-01,BE-01.1,2,2,Knowledge,3.13.5,3.13.5.2,,"1xAO2,1xAO3",,modulo-6 counter reset logic,,,
+June 2023,3B,BE-01,BE-01.2,1,1,Knowledge,3.13.5,3.13.5.1,,1xAO2,,find NOT-gated segment from table,,,
+June 2023,3B,BE-01,BE-01.3,1,1,Knowledge,3.13.5,3.13.5.1,,1xAO3,,match Boolean expression to segment,,,
+June 2023,3B,BE-01,BE-01.4,3,3,Knowledge,3.13.5,3.13.5.1,,3xAO3,,draw logic gates for expression,,,
+June 2023,3B,BE-02,BE-02.1,3,3,Calculation,3.13.4,3.13.4.3,,"1xAO2,2xAO3",,bridge output with one strain gauge changed,Y,Home,"No option sub-section covers strain gauge bridges; this is core potential divider work (3.5.1.5, not allowed on options map). Filed with the difference amplifier it feeds."
+June 2023,3B,BE-02,BE-02.2,2,2,Knowledge,3.13.4,3.13.4.3,,2xAO2,,dummy gauge cancels temperature effect,Y,Home,Same gap as 02.1; alternative 3.5.1.5.
+June 2023,3B,BE-02,BE-02.3,3,3,Knowledge,3.13.4,3.13.4.3,,"1xAO1,1xAO2,1xAO3",,difference amplifier circuit with gain 5,,,
+June 2023,3B,BE-03,BE-03.1,1,1,Knowledge,3.13.6,3.13.6.1,,1xAO1,,order of communication system stages,,,
+June 2023,3B,BE-03,BE-03.2,1,1,Knowledge,3.13.6,3.13.6.2,,1xAO1,,avoiding de-sensing in satellite link,,,
+June 2023,3B,BE-03,BE-03.3,2,2,Calculation,3.13.6,3.13.6.2,,2xAO3,,processing time from satellite delay,,,
+June 2023,3B,BE-03,BE-03.4,2,2,Knowledge,3.13.6,3.13.6.2,,"1xAO1,1xAO2",,live coverage via geostationary versus low orbit,,,
+June 2023,3B,BE-03,BE-03.5,2,2,Knowledge,3.13.6,3.13.6.2,,"1xAO1,1xAO2",,fibre versus satellite for long links,,,
+June 2023,3B,BE-04,BE-04.1,2,2,Knowledge,3.13.4,3.13.4.4,,"1xAO1,1xAO2",,open-loop gain frequency response curve,Y,Detail,Drawing a curve; could be Maths.
+June 2023,3B,BE-04,BE-04.2,2,2,Knowledge,3.13.4,3.13.4.1,,"1xAO1,1xAO2",,virtual earth and current directions,,,
+June 2023,3B,BE-04,BE-04.3,2,2,Knowledge,3.13.4,3.13.4.4,,"1xAO2,1xAO3",,larger feedback resistor reduces bandwidth,Y,Detail,Uses gain-bandwidth (3.13.4.4) and inverting gain (3.13.4.1).
+June 2023,3B,BE-05,BE-05,6,2,Knowledge,3.13.1,3.13.1.2,,"4xAO1,1xAO2,1xAO3",,Zener diode role as reference,,,
+June 2023,3B,BE-05,BE-05,6,2,Knowledge,3.13.3,3.13.3.2,,"4xAO1,1xAO2,1xAO3",,op-amp as comparator,,,
+June 2023,3B,BE-05,BE-05,6,2,Knowledge,3.13.1,3.13.1.1,,"4xAO1,1xAO2,1xAO3",,MOSFET as switch for motor,Y,Detail,"Points 4, 6 and 4; largest remainder with ties gave 2 each."

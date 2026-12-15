@@ -79,7 +79,7 @@ def load(cfg):
             subs[s["code"]] = dict(s, parent=t["code"])
     rows, errors, warnings, missing = [], [], [], []
     topic_types = cfg.get("topic_mark_types", ["Knowledge", "Data"])
-    data_dir = ROOT / "data" / cfg["key"]
+    data_dir = ROOT / "data" / cfg.get("data_key", cfg["key"])
     for p in cfg["papers"]:
         f = data_dir / p["file"]
         if not f.exists():
