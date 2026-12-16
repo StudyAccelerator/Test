@@ -214,7 +214,7 @@ export default function ResultView({
         <ul className="mt-4 grid gap-2 text-[15px] leading-relaxed text-brand-cream/85 sm:grid-cols-2">
           <li>A tab for each subject with your topics and ratings already in</li>
           <li>A Master tab that tallies your reds, ambers and greens, with the percentages</li>
-          <li>Spaced repetition columns: Day 0, then {REVIEW_DAYS.join(', ')}</li>
+          <li>Spaced repetition dates: Day 0, then {REVIEW_DAYS.join(', ')}, each counted from the review before</li>
           <li>A Start Here tab with the instructions</li>
         </ul>
 

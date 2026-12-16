@@ -4,7 +4,9 @@
    one tab per subject. Two things were added on his instruction of
    15 December 2026: the spaced repetition ladder runs to Day 30 and Day 60
    (the template stopped at Day 14), and the Master tab shows Amber % beside
-   Red % and Green %. If he changes how he teaches the sheet, change it here
+   Red % and Green %. And on 16 December he corrected the dates: each review
+   is due a number of days after the PREVIOUS review, not after Day 0 (the
+   template added every gap to the Day 0 date). If he changes how he teaches the sheet, change it here
    and every student's next sheet follows. */
 
 import { type Cell, type CellStyle, type Sheet, type Workbook, colName, safeSheetName, sheetRef } from './xlsx'
@@ -55,13 +57,15 @@ export const HOW_TO: { title: string; body: string }[] = [
   },
   {
     title: 'Log every blurt',
-    body: `Type the Day 0 date when you first blurt a topic. The sheet works out your Day ${REVIEW_DAYS.slice(0, -1).join(
-      ', ',
-    )} and ${REVIEW_DAYS[REVIEW_DAYS.length - 1]} reviews. Log scores like 5>7>8. Aim for 8/10 on Day 0.`,
+    body: `Type the Day 0 date when you first blurt a topic. The sheet works out your reviews, each one counted from the review before it: the next day, then ${
+      REVIEW_DAYS[1]
+    } days after that, then ${REVIEW_DAYS.slice(2, -1).join(', ')} and ${
+      REVIEW_DAYS[REVIEW_DAYS.length - 1]
+    }. Log scores like 5>7>8. Aim for 8/10 on Day 0.`,
   },
   {
     title: 'Do each review when it turns gold',
-    body: 'A review date turns gold on the day it is due. Blurt the topic again, type your score out of 10 in the Score column next to it, and the gold clears.',
+    body: 'A review date turns gold on the day it is due. Blurt the topic again, type your score out of 10 in the Score column next to it, and the gold clears. If you do a review late, type the date you did it over the due date and the later reviews move with it.',
   },
   {
     title: 'Check the Master tab every week',
@@ -104,7 +108,7 @@ function startHere(): Sheet {
     g.set(row, 2, { v: i + 1, s: { size: 12, bold: true, color: GOLD, h: 'center', v: 'top' } })
     g.set(row, 3, { v: step.title, s: { size: 12, bold: true, color: PURPLE } })
     g.set(row + 1, 3, { v: step.body, s: { size: 11, color: '333333', v: 'top', wrap: true } })
-    heights[row + 1] = step.body.length > 95 ? 31.5 : 15.75
+    heights[row + 1] = step.body.length > 190 ? 47.25 : step.body.length > 95 ? 31.5 : 15.75
     row += 3
   })
 
@@ -189,8 +193,12 @@ function subjectTab(subject: SubjectState, taken: Set<string>): SubjectTab {
     g.set(r, COL.marks, { s: mid })
     g.set(r, COL.day0, { s: date })
     g.set(r, COL.day0Scores, { s: mid })
+    /* Each review is counted from the one before it, not from Day 0 (Waleed's
+       correction, 16 December 2026): Day 1 is Day 0 + 1, Day 3 is the Day 1
+       date + 3, Day 7 is the Day 3 date + 7, and so on down the ladder. */
     REVIEW_DAYS.forEach((day, i) => {
-      g.set(r, COL.firstDue + i * 2, { f: `IF($E${r}="","",$E${r}+${day})`, s: due })
+      const previous = `$${colName(i === 0 ? COL.day0 : COL.firstDue + (i - 1) * 2)}${r}`
+      g.set(r, COL.firstDue + i * 2, { f: `IF(${previous}="","",${previous}+${day})`, s: due })
       g.set(r, COL.firstDue + i * 2 + 1, { s: mid })
     })
     g.set(r, NOTES_COL, { s: text })

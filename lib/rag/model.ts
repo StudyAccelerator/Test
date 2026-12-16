@@ -33,7 +33,10 @@ export const RATING_META: Record<Rating, { label: string; short: string; fill: s
   },
 }
 
-/* The spaced repetition ladder, in days after the first blurt (Day 0). */
+/* The spaced repetition ladder. Each number is the GAP in days since the
+   previous review, not the days since Day 0: the first review is 1 day after
+   the first blurt, the next is 3 days after that review, then 7 after that,
+   and so on (Waleed's correction, 16 December 2026). */
 export const REVIEW_DAYS = [1, 3, 7, 14, 30, 60]
 
 /* ---------- Specification files (public/rag-specs/<id>.json) ---------- */
