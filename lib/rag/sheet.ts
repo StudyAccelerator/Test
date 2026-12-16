@@ -35,7 +35,7 @@ export const SHEET_SUBTITLE = 'Your whole course on one page: what is weak, what
 export const HOW_TO: { title: string; body: string }[] = [
   {
     title: 'This sheet is yours for the year',
-    body: 'Your topics and your ratings are already in. Keep it up to date as you go, and if you work with Dr Waleed, share it with him.',
+    body: 'Your topics and your ratings are already in. Keep it up to date as you go, and share it with Dr Waleed.',
   },
   {
     title: 'One tab per subject',

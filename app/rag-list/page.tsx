@@ -11,8 +11,10 @@ import RagApp from '@/components/rag/rag-app'
    columns for Day 0, 1, 3, 7, 14, 30 and 60, and a Start Here tab of
    instructions. The sheet's layout copies his own Google Sheets template.
 
-   UNLISTED until Waleed decides where it lives (members only, free tool or
-   paid add-on): noindex, not in the header, footer, sitemap or llms.txt.
+   MEMBERS ONLY (Waleed's ruling, 16 December 2026): for his Top 1% Academy
+   and Mentorship students, reached by a link he gives them (short link
+   /rag in vercel.json). Keep it noindex and out of the header, footer,
+   sitemap, llms.txt and every public email or post.
    Specification data: public/rag-specs/ (index built by
    scripts/build-rag-index.mjs). Sheet layout: lib/rag/sheet.ts. */
 
@@ -38,7 +40,7 @@ export default function RagListPage() {
           />
           <div className="relative mx-auto max-w-3xl">
             <h1 className="font-serif text-4xl font-bold tracking-tight text-brand-purple sm:text-5xl">
-              <span className={`${EYEBROW} mb-3 block font-normal`}>A-level RAG list maker</span>
+              <span className={`${EYEBROW} mb-3 block font-normal`}>For Top 1% Academy and Mentorship students</span>
               Your whole course on <span className="italic text-brand-gold">one page.</span>
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-brand-text/70">
