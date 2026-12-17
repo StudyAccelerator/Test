@@ -29,6 +29,11 @@
 const { readFileSync } = require('fs')
 const { join } = require('path')
 const { waitUntil } = require('@vercel/functions')
+/* WhatsApp automation (17 December 2026): the instant opener to diagnostic
+   leads. Does nothing until WA_ENABLED is "yes" in Vercel; see api/_wa.js. */
+const WA = require('./_wa')
+const WAFlows = require('./_wa-flows')
+const DIAGNOSTIC_GROUPS = ['192687508025247162', '193102828818925394']
 
 /* Shared-secret gate: MailerLite calls the URL with ?token=..., anyone without
    it gets a 401. Rotate by changing it here and re-registering the webhook. */
@@ -166,6 +171,12 @@ module.exports = async function handler(req, res) {
      waitUntil keeps the lambda alive to send the alert; a genuine send
      failure is logged and caught by the daily digest failsafe Routine. */
   res.status(200).json({ accepted: email })
+
+  /* The WhatsApp opener: diagnostic joins only (a callback request is the
+     same person a second time), and only once the automation is switched on. */
+  if (WA.enabled() && f.phone && DIAGNOSTIC_GROUPS.includes(String(group && group.id))) {
+    waitUntil(WAFlows.startLead(f, email).catch((err) => console.error(`WhatsApp opener FAILED for ${email}:`, err)))
+  }
 
   /* The push goes FIRST and never blocks the email: speed is its whole job. */
   /* Opt-outs still carry the number (Waleed, 5 September 2026): he texts or

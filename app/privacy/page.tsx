@@ -58,6 +58,7 @@ export default function PrivacyPolicy() {
         <UL>
           <li>Your name and email address, when you sign up to a free tool, guide or newsletter.</li>
           <li>Your year group, subjects and exam boards, where a tool or form asks for them.</li>
+          <li>Your phone number, when you give it on the revision diagnostic or when you book a call.</li>
           <li>
             The answers you submit to our study tools, together with the results those tools generate for
             you.
@@ -76,6 +77,11 @@ export default function PrivacyPolicy() {
           <li>
             Send you the emails you have signed up for. Every marketing email we send includes an unsubscribe
             link, and you can leave the list at any time.
+          </li>
+          <li>
+            Ring you, or message you on WhatsApp, about your results and your free strategy call, and send
+            WhatsApp reminders for a call you have booked. Reply STOP to any WhatsApp message and the
+            automated messages stop.
           </li>
           <li>Deliver the programmes you have purchased, and handle payments, refunds and support.</li>
           <li>Understand how the Site is used, so that we can improve it.</li>
@@ -96,6 +102,7 @@ export default function PrivacyPolicy() {
           <li>Our email marketing platform, which stores our mailing lists and sends our emails.</li>
           <li>Our payment provider, which processes card transactions securely.</li>
           <li>Our video conferencing provider, which hosts live sessions and call bookings.</li>
+          <li>WhatsApp (Meta) and our WhatsApp messaging provider, which deliver our WhatsApp messages.</li>
           <li>Our website hosting provider.</li>
           <li>Analytics and advertising measurement services, as described in section 6.</li>
         </UL>
