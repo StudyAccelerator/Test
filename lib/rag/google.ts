@@ -108,5 +108,30 @@ export async function uploadAsGoogleSheet(token: string, title: string, xlsx: Ui
     throw new Error(detail || `Google Drive answered ${response.status}`)
   }
   const file = (await response.json()) as { id: string; webViewLink?: string }
+  await setBritishDates(token, file.id)
   return { id: file.id, url: file.webViewLink || `https://docs.google.com/spreadsheets/d/${file.id}/edit` }
+}
+
+/* A new Google Sheet takes the student's account locale, and an American one
+   reads 05/01/27 as 1 May. The sheet was made by this app, so the same narrow
+   drive.file permission lets it set the sheet to United Kingdom dates and
+   London time. Best effort: if Google refuses, the sheet still works and its
+   own red warning line tells the student the one setting to change. */
+async function setBritishDates(token: string, id: string): Promise<void> {
+  try {
+    await fetch(`https://sheets.googleapis.com/v4/spreadsheets/${id}:batchUpdate`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        requests: [
+          {
+            updateSpreadsheetProperties: {
+              properties: { locale: 'en_GB', timeZone: 'Europe/London' },
+              fields: 'locale,timeZone',
+            },
+          },
+        ],
+      }),
+    })
+  } catch {}
 }
