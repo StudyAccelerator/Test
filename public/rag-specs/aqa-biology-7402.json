@@ -1,0 +1,124 @@
+{
+ "id": "aqa-biology-7402",
+ "subject": "Biology",
+ "board": "AQA",
+ "code": "7402",
+ "title": "AQA A-level Biology (7402)",
+ "source": "https://www.aqa.org.uk/subjects/biology/a-level/biology-7402/specification/subject-content",
+ "modules": [
+  {
+   "name": "3.1 Biological molecules",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Monomers and polymers",
+    "Carbohydrates",
+    "Lipids",
+    "Proteins and enzymes",
+    "Nucleic acids: structure of DNA and RNA, DNA replication",
+    "ATP",
+    "Water",
+    "Inorganic ions"
+   ]
+  },
+  {
+   "name": "3.2 Cells",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Cell structure (eukaryotes, prokaryotes, viruses, microscopy)",
+    "All cells arise from other cells (mitosis, cell cycle)",
+    "Transport across cell membranes",
+    "Cell recognition and the immune system"
+   ]
+  },
+  {
+   "name": "3.3 Exchange",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Surface area to volume ratio",
+    "Gas exchange",
+    "Digestion and absorption",
+    "Mass transport in animals (haemoglobin, heart, tissue fluid)",
+    "Mass transport in plants"
+   ]
+  },
+  {
+   "name": "3.4 Genetic information and variation",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "DNA, genes and chromosomes",
+    "DNA and protein synthesis",
+    "Genetic diversity: mutation and meiosis",
+    "Genetic diversity and adaptation (natural selection)",
+    "Species and taxonomy",
+    "Biodiversity within a community",
+    "Investigating diversity"
+   ]
+  },
+  {
+   "name": "3.5 Energy transfers",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Photosynthesis",
+    "Respiration",
+    "Energy and ecosystems",
+    "Nutrient cycles"
+   ]
+  },
+  {
+   "name": "3.6 Response to change",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Stimuli and response (survival, receptors, heart rate)",
+    "Nervous coordination",
+    "Skeletal muscles",
+    "Homeostasis"
+   ]
+  },
+  {
+   "name": "3.7 Genetics, populations, evolution",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Inheritance",
+    "Populations",
+    "Evolution may lead to speciation",
+    "Populations in ecosystems"
+   ]
+  },
+  {
+   "name": "3.8 Control of gene expression",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Mutations and protein structure",
+    "Control of gene expression (stem cells, transcription, cancer)",
+    "Using genome projects",
+    "Gene technologies"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (required practicals)"
+   ]
+  }
+ ]
+}

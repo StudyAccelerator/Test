@@ -1,0 +1,108 @@
+{
+ "id": "wjec-biology",
+ "subject": "Biology",
+ "board": "WJEC (Wales)",
+ "code": "",
+ "title": "WJEC GCE A-level Biology (Wales)",
+ "source": "https://www.wjec.co.uk/media/gcgjtvqj/wjec-gce-biology-spec-from-2015.pdf",
+ "modules": [
+  {
+   "name": "AS Unit 1: Basic Biochemistry and Cell Organisation",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Chemical elements joined to form biological compounds",
+    "Cell structure and organisation",
+    "Cell membranes and transport",
+    "Biological reactions regulated by enzymes",
+    "Nucleic acids and their functions",
+    "Genetic information copied and passed on to daughter cells"
+   ]
+  },
+  {
+   "name": "AS Unit 2: Biodiversity and Physiology of Body Systems",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "All organisms are related through their evolutionary history",
+    "Adaptations for gas exchange",
+    "Adaptations for transport",
+    "Adaptations for nutrition"
+   ]
+  },
+  {
+   "name": "A2 Unit 3: Energy, Homeostasis and the Environment",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Importance of ATP",
+    "Photosynthesis uses light energy to synthesise organic molecules",
+    "Respiration releases chemical energy in biological processes",
+    "Microbiology",
+    "Population size and ecosystems",
+    "Human impact on the environment",
+    "Homeostasis and the kidney",
+    "The nervous system"
+   ]
+  },
+  {
+   "name": "A2 Unit 4: Variation, Inheritance and Options",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Sexual reproduction in humans",
+    "Sexual reproduction in plants",
+    "Inheritance",
+    "Variation and evolution",
+    "Application of reproduction and genetics"
+   ]
+  },
+  {
+   "name": "Unit 4 Option A: Immunology and Disease",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Unit 4 option (choose one of three)",
+   "topics": [
+    "Disease",
+    "Antibiotics",
+    "Immune response"
+   ]
+  },
+  {
+   "name": "Unit 4 Option B: Human Musculoskeletal Anatomy",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Unit 4 option (choose one of three)",
+   "topics": [
+    "Skeletal tissues",
+    "Structure and function of the human skeleton",
+    "Joints"
+   ]
+  },
+  {
+   "name": "Unit 4 Option C: Neurobiology and Behaviour",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Unit 4 option (choose one of three)",
+   "topics": [
+    "The brain",
+    "Neuroscience",
+    "Behaviour"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (specified practical work, Unit 5 practical assessment)"
+   ]
+  }
+ ]
+}

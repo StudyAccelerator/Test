@@ -11,6 +11,16 @@
       "permanent": false
     },
     {
+      "source": "/rag",
+      "destination": "/rag-list/",
+      "permanent": false
+    },
+    {
+      "source": "/rag/",
+      "destination": "/rag-list/",
+      "permanent": false
+    },
+    {
       "source": "/kcl",
       "destination": "/free-workshop/?src=kcl",
       "permanent": false

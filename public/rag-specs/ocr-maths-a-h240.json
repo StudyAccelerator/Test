@@ -1,0 +1,260 @@
+{
+ "id": "ocr-maths-a-h240",
+ "subject": "Maths",
+ "board": "OCR",
+ "code": "H240",
+ "title": "OCR A-level Mathematics A (H240)",
+ "variant": "A",
+ "source": "https://www.ocr.org.uk/Images/308723-specification-accredited-a-level-gce-mathematics-a-h240.pdf",
+ "modules": [
+  {
+   "name": "Pure: 1.01 Proof",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Proof by deduction and exhaustion",
+    "Disproof by counter example",
+    "Proof by contradiction (irrationality of root 2, infinity of primes)"
+   ]
+  },
+  {
+   "name": "Pure: 1.02 Algebra and functions",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Indices",
+    "Surds",
+    "Simultaneous equations (linear and quadratic)",
+    "Quadratic functions: graphs, discriminant, completing the square",
+    "Inequalities: linear, quadratic, graphical, set notation",
+    "Polynomials: expanding, factor theorem and algebraic division, rational expressions",
+    "The modulus function: graphs, equations and inequalities",
+    "Curve sketching: cubics, quartics, reciprocals and asymptotes",
+    "Intersection points and proportional relationships",
+    "Functions: composite and inverse functions and their graphs",
+    "Graph transformations",
+    "Partial fractions",
+    "Models in algebra: functions in modelling"
+   ]
+  },
+  {
+   "name": "Pure: 1.03 Coordinate geometry in the (x, y) plane",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Straight lines: equations, parallel and perpendicular gradients, models",
+    "Circles: equation, centre and radius, circle properties and tangents",
+    "Parametric equations of curves and conversion to Cartesian form",
+    "Parametric equations in modelling"
+   ]
+  },
+  {
+   "name": "Pure: 1.04 Sequences and series",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Binomial expansion for positive integer n and nCr notation",
+    "Binomial expansion for any rational n and its validity",
+    "Sequences: nth term, recurrence relations, increasing, decreasing, periodic",
+    "Sigma notation",
+    "Arithmetic sequences and series",
+    "Geometric sequences and series, sum to infinity",
+    "Sequences and series in modelling"
+   ]
+  },
+  {
+   "name": "Pure: 1.05 Trigonometry",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Radian measure: arc length, sector area, small angle approximations",
+    "Sine, cosine and tangent for any angle, exact values and graphs",
+    "Secant, cosecant and cotangent and their graphs",
+    "Inverse trigonometric functions: arcsin, arccos, arctan",
+    "Trigonometric identities: tan = sin/cos, sin^2 + cos^2 = 1 and related",
+    "Addition formulae and double angle formulae",
+    "Harmonic form: R cos(x + a) and R sin(x + a)",
+    "Solving trigonometric equations",
+    "Proofs involving trigonometric identities",
+    "Trigonometry in modelling: triangles, sine and cosine rules, area"
+   ]
+  },
+  {
+   "name": "Pure: 1.06 Exponentials and logarithms",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Exponential functions a^x and their graphs",
+    "The function e^x and its gradient",
+    "Logarithms: laws and the function ln x",
+    "Solving equations of the form a^x = b",
+    "Logarithmic graphs: reducing y = ax^n and y = kb^x to linear form",
+    "Exponential growth and decay in modelling"
+   ]
+  },
+  {
+   "name": "Pure: 1.07 Differentiation",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Differentiation from first principles",
+    "Differentiating powers of x, e^kx, a^kx, sin kx, cos kx, tan kx and ln x",
+    "Sums and differences of functions, and second derivatives",
+    "Tangents, normals, stationary points and points of inflection",
+    "Increasing and decreasing functions, concave and convex",
+    "Chain rule, product rule and quotient rule",
+    "Differentiating implicit and parametric equations",
+    "Rates of change and connected rates of change",
+    "Constructing simple differential equations in context"
+   ]
+  },
+  {
+   "name": "Pure: 1.08 Integration",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Integration as the reverse of differentiation",
+    "Integrating x^n, e^kx, 1/x, sin kx and cos kx",
+    "Definite integrals and the area under a curve or between curves",
+    "Integrating by substitution",
+    "Integrating by parts",
+    "Integrating using partial fractions",
+    "Trapezium rule",
+    "Separable differential equations, including modelling"
+   ]
+  },
+  {
+   "name": "Pure: 1.09 Numerical methods",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Sign change methods for locating roots, and their failure",
+    "Formal iterative methods: x(n+1) = g(x(n)), cobweb and staircase diagrams",
+    "Newton-Raphson method",
+    "Numerical integration: the trapezium rule",
+    "Numerical methods in context"
+   ]
+  },
+  {
+   "name": "Pure: 1.10 Vectors",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Vectors in two and three dimensions, notation and magnitude",
+    "Adding vectors, scalar multiples, parallel vectors, position vectors",
+    "Solving geometric problems with vectors, including forces"
+   ]
+  },
+  {
+   "name": "Statistics: 2.01 Statistical sampling",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Populations, samples, sampling techniques and bias",
+    "Large data set: using and critiquing data"
+   ]
+  },
+  {
+   "name": "Statistics: 2.02 Data presentation and interpretation",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Histograms, box plots, cumulative frequency and other diagrams",
+    "Scatter diagrams, correlation and regression lines",
+    "Measures of central tendency and spread, variance and standard deviation",
+    "Outliers and cleaning data"
+   ]
+  },
+  {
+   "name": "Statistics: 2.03 Probability",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Venn diagrams, mutually exclusive and independent events",
+    "Conditional probability and tree diagrams",
+    "Modelling with probability"
+   ]
+  },
+  {
+   "name": "Statistics: 2.04 Statistical distributions",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Discrete random variables and the binomial distribution",
+    "The Normal distribution: calculations and inverse use",
+    "Selecting a suitable distribution as a model (binomial or Normal)"
+   ]
+  },
+  {
+   "name": "Statistics: 2.05 Statistical hypothesis testing",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The language of hypothesis testing: hypotheses, significance level, critical region, p-value",
+    "Hypothesis test for the binomial proportion",
+    "Hypothesis test for the mean of a Normal distribution",
+    "Correlation coefficients: interpreting with critical values and p-values"
+   ]
+  },
+  {
+   "name": "Mechanics: 3.01 Quantities and units in mechanics",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Fundamental quantities, units and the modelling assumptions of mechanics"
+   ]
+  },
+  {
+   "name": "Mechanics: 3.02 Kinematics",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Displacement, velocity and acceleration graphs",
+    "Constant acceleration (suvat) equations",
+    "Variable acceleration using calculus",
+    "Vectors in two dimensions for kinematics",
+    "Motion under gravity and projectiles"
+   ]
+  },
+  {
+   "name": "Mechanics: 3.03 Forces and Newton's laws",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Force diagrams and Newton's first law",
+    "Newton's second law, including F = ma in two dimensions",
+    "Weight, normal reaction and connected particles",
+    "Newton's third law, pulleys and connected particles",
+    "Resolving forces and equilibrium",
+    "Friction: F is at most mu R, limiting equilibrium and motion on slopes"
+   ]
+  },
+  {
+   "name": "Mechanics: 3.04 Moments",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Moments, equilibrium of rigid bodies and problems with beams and ladders"
+   ]
+  }
+ ]
+}

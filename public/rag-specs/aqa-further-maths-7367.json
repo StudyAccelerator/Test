@@ -1,0 +1,346 @@
+{
+ "id": "aqa-further-maths-7367",
+ "subject": "Further Maths",
+ "board": "AQA",
+ "code": "7367",
+ "title": "AQA A-level Further Mathematics (7367)",
+ "source": "https://filestore.aqa.org.uk/resources/mathematics/specifications/AQA-7367-SP-2017.PDF",
+ "modules": [
+  {
+   "name": "A: Proof",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Proof by mathematical induction (series, divisibility, matrix powers)"
+   ]
+  },
+  {
+   "name": "B: Complex numbers",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Solving quadratic, cubic and quartic equations with complex roots",
+    "Arithmetic, conjugates and Argand diagrams",
+    "Modulus-argument form and multiplication and division",
+    "Loci in the Argand diagram",
+    "de Moivre's theorem and multiple angle formulae",
+    "Exponential form, nth roots and roots of unity"
+   ]
+  },
+  {
+   "name": "C: Matrices",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Matrix arithmetic, zero and identity matrices",
+    "Linear transformations in 2D and 3D, successive transformations",
+    "Invariant points and lines",
+    "Determinants and scale factors",
+    "Inverse matrices, singular and non-singular matrices",
+    "Solving three simultaneous equations with matrices and geometric interpretation",
+    "Eigenvalues and eigenvectors, characteristic equation",
+    "Diagonalisation of matrices"
+   ]
+  },
+  {
+   "name": "D: Further algebra and functions",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Roots and coefficients of polynomial equations, transformed roots",
+    "Summation of series (standard sums, method of differences)",
+    "Maclaurin series and limits (l'Hopital's rule)",
+    "Inequalities (polynomial, rational and modulus)",
+    "Graphs of y = 1/f(x) and y = f(x) from given y = f(x)",
+    "Graphs of rational functions (asymptotes, stationary values)",
+    "Conic sections: parabola, ellipse, hyperbola",
+    "Transformations of curves (translations, stretches, reflections, rotations)"
+   ]
+  },
+  {
+   "name": "E: Further calculus",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Improper integrals and limits",
+    "Volumes of revolution and mean value of a function",
+    "Integration using partial fractions and trigonometric substitutions",
+    "Differentiating inverse trigonometric functions",
+    "Arc length and surface area of revolution",
+    "Reduction formulae"
+   ]
+  },
+  {
+   "name": "F: Further vectors",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Vector and Cartesian equations of lines and planes in 3D",
+    "Scalar product, angles between lines and planes",
+    "Vector product and its applications",
+    "Intersections and perpendicular distances"
+   ]
+  },
+  {
+   "name": "G: Polar coordinates",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Polar and Cartesian coordinates",
+    "Sketching polar curves",
+    "Area enclosed by a polar curve"
+   ]
+  },
+  {
+   "name": "H: Hyperbolic functions",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Hyperbolic functions and their graphs",
+    "Differentiation and integration of hyperbolic functions",
+    "Inverse hyperbolic functions and their logarithmic forms",
+    "Hyperbolic identities and proofs"
+   ]
+  },
+  {
+   "name": "I: Differential equations",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "First order equations and integrating factors",
+    "Modelling with differential equations",
+    "Second order equations with constant coefficients",
+    "Simple harmonic motion and damped oscillations",
+    "Coupled first order equations"
+   ]
+  },
+  {
+   "name": "J: Numerical methods",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Mid-ordinate and Simpson's rules",
+    "Euler and improved Euler methods"
+   ]
+  },
+  {
+   "name": "MA: Dimensional analysis (Mechanics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Dimensions and dimensional consistency",
+    "Predicting formulae"
+   ]
+  },
+  {
+   "name": "MB: Momentum and collisions (Mechanics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Conservation of momentum",
+    "Coefficient of restitution and direct collisions",
+    "Impulse and momentum (including variable forces)"
+   ]
+  },
+  {
+   "name": "MC: Work, energy and power (Mechanics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Work, kinetic energy and gravitational potential energy",
+    "Hooke's law and elastic potential energy",
+    "Work done by a variable force",
+    "Power"
+   ]
+  },
+  {
+   "name": "MD: Circular motion (Mechanics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Angular speed and acceleration in circular motion",
+    "Conical pendulum and horizontal circles",
+    "Circular motion in a vertical plane"
+   ]
+  },
+  {
+   "name": "ME: Centres of mass and moments (Mechanics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Centre of mass of particles and composite bodies",
+    "Centre of mass by integration (laminas and solids of revolution)",
+    "Sliding, toppling and equilibrium of rigid bodies"
+   ]
+  },
+  {
+   "name": "SA: Discrete random variables (Statistics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Distributions, expectation and variance of a DRV",
+    "Functions of DRVs and the discrete uniform distribution"
+   ]
+  },
+  {
+   "name": "SB: Poisson distribution (Statistics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Poisson model, probabilities, mean and variance",
+    "Sums of Poisson variables and hypothesis tests"
+   ]
+  },
+  {
+   "name": "SC: Type I and Type II errors (Statistics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Type I and Type II errors",
+    "Power of a test"
+   ]
+  },
+  {
+   "name": "SD: Continuous random variables (Statistics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Probability density functions, medians and quartiles",
+    "Mean and variance of a CRV and linear functions",
+    "Cumulative distribution functions",
+    "Rectangular distribution and sums of independent variables"
+   ]
+  },
+  {
+   "name": "SE: Chi squared tests for association (Statistics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Contingency tables and the chi squared test",
+    "Yates' correction and sources of association"
+   ]
+  },
+  {
+   "name": "SF: Exponential distribution (Statistics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Exponential distribution, probabilities, mean and variance",
+    "Link to the Poisson distribution"
+   ]
+  },
+  {
+   "name": "SG: Inference, one sample t-distribution (Statistics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "t-test for the mean of a normal distribution"
+   ]
+  },
+  {
+   "name": "SH: Confidence intervals (Statistics)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Confidence intervals for a mean (large and small samples)",
+    "Making inferences from confidence intervals"
+   ]
+  },
+  {
+   "name": "DA: Graphs (Discrete)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Language of graphs, Eulerian and Hamiltonian graphs",
+    "Planar graphs, Euler's formula and Kuratowski's theorem",
+    "Complete and bipartite graphs, trees and isomorphism"
+   ]
+  },
+  {
+   "name": "DB: Networks (Discrete)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Spanning trees and network optimisation",
+    "Route inspection",
+    "Travelling salesperson bounds and network models"
+   ]
+  },
+  {
+   "name": "DC: Network flows (Discrete)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Flows, cuts and the maximum flow-minimum cut theorem",
+    "Augmenting flows, supersources, capacities and restrictions"
+   ]
+  },
+  {
+   "name": "DD: Linear programming (Discrete)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Formulating and solving by graphical methods",
+    "The Simplex algorithm"
+   ]
+  },
+  {
+   "name": "DE: Critical path analysis (Discrete)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Precedence networks, earliest and latest times, critical paths and float",
+    "Gantt charts, resource histograms and resource levelling"
+   ]
+  },
+  {
+   "name": "DF: Game theory for zero-sum games (Discrete)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Pay-off matrices, play-safe strategies and stable solutions",
+    "Dominated strategies, mixed strategies and linear programming"
+   ]
+  },
+  {
+   "name": "DG: Binary operations (Discrete)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Optional applications (you study two of three)",
+   "topics": [
+    "Binary operations, modular arithmetic, Cayley tables",
+    "Identity, inverse, commutativity and associativity",
+    "Groups, subgroups, Lagrange's theorem, generators and isomorphism"
+   ]
+  }
+ ]
+}

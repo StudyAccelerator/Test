@@ -1,0 +1,132 @@
+{
+ "id": "aqa-business-7132",
+ "subject": "Business",
+ "board": "AQA",
+ "code": "7132",
+ "title": "AQA A-level Business (7132)",
+ "source": "https://www.aqa.org.uk/subjects/business/a-level/business-7132/specification/subject-content",
+ "modules": [
+  {
+   "name": "3.1 What is business?",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Understanding the nature and purpose of business",
+    "Understanding different business forms",
+    "Understanding that businesses operate within an external environment"
+   ]
+  },
+  {
+   "name": "3.2 Managers, leadership and decision making",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Understanding management, leadership and decision making",
+    "Understanding management decision making",
+    "Understanding the role and importance of stakeholders"
+   ]
+  },
+  {
+   "name": "3.3 Marketing management",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Setting marketing objectives",
+    "Understanding markets and customers",
+    "Making marketing decisions: segmentation, targeting, positioning",
+    "Making marketing decisions: using the marketing mix"
+   ]
+  },
+  {
+   "name": "3.4 Operational management",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Setting operational objectives",
+    "Analysing operational performance",
+    "Increasing efficiency and productivity",
+    "Improving quality",
+    "Managing inventory and supply chains"
+   ]
+  },
+  {
+   "name": "3.5 Financial management",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Setting financial objectives",
+    "Analysing financial performance",
+    "Sources of finance",
+    "Improving cash flow and profits"
+   ]
+  },
+  {
+   "name": "3.6 Human resource management",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Setting human resource objectives",
+    "Analysing human resource performance",
+    "Improving organisational design and managing the human resource flow",
+    "Improving motivation and engagement",
+    "Improving employer-employee relations"
+   ]
+  },
+  {
+   "name": "3.7 Analysing the strategic position of a business",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Mission, corporate objectives, functional objectives and strategy",
+    "Financial ratio analysis (strengths and weaknesses)",
+    "Analysing overall performance (strengths and weaknesses)",
+    "External environment: political and legal change",
+    "External environment: economic change",
+    "External environment: social and technological change",
+    "External environment: the competitive environment",
+    "Analysing strategic options: investment appraisal"
+   ]
+  },
+  {
+   "name": "3.8 Choosing strategic direction",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Strategic direction: which markets to compete in and what products to offer",
+    "Strategic positioning: choosing how to compete"
+   ]
+  },
+  {
+   "name": "3.9 Strategic methods: how to pursue strategies",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Assessing a change in scale",
+    "Assessing innovation",
+    "Assessing globalisation and internationalisation",
+    "Assessing greater use of digital technology"
+   ]
+  },
+  {
+   "name": "3.10 Managing strategic change",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Managing change",
+    "Managing organisational culture",
+    "Managing strategic implementation",
+    "Problems with strategy and why strategies fail"
+   ]
+  }
+ ]
+}

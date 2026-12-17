@@ -1,0 +1,87 @@
+{
+ "id": "ocr-biology-a-h420",
+ "subject": "Biology",
+ "board": "OCR",
+ "code": "H420",
+ "title": "OCR A-level Biology A (H420)",
+ "variant": "A",
+ "source": "https://www.ocr.org.uk/Images/687834-download-a-level-specification.pdf",
+ "modules": [
+  {
+   "name": "Module 2: Foundations in biology",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "2.1.1 Cell structure (microscopy, organelles, eukaryotes, prokaryotes)",
+    "2.1.2 Biological molecules (water, carbohydrates, lipids, proteins, tests)",
+    "2.1.3 Nucleotides and nucleic acids (DNA, RNA, replication, ATP)",
+    "2.1.4 Enzymes",
+    "2.1.5 Biological membranes (structure, transport)",
+    "2.1.6 Cell division, cell diversity and cellular organisation"
+   ]
+  },
+  {
+   "name": "Module 3: Exchange and transport",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "3.1.1 Exchange surfaces",
+    "3.1.2 Transport in animals (circulatory system, heart, haemoglobin)",
+    "3.1.3 Transport in plants (xylem, phloem)"
+   ]
+  },
+  {
+   "name": "Module 4: Biodiversity, evolution and disease",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "4.1.1 Communicable diseases, disease prevention and the immune system",
+    "4.2.1 Biodiversity",
+    "4.2.2 Classification and evolution"
+   ]
+  },
+  {
+   "name": "Module 5: Communication, homeostasis and energy",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "5.1.1 Communication and homeostasis",
+    "5.1.2 Excretion as an example of homeostatic control",
+    "5.1.3 Neuronal communication",
+    "5.1.4 Hormonal communication",
+    "5.1.5 Plant and animal responses",
+    "5.2.1 Photosynthesis",
+    "5.2.2 Respiration"
+   ]
+  },
+  {
+   "name": "Module 6: Genetics, evolution and ecosystems",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "6.1.1 Cellular control",
+    "6.1.2 Patterns of inheritance",
+    "6.1.3 Manipulating genomes",
+    "6.2.1 Cloning and biotechnology",
+    "6.3.1 Ecosystems",
+    "6.3.2 Populations and sustainability"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Planning, implementing, analysis and evaluation (Module 1.1)",
+    "Practical techniques (practical endorsement / PAGs, Module 1.2)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "id": "aqa-computer-science-7517",
+ "subject": "Computer Science",
+ "board": "AQA",
+ "code": "7517",
+ "title": "AQA A-level Computer Science (7517)",
+ "source": "https://www.aqa.org.uk/subjects/computer-science/a-level/computer-science-7517/specification/subject-content",
+ "modules": [
+  {
+   "name": "4.1 Fundamentals of programming",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Programming (data types, operators, subroutines, exceptions, file handling)",
+    "Programming paradigms (procedural and object-oriented)"
+   ]
+  },
+  {
+   "name": "4.2 Fundamentals of data structures",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Data structures and abstract data types",
+    "Queues",
+    "Stacks",
+    "Graphs",
+    "Trees",
+    "Hash tables",
+    "Dictionaries",
+    "Vectors"
+   ]
+  },
+  {
+   "name": "4.3 Fundamentals of algorithms",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Graph-traversal",
+    "Tree-traversal",
+    "Reverse Polish notation",
+    "Searching algorithms",
+    "Sorting algorithms",
+    "Optimisation algorithms (Dijkstra's shortest path)"
+   ]
+  },
+  {
+   "name": "4.4 Theory of computation",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Abstraction and automation",
+    "Regular languages",
+    "Context-free languages",
+    "Classification of algorithms",
+    "A model of computation (Turing machines)"
+   ]
+  },
+  {
+   "name": "4.5 Fundamentals of data representation",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Number systems",
+    "Number bases",
+    "Units of information",
+    "Binary number system",
+    "Information coding systems",
+    "Representing images, sound and other data"
+   ]
+  },
+  {
+   "name": "4.6 Fundamentals of computer systems",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Hardware and software",
+    "Classification of programming languages",
+    "Types of program translator",
+    "Logic gates",
+    "Boolean algebra"
+   ]
+  },
+  {
+   "name": "4.7 Computer organisation and architecture",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Internal hardware components of a computer",
+    "The stored program concept",
+    "Structure and role of the processor and its components",
+    "External hardware devices"
+   ]
+  },
+  {
+   "name": "4.8 Consequences of uses of computing",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Individual (moral), social (ethical), legal and cultural issues and opportunities"
+   ]
+  },
+  {
+   "name": "4.9 Fundamentals of communication and networking",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Communication",
+    "Networking",
+    "The Internet",
+    "The TCP/IP protocol"
+   ]
+  },
+  {
+   "name": "4.10 Fundamentals of databases",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Conceptual data models and entity relationship modelling",
+    "Relational databases",
+    "Database design and normalisation techniques",
+    "Structured Query Language (SQL)",
+    "Client server databases"
+   ]
+  },
+  {
+   "name": "4.11 Big Data",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Big Data"
+   ]
+  },
+  {
+   "name": "4.12 Fundamentals of functional programming",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Functional programming paradigm",
+    "Writing functional programs",
+    "Lists in functional programming"
+   ]
+  },
+  {
+   "name": "4.13 Systematic approach to problem solving",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Aspects of software development"
+   ]
+  }
+ ]
+}

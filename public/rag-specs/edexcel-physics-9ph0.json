@@ -1,0 +1,211 @@
+{
+ "id": "edexcel-physics-9ph0",
+ "subject": "Physics",
+ "board": "Edexcel",
+ "code": "9PH0",
+ "title": "Pearson Edexcel A-level Physics (9PH0)",
+ "source": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Physics/2015/Specification%20and%20sample%20assessments/pearsonedexcel-alevel-physics-spec.pdf",
+ "modules": [
+  {
+   "name": "Topic 1: Working as a Physicist",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "SI units, base and derived quantities, estimation",
+    "Limitations of physical measurement and uncertainties",
+    "Communicating science and its applications and implications"
+   ]
+  },
+  {
+   "name": "Topic 2: Mechanics",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Equations of uniformly accelerated motion",
+    "Motion graphs (displacement, velocity, acceleration against time)",
+    "Scalars and vectors (resolving and combining vectors)",
+    "Projectile motion",
+    "Free-body diagrams and Newton's laws (terminal velocity)",
+    "Weight and gravitational field strength",
+    "Momentum and conservation of linear momentum",
+    "Moments and centre of gravity",
+    "Work, kinetic and gravitational potential energy",
+    "Conservation of energy, power and efficiency"
+   ]
+  },
+  {
+   "name": "Topic 3: Electric Circuits",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Current, potential difference and resistance (Ohm's law)",
+    "Charge and energy conservation in circuits, series and parallel",
+    "Electrical power and energy",
+    "Current-potential difference graphs (bulb, thermistor, diode)",
+    "Resistivity (R = rho l / A, I = nqvA)",
+    "Potential dividers (including thermistors and LDRs)",
+    "E.m.f. and internal resistance",
+    "Changes of resistance with temperature and illumination"
+   ]
+  },
+  {
+   "name": "Topic 4: Materials",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Density, upthrust and viscous drag (Stokes' law)",
+    "Hooke's law and force-extension graphs",
+    "Stress, strain and the Young modulus",
+    "Stress-strain graphs (elastic and plastic deformation)",
+    "Elastic strain energy"
+   ]
+  },
+  {
+   "name": "Topic 5: Waves and Particle Nature of Light",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Wave properties and the wave equation",
+    "Longitudinal and transverse waves",
+    "Superposition, coherence, path difference and phase",
+    "Stationary waves and waves on a string",
+    "Intensity of radiation",
+    "Refraction, refractive index and total internal reflection",
+    "Lenses (focal length, power, thin lens equation, magnification)",
+    "Plane polarisation",
+    "Diffraction and diffraction gratings",
+    "Wave nature of electrons and the de Broglie equation",
+    "Pulse-echo techniques and wave reflection at interfaces",
+    "The photoelectric effect and photon model of light",
+    "Atomic line spectra and energy levels"
+   ]
+  },
+  {
+   "name": "Topic 6: Further Mechanics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Impulse and force-time (Newton's second law)",
+    "Conservation of momentum in two dimensions",
+    "Elastic and inelastic collisions",
+    "Angular displacement and angular velocity",
+    "Centripetal acceleration and force"
+   ]
+  },
+  {
+   "name": "Topic 7: Electric and Magnetic Fields",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Electric fields and field strength",
+    "Coulomb's law and field of a point charge",
+    "Electric potential and uniform fields between plates",
+    "Field lines and equipotentials",
+    "Capacitance and energy stored by a capacitor",
+    "Capacitor charge and discharge (exponential curves)",
+    "Magnetic flux density and force on moving charges and currents",
+    "Electromagnetic induction (Faraday's and Lenz's laws)",
+    "Alternating currents (rms, peak, frequency)"
+   ]
+  },
+  {
+   "name": "Topic 8: Nuclear and Particle Physics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Nucleon number, proton number and alpha particle scattering",
+    "Thermionic emission and particle accelerators",
+    "Charged particles in magnetic fields (r = p / Bq)",
+    "Relativistic energy, mass and time dilation (E = mc2)",
+    "Conservation laws in particle interactions",
+    "Quark-lepton model, hadrons and leptons",
+    "Antiparticles and particle equations"
+   ]
+  },
+  {
+   "name": "Topic 9: Thermodynamics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Specific heat capacity and specific latent heat",
+    "Internal energy and absolute zero",
+    "Kinetic theory and the ideal gas equation",
+    "Gas laws and the average kinetic energy of molecules",
+    "Black body radiation, Stefan-Boltzmann law and Wien's law"
+   ]
+  },
+  {
+   "name": "Topic 10: Space",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Stellar intensity and luminosity",
+    "Astronomical distances (parallax and standard candles)",
+    "Hertzsprung-Russell diagram and stellar life cycle",
+    "Doppler effect and redshift",
+    "Age and fate of the universe (Hubble, Big Bang)"
+   ]
+  },
+  {
+   "name": "Topic 11: Nuclear Radiation",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Nuclear binding energy and mass defect",
+    "Nuclear fusion and fission",
+    "Background radiation and safety",
+    "Alpha, beta and gamma radiation (nature, penetration, ionisation)",
+    "Nuclear equations",
+    "Radioactive decay and half-life"
+   ]
+  },
+  {
+   "name": "Topic 12: Gravitational Fields",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Gravitational fields and field strength",
+    "Newton's law of universal gravitation",
+    "Gravitational potential and radial fields",
+    "Comparing electric and gravitational fields",
+    "Orbits of planets and satellites"
+   ]
+  },
+  {
+   "name": "Topic 13: Oscillations",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Simple harmonic motion and its equations",
+    "Displacement, velocity and acceleration graphs of SHM",
+    "Simple harmonic oscillators: mass-spring and pendulum",
+    "Energy in oscillations",
+    "Free and forced oscillations and resonance",
+    "Damping"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (core practicals)"
+   ]
+  }
+ ]
+}

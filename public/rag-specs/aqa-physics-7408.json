@@ -1,0 +1,267 @@
+{
+ "id": "aqa-physics-7408",
+ "subject": "Physics",
+ "board": "AQA",
+ "code": "7408",
+ "title": "AQA A-level Physics (7408)",
+ "source": "https://www.aqa.org.uk/subjects/physics/a-level/physics-7408/specification/subject-content",
+ "modules": [
+  {
+   "name": "3.1 Measurements and their errors",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Use of SI units and their prefixes",
+    "Limitation of physical measurements (uncertainties, errors)",
+    "Estimation of physical quantities"
+   ]
+  },
+  {
+   "name": "3.2 Particles and radiation",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Constituents of the atom",
+    "Stable and unstable nuclei",
+    "Particles, antiparticles and photons",
+    "Particle interactions",
+    "Classification of particles (hadrons, leptons)",
+    "Quarks and antiquarks",
+    "Applications of conservation laws",
+    "The photoelectric effect",
+    "Collisions of electrons with atoms",
+    "Energy levels and photon emission",
+    "Wave-particle duality"
+   ]
+  },
+  {
+   "name": "3.3 Waves",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Progressive waves",
+    "Longitudinal and transverse waves",
+    "Superposition and stationary waves",
+    "Interference",
+    "Diffraction",
+    "Refraction at a plane surface"
+   ]
+  },
+  {
+   "name": "3.4 Mechanics and materials",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Scalars and vectors",
+    "Moments",
+    "Motion along a straight line",
+    "Projectile motion",
+    "Newton's laws of motion",
+    "Momentum",
+    "Work, energy and power",
+    "Conservation of energy",
+    "Bulk properties of solids",
+    "The Young modulus"
+   ]
+  },
+  {
+   "name": "3.5 Electricity",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Basics of electricity",
+    "Current-voltage characteristics",
+    "Resistivity",
+    "Circuits",
+    "Potential divider",
+    "Electromotive force and internal resistance"
+   ]
+  },
+  {
+   "name": "3.6 Further mechanics and thermal physics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Circular motion",
+    "Simple harmonic motion (SHM)",
+    "Simple harmonic systems",
+    "Forced vibrations and resonance",
+    "Thermal energy transfer",
+    "Ideal gases",
+    "Molecular kinetic theory model"
+   ]
+  },
+  {
+   "name": "3.7 Fields and their consequences",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Fields (force fields, uniform and radial)",
+    "Newton's law of gravitation",
+    "Gravitational field strength",
+    "Gravitational potential",
+    "Orbits of planets and satellites",
+    "Coulomb's law",
+    "Electric field strength",
+    "Electric potential",
+    "Capacitance",
+    "Parallel plate capacitor",
+    "Energy stored by a capacitor",
+    "Capacitor charge and discharge",
+    "Magnetic flux density",
+    "Moving charges in a magnetic field",
+    "Magnetic flux and flux linkage",
+    "Electromagnetic induction",
+    "Alternating currents",
+    "The operation of a transformer"
+   ]
+  },
+  {
+   "name": "3.8 Nuclear physics",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Rutherford scattering",
+    "Alpha, beta and gamma radiation",
+    "Radioactive decay",
+    "Nuclear instability",
+    "Nuclear radius",
+    "Mass and energy",
+    "Induced fission",
+    "Safety aspects"
+   ]
+  },
+  {
+   "name": "3.9 Astrophysics (option)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Option (your school chooses one)",
+   "topics": [
+    "Astronomical telescope with two converging lenses",
+    "Reflecting telescopes",
+    "Single dish radio, I-R, U-V and X-ray telescopes",
+    "Advantages of large diameter telescopes",
+    "Classification by luminosity",
+    "Absolute magnitude",
+    "Classification by temperature, black-body radiation",
+    "Stellar spectral classes",
+    "The Hertzsprung-Russell (HR) diagram",
+    "Supernovae, neutron stars and black holes",
+    "Doppler effect",
+    "Hubble's law",
+    "Quasars",
+    "Detection of exoplanets"
+   ]
+  },
+  {
+   "name": "3.10 Medical physics (option)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Option (your school chooses one)",
+   "topics": [
+    "Physics of vision",
+    "Defects of vision and their correction using lenses",
+    "Ear as a sound detection system",
+    "Sensitivity and frequency response",
+    "Defects of hearing",
+    "Simple ECG machines and the normal ECG waveform",
+    "Ultrasound imaging",
+    "Fibre optics and endoscopy",
+    "Magnetic resonance (MR) scanner",
+    "The physics of diagnostic X-rays",
+    "Image detection and enhancement",
+    "Absorption of X-rays",
+    "CT scanner",
+    "Radionuclide imaging: techniques and half-life",
+    "Gamma camera",
+    "Use of high-energy X-rays and radioactive implants",
+    "Imaging comparisons"
+   ]
+  },
+  {
+   "name": "3.11 Engineering physics (option)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Option (your school chooses one)",
+   "topics": [
+    "Concept of moment of inertia",
+    "Rotational kinetic energy",
+    "Rotational motion",
+    "Torque and angular acceleration",
+    "Angular momentum",
+    "Work and power (rotational)",
+    "First law of thermodynamics",
+    "Non-flow processes",
+    "The p-V diagram",
+    "Engine cycles",
+    "Second Law and engines",
+    "Reversed heat engines"
+   ]
+  },
+  {
+   "name": "3.12 Turning points in physics (option)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Option (your school chooses one)",
+   "topics": [
+    "Cathode rays",
+    "Thermionic emission of electrons",
+    "Specific charge of the electron",
+    "Millikan's determination of the electronic charge",
+    "Newton's corpuscular theory of light",
+    "Significance of Young's double slits experiment",
+    "Electromagnetic waves",
+    "The discovery of photoelectricity",
+    "Wave-particle duality",
+    "Electron microscopes",
+    "The Michelson-Morley experiment",
+    "Einstein's theory of special relativity",
+    "Time dilation",
+    "Length contraction",
+    "Mass and energy"
+   ]
+  },
+  {
+   "name": "3.13 Electronics (option)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Option (your school chooses one)",
+   "topics": [
+    "MOSFET",
+    "Zener diode",
+    "Photodiode",
+    "Hall effect sensor",
+    "Analogue and digital signals",
+    "LC resonance filters",
+    "The ideal operational amplifier",
+    "Inverting, non-inverting and summing amplifiers",
+    "Real operational amplifiers",
+    "Combinational logic",
+    "Sequential logic",
+    "Astables",
+    "Principles of communication systems",
+    "Transmission media",
+    "Time-division multiplexing",
+    "Amplitude (AM) and frequency modulation (FM)"
+   ]
+  },
+  {
+   "name": "Skills (every paper)",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maths skills",
+    "Practical techniques (required practicals)"
+   ]
+  }
+ ]
+}

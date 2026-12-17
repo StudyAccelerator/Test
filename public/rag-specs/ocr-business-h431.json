@@ -1,0 +1,224 @@
+{
+ "id": "ocr-business-h431",
+ "subject": "Business",
+ "board": "OCR",
+ "code": "H431",
+ "title": "OCR A-level Business (H431)",
+ "variant": "(final exams 2027)",
+ "source": "https://www.ocr.org.uk/Images/170837-specification-accredited-a-level-gce-business-h431.pdf",
+ "modules": [
+  {
+   "name": "Introduction to Business",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Enterprise",
+    "Business sectors",
+    "Types of business",
+    "Franchises and franchisees",
+    "Business functions",
+    "Business size and growth",
+    "External growth"
+   ]
+  },
+  {
+   "name": "Business objectives and strategy",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Different stakeholder and business objectives",
+    "Stakeholders",
+    "Mission statement",
+    "Corporate social responsibility (CSR)",
+    "Strategy and implementation",
+    "Business plan",
+    "Risk and uncertainty",
+    "Opportunity cost",
+    "Contingency planning and crisis management",
+    "Models of strategic choice (Porter's Five Forces and generic strategies)",
+    "Measures of financial and non-financial performance",
+    "Forecasting",
+    "Decision making",
+    "Decision trees",
+    "Ansoff's matrix",
+    "Conflicts in business decision making"
+   ]
+  },
+  {
+   "name": "External influences",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The market, market size and growth",
+    "Demand and supply",
+    "Market forces",
+    "Physical and non-physical markets",
+    "Competition",
+    "Market dominance",
+    "Global context",
+    "International trade and free trade",
+    "The European Union",
+    "Emerging markets and the global environment",
+    "Political factors",
+    "Economic factors",
+    "Social factors",
+    "Technological factors",
+    "The digital revolution",
+    "Ethical factors",
+    "Legal factors",
+    "Environmental factors",
+    "External factors and influences"
+   ]
+  },
+  {
+   "name": "Change",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Causes and effect of change",
+    "Managing change"
+   ]
+  },
+  {
+   "name": "Accounting and finance: business environment",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Accounting and finance objectives",
+    "Sources of finance",
+    "Accounting concepts"
+   ]
+  },
+  {
+   "name": "Accounting and finance: management accounting",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Costs, revenue and profit",
+    "Break-even analysis",
+    "Investment appraisal",
+    "Budgets and variances",
+    "Cash-flow",
+    "Working capital"
+   ]
+  },
+  {
+   "name": "Accounting and finance: financial accounting",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Income statements",
+    "Statement of financial position",
+    "Ratio analysis",
+    "External influences on accounting and finance, and the finance strategy"
+   ]
+  },
+  {
+   "name": "Human resource management: structure and communication",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Human resource management objectives",
+    "Organisation (structures, culture)",
+    "Communication"
+   ]
+  },
+  {
+   "name": "Human resource management: the workforce",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Workforce planning",
+    "Recruitment",
+    "Selection",
+    "Training",
+    "Appraisal and workforce performance",
+    "Redundancy and dismissal"
+   ]
+  },
+  {
+   "name": "Human resource management: management and strategy",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Functions of management",
+    "Leadership",
+    "Motivation",
+    "Employer/employee relations",
+    "External influences on HR, and the human resources strategy"
+   ]
+  },
+  {
+   "name": "Marketing: objectives and customer needs",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Marketing objectives",
+    "Marketing resources",
+    "Identifying customer needs (market research, market analysis)",
+    "Anticipating consumer needs",
+    "Customers and consumers",
+    "The product life cycle"
+   ]
+  },
+  {
+   "name": "Marketing: the marketing strategy",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The marketing mix",
+    "Product",
+    "Price",
+    "Place",
+    "Promotion",
+    "Service marketing",
+    "External influences on marketing, and the marketing strategy"
+   ]
+  },
+  {
+   "name": "Operations: objectives and production process",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Operations management objectives",
+    "Added value",
+    "Innovation, research and development",
+    "Methods of production",
+    "Services",
+    "Project management"
+   ]
+  },
+  {
+   "name": "Operations: efficiency, quality and strategy",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Productivity",
+    "Economies and diseconomies of scale",
+    "Capacity utilisation and management",
+    "Stock control",
+    "Lean production",
+    "Technology",
+    "Internal quality and quality assurance",
+    "External quality standards",
+    "Quality of services",
+    "Location and logistics",
+    "External influences on operations, and the operations strategy"
+   ]
+  }
+ ]
+}

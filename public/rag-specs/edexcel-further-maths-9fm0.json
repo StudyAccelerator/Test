@@ -1,0 +1,617 @@
+{
+ "id": "edexcel-further-maths-9fm0",
+ "subject": "Further Maths",
+ "board": "Edexcel",
+ "code": "9FM0",
+ "title": "Pearson Edexcel A-level Further Mathematics (9FM0)",
+ "source": "https://qualifications.pearson.com/content/dam/pdf/A%20Level/Mathematics/2017/specification-and-sample-assesment/a-level-l3-further-mathematics-specification.pdf",
+ "modules": [
+  {
+   "name": "Core Pure: Proof",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Proof by mathematical induction (series, divisibility, matrix powers)"
+   ]
+  },
+  {
+   "name": "Core Pure: Complex numbers",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Solving quadratic, cubic and quartic equations",
+    "Arithmetic, conjugates and Argand diagrams",
+    "Modulus-argument form, multiplication and division",
+    "Loci and regions in the Argand diagram",
+    "de Moivre's theorem (multiple angle formulae, sums of series)",
+    "Exponential form, nth roots and roots of unity"
+   ]
+  },
+  {
+   "name": "Core Pure: Matrices",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Matrix arithmetic, zero and identity matrices",
+    "Linear transformations in 2D and 3D, successive transformations",
+    "Invariant points and lines",
+    "Determinants as scale factors",
+    "Inverse matrices, singular and non-singular matrices",
+    "Solving three simultaneous equations with matrices and geometric interpretation"
+   ]
+  },
+  {
+   "name": "Core Pure: Further algebra and functions",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Roots and coefficients of polynomial equations",
+    "Polynomial equations with transformed roots",
+    "Summation of series (standard sums, method of differences)",
+    "Maclaurin series"
+   ]
+  },
+  {
+   "name": "Core Pure: Further calculus",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Volumes of revolution",
+    "Improper integrals",
+    "Mean value of a function",
+    "Integration using partial fractions",
+    "Differentiating inverse trigonometric functions",
+    "Integration using trigonometric substitutions"
+   ]
+  },
+  {
+   "name": "Core Pure: Further vectors",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Vector and Cartesian equations of lines and planes in 3D",
+    "Scalar product and angles between lines and planes",
+    "Vector product, perpendicular vectors and distances",
+    "Intersections of lines and planes"
+   ]
+  },
+  {
+   "name": "Core Pure: Polar coordinates",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Polar and Cartesian coordinates",
+    "Sketching polar curves",
+    "Area enclosed by a polar curve"
+   ]
+  },
+  {
+   "name": "Core Pure: Hyperbolic functions",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Definitions and graphs of hyperbolic functions",
+    "Differentiation and integration of hyperbolic functions",
+    "Inverse hyperbolic functions and their logarithmic forms",
+    "Integrating with hyperbolic and inverse hyperbolic functions"
+   ]
+  },
+  {
+   "name": "Core Pure: Differential equations",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "First order equations and integrating factors",
+    "Modelling with differential equations",
+    "Second order equations with constant coefficients (auxiliary equation)",
+    "Particular integrals and complementary functions",
+    "Simple harmonic motion and damped oscillations",
+    "Coupled first order equations"
+   ]
+  },
+  {
+   "name": "FP1: Further trigonometry",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "The t-formulae and their applications"
+   ]
+  },
+  {
+   "name": "FP1: Further calculus",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Taylor series",
+    "Series expansions to find limits, L'Hospital's rule",
+    "Leibnitz's theorem",
+    "The Weierstrass substitution"
+   ]
+  },
+  {
+   "name": "FP1: Further differential equations",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Taylor series methods for differential equations",
+    "Differential equations reducible by substitution"
+   ]
+  },
+  {
+   "name": "FP1: Coordinate systems",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Parabola, ellipse and hyperbola: equations and focus-directrix properties",
+    "Tangents, normals and loci"
+   ]
+  },
+  {
+   "name": "FP1: Further vectors",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Vector product and scalar triple product",
+    "Applications to three dimensional geometry"
+   ]
+  },
+  {
+   "name": "FP1: Further numerical methods",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Numerical solution of first and second order differential equations",
+    "Simpson's rule"
+   ]
+  },
+  {
+   "name": "FP1: Inequalities",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Algebraic inequalities"
+   ]
+  },
+  {
+   "name": "FP2: Groups",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Group axioms and examples of groups",
+    "Order of a group, Lagrange's theorem and isomorphism"
+   ]
+  },
+  {
+   "name": "FP2: Further calculus",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Reduction formulae",
+    "Arc length and area of a surface of revolution"
+   ]
+  },
+  {
+   "name": "FP2: Further matrix algebra",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Eigenvalues and eigenvectors of 2 x 2 and 3 x 3 matrices",
+    "Reduction of matrices (diagonalisation)",
+    "The Cayley-Hamilton theorem"
+   ]
+  },
+  {
+   "name": "FP2: Further complex numbers",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Further loci and regions in the Argand diagram",
+    "Elementary transformations from the z-plane to the w-plane"
+   ]
+  },
+  {
+   "name": "FP2: Number theory",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Division theorem, Euclid's algorithm and Bezout's identity",
+    "Modular arithmetic and Fermat's little theorem",
+    "Divisibility tests and congruence equations",
+    "Combinatorics (permutations and combinations)"
+   ]
+  },
+  {
+   "name": "FP2: Further sequences and series",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Recurrence relations and closed forms",
+    "Proof by induction of closed forms"
+   ]
+  },
+  {
+   "name": "FS1: Discrete probability distributions",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Expected value, mean and variance of discrete distributions"
+   ]
+  },
+  {
+   "name": "FS1: Poisson and binomial distributions",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Binomial and Poisson distributions: mean and variance",
+    "Poisson approximation to the binomial distribution"
+   ]
+  },
+  {
+   "name": "FS1: Geometric and negative binomial distributions",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Geometric distribution",
+    "Negative binomial distribution"
+   ]
+  },
+  {
+   "name": "FS1: Hypothesis testing",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Hypothesis tests for a Poisson mean and a geometric parameter p"
+   ]
+  },
+  {
+   "name": "FS1: Central Limit Theorem",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Applications of the Central Limit Theorem"
+   ]
+  },
+  {
+   "name": "FS1: Chi squared tests",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Goodness of fit tests",
+    "Contingency tables"
+   ]
+  },
+  {
+   "name": "FS1: Probability generating functions",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Definitions, derivations, mean and variance",
+    "Generating function of a sum of independent variables"
+   ]
+  },
+  {
+   "name": "FS1: Quality of tests",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Type I and Type II errors, size and power of a test"
+   ]
+  },
+  {
+   "name": "FS2: Linear regression",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Least squares linear regression and residuals"
+   ]
+  },
+  {
+   "name": "FS2: Continuous probability distributions",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Probability density and cumulative distribution functions",
+    "Mean, variance, mode and median of a continuous variable",
+    "Continuous uniform (rectangular) distribution"
+   ]
+  },
+  {
+   "name": "FS2: Correlation",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Product moment and Spearman's rank correlation",
+    "Hypothesis tests for correlation"
+   ]
+  },
+  {
+   "name": "FS2: Combinations of random variables",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Linear combinations of independent Normal random variables"
+   ]
+  },
+  {
+   "name": "FS2: Estimation, confidence intervals and tests (Normal)",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Standard error, estimators and bias",
+    "Confidence limits for a Normal mean",
+    "Hypothesis tests for the difference between two Normal means"
+   ]
+  },
+  {
+   "name": "FS2: Other hypothesis tests and confidence intervals",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Chi squared test and interval for the variance of a Normal distribution",
+    "F test for equal variances"
+   ]
+  },
+  {
+   "name": "FS2: Confidence intervals and tests using the t distribution",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "One-sample and paired t-tests",
+    "Two independent samples t-test and confidence intervals"
+   ]
+  },
+  {
+   "name": "FM1: Momentum and impulse",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Momentum, impulse and the impulse-momentum principle",
+    "Momentum as a vector"
+   ]
+  },
+  {
+   "name": "FM1: Work, energy and power",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Kinetic and potential energy, work, power and the work-energy principle"
+   ]
+  },
+  {
+   "name": "FM1: Elastic strings and springs and elastic energy",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Hooke's law",
+    "Energy stored in an elastic string or spring"
+   ]
+  },
+  {
+   "name": "FM1: Elastic collisions in one dimension",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Direct impact and Newton's law of restitution",
+    "Successive direct impacts"
+   ]
+  },
+  {
+   "name": "FM1: Elastic collisions in two dimensions",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Oblique impact of smooth elastic spheres",
+    "Successive oblique impacts"
+   ]
+  },
+  {
+   "name": "FM2: Motion in a circle",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Horizontal circular motion",
+    "Motion in a vertical circle"
+   ]
+  },
+  {
+   "name": "FM2: Centres of mass of plane figures",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Moments and centres of mass of discrete masses and plane figures",
+    "Centres of mass of frameworks, equilibrium of a lamina"
+   ]
+  },
+  {
+   "name": "FM2: Further centres of mass",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Centres of mass of rigid and composite bodies (using integration)",
+    "Equilibrium of rigid bodies",
+    "Toppling and sliding"
+   ]
+  },
+  {
+   "name": "FM2: Further dynamics",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Newton's laws in one dimension with variable force",
+    "Simple harmonic motion"
+   ]
+  },
+  {
+   "name": "FM2: Further kinematics",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Kinematics in a straight line with acceleration as a function of x, t or v"
+   ]
+  },
+  {
+   "name": "D1: Algorithms and graph theory",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Algorithms, bin packing, bubble sort and quick sort",
+    "Eulerian graphs and the planarity algorithm"
+   ]
+  },
+  {
+   "name": "D1: Algorithms on graphs",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Minimum spanning tree (Prim's and Kruskal's)",
+    "Shortest path (Dijkstra's and Floyd's)"
+   ]
+  },
+  {
+   "name": "D1: Algorithms on graphs II",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Route inspection",
+    "Travelling salesperson problem (bounds)"
+   ]
+  },
+  {
+   "name": "D1: Critical path analysis",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Activity networks, critical paths and float",
+    "Gantt charts, resource histograms and scheduling"
+   ]
+  },
+  {
+   "name": "D1: Linear programming",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Formulating and solving graphically",
+    "Simplex algorithm, two-stage Simplex and big-M"
+   ]
+  },
+  {
+   "name": "D2: Transportation problems",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "North-west corner method and stepping-stone method",
+    "Formulating as a linear programming problem"
+   ]
+  },
+  {
+   "name": "D2: Allocation (assignment) problems",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Hungarian algorithm",
+    "Formulating as a linear programming problem"
+   ]
+  },
+  {
+   "name": "D2: Flows in networks",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Cuts, labelling procedure and the max-flow min-cut theorem",
+    "Multiple sources and sinks, restricted capacities"
+   ]
+  },
+  {
+   "name": "D2: Dynamic programming",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Principles of dynamic programming (Bellman's principle)"
+   ]
+  },
+  {
+   "name": "D2: Game theory",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Pay-off matrices, play safe strategies and stable solutions",
+    "Dominance and optimal mixed strategies"
+   ]
+  },
+  {
+   "name": "D2: Recurrence relations",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Modelling with and solving recurrence relations"
+   ]
+  },
+  {
+   "name": "D2: Decision analysis",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Option papers (you sit two)",
+   "topics": [
+    "Decision trees, expected monetary values and utility"
+   ]
+  }
+ ]
+}

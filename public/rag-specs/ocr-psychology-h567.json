@@ -1,0 +1,134 @@
+{
+ "id": "ocr-psychology-h567",
+ "subject": "Psychology",
+ "board": "OCR",
+ "code": "H567",
+ "title": "OCR A-level Psychology (H567)",
+ "source": "https://www.ocr.org.uk/Images/171732-specification-accredited-a-level-gce-psychology-h567.pdf",
+ "modules": [
+  {
+   "name": "Component 01: Research methods",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Research methods and techniques: experiment, observation, self-report, correlation",
+    "Planning and conducting research: aims, hypotheses, sampling, designs, variables",
+    "Data recording and levels and types of data",
+    "Descriptive statistics and graphs",
+    "Inferential statistics and choosing a test",
+    "Methodological issues: reliability, validity, bias and ethics",
+    "Report writing, referencing and peer review",
+    "Practical activities",
+    "How science works"
+   ]
+  },
+  {
+   "name": "Component 02 Section A: Core studies",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Social: Milgram (1963) and Bocchiaro et al. (2012), responses to people in authority",
+    "Social: Piliavin et al. (1969) and Levine et al. (2001), responses to people in need",
+    "Cognitive: Loftus and Palmer (1974) and Grant et al. (1998), memory",
+    "Cognitive: Moray (1959) and Simons and Chabris (1999), attention",
+    "Developmental: Bandura et al. (1961) and Chaney et al. (2004), external influences on children",
+    "Developmental: Kohlberg (1968) and Lee et al. (1997), moral development",
+    "Biological: Sperry (1968) and Casey et al. (2011), regions of the brain",
+    "Biological: Blakemore and Cooper (1970) and Maguire et al. (2000), brain plasticity",
+    "Individual differences: Freud (1909) and Baron-Cohen et al. (1997), understanding disorders",
+    "Individual differences: Gould (1982) and Hancock et al. (2011), measuring differences"
+   ]
+  },
+  {
+   "name": "Component 02 Section B: Areas, perspectives, debates",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Areas: social, cognitive, developmental, biological, individual differences",
+    "Perspectives: behaviourist and psychodynamic",
+    "Debates: nature/nurture, freewill/determinism, reductionism/holism, individual/situational",
+    "Debates: usefulness of research, ethics, socially sensitive research, psychology as a science"
+   ]
+  },
+  {
+   "name": "Component 02 Section C: Practical applications",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Applying psychology to a novel source and making evidence-based suggestions"
+   ]
+  },
+  {
+   "name": "Component 03 Section A: Issues in mental health",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "The historical context of mental health (Rosenhan)",
+    "The medical model (Gottesman et al.)",
+    "Alternatives to the medical model (Szasz)",
+    "Methodological issues and debates in applied psychology"
+   ]
+  },
+  {
+   "name": "Component 03 Section B: Child psychology",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 03 option (your school chooses two of four)",
+   "topics": [
+    "Intelligence (Van Leeuwen et al.)",
+    "Pre-adult brain development (Barkley-Levenson and Galvan)",
+    "Perceptual development (Gibson and Walk)",
+    "Cognitive development and education (Wood et al.)",
+    "Development of attachment (Ainsworth and Bell)",
+    "Impact of advertising on children (Johnson and Young)"
+   ]
+  },
+  {
+   "name": "Component 03 Section B: Criminal psychology",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 03 option (your school chooses two of four)",
+   "topics": [
+    "What makes a criminal? (Raine et al.)",
+    "Forensic evidence collection and processing (Hall and Player)",
+    "Collection of evidence (Memon and Higham)",
+    "Psychology and the courtroom (Dixon et al.)",
+    "Crime prevention (Wilson and Kelling)",
+    "Effect of imprisonment (Haney et al.)"
+   ]
+  },
+  {
+   "name": "Component 03 Section B: Environmental psychology",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 03 option (your school chooses two of four)",
+   "topics": [
+    "Stressors in the environment (Black and Black)",
+    "Biological rhythms (Czeisler et al.)",
+    "Recycling and conservation behaviours (Lord)",
+    "Ergonomics and human factors (Drews and Doig)",
+    "Psychological effects of the built environment (Ulrich)",
+    "Territory and personal space (Wells)"
+   ]
+  },
+  {
+   "name": "Component 03 Section B: Sport and exercise psychology",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Component 03 option (your school chooses two of four)",
+   "topics": [
+    "Arousal and anxiety (Fazey and Hardy)",
+    "Exercise and mental health (Lewis et al.)",
+    "Motivation (Munroe-Chandler et al.)",
+    "Personality (Kroll and Crenshaw)",
+    "Performing with others (Smith et al.)",
+    "Audience effects (Zajonc et al.)"
+   ]
+  }
+ ]
+}

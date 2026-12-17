@@ -1,0 +1,427 @@
+{
+ "id": "ocr-further-maths-a-h245",
+ "subject": "Further Maths",
+ "board": "OCR",
+ "code": "H245",
+ "title": "OCR A-level Further Mathematics A (H245)",
+ "variant": "A",
+ "source": "https://www.ocr.org.uk/Images/308752-specification-accredited-a-level-gce-further-mathematics-a-h245.pdf",
+ "modules": [
+  {
+   "name": "4.01 Proof",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Proof by mathematical induction"
+   ]
+  },
+  {
+   "name": "4.02 Complex numbers",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Language of complex numbers and basic operations",
+    "Solving polynomial equations with complex roots",
+    "Argand diagrams and Euler's formula",
+    "Loci in the Argand diagram",
+    "de Moivre's theorem",
+    "nth roots and roots of unity"
+   ]
+  },
+  {
+   "name": "4.03 Matrices",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Language of matrices, addition and multiplication",
+    "Linear transformations in 2D and 3D, invariance",
+    "Determinants",
+    "Inverses",
+    "Solving simultaneous equations with matrices",
+    "Intersection of planes"
+   ]
+  },
+  {
+   "name": "4.04 Further vectors",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Equations of a line and a plane",
+    "Scalar product and angles",
+    "Intersections of lines and planes",
+    "Vector product and shortest distances"
+   ]
+  },
+  {
+   "name": "4.05 Further algebra",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Roots of polynomials",
+    "Transformation of roots",
+    "Partial fractions"
+   ]
+  },
+  {
+   "name": "4.06 Series",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Summation of series (standard formulae)",
+    "Method of differences"
+   ]
+  },
+  {
+   "name": "4.07 Hyperbolic functions",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Definitions and graphs of hyperbolic functions",
+    "Differentiation and integration of hyperbolic functions",
+    "Inverse hyperbolic functions and logarithmic forms"
+   ]
+  },
+  {
+   "name": "4.08 Further calculus",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Maclaurin series",
+    "Improper integrals",
+    "Volumes of solids of revolution",
+    "Mean values of functions",
+    "Integration with partial fractions",
+    "Inverse trigonometric functions and further integration"
+   ]
+  },
+  {
+   "name": "4.09 Polar coordinates",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Polar coordinates and sketching polar curves",
+    "Area enclosed by a polar curve"
+   ]
+  },
+  {
+   "name": "4.10 Differential equations",
+   "year": null,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "General and particular solutions, modelling",
+    "Integrating factor method",
+    "Second order differential equations",
+    "Simple harmonic motion and damped oscillations",
+    "Linear systems of first order equations"
+   ]
+  },
+  {
+   "name": "Statistics 5.01 Probability",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Probability using permutations and combinations (selections and arrangements)"
+   ]
+  },
+  {
+   "name": "Statistics 5.02 Discrete random variables",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Probability distributions, expectation and linear coding",
+    "Binomial and discrete uniform distributions",
+    "Geometric distribution",
+    "Poisson distribution"
+   ]
+  },
+  {
+   "name": "Statistics 5.03 Continuous random variables",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Probability density functions",
+    "Cumulative distribution functions",
+    "Expectation and variance of continuous variables"
+   ]
+  },
+  {
+   "name": "Statistics 5.04 Linear combinations of random variables",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Linear combinations of random variables"
+   ]
+  },
+  {
+   "name": "Statistics 5.05 Hypothesis tests and confidence intervals",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Distribution of the sample mean",
+    "Unbiased estimates",
+    "Hypothesis tests using the normal and t distributions",
+    "Confidence intervals"
+   ]
+  },
+  {
+   "name": "Statistics 5.06 Chi-squared tests",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Contingency tables",
+    "Goodness of fit tests"
+   ]
+  },
+  {
+   "name": "Statistics 5.07 Non-parametric tests",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Sign test and Wilcoxon signed-rank test",
+    "Paired-sample and two-sample tests (Wilcoxon rank-sum)"
+   ]
+  },
+  {
+   "name": "Statistics 5.08 Correlation",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Product moment correlation and hypothesis tests",
+    "Spearman's rank correlation and hypothesis tests"
+   ]
+  },
+  {
+   "name": "Statistics 5.09 Linear regression",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Regression lines, residuals and their use"
+   ]
+  },
+  {
+   "name": "Mechanics 6.01 Dimensional analysis",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Dimensional analysis"
+   ]
+  },
+  {
+   "name": "Mechanics 6.02 Work, energy and power",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Work, energy and conservation of energy",
+    "Hooke's law and elastic energy",
+    "Power"
+   ]
+  },
+  {
+   "name": "Mechanics 6.03 Impulse and momentum",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Linear momentum and its conservation",
+    "Impulse",
+    "Restitution and collisions in one and two dimensions"
+   ]
+  },
+  {
+   "name": "Mechanics 6.04 Centre of mass",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Centre of mass of particles, laminas and solids",
+    "Rigid bodies in equilibrium"
+   ]
+  },
+  {
+   "name": "Mechanics 6.05 Motion in a circle",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Uniform motion in a horizontal circle",
+    "Motion in a vertical circle"
+   ]
+  },
+  {
+   "name": "Mechanics 6.06 Further dynamics and kinematics",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Linear motion under a variable force (a = dv/dt, a = v dv/dx)"
+   ]
+  },
+  {
+   "name": "Discrete 7.01 Mathematical preliminaries",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Types of problem, set notation and pigeonhole principle",
+    "Arrangements and selections",
+    "Inclusion-exclusion principle and derangements"
+   ]
+  },
+  {
+   "name": "Discrete 7.02 Graphs and networks",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Terminology, complete and bipartite graphs",
+    "Eulerian and Hamiltonian graphs",
+    "Isomorphism, digraphs and planar graphs",
+    "Networks and adjacency matrices"
+   ]
+  },
+  {
+   "name": "Discrete 7.03 Algorithms",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Algorithms, order and efficiency",
+    "Sorting and bin packing"
+   ]
+  },
+  {
+   "name": "Discrete 7.04 Network algorithms",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Shortest path (Dijkstra's algorithm)",
+    "Minimum spanning tree (Prim's and Kruskal's)",
+    "Travelling salesperson bounds",
+    "Route inspection"
+   ]
+  },
+  {
+   "name": "Discrete 7.05 Decision making in project management",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Critical path analysis and float",
+    "Cascade charts and resource scheduling"
+   ]
+  },
+  {
+   "name": "Discrete 7.06 Graphical linear programming",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Formulating linear programming problems",
+    "Graphical solutions and integer programming"
+   ]
+  },
+  {
+   "name": "Discrete 7.07 The simplex algorithm",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Simplex tableau and iterations",
+    "Interpreting the simplex method"
+   ]
+  },
+  {
+   "name": "Discrete 7.08 Game theory",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Pay-off matrices, dominance and pure strategies",
+    "Mixed strategies"
+   ]
+  },
+  {
+   "name": "Additional Pure 8.01 Sequences and series",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Recurrence relations and properties of sequences",
+    "Solving first and second order recurrence relations, modelling"
+   ]
+  },
+  {
+   "name": "Additional Pure 8.02 Number theory",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Number bases, divisibility and the division algorithm",
+    "Modular arithmetic and congruences",
+    "Primes, Euclid's lemma, Fermat's little theorem"
+   ]
+  },
+  {
+   "name": "Additional Pure 8.03 Groups",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Binary operations and the definition of a group",
+    "Orders of elements, subgroups, cyclic groups and generators",
+    "Lagrange's theorem, isomorphism and abstract groups"
+   ]
+  },
+  {
+   "name": "Additional Pure 8.04 Further vectors",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Vector product and scalar triple product"
+   ]
+  },
+  {
+   "name": "Additional Pure 8.05 Surfaces and partial differentiation",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "3-D surfaces and sections",
+    "Partial differentiation, stationary points and tangent planes"
+   ]
+  },
+  {
+   "name": "Additional Pure 8.06 Further calculus",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Options (you study two of four)",
+   "topics": [
+    "Reduction formulae",
+    "Arc lengths and surface areas of revolution"
+   ]
+  }
+ ]
+}

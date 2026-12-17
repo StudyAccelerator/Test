@@ -1,0 +1,617 @@
+{
+ "id": "ocr-further-maths-b-mei-h645",
+ "subject": "Further Maths",
+ "board": "OCR",
+ "code": "H645",
+ "title": "OCR A-level Further Mathematics B (MEI) (H645)",
+ "variant": "B (MEI)",
+ "source": "https://www.ocr.org.uk/Images/308768-specification-accredited-a-level-gce-further-mathematics-b-mei-h645.pdf",
+ "modules": [
+  {
+   "name": "Core Pure: Proof (a)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Proof by deduction, exhaustion and counter-example",
+    "Proof by induction (sequences, sums of series, matrix powers)"
+   ]
+  },
+  {
+   "name": "Core Pure: Proof (b)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Proof by contradiction",
+    "Proof by induction (divisibility, de Moivre's theorem)"
+   ]
+  },
+  {
+   "name": "Core Pure: Complex numbers (a)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Language of complex numbers",
+    "Complex numbers and polynomial equations with real coefficients",
+    "Arithmetic of complex numbers",
+    "Modulus-argument form",
+    "The Argand diagram (loci)"
+   ]
+  },
+  {
+   "name": "Core Pure: Complex numbers (b)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "De Moivre's theorem and simple applications",
+    "The form z = re^(i theta)",
+    "The nth roots of a complex number",
+    "Applications of complex numbers in geometry"
+   ]
+  },
+  {
+   "name": "Core Pure: Matrices and transformations (a)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Matrix addition and multiplication",
+    "Linear transformations and their associated matrices",
+    "Invariance",
+    "Determinant of a matrix",
+    "Inverses of square matrices"
+   ]
+  },
+  {
+   "name": "Core Pure: Matrices and transformations (b)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "3 x 3 matrices (determinant and inverse without a calculator)"
+   ]
+  },
+  {
+   "name": "Core Pure: Vectors and 3-D space (a)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Scalar products and the equations of planes",
+    "Intersection of planes"
+   ]
+  },
+  {
+   "name": "Core Pure: Vectors and 3-D space (b)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Vector product",
+    "Vector equations of lines",
+    "Points, lines and planes (angles and distances)"
+   ]
+  },
+  {
+   "name": "Core Pure: Algebra (a)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Relations between the roots and coefficients of polynomial equations"
+   ]
+  },
+  {
+   "name": "Core Pure: Series (a)",
+   "year": 1,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Summation of series (standard formulae, method of differences)"
+   ]
+  },
+  {
+   "name": "Core Pure: Series (b)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Sequences and series",
+    "Summation of series using partial fractions",
+    "Maclaurin series and approximating functions"
+   ]
+  },
+  {
+   "name": "Core Pure: Calculus (b)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Improper integrals",
+    "Volumes of revolution",
+    "Mean value of a function",
+    "Partial fractions in integration",
+    "Inverse trigonometric functions",
+    "Trigonometric substitutions in integration"
+   ]
+  },
+  {
+   "name": "Core Pure: Polar coordinates (b)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Polar coordinates in two dimensions (curves and areas)"
+   ]
+  },
+  {
+   "name": "Core Pure: Hyperbolic functions (b)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Hyperbolic functions",
+    "Inverse hyperbolic functions"
+   ]
+  },
+  {
+   "name": "Core Pure: Differential equations (b)",
+   "year": 2,
+   "optional": false,
+   "optionGroup": null,
+   "topics": [
+    "Modelling with differential equations",
+    "Integrating factor method",
+    "Second order differential equations",
+    "Simple harmonic motion",
+    "Damped oscillations",
+    "Simultaneous differential equations"
+   ]
+  },
+  {
+   "name": "Mechanics Major: Dimensional analysis (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Dimensional consistency",
+    "Formulating models using dimensional arguments"
+   ]
+  },
+  {
+   "name": "Mechanics Major: Forces (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "The language of forces, friction and vector treatment",
+    "Equilibrium of a particle",
+    "Equilibrium of a rigid body"
+   ]
+  },
+  {
+   "name": "Mechanics Major: Work, energy and power (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Concepts of work and energy",
+    "The work-energy principle",
+    "Power"
+   ]
+  },
+  {
+   "name": "Mechanics Major: Momentum and impulse (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Momentum and impulse as vectors",
+    "Conservation of linear momentum",
+    "Direct impact"
+   ]
+  },
+  {
+   "name": "Mechanics Major: Momentum and impulse (b)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Oblique impact"
+   ]
+  },
+  {
+   "name": "Mechanics Major: Circular motion (b)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "The language of circular motion",
+    "Circular motion with uniform speed",
+    "Circular motion with non-uniform speed"
+   ]
+  },
+  {
+   "name": "Mechanics Major: Hooke's law (b)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "The language of elasticity",
+    "Extension of an elastic string and compression of a spring"
+   ]
+  },
+  {
+   "name": "Mechanics Major: Centre of mass (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Locating a centre of mass",
+    "Applications of the centre of mass"
+   ]
+  },
+  {
+   "name": "Mechanics Major: Centre of mass (b)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Use of calculus to find centres of mass"
+   ]
+  },
+  {
+   "name": "Mechanics Major: Vectors and variable forces (b)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "The language of kinematics, velocity and position vectors",
+    "The equation of the path of a particle in 2D",
+    "Differential equations for variable forces"
+   ]
+  },
+  {
+   "name": "Statistics Major: Sampling (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Sampling"
+   ]
+  },
+  {
+   "name": "Statistics Major: Discrete random variables (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Probability distributions, expectation and variance",
+    "Discrete uniform distribution",
+    "Binomial distribution",
+    "Poisson distribution",
+    "Geometric distribution"
+   ]
+  },
+  {
+   "name": "Statistics Major: Bivariate data (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Scatter diagrams",
+    "Pearson's product moment correlation coefficient",
+    "Spearman's rank correlation coefficient and comparison of tests",
+    "Regression lines"
+   ]
+  },
+  {
+   "name": "Statistics Major: Chi-squared tests (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Contingency tables and the chi-squared test",
+    "Chi-squared test for goodness of fit"
+   ]
+  },
+  {
+   "name": "Statistics Major: Continuous random variables (b)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Probability density function (pdf)",
+    "Cumulative distribution function (cdf)",
+    "Expectation algebra",
+    "The Normal distribution"
+   ]
+  },
+  {
+   "name": "Statistics Major: Inference (b)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Distribution of the sample mean and the Central Limit Theorem",
+    "Confidence intervals using the Normal and t distributions",
+    "Hypothesis testing for an average (Wilcoxon, Normal or t tests)"
+   ]
+  },
+  {
+   "name": "Statistics Major: Simulation (b)",
+   "year": 2,
+   "optional": true,
+   "optionGroup": "Major option (Routes A and B: take one)",
+   "topics": [
+    "Simulation of random variables"
+   ]
+  },
+  {
+   "name": "Mechanics Minor: Dimensional analysis (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Dimensional consistency",
+    "Formulating models using dimensional arguments"
+   ]
+  },
+  {
+   "name": "Mechanics Minor: Forces (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "The language of forces, friction and vector treatment",
+    "Equilibrium of a particle",
+    "Equilibrium of a rigid body"
+   ]
+  },
+  {
+   "name": "Mechanics Minor: Work, energy and power (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Concepts of work and energy",
+    "The work-energy principle",
+    "Power"
+   ]
+  },
+  {
+   "name": "Mechanics Minor: Momentum and impulse (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Momentum and impulse as vectors",
+    "Conservation of linear momentum",
+    "Direct impact"
+   ]
+  },
+  {
+   "name": "Mechanics Minor: Centre of mass (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Locating a centre of mass",
+    "Applications of the centre of mass"
+   ]
+  },
+  {
+   "name": "Statistics Minor: Sampling (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Sampling"
+   ]
+  },
+  {
+   "name": "Statistics Minor: Discrete random variables (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Probability distributions, expectation and variance",
+    "Discrete uniform distribution",
+    "Binomial distribution",
+    "Poisson distribution",
+    "Geometric distribution"
+   ]
+  },
+  {
+   "name": "Statistics Minor: Bivariate data (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Scatter diagrams",
+    "Pearson's product moment correlation coefficient",
+    "Spearman's rank correlation coefficient and comparison of tests",
+    "Regression lines"
+   ]
+  },
+  {
+   "name": "Statistics Minor: Chi-squared tests (a)",
+   "year": 1,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Contingency tables and the chi-squared test",
+    "Chi-squared test for goodness of fit"
+   ]
+  },
+  {
+   "name": "Modelling with Algorithms: Algorithms",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Algorithms (definition, tracing, order and efficiency)",
+    "Sorting algorithms",
+    "Packing algorithms"
+   ]
+  },
+  {
+   "name": "Modelling with Algorithms: Networks",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Networks and graphs",
+    "Kruskal's, Prim's and Dijkstra's algorithms",
+    "Critical path analysis",
+    "Network flows",
+    "Solving network problems using technology"
+   ]
+  },
+  {
+   "name": "Modelling with Algorithms: Linear programming",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Formulating a linear programming problem",
+    "Graphical solution of an LP",
+    "Simplex method and non-standard form",
+    "Use of software and reformulation examples"
+   ]
+  },
+  {
+   "name": "Numerical Methods: Use of technology",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Use of spreadsheets and calculators"
+   ]
+  },
+  {
+   "name": "Numerical Methods: Errors",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Absolute and relative error and error propagation",
+    "Errors in the representation of numbers",
+    "Order of convergence and improving a solution"
+   ]
+  },
+  {
+   "name": "Numerical Methods: Solution of equations",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Bisection, false position, secant, fixed point and Newton-Raphson methods"
+   ]
+  },
+  {
+   "name": "Numerical Methods: Numerical differentiation",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Forward and central difference methods"
+   ]
+  },
+  {
+   "name": "Numerical Methods: Numerical integration",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Midpoint, trapezium and Simpson's rules and their relationship"
+   ]
+  },
+  {
+   "name": "Numerical Methods: Approximations to functions",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Newton's forward difference interpolation",
+    "Lagrange's interpolating polynomial"
+   ]
+  },
+  {
+   "name": "Extra Pure: Recurrence relations",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Construction of models and investigation of recurrence relations",
+    "Solution of recurrence relations"
+   ]
+  },
+  {
+   "name": "Extra Pure: Groups",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Sets, the axioms of a group and illustrations of groups",
+    "Cyclic groups, order of a group and of an element",
+    "Subgroups, Lagrange's theorem and isomorphism"
+   ]
+  },
+  {
+   "name": "Extra Pure: Matrices",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Eigenvalues and eigenvectors",
+    "Diagonalisation and powers of matrices",
+    "Cayley-Hamilton theorem",
+    "Applications of eigenvalues to transformations"
+   ]
+  },
+  {
+   "name": "Extra Pure: Multivariable calculus",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Surfaces z = f(x, y), partial derivatives and stationary points",
+    "Surfaces g(x, y, z) = c, normal line and tangent plane"
+   ]
+  },
+  {
+   "name": "Further Pure with Technology: Investigation of curves",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Use of software and properties of curves",
+    "Derivatives, arc lengths, envelopes and limiting behaviour"
+   ]
+  },
+  {
+   "name": "Further Pure with Technology: Exploring DEs",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Use of software, analytical solutions and tangent fields",
+    "Euler, modified Euler and Runge-Kutta methods"
+   ]
+  },
+  {
+   "name": "Further Pure with Technology: Number theory",
+   "year": null,
+   "optional": true,
+   "optionGroup": "Minor options (one or three, depending on route)",
+   "topics": [
+    "Programming and prime factorisation",
+    "Congruences, modular arithmetic and Diophantine equations"
+   ]
+  }
+ ]
+}
