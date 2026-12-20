@@ -75,7 +75,20 @@ export function requestToken(): Promise<string> {
         if (response.access_token) resolve(response.access_token)
         else reject(new Error(response.error_description || response.error || 'Google did not give permission'))
       },
-      error_callback: (error) => reject(new Error(error.type === 'popup_closed' ? 'closed' : error.message || 'Google sign-in was cancelled')),
+      /* popup_closed: the student closed Google's window, so just stop.
+         popup_failed_to_open: the browser blocked the window, which is a
+         browser setting, not a school account refusal, so it gets its own
+         message. */
+      error_callback: (error) =>
+        reject(
+          new Error(
+            error.type === 'popup_closed'
+              ? 'closed'
+              : error.type === 'popup_failed_to_open'
+                ? 'blocked'
+                : error.message || 'Google sign-in was cancelled',
+          ),
+        ),
     })
     client.requestAccessToken()
   })

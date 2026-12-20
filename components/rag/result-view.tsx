@@ -131,6 +131,14 @@ export default function ResultView({
         setStatus({ kind: 'idle' })
         return
       }
+      if (message === 'blocked') {
+        setStatus({
+          kind: 'error',
+          message:
+            "Your browser blocked Google's sign-in window. Allow pop-ups for this site and press the button again, or download it instead: it opens in Google Sheets in two steps.",
+        })
+        return
+      }
       setStatus({
         kind: 'error',
         message:
