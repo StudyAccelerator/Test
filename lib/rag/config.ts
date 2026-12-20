@@ -10,7 +10,7 @@
 
    While it is empty the page offers the download instead, which opens in
    Google Sheets in two taps, so the tool works either way. */
-export const GOOGLE_CLIENT_ID = ''
+export const GOOGLE_CLIENT_ID = '750344670073-4uvo4i477odvk1cvjhrm4f069mc4c58o.apps.googleusercontent.com'
 
 /* Only ever this scope: the app can create its own files and can see nothing
    else in the student's Drive. Do not widen it. */
