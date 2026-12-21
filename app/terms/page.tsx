@@ -55,7 +55,7 @@ export default function Terms() {
         <H2>3. The Programmes</H2>
         <P>
           3.1 The content, dates, session times and prices of each Programme are as shown on its page on the
-          Site at the time you book.
+          Site, or as agreed with you in writing, at the time you book.
         </P>
         <P>
           3.2 Sessions are taught live and are also recorded. Recordings are made available to enrolled
@@ -89,55 +89,82 @@ export default function Terms() {
           applies. To cancel at any time, contact us by email.
         </P>
 
-        <H2>6. Delivery of sessions</H2>
+        <H2>6. The Top 1% Mentorship</H2>
+        <P>6.1 The Top 1% Mentorship is a six-month programme with Dr Waleed Ahmad.</P>
         <P>
-          6.1 Sessions are delivered live online at the times shown on the relevant Programme page. Joining
+          6.2 <strong>14-day money-back guarantee.</strong>{' '}If you tell us by email within 14 days of payment
+          that the Mentorship isn&apos;t right for you, we will refund everything you have paid for it in full.
+        </P>
+        <P>
+          6.3 <strong>Two-grade guarantee.</strong>{' '}If the student completes all six months and attends at
+          least 90% of their scheduled sessions, and does not improve by at least two grades across their
+          subjects from the starting grades we agree with you in the first two weeks, we will keep working with
+          them free of charge. Where a starting grade is A or above, achieving A* counts as meeting this. The
+          guarantee is also met if the student meets the conditions of their firm or insurance offer, or gets a
+          university place through Clearing.
+        </P>
+        <P>
+          6.4 To claim, email us within 30 days of results day with a copy of the student&apos;s results. The
+          student will then have free access to our live online teaching for the following academic year,
+          including the four hours of weekly live sessions and the Subject Accelerators. If their grades have
+          not improved by the end of that year, we will hold a review call with you, and their access will be
+          extended until they achieve a two-grade increase or receive a university offer. Exam entry fees
+          remain the student&apos;s responsibility.
+        </P>
+        <P>
+          6.5 The guarantee is for the student named on the booking and cannot be transferred or exchanged for
+          money.
+        </P>
+
+        <H2>7. Delivery of sessions</H2>
+        <P>
+          7.1 Sessions are delivered live online at the times shown on the relevant Programme page. Joining
           details are provided by email.
         </P>
         <P>
-          6.2 If we need to reschedule or cancel a session, we will give you as much notice as reasonably
+          7.2 If we need to reschedule or cancel a session, we will give you as much notice as reasonably
           possible and will offer a replacement session or, where that is not possible, a proportionate
           refund for the affected session.
         </P>
 
-        <H2>7. Your obligations</H2>
+        <H2>8. Your obligations</H2>
         <P>
-          7.1 A place on a Programme is for one named student. You agree not to share joining links,
+          8.1 A place on a Programme is for one named student. You agree not to share joining links,
           recordings or materials with anyone outside the Programme.
         </P>
         <P>
-          7.2 You agree to behave respectfully towards teaching staff and other students in live sessions. We
+          8.2 You agree to behave respectfully towards teaching staff and other students in live sessions. We
           reserve the right to remove, without refund, any student whose conduct seriously or repeatedly
           disrupts sessions for others; we will always raise concerns with you before it comes to that.
         </P>
 
-        <H2>8. Intellectual property</H2>
+        <H2>9. Intellectual property</H2>
         <P>
-          8.1 All teaching materials, recordings, worksheets and other content we provide remain our
+          9.1 All teaching materials, recordings, worksheets and other content we provide remain our
           intellectual property. They are licensed to the enrolled student for personal study only and may
           not be copied, shared or republished.
         </P>
 
-        <H2>9. Our responsibility to you</H2>
+        <H2>10. Our responsibility to you</H2>
         <P>
-          9.1 We will provide the Programmes with reasonable care and skill. We cannot and do not guarantee
-          any particular grade or result, as outcomes depend on each student&apos;s own work as well as our
-          teaching.
+          10.1 We will provide the Programmes with reasonable care and skill. Apart from the guarantee in
+          clause 6, we do not guarantee any particular grade or result, as outcomes depend on each
+          student&apos;s own work as well as our teaching.
         </P>
         <P>
-          9.2 Nothing in these Terms excludes or limits our liability where it would be unlawful to do so,
+          10.2 Nothing in these Terms excludes or limits our liability where it would be unlawful to do so,
           including liability for death or personal injury caused by negligence.
         </P>
 
-        <H2>10. Changes to these Terms</H2>
+        <H2>11. Changes to these Terms</H2>
         <P>
-          10.1 We may update these Terms from time to time. The version that applies to your booking is the
+          11.1 We may update these Terms from time to time. The version that applies to your booking is the
           version published on the Site at the time you book.
         </P>
 
-        <H2>11. Governing law</H2>
+        <H2>12. Governing law</H2>
         <P>
-          11.1 These Terms are governed by the law of England and Wales, and the courts of England and Wales
+          12.1 These Terms are governed by the law of England and Wales, and the courts of England and Wales
           have jurisdiction over any dispute arising from them.
         </P>
       </article>
