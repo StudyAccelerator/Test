@@ -1283,7 +1283,7 @@ export function buildRouting(answers: Answers, scores: Scores, bottleneck: Dim, 
     ],
     href: '/subject-accelerators/',
     cta: 'Explore the Subject Accelerators',
-    meta: 'Biology, Chemistry and Maths · next cohort starts 17th January',
+    meta: 'Biology, Chemistry and Maths · next cohort starts 6th February',
   })
 
   const system = (why: string): Route => ({
@@ -1383,7 +1383,7 @@ export function buildRouting(answers: Answers, scores: Scores, bottleneck: Dim, 
             ? `${focus} is where the marks are leaking, and the gap is in turning what they know into exam marks. That's the first thing Dr Waleed fixes in the mentorship: mark scheme wording and exam technique trained on real questions, in ${focus} first, then across everything they take, before the term that sets their predicted grades.`
             : `${focus} is where your marks are leaking, and the gap is in turning what you know into exam marks. That's the first thing Dr Waleed fixes in the mentorship: mark scheme wording and exam technique trained on real questions, in ${focus} first, then across everything you take, before the term that sets your predicted grades.`
         ),
-        secondaryLine: `If you'd rather start with live subject teaching alone, the ${focus} Subject Accelerator's next cohort starts 17 January. ` + callLine,
+        secondaryLine: `If you'd rather start with live subject teaching alone, the ${focus} Subject Accelerator's next cohort starts 6 February. ` + callLine,
       }
     }
     return {
@@ -1393,7 +1393,7 @@ export function buildRouting(answers: Answers, scores: Scores, bottleneck: Dim, 
           : 'Your diagnostic points at how you study rather than at one subject, and that transfers to every subject you take. Going into Year 13 with the method already fixed is the difference between a calm year and a frantic one.'
       ),
       secondaryLine: accelSubjects.length > 0
-        ? `And if ${accelSubjects[0]} stays stubborn once the system is in, the Subject Accelerators' next cohort starts 17 January. ` + callLine
+        ? `And if ${accelSubjects[0]} stays stubborn once the system is in, the Subject Accelerators' next cohort starts 6 February. ` + callLine
         : callLine,
     }
   }
@@ -1406,7 +1406,7 @@ export function buildRouting(answers: Answers, scores: Scores, bottleneck: Dim, 
           ? `${worry} is where their marks are leaking, and the diagnostic shows the gap is in turning knowledge into exam marks. That's exactly where the mentorship starts: past paper questions, mark scheme wording and feedback on their answers with Dr Waleed, in the subject that's costing them most first.`
           : `${worry} is where your marks are leaking, and your diagnostic shows the gap is in turning knowledge into exam marks. That's exactly where the mentorship starts: past paper questions, mark scheme wording and feedback on your answers with Dr Waleed, in the subject that's costing you most first.`
       ),
-      secondaryLine: `If you'd rather start with live subject teaching alone, the ${worry} Subject Accelerator's next cohort starts 17 January. ` + callLine,
+      secondaryLine: `If you'd rather start with live subject teaching alone, the ${worry} Subject Accelerator's next cohort starts 6 February. ` + callLine,
     }
   }
   if (systemSide) {
@@ -1421,7 +1421,7 @@ export function buildRouting(answers: Answers, scores: Scores, bottleneck: Dim, 
             : 'Your diagnostic points at how you study, not at one subject. Fixing the system moves every grade at once, and in Year 13 the compounding starts immediately.'
       ),
       secondaryLine: accelSubjects.length > 0
-        ? `And if ${accelSubjects[0]} stays stubborn once the system is in, the Subject Accelerators' next cohort starts 17 January. ` + callLine
+        ? `And if ${accelSubjects[0]} stays stubborn once the system is in, the Subject Accelerators' next cohort starts 6 February. ` + callLine
         : callLine,
     }
   }
@@ -1438,7 +1438,7 @@ export function buildRouting(answers: Answers, scores: Scores, bottleneck: Dim, 
           ? `Their fundamentals are solid, so the biggest available gain is precision: Dr Waleed working through real ${focus} questions with them until the mark scheme wording is second nature, while keeping every other subject on track.${gapLine}`
           : `Your fundamentals are solid, so the biggest available gain is precision: Dr Waleed working through real ${focus} questions with you until the mark scheme wording is second nature, while keeping every other subject on track.${gapLine}`
       ),
-      secondaryLine: `If you'd rather start with live subject teaching alone, the ${focus} Subject Accelerator's next cohort starts 17 January. ` + callLine,
+      secondaryLine: `If you'd rather start with live subject teaching alone, the ${focus} Subject Accelerator's next cohort starts 6 February. ` + callLine,
     }
   }
   return {
