@@ -23,7 +23,7 @@ It's on the programme page in writing. It exists so you don't have to get the de
 
 **"What if they miss a week?"**
 
-Each session is recorded. Weekends go wrong, families have lives, and one missed Sunday shouldn't undo a term.
+Each session is recorded. Weekends go wrong, families have lives, and one missed session shouldn't undo a term.
 
 **"What if the group is too big for them to matter in it?"**
 

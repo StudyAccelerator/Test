@@ -27,7 +27,7 @@ Biology, Chemistry or Maths. Twelve weeks of live weekend sessions in small grou
 
 Each session runs the same way. A short, sharp look at the content, then most of the time inside real exam questions with the real mark scheme open. Answers are coached into the wording that earns the marks.
 
-Maths runs Saturdays 1pm to 3pm, Biology Sundays 10am to 12pm, and Chemistry Sundays 1pm to 3pm. So nothing clashes with school or with each other. Sessions are recorded.
+Biology runs Saturdays 10am to 12pm, Chemistry Saturdays 1pm to 3pm, and Maths Sundays 1pm to 3pm. So nothing clashes with school or with each other. Sessions are recorded.
 
 Cohorts start every term, and the next start date is on the page. It's £339 for one subject, £629 for two, and £849 for all three.
 

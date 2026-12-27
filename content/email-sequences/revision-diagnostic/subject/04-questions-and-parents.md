@@ -27,7 +27,7 @@ Wait until after mocks to fix your exam skills, and the grades have mostly been 
 
 **"Will it clash with school, sport, life?"**
 
-It's built not to. Maths is Saturday 1pm to 3pm, Biology Sunday 10am to 12pm, Chemistry Sunday 1pm to 3pm.
+It's built not to. Biology is Saturday 10am to 12pm, Chemistry Saturday 1pm to 3pm, Maths Sunday 1pm to 3pm.
 
 Nothing touches the school week. And the subjects never clash with each other.
 
