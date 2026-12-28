@@ -4,6 +4,7 @@
   python3 scripts/whatsapp/templates.py status            # what Meta has, and each status
   python3 scripts/whatsapp/templates.py submit            # submit any template not yet there
   python3 scripts/whatsapp/templates.py submit --only call_booked_parent
+  python3 scripts/whatsapp/templates.py webhook           # point 360dialog's replies at the site (asks for WA_SECRET too)
 
 The script asks for the 360dialog API key when it starts (hidden as you paste).
 Setting WA_API_KEY in the environment skips the question.
@@ -60,7 +61,7 @@ def existing():
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'status'
     only = sys.argv[sys.argv.index('--only') + 1] if '--only' in sys.argv else None
-    have = existing()
+    have = existing() if cmd in ('status', 'submit') else {}
     if cmd == 'status':
         for t in SPEC:
             h = have.get(t['name'])
@@ -76,6 +77,23 @@ def main():
             body = {k: t[k] for k in ('name', 'category', 'language', 'components')}
             r = call('POST', BASE, body)
             print(f"{t['name']:28} {r.get('status') or r}")
+        return
+    if cmd == 'webhook':
+        # Tells 360dialog where to send replies, so a "yes" or a STOP reaches
+        # the site. Asks for WA_SECRET (the value saved in Vercel) privately.
+        if PROVIDER == 'meta':
+            sys.exit('For Meta direct, set the webhook in the Meta app dashboard instead.')
+        import getpass
+        import urllib.parse
+        secret = os.environ.get('WA_SECRET', '').strip() or getpass.getpass('Paste your WA_SECRET (the one saved in Vercel), then press Enter: ').strip()
+        if not secret:
+            sys.exit('No secret given, so nothing was changed.')
+        url = 'https://alevelaccelerators.com/api/wa-inbound/?token=' + urllib.parse.quote(secret, safe='')
+        r = call('POST', 'https://waba-v2.360dialog.io/v1/configs/webhook', {'url': url})
+        if r.get('error'):
+            print(f"360dialog refused it ({r['error']}): {r.get('detail', '')}")
+        else:
+            print('Done: 360dialog will now send replies to the site.')
         return
     sys.exit(__doc__)
 
