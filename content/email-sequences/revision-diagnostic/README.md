@@ -55,7 +55,7 @@ Later additions: the gate captures an optional **phone** (built-in field, call f
 ### Two placeholders to check at send time
 
 - Summer copy references the live cohort without hard dates except where the site itself does. If the sales page dates change, S3/S5 stay true as written.
-- B3/B4/B5 name **Sunday 13th September** (moved from 6th on 15 July 2026 so the Subject cohort starts the day after the Summer Accelerator's last session) and the session times (Maths Sat 1pm to 3pm, Biology Sun 10am to 12pm, Chemistry Sun 1pm to 3pm), matching the subject-accelerators page today. If the cohort or times move, update these three emails with the page AND in the live MailerLite automation, which is switched on.
+- B3/B4/B5 name **Sunday 13th September** (moved from 6th on 15 July 2026 so the Subject cohort starts the day after the Summer Accelerator's last session) and the session times (since 25 December 2026: Biology Sat 10am to 12pm, Chemistry Sat 1pm to 3pm, Maths Sun 1pm to 3pm), matching the subject-accelerators page today. If the cohort or times move, update these three emails with the page AND in the live MailerLite automation, which is switched on.
 - No email links to Stripe. All CTAs go to site pages or the call scheduler, so payment links can never go stale inside a sent email.
 
 ## Deliverability: the actual plan

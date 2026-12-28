@@ -231,6 +231,24 @@ async function sendTemplate(phone, template, params = []) {
   return { sent: template }
 }
 
+/* A free-form text. WhatsApp only allows these inside the 24 hours after the
+   person's own last message (the "service window"); outside it the API
+   refuses, and the caller falls back to a template. */
+async function sendText(phone, body) {
+  if (!enabled()) {
+    console.log(`[wa disabled] would text ${phone}: ${body.slice(0, 60)}`)
+    return { skipped: 'disabled' }
+  }
+  const message = { messaging_product: 'whatsapp', recipient_type: 'individual', to: phone, type: 'text', text: { preview_url: true, body } }
+  const provider = env('WA_PROVIDER', '360dialog')
+  const url = provider === 'meta' ? `https://graph.facebook.com/v21.0/${env('WA_PHONE_ID')}/messages` : 'https://waba-v2.360dialog.io/messages'
+  const headers = provider === 'meta' ? { Authorization: `Bearer ${env('WA_API_KEY')}` } : { 'D360-API-KEY': env('WA_API_KEY') }
+  const r = await fetch(url, { method: 'POST', headers: { ...headers, 'Content-Type': 'application/json' }, body: JSON.stringify(message) })
+  if (!r.ok) throw new Error(`WhatsApp text to ${phone} failed ${r.status}: ${await r.text()}`)
+  console.log(`WhatsApp text sent to ${phone}`)
+  return { sent: 'text' }
+}
+
 /* ---------- ntfy push to Waleed, optionally with action buttons ---------- */
 
 async function push(title, body, actions) {
@@ -273,6 +291,7 @@ module.exports = {
   phoneForBooking,
   schedule,
   sendTemplate,
+  sendText,
   push,
   outcomeUrl,
   tokenOk,

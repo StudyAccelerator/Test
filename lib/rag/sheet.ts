@@ -34,6 +34,9 @@ const NOTES_COL = COL.firstDue + REVIEW_DAYS.length * 2
 export const SHEET_TITLE = 'Your RAG List'
 export const SHEET_SUBTITLE = 'Your whole course on one page: what is weak, what it is worth, and when to review it.'
 
+/* The one setting that makes a Google Sheet read dates the British way. */
+export const LOCALE_FIX = 'File, Settings, Locale: United Kingdom, Save settings'
+
 export const HOW_TO: { title: string; body: string }[] = [
   {
     title: 'This sheet is yours for the year',
@@ -61,11 +64,15 @@ export const HOW_TO: { title: string; body: string }[] = [
       REVIEW_DAYS[1]
     } days after that, then ${REVIEW_DAYS.slice(2, -1).join(', ')} and ${
       REVIEW_DAYS[REVIEW_DAYS.length - 1]
-    }. Log scores like 5>7>8. Aim for 8/10 on Day 0.`,
+    }. Type dates day first, like 17/12/26. Log scores like 5>7>8. Aim for 8/10 on Day 0.`,
   },
   {
     title: 'Do each review when it turns gold',
     body: 'A review date turns gold on the day it is due. Blurt the topic again, type your score out of 10 in the Score column next to it, and the gold clears. If you do a review late, type the date you did it over the due date and the later reviews move with it.',
+  },
+  {
+    title: 'If a red line about dates appears',
+    body: `Your Google account is set to American dates, which read 05/01/27 as 1 May. Fix it once for this sheet: ${LOCALE_FIX}. Then retype any dates you have entered.`,
   },
   {
     title: 'Check the Master tab every week',
@@ -88,6 +95,26 @@ export const TARGET_LINES = [
   'Keep red below 40% of the topics you have been taught, ideally below 30%. Above that the list is overwhelming and nothing gets finished.',
   'Progress is topics moving from Red to Amber to Green, not hours worked.',
 ]
+
+/* Reading a date the student typed (Waleed's bug report, 17 December 2026:
+   typing 17/12/26 gave "incorrect value"). A sheet set to American dates
+   cannot read 17/12/26 as a date, so it keeps it as text and Day 0 plus 1
+   fails. dateOf() uses the cell as it is when the sheet already read a real
+   date, and otherwise reads the text day/month/year itself: / . or - between
+   the parts, a two or four figure year. It swaps each separator for a run of
+   spaces and cuts the three parts out with MID, which works the same in
+   Google Sheets, Excel and Numbers. IFERROR turns anything unreadable into
+   "Check date" instead of an error. */
+function dateOf(cell: string): string {
+  const spaced = `SUBSTITUTE(SUBSTITUTE(SUBSTITUTE(${cell},".","/"),"-","/"),"/",REPT(" ",40))`
+  const part = (n: number) => `VALUE(MID(${spaced},${n * 40 + 1},40))`
+  return `IF(ISNUMBER(${cell}),${cell},DATE(${part(2)}+IF(${part(2)}<100,2000,0),${part(1)},${part(0)}))`
+}
+
+/* An American-locale sheet still misreads a date like 05/01/27 as 1 May, and
+   no formula can tell. This line tests how the sheet reads 13/1/2000 and, if
+   it cannot, tells the student the one setting to change. */
+const LOCALE_WARNING = `IF(ISERROR(DATEVALUE("13/1/2000")),"This sheet reads dates the American way, so some dates will come out wrong. Fix it once: ${LOCALE_FIX}. Then retype your dates.","")`
 
 class Grid {
   cells: Record<number, Record<number, Cell>> = {}
@@ -168,6 +195,7 @@ function subjectTab(subject: SubjectState, taken: Set<string>): SubjectTab {
   g.set(2, 4, { v: 'Exam board', s: label })
   g.set(2, 5, { v: subject.board, s: { size: 11, color: '0000FF', fill: INPUT_FILL } })
   g.set(2, 6, { s: { size: 11, color: '0000FF', fill: INPUT_FILL } })
+  g.set(4, 1, { f: LOCALE_WARNING, s: { size: 10, bold: true, color: 'B42318' } })
   g.set(3, 1, {
     v: 'Topics come from the official spec. Type the Day 0 date when you first blurt a topic and the review dates fill in. Gold = a review is due.',
     s: { size: 9, italic: true, color: '777777' },
@@ -198,7 +226,10 @@ function subjectTab(subject: SubjectState, taken: Set<string>): SubjectTab {
        date + 3, Day 7 is the Day 3 date + 7, and so on down the ladder. */
     REVIEW_DAYS.forEach((day, i) => {
       const previous = `$${colName(i === 0 ? COL.day0 : COL.firstDue + (i - 1) * 2)}${r}`
-      g.set(r, COL.firstDue + i * 2, { f: `IF(${previous}="","",${previous}+${day})`, s: due })
+      g.set(r, COL.firstDue + i * 2, {
+        f: `IF(${previous}="","",IFERROR(${dateOf(previous)}+${day},"Check date"))`,
+        s: due,
+      })
       g.set(r, COL.firstDue + i * 2 + 1, { s: mid })
     })
     g.set(r, NOTES_COL, { s: text })
@@ -244,6 +275,7 @@ function master(tabs: SubjectTab[]): Sheet {
   const g = new Grid()
   const heights: Record<number, number> = { 5: 31.5 }
   g.set(2, 2, { v: 'MASTER LIST', s: { size: 16, bold: true, color: PURPLE } })
+  g.set(4, 2, { f: LOCALE_WARNING, s: { size: 10, bold: true, color: 'B42318' } })
   g.set(3, 2, {
     v: 'A snapshot of every subject. It fills in by itself from your subject tabs.',
     s: { size: 10, italic: true, color: '777777' },

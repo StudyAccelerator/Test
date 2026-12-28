@@ -27,7 +27,7 @@ Twelve weeks of live weekend sessions in their subject, in small groups. They ar
 
 Every session is built on real exam questions and official mark schemes, which is the exact layer the diagnostic found missing.
 
-Maths runs Saturday 1pm to 3pm, Biology Sunday 10am to 12pm, and Chemistry Sunday 1pm to 3pm, so nothing touches the school week. Sessions are recorded too, in case a weekend goes wrong.
+Biology runs Saturday 10am to 12pm, Chemistry Saturday 1pm to 3pm, and Maths Sunday 1pm to 3pm, so nothing touches the school week. Sessions are recorded too, in case a weekend goes wrong.
 
 **The money, in context**
 It's £339 for the twelve weeks. Average 1:1 tutoring is about £50 an hour, so £339 is under seven hours of it. This buys a full term of weekly coaching in the exact skill the diagnostic flagged.

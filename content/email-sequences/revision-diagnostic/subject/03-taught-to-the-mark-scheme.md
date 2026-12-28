@@ -33,7 +33,7 @@ Each session runs the way you'd hope after these emails. A short content review 
 
 Your answers get coached into the wording that earns the marks. It's the examiner drill with the examiner in the room.
 
-The times are built around school. Maths runs Saturdays 1pm to 3pm, Biology Sundays 10am to 12pm, Chemistry Sundays 1pm to 3pm. So nothing clashes with school, and nothing clashes if you take two.
+The times are built around school. Biology runs Saturdays 10am to 12pm, Chemistry Saturdays 1pm to 3pm, Maths Sundays 1pm to 3pm. So nothing clashes with school, and nothing clashes if you take two.
 
 Expect two to three hours of work on your own each week between sessions. And each session is recorded if life gets in the way.
 

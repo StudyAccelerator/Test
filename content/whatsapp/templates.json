@@ -9,7 +9,7 @@
    "components": [
     {
      "type": "BODY",
-     "text": "Hi {{1}}, Dr Waleed here from A-Level Accelerators! I've just been looking through {{2}}'s revision diagnostic results.\n\nI can see they're working at a grade {{3}} in {{4}} right now and aiming for a grade {{5}}. That's a really common gap, and it's very fixable once we know exactly where the marks are being lost.\n\nCan I ask, what made you decide to do the diagnostic today?",
+     "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic for {{2}}!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months.\n\nI've been through {{2}}'s results. They're working at a grade {{3}} in {{4}} and aiming for a grade {{5}}, and I can already see which areas to focus on first.\n\nI'd love to build {{2}} a custom revision plan to get there, and talk you through it on a free 30 minute call. Would that be helpful?",
      "example": {
       "body_text": [
        [
@@ -21,6 +21,15 @@
        ]
       ]
      }
+    },
+    {
+     "type": "BUTTONS",
+     "buttons": [
+      {
+       "type": "QUICK_REPLY",
+       "text": "Yes please"
+      }
+     ]
     }
    ]
   },
@@ -32,7 +41,7 @@
    "components": [
     {
      "type": "BODY",
-     "text": "Hi {{1}}, Dr Waleed here from A-Level Accelerators! I've just been looking through {{2}}'s revision diagnostic results, and there are a couple of things in there I'd love to talk you through.\n\nCan I ask, what made you decide to do the diagnostic today?",
+     "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic for {{2}}!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months.\n\nI've been through {{2}}'s results, and I can already see which areas to focus on first.\n\nI'd love to build {{2}} a custom revision plan, and talk you through it on a free 30 minute call. Would that be helpful?",
      "example": {
       "body_text": [
        [
@@ -41,6 +50,15 @@
        ]
       ]
      }
+    },
+    {
+     "type": "BUTTONS",
+     "buttons": [
+      {
+       "type": "QUICK_REPLY",
+       "text": "Yes please"
+      }
+     ]
     }
    ]
   },
@@ -52,7 +70,7 @@
    "components": [
     {
      "type": "BODY",
-     "text": "Hi {{1}}, Dr Waleed here from A-Level Accelerators! I've just been looking through your revision diagnostic results.\n\nI can see you're working at a grade {{2}} in {{3}} right now and aiming for a grade {{4}}. That's a really common gap, and it's very fixable once we know exactly where your marks are going.\n\nCan I ask, what made you decide to do the diagnostic today?",
+     "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months.\n\nI've been through your results. You're working at a grade {{2}} in {{3}} and aiming for a grade {{4}}, and I can already see which areas to focus on first.\n\nI'd love to build you a custom revision plan to get there, and talk you through it on a free 30 minute call. Would that be helpful?",
      "example": {
       "body_text": [
        [
@@ -63,6 +81,15 @@
        ]
       ]
      }
+    },
+    {
+     "type": "BUTTONS",
+     "buttons": [
+      {
+       "type": "QUICK_REPLY",
+       "text": "Yes please"
+      }
+     ]
     }
    ]
   },
@@ -74,7 +101,7 @@
    "components": [
     {
      "type": "BODY",
-     "text": "Hi {{1}}, Dr Waleed here from A-Level Accelerators! I've just been looking through your revision diagnostic results, and there are a couple of things in there I'd love to talk you through.\n\nCan I ask, what made you decide to do the diagnostic today?",
+     "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months.\n\nI've been through your results, and I can already see which areas to focus on first.\n\nI'd love to build you a custom revision plan, and talk you through it on a free 30 minute call. Would that be helpful?",
      "example": {
       "body_text": [
        [
@@ -82,6 +109,15 @@
        ]
       ]
      }
+    },
+    {
+     "type": "BUTTONS",
+     "buttons": [
+      {
+       "type": "QUICK_REPLY",
+       "text": "Yes please"
+      }
+     ]
     }
    ]
   },

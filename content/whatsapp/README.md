@@ -14,7 +14,9 @@ Automated WhatsApp messages from Waleed's business number, sent by the site's ow
 
 | When | Template | Condition at send time |
 |---|---|---|
-| Diagnostic submitted (parent or student) | `lead_report_*` (grades version, or short version when grades are missing) | not messaged in the last day, not STOP |
+| Diagnostic submitted (parent or student) | `lead_report_*` (grades version, or short version when grades are missing), ending "Would that be helpful?" with a Yes please button | not messaged in the last day, not STOP |
+| They answer yes (button or typed) | free text with the booking link, and a push to Waleed | lead stage, no booking, link not already sent |
+| +20h after the yes | free text reminder with the link (the `lead_nudge_*` template if their 24 hour window has closed) | still not booked, no further messages |
 | +24h, moved into 9am to 8pm | `lead_nudge_*` with booking button | no reply, no booking, not a member |
 | Call booked on Zoom Scheduler | `call_confirmed` (reply YES) | has a phone |
 | Day before | `call_reminder_tomorrow` | same booking still current |

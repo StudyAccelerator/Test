@@ -35,6 +35,22 @@ const DAY = 24 * HOUR
 const GRADE = /^(A\*|[A-EU])$/i
 const cleanGrade = (g) => String(g || '').trim().toUpperCase().replace('STAR', '*')
 
+/* "Yes", "yes please", "yeah that would be great", "sure", "ok", the quick
+   reply button. Deliberately loose at the start and strict about length, so a
+   long message that happens to open with "yes, but..." still reaches Waleed. */
+const YES = /^\s*(yes|yep|yeah|yup|sure|ok(ay)?|please|definitely|absolutely|sounds good|that would be (great|helpful)|confirmed?)\b[^?]{0,40}$/i
+
+function bookingText(p) {
+  const who = p.role === 'parent' && p.child ? `${p.child}'s` : 'your'
+  return [
+    `Brilliant! Here's the link to book ${who} free strategy call. Just pick whichever day and time suits you best:`,
+    W.BOOKING_URL,
+    p.role === 'parent'
+      ? 'I release my slots a few days ahead around my hospital rota, so if nothing fits, check back in a day or two.'
+      : 'If a parent can join for the last 10 minutes, even better. I release my slots a few days ahead around my hospital rota, so if nothing fits, check back in a day or two.',
+  ].join('\n\n')
+}
+
 /* True when they (or Waleed, by hand) have messaged since `sinceIso`. */
 function conversationLiveSince(person, sinceIso) {
   const since = Date.parse(sinceIso || 0)
@@ -186,6 +202,19 @@ async function runJob(job) {
         ? W.sendTemplate(phone, 'lead_nudge_parent', [p.name, p.child || 'your child'])
         : W.sendTemplate(phone, 'lead_nudge_student', [p.name])
 
+    case 'link_followup': {
+      /* They said yes and got the link, but have not booked. One reminder:
+         free text if their 24 hour window is still open, else the template. */
+      if (p.call_status || (p.replied_at && Date.parse(p.replied_at) > Date.parse(job.since) + 60000) || p.manual_at) return { skipped: 'booked or talking' }
+      if (p.email && (await W.isMember(p.email))) return { skipped: 'already a member' }
+      if (Date.now() - Date.parse(job.since) < 23.5 * HOUR) {
+        return W.sendText(phone, `Hi ${p.name}, did you manage to find a time for the call? Here's the link again in case it got buried:\n\n${W.BOOKING_URL}`)
+      }
+      return p.role === 'parent'
+        ? W.sendTemplate(phone, 'lead_nudge_parent', [p.name, p.child || 'your child'])
+        : W.sendTemplate(phone, 'lead_nudge_student', [p.name])
+    }
+
     case 'call_reminder_day':
       if (!bookingCurrent()) return { skipped: 'booking changed' }
       return W.sendTemplate(phone, 'call_reminder_tomorrow', [p.name, W.ukWhen(p.call_at).split(' at ')[1] || '', p.join_url || 'in your confirmation email from Zoom'])
@@ -252,11 +281,22 @@ async function recordInbound(phoneRaw, fromThem, text) {
     return
   }
   await W.savePerson(phone, fromThem ? { replied_at: now } : { manual_at: now })
-  /* "YES" to the booking confirmation needs no push; any other reply does,
-     so Waleed can answer while they are still on their phone. */
-  if (fromThem && !/^\s*(yes|yep|yeah|confirmed?)\W*$/i.test(text || '')) {
-    await W.push(`WhatsApp reply: ${p.name}`, String(text || '(media message)').slice(0, 300))
+  if (!fromThem) return
+  const saidYes = YES.test(text || '')
+
+  /* The setter step (28 December 2026): a lead who answers yes to the opener
+     ("would that be helpful?"), by the button or in their own words, gets the
+     booking link at once, without Waleed. Anything else they write goes to
+     his phone so he can answer it himself. */
+  if (saidYes && p.lead_at && !p.call_status && !p.link_sent_at) {
+    await W.savePerson(phone, { link_sent_at: now })
+    await W.sendText(phone, bookingText(p))
+    await W.schedule({ kind: 'link_followup', phone, since: now }, W.socialTime(Date.now() + 20 * HOUR))
+    await W.push(`${p.name} said yes`, `${p.role === 'parent' && p.child ? `Parent of ${p.child}. ` : ''}The booking link went to them on WhatsApp. No need to call unless they don't book.`)
+    return
   }
+  /* "YES" to a booking confirmation needs no push; any other reply does. */
+  if (!saidYes) await W.push(`WhatsApp reply: ${p.name}`, String(text || '(media message)').slice(0, 300))
 }
 
 module.exports = { startLead, startBooking, cancelBooking, recordOutcome, runJob, recordInbound }

@@ -82,7 +82,7 @@ const PROGRAMMES = [
     featured: true,
     audience: 'For students who know their weak subject',
     name: 'Subject Accelerators',
-    badge: 'Next cohort starts Sunday 17th January',
+    badge: 'Next cohort starts Saturday 6th February',
     hook: 'Struggling with your exam technique?',
     art: <MarkSchemeArt />,
     artBg: 'bg-gradient-to-br from-brand-purple/[0.07] via-brand-cream to-brand-cream-dark',
