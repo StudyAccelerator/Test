@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Submit and check the WhatsApp templates in content/whatsapp/templates.json.
 
-  WA_API_KEY=... python3 scripts/whatsapp/templates.py status            # what Meta has, and each status
-  WA_API_KEY=... python3 scripts/whatsapp/templates.py submit            # submit any template not yet there
-  WA_API_KEY=... python3 scripts/whatsapp/templates.py submit --only call_confirmed
+  python3 scripts/whatsapp/templates.py status            # what Meta has, and each status
+  python3 scripts/whatsapp/templates.py submit            # submit any template not yet there
+  python3 scripts/whatsapp/templates.py submit --only call_booked_parent
+
+The script asks for the 360dialog API key when it starts (hidden as you paste).
+Setting WA_API_KEY in the environment skips the question.
 
 Default provider is 360dialog (key = the 360dialog API key). For Meta direct set
 WA_PROVIDER=meta, WA_API_KEY=<system user token> and WA_WABA_ID=<WhatsApp Business
@@ -22,9 +25,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 SPEC = json.load(open(os.path.join(ROOT, 'content', 'whatsapp', 'templates.json')))['templates']
 
 PROVIDER = os.environ.get('WA_PROVIDER', '360dialog')
-KEY = os.environ.get('WA_API_KEY', '')
+KEY = os.environ.get('WA_API_KEY', '').strip()
 if not KEY:
-    sys.exit('Set WA_API_KEY first.')
+    # No key in the environment: ask for it without showing it on screen or
+    # leaving it in the shell history (28 December 2026).
+    import getpass
+    KEY = getpass.getpass('Paste your 360dialog API key, then press Enter (nothing will show as you paste): ').strip()
+if not KEY:
+    sys.exit('No key given, so nothing was sent.')
 if PROVIDER == 'meta':
     BASE = f"https://graph.facebook.com/v21.0/{os.environ['WA_WABA_ID']}/message_templates"
     HEAD = {'Authorization': f'Bearer {KEY}'}

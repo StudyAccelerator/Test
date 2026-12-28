@@ -11,7 +11,7 @@
  *     Waleed's business number, connected in COEXISTENCE mode through
  *     360dialog, so he keeps chatting in the WhatsApp Business app on his
  *     phone while these functions send the automated, pre-approved templates.
- *   - Delays (24 hours later, 1 hour before the call) are Upstash QStash
+ *   - Delays (4 hours later, day 10, 15 minutes before the call) are Upstash QStash
  *     messages that call api/wa-task.js back at the right moment.
  *   - State per person lives in Upstash Redis, keyed by phone number, so an
  *     inbound reply (which only carries the phone) can stop the automated
@@ -25,7 +25,7 @@
  *   WA_PHONE_ID           Meta phone number id (only for WA_PROVIDER=meta)
  *   WA_SECRET             long random string guarding our own callback URLs
  *   QSTASH_TOKEN          Upstash QStash token
- *   QSTASH_URL            optional, defaults to https://qstash.upstash.io
+ *   QSTASH_URL            optional; without it the default address is tried, then the EU one
  *   UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN   Upstash Redis
  *   ZOOM_WEBHOOK_SECRET   the Zoom Marketplace app's secret token
  */
@@ -130,9 +130,16 @@ async function mlSubscriber(email) {
   return r && r.data ? r.data : null
 }
 
+/* A failed lookup counts as "not a member": better that a member gets one
+   stray nudge than that a MailerLite hiccup silently ends someone's sequence. */
 async function isMember(email) {
-  const s = await mlSubscriber(email)
-  return !!(s && (s.groups || []).some((g) => String(g.id) === MEMBERS_GROUP))
+  try {
+    const s = await mlSubscriber(email)
+    return !!(s && (s.groups || []).some((g) => String(g.id) === MEMBERS_GROUP))
+  } catch (e) {
+    console.error('MailerLite member check failed', e)
+    return false
+  }
 }
 
 /* Upsert the booker into MailerLite's "Call booked" group, so the HQ Lead
@@ -186,17 +193,44 @@ function taskUrl() {
   return `${SITE}/api/wa-task/?token=${encodeURIComponent(env('WA_SECRET'))}`
 }
 
-/* job = { kind, phone, ...extra }. at = Date or ISO. Past times run now. */
+/* job = { kind, phone, ...extra }. at = Date or ISO. Past times run now.
+
+   Two safeguards added 28 December 2026:
+   - QStash only holds a message for a limited time on the free plan, so a
+     job due more than 6 days ahead (the day 10 follow-up, a call booked well
+     in advance) is parked as a "defer" job that re-schedules itself when it
+     fires (runJob in api/_wa-flows.js), hopping towards the real time.
+   - Waleed's QStash account sits in the EU region, whose address differs from
+     the default. With no QSTASH_URL set, a refused publish is retried once
+     against the EU address before giving up. */
+const QSTASH_DEFAULT = 'https://qstash.upstash.io'
+const QSTASH_EU = 'https://qstash-eu-central-1.upstash.io'
+const MAX_HOLD_SECONDS = 6 * 24 * 3600
+
 async function schedule(job, at) {
   const token = env('QSTASH_TOKEN')
   if (!token) throw new Error('QStash is not configured')
-  const notBefore = Math.max(Math.floor(new Date(at).getTime() / 1000), Math.floor(Date.now() / 1000))
-  const base = env('QSTASH_URL', 'https://qstash.upstash.io')
-  const r = await fetch(`${base}/v2/publish/${taskUrl()}`, {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', 'Upstash-Not-Before': String(notBefore), 'Upstash-Retries': '2' },
-    body: JSON.stringify(job),
-  })
+  const now = Math.floor(Date.now() / 1000)
+  let notBefore = Math.max(Math.floor(new Date(at).getTime() / 1000), now)
+  let payload = job
+  if (notBefore - now > MAX_HOLD_SECONDS) {
+    payload = { kind: 'defer', phone: job.phone, job, at: new Date(at).toISOString() }
+    notBefore = now + MAX_HOLD_SECONDS
+  }
+  const publish = (base) =>
+    fetch(`${base}/v2/publish/${taskUrl()}`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', 'Upstash-Not-Before': String(notBefore), 'Upstash-Retries': '2' },
+      body: JSON.stringify(payload),
+    })
+  const configured = env('QSTASH_URL')
+  let r = await publish(configured || QSTASH_DEFAULT)
+  if (!r.ok && !configured) {
+    const first = `${r.status}: ${await r.text()}`
+    r = await publish(QSTASH_EU)
+    if (!r.ok) throw new Error(`QStash publish failed. Default address ${first}. EU address ${r.status}: ${await r.text()}`)
+    return true
+  }
   if (!r.ok) throw new Error(`QStash publish ${r.status}: ${await r.text()}`)
   return true
 }

@@ -1,5 +1,6 @@
 /*
- * WhatsApp automation: the journeys (17 December 2026).
+ * WhatsApp automation: the journeys (17 December 2026; schedule and wording
+ * rebuilt 28 December 2026 from Waleed's line-by-line review).
  *
  * Every message is a pre-approved WhatsApp template whose wording lives in
  * content/whatsapp/templates.json (the source of truth, submitted to Meta by
@@ -8,29 +9,54 @@
  * sense (they have not replied, booked, cancelled or joined).
  *
  * Journeys:
- *   1. Diagnostic lead   -> instant opener (their grades + "what made you do
- *                           the diagnostic?") -> 24h later, if no reply and no
- *                           booking, one nudge with the booking button.
- *   2. Call booked       -> instant confirmation (reply YES) -> reminder the
- *                           day before -> reminder 1 hour before -> 40 minutes
- *                           after the start, a push to Waleed with three
- *                           buttons: Held / No-show / Joined.
- *   3. After the call    -> Held: thank you + programme link, check-in after 2
- *                           days, next-session invite after 5 days; stops the
- *                           moment they reply or join. No-show: rebook now and
- *                           once more after 2 days. Joined: welcome.
- *                           Parents who were on a call also get ONE honest
- *                           Trustpilot review request the next day, whatever
- *                           they decided (Trustpilot's invite-everyone rule;
- *                           never to students, who are under 18).
+ *   1. Diagnostic lead   -> A1 instant opener (their grades, the free custom
+ *                           strategy plan, a "Yes please" button), then six
+ *                           follow-ups, each only if they have not replied,
+ *                           said yes or booked: A2 at 4 hours, A3 day 1,
+ *                           A4 day 2 (reply 1, 2 or 3), A5 day 3, A6 day 7,
+ *                           A7 day 10. A yes at any point sends the booking
+ *                           link at once and stops the follow-ups.
+ *   2. Call booked       -> C1 instant confirmation (a parent and a student
+ *                           version) -> reminders the day before, 1 hour
+ *                           before and 15 minutes before -> 40 minutes after
+ *                           the start, a push to Waleed with three buttons:
+ *                           Held / No-show / Joined.
+ *   3. After the call    -> No-show: rebook now and once more after 2 days.
+ *                           Held and Joined only record the outcome: Waleed
+ *                           sends the after-call messages, the Trustpilot
+ *                           request and the Top 1% welcome by hand (his
+ *                           ruling, 28 December 2026; see AUTO below).
  * A reply from them, or a message Waleed types himself in the app, stops the
  * automated nudges for that person: the conversation is live, he takes over.
  */
 
 const W = require('./_wa')
 
-const HOUR = 3600 * 1000
+const MIN = 60 * 1000
+const HOUR = 60 * MIN
 const DAY = 24 * HOUR
+
+/* Off on Waleed's instruction (28 December 2026). To bring one back: move its
+   templates from "parked" to "templates" in content/whatsapp/templates.json,
+   submit them, wait for approval, then flip the flag. */
+const AUTO = { postCall: false, review: false, welcome: false }
+
+/* The follow-ups after the opener, in order. `after` is measured from the
+   moment the diagnostic was submitted; each lands in the 9am to 8pm window. */
+const LEAD_STEPS = [
+  { tpl: 'lead_check', after: 4 * HOUR }, // A2
+  { tpl: 'lead_day1', after: DAY }, // A3
+  { tpl: 'lead_question', after: 2 * DAY }, // A4
+  { tpl: 'lead_day3', after: 3 * DAY }, // A5
+  { tpl: 'lead_slots', after: 7 * DAY }, // A6
+  { tpl: 'lead_interested', after: 10 * DAY }, // A7
+]
+const QUESTION_STEP = 2
+const QUESTION_OPTIONS = {
+  1: 'Not knowing how to revise effectively',
+  2: 'Procrastinating or getting distracted',
+  3: 'Losing marks due to exam technique',
+}
 
 const GRADE = /^(A\*|[A-EU])$/i
 const cleanGrade = (g) => String(g || '').trim().toUpperCase().replace('STAR', '*')
@@ -40,15 +66,29 @@ const cleanGrade = (g) => String(g || '').trim().toUpperCase().replace('STAR', '
    long message that happens to open with "yes, but..." still reaches Waleed. */
 const YES = /^\s*(yes|yep|yeah|yup|sure|ok(ay)?|please|definitely|absolutely|sounds good|that would be (great|helpful)|confirmed?)\b[^?]{0,40}$/i
 
+const SLOTS_LINE =
+  "I release my slots a few days ahead around my hospital rota, so if nothing fits, message me with the date or time that works best, and I'll see if I can fit you in :)"
+
+/* B1: the booking link, sent as free text the moment they say yes. */
 function bookingText(p) {
-  const who = p.role === 'parent' && p.child ? `${p.child}'s` : 'your'
+  const parent = p.role === 'parent'
+  const who = parent && p.child ? `${p.child}'s` : 'your'
   return [
-    `Brilliant! Here's the link to book ${who} free strategy call. Just pick whichever day and time suits you best:`,
+    parent
+      ? `Amazing! Here's the link to book ${who} free strategy call. Just pick whichever day and time suits you best:`
+      : "Amazing! Here's the link to book your free strategy call. Just pick whichever day and time suits you best, and make sure a parent or guardian is free then too, as it's a requirement for one to join the call:",
     W.BOOKING_URL,
-    p.role === 'parent'
-      ? 'I release my slots a few days ahead around my hospital rota, so if nothing fits, check back in a day or two.'
-      : 'If a parent can join for the last 10 minutes, even better. I release my slots a few days ahead around my hospital rota, so if nothing fits, check back in a day or two.',
+    SLOTS_LINE,
   ].join('\n\n')
+}
+
+/* Template name and body values for a lead follow-up. */
+function leadTemplate(p, tpl) {
+  return p.role === 'parent' ? [`${tpl}_parent`, [p.name, p.child || 'your child']] : [`${tpl}_student`, [p.name]]
+}
+
+function scheduleLeadStep(phone, since, n) {
+  return W.schedule({ kind: 'lead_followup', phone, since, step: n }, W.socialTime(Date.parse(since) + LEAD_STEPS[n].after))
 }
 
 /* True when they (or Waleed, by hand) have messaged since `sinceIso`. */
@@ -74,6 +114,9 @@ async function startLead(fields, email) {
   const current = cleanGrade(fields.diag_current_grade)
   const target = cleanGrade(fields.diag_target_grade)
   const haveGrades = subject && GRADE.test(current) && GRADE.test(target) && current !== target
+  /* The Optimiser profile means all five scores came back strong, so the
+     "quite a few areas holding them back" sentence would not be true. */
+  const strong = /optimiser/i.test(String(fields.diag_archetype || ''))
 
   const person = await W.savePerson(phone, {
     email: (email || '').toLowerCase(),
@@ -81,19 +124,17 @@ async function startLead(fields, email) {
     role,
     child: child || '',
     lead_at: new Date().toISOString(),
+    lead_sent: -1,
+    lead_queued: -1,
+    link_sent_at: '',
   })
 
-  let sent
-  if (role === 'parent') {
-    sent = haveGrades
-      ? await W.sendTemplate(phone, 'lead_report_parent', [name, child || 'your child', current, subject, target])
-      : await W.sendTemplate(phone, 'lead_report_parent_short', [name, child || 'your child'])
-  } else {
-    sent = haveGrades
-      ? await W.sendTemplate(phone, 'lead_report_student', [name, current, subject, target])
-      : await W.sendTemplate(phone, 'lead_report_student_short', [name])
-  }
-  await W.schedule({ kind: 'lead_nudge', phone, since: person.lead_at }, W.socialTime(Date.now() + DAY))
+  const variant = haveGrades ? (strong ? '_strong' : '') : strong ? '_plain' : '_nogrades'
+  const who = role === 'parent' ? [name, child || 'your child'] : [name]
+  const sent = await W.sendTemplate(phone, `lead_open_${role}${variant}`, haveGrades ? [...who, current, subject, target] : who)
+
+  await scheduleLeadStep(phone, person.lead_at, 0)
+  await W.savePerson(phone, { lead_queued: 0 })
   return sent
 }
 
@@ -127,16 +168,20 @@ async function startBooking(b) {
 
   const when = W.ukWhen(b.start)
   const link = b.joinUrl || 'in your confirmation email from Zoom'
-  await W.sendTemplate(phone, 'call_confirmed', [person.name, when, link])
+  /* Only the student version asks for a parent or guardian on the call. The
+     "who's booking" question on the Zoom form is optional (Waleed's call), so
+     an unknown booker gets the student version, to be safe. */
+  await W.sendTemplate(phone, role === 'parent' ? 'call_booked_parent' : 'call_booked_student', [person.name, when, link])
 
   const start = Date.parse(b.start)
   if (start - DAY > Date.now() + HOUR) await W.schedule({ kind: 'call_reminder_day', phone, event: b.eventId }, start - DAY)
-  if (start - HOUR > Date.now() + 10 * 60 * 1000) await W.schedule({ kind: 'call_reminder_hour', phone, event: b.eventId }, start - HOUR)
-  await W.schedule({ kind: 'outcome_prompt', phone, event: b.eventId }, start + 40 * 60 * 1000)
+  if (start - HOUR > Date.now() + 10 * MIN) await W.schedule({ kind: 'call_reminder_hour', phone, event: b.eventId }, start - HOUR)
+  if (start - 15 * MIN > Date.now() + 5 * MIN) await W.schedule({ kind: 'call_reminder_15', phone, event: b.eventId }, start - 15 * MIN)
+  await W.schedule({ kind: 'outcome_prompt', phone, event: b.eventId }, start + 40 * MIN)
 
   await W.push(
     `Call booked: ${person.name}${role !== 'unknown' ? ` (${role})` : ''}`,
-    `${when}\nWhatsApp confirmation sent to +${phone}. Reminders are set for the day before and 1 hour before.`
+    `${when}\nWhatsApp confirmation sent to +${phone}. Reminders are set for the day before, 1 hour before and 15 minutes before.`
   )
   return { booked: b.eventId }
 }
@@ -170,14 +215,14 @@ async function recordOutcome(phone, eventId, outcome) {
   if (outcome === 'held' || outcome === 'joined') {
     await W.savePerson(phone, { call_status: outcome === 'joined' ? 'joined' : 'held', outcome_at: now, outcome_for: person.event })
     if (outcome === 'joined') {
-      await W.sendTemplate(phone, 'member_welcome', [person.name])
-    } else {
+      if (AUTO.welcome) await W.sendTemplate(phone, 'member_welcome', [person.name])
+    } else if (AUTO.postCall) {
       /* An hour's gap so Waleed's own plan recap, if he sends one, lands first. */
       await W.schedule({ kind: 'post_call_thanks', phone, since: now }, W.socialTime(Date.now() + HOUR))
       await W.schedule({ kind: 'post_call_checkin', phone, since: now }, W.socialTime(Date.now() + 2 * DAY))
       await W.schedule({ kind: 'post_call_session', phone, since: now }, W.socialTime(Date.now() + 5 * DAY))
     }
-    if (person.role === 'parent') await W.schedule({ kind: 'review_request', phone }, W.socialTime(Date.now() + DAY))
+    if (AUTO.review && person.role === 'parent') await W.schedule({ kind: 'review_request', phone }, W.socialTime(Date.now() + DAY))
     return { recorded: outcome }
   }
   return { skipped: `unknown outcome ${outcome}` }
@@ -186,48 +231,71 @@ async function recordOutcome(phone, eventId, outcome) {
 /* ---------------- scheduled jobs (called by api/wa-task.js) ---------------- */
 
 async function runJob(job) {
+  /* A job due further ahead than QStash will hold was parked as a "defer":
+     pass it on towards its real time (see schedule() in api/_wa.js). */
+  if (job.kind === 'defer') return (await W.schedule(job.job, job.at)) && { deferred: job.job && job.job.kind }
+
   const phone = job.phone
   const p = await W.getPerson(phone)
   if (!p) return { skipped: 'unknown person' }
   if (p.opted_out) return { skipped: 'replied STOP' }
   const bookingCurrent = () => p.event === job.event && p.call_status === 'booked'
+  const callTime = () => W.ukWhen(p.call_at).split(' at ')[1] || ''
+  const joinLink = () => p.join_url || 'in your confirmation email from Zoom'
   const salesStillRelevant = async () =>
     p.call_status !== 'joined' && !conversationLiveSince(p, job.since) && !(p.email && (await W.isMember(p.email)))
 
   switch (job.kind) {
-    case 'lead_nudge':
-      if (p.call_status || conversationLiveSince(p, job.since)) return { skipped: 'replied or booked' }
+    case 'lead_followup': {
+      const n = Number(job.step)
+      const step = LEAD_STEPS[n]
+      if (!step) return { skipped: 'unknown step' }
+      if (p.lead_at !== job.since) return { skipped: 'a newer diagnostic restarted the sequence' }
+      if (p.call_status || p.link_sent_at || conversationLiveSince(p, job.since)) return { skipped: 'replied, said yes or booked' }
       if (p.email && (await W.isMember(p.email))) return { skipped: 'already a member' }
-      return p.role === 'parent'
-        ? W.sendTemplate(phone, 'lead_nudge_parent', [p.name, p.child || 'your child'])
-        : W.sendTemplate(phone, 'lead_nudge_student', [p.name])
+      /* Queue the next step before sending this one, and remember both, so a
+         retry after a failed send neither sends twice nor loses the chain. */
+      if (n + 1 < LEAD_STEPS.length && !(Number(p.lead_queued) >= n + 1)) {
+        await scheduleLeadStep(phone, job.since, n + 1)
+        await W.savePerson(phone, { lead_queued: n + 1 })
+      }
+      if (Number(p.lead_sent) >= n) return { skipped: 'already sent' }
+      const sent = await W.sendTemplate(phone, ...leadTemplate(p, step.tpl))
+      await W.savePerson(phone, { lead_sent: n })
+      return sent
+    }
 
     case 'link_followup': {
-      /* They said yes and got the link, but have not booked. One reminder:
-         free text if their 24 hour window is still open, else the template. */
+      /* B2. They said yes and got the link, but have not booked. One reminder:
+         free text if their 24 hour window is still open, else the first
+         booking-button follow-up they have not already had. */
       if (p.call_status || (p.replied_at && Date.parse(p.replied_at) > Date.parse(job.since) + 60000) || p.manual_at) return { skipped: 'booked or talking' }
       if (p.email && (await W.isMember(p.email))) return { skipped: 'already a member' }
       if (Date.now() - Date.parse(job.since) < 23.5 * HOUR) {
         return W.sendText(phone, `Hi ${p.name}, did you manage to find a time for the call? Here's the link again in case it got buried:\n\n${W.BOOKING_URL}`)
       }
-      return p.role === 'parent'
-        ? W.sendTemplate(phone, 'lead_nudge_parent', [p.name, p.child || 'your child'])
-        : W.sendTemplate(phone, 'lead_nudge_student', [p.name])
+      const unused = [3, 4, 5].find((i) => i > Number(p.lead_sent ?? -1))
+      if (unused === undefined) return { skipped: 'every booking follow-up already sent' }
+      return W.sendTemplate(phone, ...leadTemplate(p, LEAD_STEPS[unused].tpl))
     }
 
     case 'call_reminder_day':
       if (!bookingCurrent()) return { skipped: 'booking changed' }
-      return W.sendTemplate(phone, 'call_reminder_tomorrow', [p.name, W.ukWhen(p.call_at).split(' at ')[1] || '', p.join_url || 'in your confirmation email from Zoom'])
+      return W.sendTemplate(phone, 'call_remind_day', [p.name, callTime(), joinLink()])
 
     case 'call_reminder_hour':
       if (!bookingCurrent()) return { skipped: 'booking changed' }
-      return W.sendTemplate(phone, 'call_reminder_hour', [p.name, W.ukWhen(p.call_at).split(' at ')[1] || '', p.join_url || 'in your confirmation email from Zoom'])
+      return W.sendTemplate(phone, 'call_remind_hour', [p.name, callTime(), joinLink()])
+
+    case 'call_reminder_15':
+      if (!bookingCurrent()) return { skipped: 'booking changed' }
+      return W.sendTemplate(phone, 'call_remind_15', [p.name, joinLink()])
 
     case 'outcome_prompt':
       if (!bookingCurrent()) return { skipped: 'booking changed' }
       await W.push(
         `How did the call with ${p.name} go?`,
-        `${W.ukWhen(p.call_at)}${p.role !== 'unknown' ? `, ${p.role}` : ''}${p.child ? `, child ${p.child}` : ''}. Tap one: it starts the right WhatsApp follow-ups.`,
+        `${W.ukWhen(p.call_at)}${p.role !== 'unknown' ? `, ${p.role}` : ''}${p.child ? `, child ${p.child}` : ''}. Tap one. No-show sends them the "sorry we missed each other" message; Held and Joined just record it, and you message them yourself.`,
         [
           `http, Held, ${W.outcomeUrl(phone, job.event, 'held')}, method=POST, clear=true`,
           `http, No-show, ${W.outcomeUrl(phone, job.event, 'noshow')}, method=POST, clear=true`,
@@ -241,21 +309,21 @@ async function runJob(job) {
       return W.sendTemplate(phone, 'call_missed_followup', [p.name])
 
     case 'post_call_thanks':
-      if (!(await salesStillRelevant())) return { skipped: 'joined or talking' }
+      if (!AUTO.postCall || !(await salesStillRelevant())) return { skipped: 'switched off, joined or talking' }
       return W.sendTemplate(phone, 'post_call_thanks', [p.name])
 
     case 'post_call_checkin':
-      if (!(await salesStillRelevant())) return { skipped: 'joined or talking' }
+      if (!AUTO.postCall || !(await salesStillRelevant())) return { skipped: 'switched off, joined or talking' }
       return W.sendTemplate(phone, 'post_call_checkin', [p.name])
 
     case 'post_call_session':
-      if (!(await salesStillRelevant())) return { skipped: 'joined or talking' }
+      if (!AUTO.postCall || !(await salesStillRelevant())) return { skipped: 'switched off, joined or talking' }
       return p.role === 'parent'
         ? W.sendTemplate(phone, 'post_call_session_parent', [p.name, p.child || 'your child'])
         : W.sendTemplate(phone, 'post_call_session_student', [p.name])
 
     case 'review_request':
-      if (p.role !== 'parent' || p.review_asked_at) return { skipped: 'not a parent, or already asked' }
+      if (!AUTO.review || p.role !== 'parent' || p.review_asked_at) return { skipped: 'switched off, not a parent, or already asked' }
       await W.savePerson(phone, { review_asked_at: new Date().toISOString() })
       return W.sendTemplate(phone, 'review_request_parent', [p.name])
 
@@ -283,20 +351,29 @@ async function recordInbound(phoneRaw, fromThem, text) {
   await W.savePerson(phone, fromThem ? { replied_at: now } : { manual_at: now })
   if (!fromThem) return
   const saidYes = YES.test(text || '')
+  const family = p.role === 'parent' && p.child ? `Parent of ${p.child}. ` : ''
 
   /* The setter step (28 December 2026): a lead who answers yes to the opener
-     ("would that be helpful?"), by the button or in their own words, gets the
+     or to any follow-up, by the button or in their own words, gets the
      booking link at once, without Waleed. Anything else they write goes to
      his phone so he can answer it himself. */
   if (saidYes && p.lead_at && !p.call_status && !p.link_sent_at) {
     await W.savePerson(phone, { link_sent_at: now })
     await W.sendText(phone, bookingText(p))
     await W.schedule({ kind: 'link_followup', phone, since: now }, W.socialTime(Date.now() + 20 * HOUR))
-    await W.push(`${p.name} said yes`, `${p.role === 'parent' && p.child ? `Parent of ${p.child}. ` : ''}The booking link went to them on WhatsApp. No need to call unless they don't book.`)
+    await W.push(`${p.name} said yes`, `${family}The booking link went to them on WhatsApp. No need to call unless they don't book.`)
     return
   }
+
+  /* A4 asked them to reply 1, 2 or 3 and promised Waleed's own answer. */
+  const pick = /^\s*([123])\s*[.)]?\s*$/.exec(text || '')
+  if (pick && Number(p.lead_sent) >= QUESTION_STEP && !p.call_status) {
+    await W.push(`${p.name} answered ${pick[1]}`, `${family}"${QUESTION_OPTIONS[pick[1]]}". They are waiting for you to tell them where you'd start.`)
+    return
+  }
+
   /* "YES" to a booking confirmation needs no push; any other reply does. */
   if (!saidYes) await W.push(`WhatsApp reply: ${p.name}`, String(text || '(media message)').slice(0, 300))
 }
 
-module.exports = { startLead, startBooking, cancelBooking, recordOutcome, runJob, recordInbound }
+module.exports = { startLead, startBooking, cancelBooking, recordOutcome, runJob, recordInbound, LEAD_STEPS, AUTO }

@@ -1,460 +1,897 @@
 {
- "note": "Source of truth for every WhatsApp template. Edit here, then submit with scripts/whatsapp/templates.py. An APPROVED template cannot be edited in place by most providers: change the name (add _v2) and update api/_wa-flows.js.",
- "templates": [
-  {
-   "name": "lead_report_parent",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "Instantly, when a parent finishes the diagnostic and their grades are known",
-   "components": [
+  "note": "Source of truth for every WhatsApp template. Wording approved by Waleed on 28 December 2026 (review PDF: content/whatsapp/2026-12-28-message-review-v2.pdf). Edit here, then submit with scripts/whatsapp/templates.py. An APPROVED template cannot be edited in place by most providers: change the name (add _v2) and update api/_wa-flows.js. Only 'templates' is submitted to Meta.",
+  "templates": [
     {
-     "type": "BODY",
-     "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic for {{2}}!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months.\n\nI've been through {{2}}'s results. They're working at a grade {{3}} in {{4}} and aiming for a grade {{5}}, and I can already see which areas to focus on first.\n\nI'd love to build {{2}} a custom revision plan to get there, and talk you through it on a free 30 minute call. Would that be helpful?",
-     "example": {
-      "body_text": [
-       [
-        "Sarah",
-        "Amir",
-        "C",
-        "Chemistry",
-        "A*"
-       ]
+      "name": "lead_open_parent",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A1. Instantly, parent, grades known",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic for {{2}}!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months, and 96% get their first-choice university offer.\n\nBased on {{2}}'s report, they're working at a grade {{3}} in {{4}} and aiming for a grade {{5}}, and there seem to be quite a few areas that are holding them back.\n\nI'd love to build {{2}} a completely free, custom strategy plan to help them achieve top grades. Let me know if you'd be free for a 30 minute Zoom call to go through it. Would that be helpful?",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Amir",
+                "C",
+                "Chemistry",
+                "A*"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "QUICK_REPLY",
+              "text": "Yes please"
+            }
+          ]
+        }
       ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "QUICK_REPLY",
-       "text": "Yes please"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "lead_report_parent_short",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "Instantly, parent, when the grades are missing",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic for {{2}}!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months.\n\nI've been through {{2}}'s results, and I can already see which areas to focus on first.\n\nI'd love to build {{2}} a custom revision plan, and talk you through it on a free 30 minute call. Would that be helpful?",
-     "example": {
-      "body_text": [
-       [
-        "Sarah",
-        "Amir"
-       ]
+      "name": "lead_open_parent_nogrades",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A1. Instantly, parent, grades missing",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic for {{2}}!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months, and 96% get their first-choice university offer.\n\nBased on {{2}}'s report, there seem to be quite a few areas that are holding them back.\n\nI'd love to build {{2}} a completely free, custom strategy plan to help them achieve top grades. Let me know if you'd be free for a 30 minute Zoom call to go through it. Would that be helpful?",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Amir"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "QUICK_REPLY",
+              "text": "Yes please"
+            }
+          ]
+        }
       ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "QUICK_REPLY",
-       "text": "Yes please"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "lead_report_student",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "Instantly, when a student finishes the diagnostic and their grades are known",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months.\n\nI've been through your results. You're working at a grade {{2}} in {{3}} and aiming for a grade {{4}}, and I can already see which areas to focus on first.\n\nI'd love to build you a custom revision plan to get there, and talk you through it on a free 30 minute call. Would that be helpful?",
-     "example": {
-      "body_text": [
-       [
-        "Tom",
-        "B",
-        "Biology",
-        "A*"
-       ]
+      "name": "lead_open_parent_strong",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A1. Instantly, parent, grades known, profile is The Optimiser (all five scores strong)",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic for {{2}}!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months, and 96% get their first-choice university offer.\n\nBased on {{2}}'s report, they're working at a grade {{3}} in {{4}} and aiming for a grade {{5}}.\n\nI'd love to build {{2}} a completely free, custom strategy plan to help them achieve top grades. Let me know if you'd be free for a 30 minute Zoom call to go through it. Would that be helpful?",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Amir",
+                "C",
+                "Chemistry",
+                "A*"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "QUICK_REPLY",
+              "text": "Yes please"
+            }
+          ]
+        }
       ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "QUICK_REPLY",
-       "text": "Yes please"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "lead_report_student_short",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "Instantly, student, when the grades are missing",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months.\n\nI've been through your results, and I can already see which areas to focus on first.\n\nI'd love to build you a custom revision plan, and talk you through it on a free 30 minute call. Would that be helpful?",
-     "example": {
-      "body_text": [
-       [
-        "Tom"
-       ]
+      "name": "lead_open_parent_plain",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A1. Instantly, parent, grades missing, profile is The Optimiser",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic for {{2}}!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months, and 96% get their first-choice university offer.\n\nI'd love to build {{2}} a completely free, custom strategy plan to help them achieve top grades. Let me know if you'd be free for a 30 minute Zoom call to go through it. Would that be helpful?",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Amir"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "QUICK_REPLY",
+              "text": "Yes please"
+            }
+          ]
+        }
       ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "QUICK_REPLY",
-       "text": "Yes please"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "lead_nudge_parent",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "24 hours later (9am to 8pm), only if they have not replied or booked",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, just following up on {{2}}'s diagnostic results. As a thank you for taking the time to complete it, I'd love to offer you a free 30 minute strategy call with me.\n\nWe'll go through the results together, find the two or three changes that will move the grade first, and you'll leave with a clear plan for the months ahead.\n\nYou can pick whichever time suits you below. I release my slots a few days ahead around my hospital rota, so if nothing fits, check back in a day or two.",
-     "example": {
-      "body_text": [
-       [
-        "Sarah",
-        "Amir"
-       ]
+      "name": "lead_open_student",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A1. Instantly, student, grades known",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months, and 96% get their first-choice university offer.\n\nBased on your report, you're working at a grade {{2}} in {{3}} and aiming for a grade {{4}}, and I can see quite a few areas that are holding you back.\n\nI'd love to build you a completely free, custom strategy plan to help you achieve top grades. Let me know if you'd be free for a 30 minute Zoom call to go through it. Would that be helpful?",
+          "example": {
+            "body_text": [
+              [
+                "Tom",
+                "B",
+                "Biology",
+                "A*"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "QUICK_REPLY",
+              "text": "Yes please"
+            }
+          ]
+        }
       ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "URL",
-       "text": "Book the free call",
-       "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "lead_nudge_student",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "24 hours later (9am to 8pm), only if they have not replied or booked",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, just following up on your diagnostic results. As a thank you for taking the time to complete it, I'd love to offer you a free 30 minute strategy call with me.\n\nWe'll go through your results together, find the two or three changes that will move your grades first, and you'll leave with a clear plan for the months ahead. If a parent can join for the last 10 minutes, even better.\n\nYou can pick whichever time suits you below.",
-     "example": {
-      "body_text": [
-       [
-        "Tom"
-       ]
+      "name": "lead_open_student_nogrades",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A1. Instantly, student, grades missing",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months, and 96% get their first-choice university offer.\n\nBased on your report, I can see quite a few areas that are holding you back.\n\nI'd love to build you a completely free, custom strategy plan to help you achieve top grades. Let me know if you'd be free for a 30 minute Zoom call to go through it. Would that be helpful?",
+          "example": {
+            "body_text": [
+              [
+                "Tom"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "QUICK_REPLY",
+              "text": "Yes please"
+            }
+          ]
+        }
       ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "URL",
-       "text": "Book the free call",
-       "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "call_confirmed",
-   "category": "UTILITY",
-   "language": "en_GB",
-   "when": "Instantly, when anyone books a strategy call",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, you're booked in! Your free strategy call with Dr Waleed is on {{2}} (UK time).\n\nYour Zoom link: {{3}}\n\nTo get the most out of the 30 minutes, have the latest test results and target grades to hand. If a parent can join for the last 10 minutes, even better.\n\nPlease reply YES to confirm you can make it.",
-     "example": {
-      "body_text": [
-       [
-        "Sarah",
-        "Monday 21 December at 7pm",
-        "https://us06web.zoom.us/j/123456789"
-       ]
+      "name": "lead_open_student_strong",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A1. Instantly, student, grades known, profile is The Optimiser",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months, and 96% get their first-choice university offer.\n\nBased on your report, you're working at a grade {{2}} in {{3}} and aiming for a grade {{4}}.\n\nI'd love to build you a completely free, custom strategy plan to help you achieve top grades. Let me know if you'd be free for a 30 minute Zoom call to go through it. Would that be helpful?",
+          "example": {
+            "body_text": [
+              [
+                "Tom",
+                "B",
+                "Biology",
+                "A*"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "QUICK_REPLY",
+              "text": "Yes please"
+            }
+          ]
+        }
       ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "call_reminder_tomorrow",
-   "category": "UTILITY",
-   "language": "en_GB",
-   "when": "24 hours before the call (skipped if they booked less than a day ahead)",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, just a reminder that your strategy call with Dr Waleed is tomorrow at {{2}} (UK time).\n\nYour Zoom link: {{3}}\n\nIf you need to change the time, just reply here and we'll sort it.",
-     "example": {
-      "body_text": [
-       [
-        "Sarah",
-        "7pm",
-        "https://us06web.zoom.us/j/123456789"
-       ]
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "call_reminder_hour",
-   "category": "UTILITY",
-   "language": "en_GB",
-   "when": "1 hour before the call",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, your strategy call with Dr Waleed starts in 1 hour, at {{2}}.\n\nJoin here: {{3}}\n\nSee you soon!",
-     "example": {
-      "body_text": [
-       [
-        "Sarah",
-        "7pm",
-        "https://us06web.zoom.us/j/123456789"
-       ]
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "call_missed",
-   "category": "UTILITY",
-   "language": "en_GB",
-   "when": "When Waleed taps No-show after the call",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, sorry we missed each other today! These things happen, so no problem at all.\n\nWould you like to pick another time for your free strategy call? You can choose a new slot below.",
-     "example": {
-      "body_text": [
-       [
-        "Sarah"
-       ]
-      ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "URL",
-       "text": "Pick a new time",
-       "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "call_missed_followup",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "2 days after a no-show, only if they have not rebooked or replied",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, I've still got your diagnostic results here, and I'd love to go through them with you.\n\nIf you'd still like your free strategy call, you can grab a new time below, whichever day suits you.",
-     "example": {
-      "body_text": [
-       [
-        "Sarah"
-       ]
+      "name": "lead_open_student_plain",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A1. Instantly, student, grades missing, profile is The Optimiser",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. Thank you for completing the revision diagnostic!\n\nI'm an NHS doctor, and over the past 6 years I've helped more than 1,000 A-level students. On average, they jump two grades within four months, and 96% get their first-choice university offer.\n\nI'd love to build you a completely free, custom strategy plan to help you achieve top grades. Let me know if you'd be free for a 30 minute Zoom call to go through it. Would that be helpful?",
+          "example": {
+            "body_text": [
+              [
+                "Tom"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "QUICK_REPLY",
+              "text": "Yes please"
+            }
+          ]
+        }
       ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "URL",
-       "text": "Book the free call",
-       "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "post_call_thanks",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "After Waleed taps Held (an hour later, 9am to 8pm), unless they have joined or replied",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, thank you so much for the call, it was great to speak with you.\n\nAs promised, here's everything about the programme we talked about, including the money-back guarantee.\n\nIf you have any questions at all, even small ones, just reply here.",
-     "example": {
-      "body_text": [
-       [
-        "Sarah"
-       ]
+      "name": "lead_check_parent",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A2. 4 hours after A1",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, just making sure my message about {{2}}'s results reached you!\n\nAs a thank you for completing the diagnostic and taking an active role in helping {{2}} achieve top grades, I'd love to build them a custom strategy plan and talk you through it on a free 30 minute Zoom call. Would you like me to organise one?",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Amir"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "QUICK_REPLY",
+              "text": "Yes please"
+            }
+          ]
+        }
       ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "URL",
-       "text": "See the programme",
-       "url": "https://alevelaccelerators.com/academy"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "post_call_checkin",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "2 days after the call, unless they have joined or replied",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, how are you getting on with the plan from our call? Have you managed to start on the first priority yet?",
-     "example": {
-      "body_text": [
-       [
-        "Sarah"
-       ]
+      "name": "lead_check_student",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A2. 4 hours after A1",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, just making sure my message about your results reached you!\n\nAs a thank you for completing the diagnostic and taking an active role in helping yourself achieve top grades, I'd love to build you a custom strategy plan and talk you through it on a free 30 minute Zoom call. Would you like me to organise one?",
+          "example": {
+            "body_text": [
+              [
+                "Tom"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "QUICK_REPLY",
+              "text": "Yes please"
+            }
+          ]
+        }
       ]
-     }
-    }
-   ]
-  },
-  {
-   "name": "post_call_session_parent",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "5 days after the call, parent, unless they have joined or replied",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, our live sessions run every week, and I'd love {{2}} to be part of the next one.\n\nEverything you need to join is below. If you have any questions before deciding, just reply here.",
-     "example": {
-      "body_text": [
-       [
-        "Sarah",
-        "Amir"
-       ]
-      ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "URL",
-       "text": "Join the programme",
-       "url": "https://alevelaccelerators.com/academy"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "post_call_session_student",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "5 days after the call, student, unless they have joined or replied",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, our live sessions run every week, and I'd love you to be part of the next one.\n\nEverything you need to join is below. If you have any questions before deciding, just reply here.",
-     "example": {
-      "body_text": [
-       [
-        "Tom"
-       ]
+      "name": "lead_day1_parent",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A3. Day 1",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, just following up on {{2}}'s diagnostic results.\n\nFrom my experience, the students who achieve the best grades are the ones who prioritise their weakest areas first. That's exactly what we do on the strategy call.\n\nWe'll go through {{2}}'s results together, find the two or three changes that will move the grade first, and you'll leave with a clear plan for the months ahead.\n\nYou can pick whichever time suits you below. I release my slots a few days ahead around my hospital rota, so if nothing fits, message me with the date or time that works best, and I'll see if I can fit you in :)",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Amir"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Book the free call",
+              "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
+            }
+          ]
+        }
       ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "URL",
-       "text": "Join the programme",
-       "url": "https://alevelaccelerators.com/academy"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "review_request_parent",
-   "category": "MARKETING",
-   "language": "en_GB",
-   "when": "The day after any call a parent was on, whatever they decided (Trustpilot: invite everyone, over 18s only)",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, thank you again for joining the strategy call.\n\nI'm building up our reviews on Trustpilot, so other parents can hear from families like yours before they decide. Would you be happy to share your honest experience? It only takes a couple of minutes.",
-     "example": {
-      "body_text": [
-       [
-        "Sarah"
-       ]
+      "name": "lead_day1_student",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A3. Day 1",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, just following up on your diagnostic results.\n\nFrom my experience, the students who achieve the best grades are the ones who prioritise their weakest areas first. That's exactly what we do on the strategy call.\n\nWe'll go through your results together, find the two or three changes that will move your grades first, and you'll leave with a clear plan for the months ahead.\n\nYou can pick whichever time suits you below. Just make sure a parent or guardian is free then too, as it's a requirement for one to join the call.",
+          "example": {
+            "body_text": [
+              [
+                "Tom"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Book the free call",
+              "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
+            }
+          ]
+        }
       ]
-     }
     },
     {
-     "type": "BUTTONS",
-     "buttons": [
-      {
-       "type": "URL",
-       "text": "Leave a review",
-       "url": "https://www.trustpilot.com/evaluate/alevelaccelerators.com"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "name": "member_welcome",
-   "category": "UTILITY",
-   "language": "en_GB",
-   "when": "When Waleed taps Joined after the call",
-   "components": [
-    {
-     "type": "BODY",
-     "text": "Hi {{1}}, welcome to the Top 1% family, I'm so glad to have you with us!\n\nYou'll get an email with everything you need, including how to join the Skool community. If anything is unclear, just message me here.",
-     "example": {
-      "body_text": [
-       [
-        "Sarah"
-       ]
+      "name": "lead_question_parent",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A4. Day 2. Their 1, 2 or 3 goes to Waleed, who answers by hand",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, a quick question about {{2}}. Which of these is holding them back the most right now?\n\n1. Not knowing how to revise effectively\n2. Procrastinating or getting distracted\n3. Losing marks due to exam technique\n\nReply with 1, 2 or 3, and I'll tell you where I'd start.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Amir"
+              ]
+            ]
+          }
+        }
       ]
-     }
+    },
+    {
+      "name": "lead_question_student",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A4. Day 2",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, a quick question. Which of these is holding you back the most right now?\n\n1. Not knowing how to revise effectively\n2. Procrastinating or getting distracted\n3. Losing marks due to exam technique\n\nReply with 1, 2 or 3, and I'll tell you where I'd start.",
+          "example": {
+            "body_text": [
+              [
+                "Tom"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "lead_day3_parent",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A5. Day 3",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, I'd still love to build {{2}}'s custom strategy plan with you.\n\nOn the call, I'll highlight exactly what's holding {{2}} back, and you'll leave with a clear plan to fix it. It's completely free. In return, all I ask is that you keep me updated with the progress that {{2}} makes :)\n\nYou can pick whichever time suits you below.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Amir"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Book the free call",
+              "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lead_day3_student",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A5. Day 3",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, I'd still love to build your custom strategy plan with you.\n\nOn the call, I'll highlight exactly what's holding you back, and you'll leave with a clear plan to fix it. It's completely free. In return, all I ask is that you keep me updated with the progress that you make :)\n\nYou can pick whichever time suits you below.",
+          "example": {
+            "body_text": [
+              [
+                "Tom"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Book the free call",
+              "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lead_slots_parent",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A6. Day 7",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, I release my call slots a few days ahead around my hospital rota, so there should be some new times since I last messaged.\n\nIf you'd still like {{2}}'s free strategy call and custom strategy plan, you can pick whichever time suits you below.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Amir"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Book the free call",
+              "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lead_slots_student",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A6. Day 7",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, I release my call slots a few days ahead around my hospital rota, so there should be some new times since I last messaged.\n\nIf you'd still like your free strategy call and custom strategy plan, you can pick whichever time suits you below.",
+          "example": {
+            "body_text": [
+              [
+                "Tom"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Book the free call",
+              "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lead_interested_parent",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A7. Day 10, the final automated follow-up (never says so)",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, I appreciate you must be really busy, and I don't want to keep disturbing you. I just wanted to confirm if you're still interested in the free strategy call for {{2}}?\n\nIf you are, just reply to this message or pick a time below. I look forward to speaking soon :)",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Amir"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Book the free call",
+              "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lead_interested_student",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "A7. Day 10",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, I appreciate you must be really busy, and I don't want to keep disturbing you. I just wanted to confirm if you're still interested in your free strategy call?\n\nIf you are, just reply to this message or pick a time below. I look forward to speaking soon :)",
+          "example": {
+            "body_text": [
+              [
+                "Tom"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Book the free call",
+              "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "call_booked_parent",
+      "category": "UTILITY",
+      "language": "en_GB",
+      "when": "C1. Instantly, when a parent books",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, you're booked in! Your free strategy call is on {{2}} (UK time).\n\nYour Zoom link: {{3}}\n\nTo get the most out of the strategy call, have the latest test results and target grades to hand.\n\nPlease reply YES to confirm you can make it.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Monday 4 January at 7pm",
+                "https://us06web.zoom.us/j/123456789"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "call_booked_student",
+      "category": "UTILITY",
+      "language": "en_GB",
+      "when": "C1. Instantly, when a student books (also used when we cannot tell who booked)",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, you're booked in! Your free strategy call is on {{2}} (UK time).\n\nYour Zoom link: {{3}}\n\nTo get the most out of the strategy call, have your latest test results and target grades to hand. Please also make sure a parent or guardian is free then, as it's a requirement for one to join the call.\n\nPlease reply YES to confirm you can make it.",
+          "example": {
+            "body_text": [
+              [
+                "Tom",
+                "Monday 4 January at 7pm",
+                "https://us06web.zoom.us/j/123456789"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "call_remind_day",
+      "category": "UTILITY",
+      "language": "en_GB",
+      "when": "C2. 24 hours before the call",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, just a reminder that your strategy call is tomorrow at {{2}} (UK time).\n\nYour Zoom link: {{3}}\n\nIf you need to change the time or rearrange, just let me know.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "7pm",
+                "https://us06web.zoom.us/j/123456789"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "call_remind_hour",
+      "category": "UTILITY",
+      "language": "en_GB",
+      "when": "C3. 1 hour before the call",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, your strategy call starts in 1 hour, at {{2}}.\n\nJoin here: {{3}}\n\nSee you soon!",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "7pm",
+                "https://us06web.zoom.us/j/123456789"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "call_remind_15",
+      "category": "UTILITY",
+      "language": "en_GB",
+      "when": "C4. 15 minutes before the call",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, your strategy call starts in 15 minutes.\n\nJoin here: {{2}}\n\nSee you in a moment!",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "https://us06web.zoom.us/j/123456789"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "call_missed",
+      "category": "UTILITY",
+      "language": "en_GB",
+      "when": "When Waleed taps No-show after the call",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, sorry we missed each other today! These things happen, so no problem at all.\n\nWould you like to pick another time for your free strategy call? You can choose a new slot below.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Pick a new time",
+              "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "call_missed_followup",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "2 days after a no-show, only if they have not rebooked or replied",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, I've still got your diagnostic results here, and I'd love to go through them with you.\n\nIf you'd still like your free strategy call, you can grab a new time below, whichever day suits you.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Book the free call",
+              "url": "https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call"
+            }
+          ]
+        }
+      ]
     }
-   ]
-  }
- ]
+  ],
+  "parked_note": "Switched off on Waleed's instruction, 28 December 2026: he sends the after-call messages, the Trustpilot request and the Top 1% welcome by hand. Kept here, unsubmitted, in case he wants them back; api/_wa-flows.js has matching AUTO flags.",
+  "parked": [
+    {
+      "name": "post_call_thanks",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "After Waleed taps Held (an hour later, 9am to 8pm), unless they have joined or replied",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, thank you so much for the call, it was great to speak with you.\n\nAs promised, here's everything about the programme we talked about, including the money-back guarantee.\n\nIf you have any questions at all, even small ones, just reply here.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "See the programme",
+              "url": "https://alevelaccelerators.com/academy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "post_call_checkin",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "2 days after the call, unless they have joined or replied",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, how are you getting on with the plan from our call? Have you managed to start on the first priority yet?",
+          "example": {
+            "body_text": [
+              [
+                "Sarah"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "post_call_session_parent",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "5 days after the call, parent, unless they have joined or replied",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, our live sessions run every week, and I'd love {{2}} to be part of the next one.\n\nEverything you need to join is below. If you have any questions before deciding, just reply here.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Amir"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Join the programme",
+              "url": "https://alevelaccelerators.com/academy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "post_call_session_student",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "5 days after the call, student, unless they have joined or replied",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, our live sessions run every week, and I'd love you to be part of the next one.\n\nEverything you need to join is below. If you have any questions before deciding, just reply here.",
+          "example": {
+            "body_text": [
+              [
+                "Tom"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Join the programme",
+              "url": "https://alevelaccelerators.com/academy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "review_request_parent",
+      "category": "MARKETING",
+      "language": "en_GB",
+      "when": "The day after any call a parent was on, whatever they decided (Trustpilot: invite everyone, over 18s only)",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, thank you again for joining the strategy call.\n\nI'm building up our reviews on Trustpilot, so other parents can hear from families like yours before they decide. Would you be happy to share your honest experience? It only takes a couple of minutes.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah"
+              ]
+            ]
+          }
+        },
+        {
+          "type": "BUTTONS",
+          "buttons": [
+            {
+              "type": "URL",
+              "text": "Leave a review",
+              "url": "https://www.trustpilot.com/evaluate/alevelaccelerators.com"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "member_welcome",
+      "category": "UTILITY",
+      "language": "en_GB",
+      "when": "When Waleed taps Joined after the call",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, welcome to the Top 1% family, I'm so glad to have you with us!\n\nYou'll get an email with everything you need, including how to join the Skool community. If anything is unclear, just message me here.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
 }

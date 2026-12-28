@@ -1377,8 +1377,8 @@ function EmailGate({
             </button>
             <p className="text-xs text-brand-cream/50 leading-relaxed">
               {isParent
-                ? "Free, and stays free. You'll also get Dr Waleed's emails for parents: what the report means, how to help, and the honest options, plus a WhatsApp from Dr Waleed about your results and your free call. Unsubscribe or reply STOP any time."
-                : "Free, and stays free. You'll also get Dr Waleed's revision emails: the fixes from your report, one at a time, then one a week, plus a WhatsApp from Dr Waleed about your results and your free call. Unsubscribe or reply STOP any time."}
+                ? "Free, and stays free. You'll also get Dr Waleed's emails for parents: what the report means, how to help, and the honest options, plus WhatsApp messages from Dr Waleed about your results and your free call. Unsubscribe or reply STOP any time."
+                : "Free, and stays free. You'll also get Dr Waleed's revision emails: the fixes from your report, one at a time, then one a week, plus WhatsApp messages from Dr Waleed about your results and your free call. Unsubscribe or reply STOP any time."}
             </p>
           </form>
         </motion.div>

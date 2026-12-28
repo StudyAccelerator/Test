@@ -1,33 +1,44 @@
-# WhatsApp automation (built 17 December 2026, not live yet)
+# WhatsApp automation (built 17 December 2026; code live but dormant since 28 December 2026)
 
 Automated WhatsApp messages from Waleed's business number, sent by the site's own Vercel functions, while he keeps chatting in the WhatsApp Business app on his phone.
 
 ## How it works
 
 - **Sending:** the WhatsApp Business Platform (Cloud API) through **360dialog**, connected in **coexistence** mode, so the number stays in the WhatsApp Business app on his phone. Automated messages are pre-approved templates (`templates.json`, submitted by `scripts/whatsapp/templates.py`); his own replies in the app are free and unlimited.
-- **Delays:** Upstash **QStash** calls `api/wa-task.js` back at the scheduled time.
+- **Delays:** Upstash **QStash** calls `api/wa-task.js` back at the scheduled time. A job due more than 6 days ahead is parked as a `defer` job that re-schedules itself; with no `QSTASH_URL` set, a refused publish is retried against the EU address.
 - **State:** Upstash **Redis**, one record per phone (`wa:<digits>`): role, child, lead time, booking, call status, replied/STOP flags.
 - **Code:** `api/_wa.js` (helpers), `api/_wa-flows.js` (who gets what when, and the send-time checks), endpoints `api/zoom-booking.js`, `api/wa-task.js`, `api/wa-outcome.js`, `api/wa-inbound.js`, and the opener hook in `api/lead-alert.js`.
 - **Off switch:** nothing sends unless the Vercel env var `WA_ENABLED` is `yes`.
 
 ## The journeys
 
-| When | Template | Condition at send time |
-|---|---|---|
-| Diagnostic submitted (parent or student) | `lead_report_*` (grades version, or short version when grades are missing), ending "Would that be helpful?" with a Yes please button | not messaged in the last day, not STOP |
-| They answer yes (button or typed) | free text with the booking link, and a push to Waleed | lead stage, no booking, link not already sent |
-| +20h after the yes | free text reminder with the link (the `lead_nudge_*` template if their 24 hour window has closed) | still not booked, no further messages |
-| +24h, moved into 9am to 8pm | `lead_nudge_*` with booking button | no reply, no booking, not a member |
-| Call booked on Zoom Scheduler | `call_confirmed` (reply YES) | has a phone |
-| Day before | `call_reminder_tomorrow` | same booking still current |
-| 1 hour before | `call_reminder_hour` | same booking still current |
-| Start + 40 min | ntfy push to Waleed with **Held / No-show / Joined** buttons | same booking still current |
-| No-show tapped | `call_missed` now, `call_missed_followup` +2 days | not rebooked, no reply |
-| Held tapped | `post_call_thanks` +1h, `post_call_checkin` +2 days, `post_call_session_*` +5 days | not joined, not a member, no reply since |
-| Held or Joined, parent | `review_request_parent` +1 day, once | parents only (Trustpilot: over 18s, invite everyone) |
-| Joined tapped | `member_welcome` | |
+Wording and timings approved by Waleed on 28 December 2026. The messages as he reviewed them: `2026-12-28-message-review-v2.pdf`.
+
+| Code | When | Template | Condition at send time |
+|---|---|---|---|
+| A1 | Diagnostic submitted | `lead_open_parent` / `lead_open_student`, with `_nogrades` (grades missing), `_strong` (profile is The Optimiser) and `_plain` (both) versions. Yes please button | not messaged in the last day, not STOP |
+| A2 | +4 hours | `lead_check_*`, Yes please button | no reply, no yes, no booking, not a member |
+| A3 | Day 1 | `lead_day1_*`, booking button | same |
+| A4 | Day 2 | `lead_question_*`: reply 1, 2 or 3. The reply pings Waleed with the option picked; he answers by hand | same |
+| A5 | Day 3 | `lead_day3_*`, booking button | same |
+| A6 | Day 7 | `lead_slots_*`, booking button | same |
+| A7 | Day 10 | `lead_interested_*`, booking button. The final follow-up, but it never says so | same |
+| B1 | They answer yes (button or typed) | free text with the booking link, and a push to Waleed | lead stage, no booking, link not already sent |
+| B2 | +20h after the yes | free text reminder with the link (the first unused booking follow-up template if their 24 hour window has closed) | still not booked, no further messages |
+| C1 | Call booked on Zoom Scheduler | `call_booked_parent` or `call_booked_student` (unknown booker gets the student one) | has a phone |
+| C2 | 24 hours before | `call_remind_day` | same booking still current |
+| C3 | 1 hour before | `call_remind_hour` | same booking still current |
+| C4 | 15 minutes before | `call_remind_15` | same booking still current |
+| | Start + 40 min | ntfy push to Waleed with **Held / No-show / Joined** buttons | same booking still current |
+| D1 | No-show tapped | `call_missed` | |
+| D2 | +2 days after D1 | `call_missed_followup` | not rebooked, no reply |
+| | Held or Joined tapped | nothing sends: the outcome is recorded and Waleed messages them himself | |
+
+A2 to A7 are a chain: each one queues the next when it runs, so the chain simply ends when someone replies, says yes, books or joins. All of them land between 9am and 8pm UK; one that falls overnight waits until 9:30 the next morning. Call reminders always send at their set time.
 
 A reply from them, or a message Waleed types himself in the app (coexistence echo), stops the nudges for that stage and pushes the reply to his phone. "STOP" switches every automated message off for that person permanently.
+
+**Switched off (Waleed, 28 December 2026):** the after-call thank you, check-in and session invitation, the Trustpilot review request and the Top 1% welcome. He sends those by hand. Their templates are kept, unsubmitted, under `parked` in `templates.json`; the `AUTO` flags at the top of `api/_wa-flows.js` bring them back once the templates are submitted and approved.
 
 ## Setup (in order)
 
@@ -35,13 +46,13 @@ A reply from them, or a message Waleed types himself in the app (coexistence ech
 2. **360dialog** account (Regular plan, about €49 a month); connect the number with the **coexistence** option in their signup (log in with Facebook, choose the Waleed Ahmad business portfolio, enter the number, confirm in the app). Generate the API key.
 3. **Upstash** account: create a QStash token and a Redis database (both have free tiers).
 4. **Vercel env vars** (Project, Settings, Environment Variables, Production): `WA_API_KEY`, `WA_SECRET` (a long random string), `QSTASH_TOKEN`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, `ZOOM_WEBHOOK_SECRET`; leave `WA_ENABLED` unset until the test passes.
-5. **Templates:** `WA_API_KEY=... python3 scripts/whatsapp/templates.py submit`, then `status` until all APPROVED.
+5. **Templates:** `python3 scripts/whatsapp/templates.py submit` (it asks for the 360dialog key, hidden as it is pasted), then `status` until all APPROVED.
 6. **Inbound webhook** (360dialog): POST `https://waba-v2.360dialog.io/v1/configs/webhook` with `{"url": "https://alevelaccelerators.com/api/wa-inbound/?token=<WA_SECRET>"}`.
 7. **Zoom:** a Marketplace app with Scheduler event subscriptions (created, canceled) to `https://alevelaccelerators.com/api/zoom-booking/?token=<WA_SECRET>`; booking page questions: phone (required), parent or student, student's first name. The parser searches the payload for these fields; check `zoom-booking raw` in the Vercel logs after the first real booking and tighten `parseBooking()` if anything is missed.
-8. **Deploy** (merge to main), make a test booking and a test diagnostic with Waleed's own number, then set `WA_ENABLED=yes` and redeploy.
+8. **Test, then switch on:** the code is already on main. Make a test booking with Waleed's own number (with `WA_ENABLED` unset the Vercel logs show `[wa disabled] would send ...` for each message), then set `WA_ENABLED=yes`, redeploy, and run a test diagnostic.
 
 ## Rules
 
-- Consent: the diagnostic gate's fine print and the privacy page say leads get a WhatsApp from Dr Waleed and can reply STOP. Any new capture point that triggers WhatsApp needs the same line.
-- Templates follow the email-writer voice rules (Dr Waleed here on first contact, one smiley at most, no dashes). Approved templates cannot be edited in place: rename to `_v2` and update `_wa-flows.js`.
+- Consent: the diagnostic gate's fine print and the privacy page say leads get WhatsApp messages from Dr Waleed and can reply STOP. Any new capture point that triggers WhatsApp needs the same line.
+- Templates follow the email-writer voice rules (Dr Waleed here on first contact, one smiley at most, no dashes) and Waleed's 28 December WhatsApp rulings, recorded in CLAUDE.md: first person always, "Amazing!", never "this is my last message", a parent or guardian is a requirement said only to students. Approved templates cannot be edited in place: rename to `_v2` and update `_wa-flows.js`.
 - Marketing templates cost about £0.05 each in the UK from 1 October 2026, utility about £0.02 (third-party figures; Meta's rate card is the authority). Replies he types in the app cost nothing.

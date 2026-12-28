@@ -67,6 +67,18 @@
     },
     "api/academy-paid.js": {
       "includeFiles": "lib/mailerlite.ts"
+    },
+    "api/wa-task.js": {
+      "includeFiles": "lib/mailerlite.ts"
+    },
+    "api/wa-inbound.js": {
+      "includeFiles": "lib/mailerlite.ts"
+    },
+    "api/wa-outcome.js": {
+      "includeFiles": "lib/mailerlite.ts"
+    },
+    "api/zoom-booking.js": {
+      "includeFiles": "lib/mailerlite.ts"
     }
   }
 }
