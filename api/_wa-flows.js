@@ -169,8 +169,9 @@ async function startBooking(b) {
   const when = W.ukWhen(b.start)
   const link = b.joinUrl || 'in your confirmation email from Zoom'
   /* Only the student version asks for a parent or guardian on the call. The
-     "who's booking" question on the Zoom form is optional (Waleed's call), so
-     an unknown booker gets the student version, to be safe. */
+     "who's booking" question on the Zoom form is compulsory since 29 December
+     2026; a booker with no answer on record still gets the student version,
+     to be safe. */
   const confirmation = await W.sendTemplate(phone, role === 'parent' ? 'call_booked_parent' : 'call_booked_student', [person.name, when, link])
 
   const start = Date.parse(b.start)

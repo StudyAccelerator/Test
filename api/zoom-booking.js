@@ -89,9 +89,11 @@ function parseBooking(payload) {
     str(one.name) ||
     [str(one.first_name), str(one.last_name)].filter(Boolean).join(' ') ||
     str(find(obj, (k, v) => /^(invitee_)?name$/i.test(k) && typeof v === 'string'))
-  /* The form's own required question wins; Zoom's optional text-reminder
-     box is the fallback. */
-  const phoneAnswer = ans(/phone|whatsapp|mobile/)
+  /* The form's own required "Phone number" question wins. Zoom's optional
+     text-reminder box (switched off on the form, 29 December 2026) is the
+     fallback. */
+  /* A phone-type answer can arrive as code and number in two parts. */
+  const phoneAnswer = ans(/phone|whatsapp|mobile/).replace(/,/g, ' ')
   const phone = hasDigits(phoneAnswer) ? phoneAnswer : str(obj.text_phone_number) || str(find(obj, (k, v) => /phone/i.test(k) && hasDigits(v)))
   const roleAnswer = ans(/who.*book|parent or student/) || ans(/parent|guardian/)
 
