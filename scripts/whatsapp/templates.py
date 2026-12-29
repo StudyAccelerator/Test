@@ -5,6 +5,7 @@
   python3 scripts/whatsapp/templates.py submit            # submit any template not yet there
   python3 scripts/whatsapp/templates.py submit --only call_booked_parent
   python3 scripts/whatsapp/templates.py diagnose          # show exactly what 360dialog answers (never prints the key)
+  python3 scripts/whatsapp/templates.py check             # secret, replies address, approvals, and the Zoom address onto the clipboard
   python3 scripts/whatsapp/templates.py webhook           # point 360dialog's replies at the site (asks for WA_SECRET too)
 
 The script asks for the 360dialog API key when it starts (hidden as you paste).
@@ -153,6 +154,51 @@ def main():
         if code != 200 and code != 201:
             code, text, heads = raw('POST', BASE, body, {'User-Agent': 'curl/8.7.1', 'Accept': '*/*'})
             print(f'   second attempt, sent the way their own examples do: {code}\n   {text[:1500]}')
+        return
+    if cmd == 'check':
+        # One command for "where are we": is the secret the one Vercel holds,
+        # is 360dialog pointed at the site, what has Meta approved, and the
+        # Zoom bookings address put on the clipboard (never shown on screen).
+        import getpass
+        import subprocess
+        secret = os.environ.get('WA_SECRET', '').strip() or getpass.getpass('Paste your WA_SECRET, then press Enter: ').strip()
+        if not secret:
+            sys.exit('No secret given, so nothing was checked.')
+        token = urllib.parse.quote(secret, safe='')
+        inbound = 'https://alevelaccelerators.com/api/wa-inbound/?token=' + token
+        try:
+            req = urllib.request.Request(inbound, method='POST', data=b'{}', headers={'Content-Type': 'application/json'})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                site = r.status
+        except urllib.error.HTTPError as e:
+            site = e.code
+        match = site == 200
+        print('\n1. Secret: ' + ('matches the one saved in Vercel.' if match else
+              f'does NOT match the one saved in Vercel (the site answered {site}).'))
+        hook = call('GET', 'https://waba-v2.360dialog.io/v1/configs/webhook')
+        if hook.get('error'):
+            print(f"2. Replies address: could not read it ({hook['error']}).")
+        elif hook.get('url') == inbound:
+            print('2. Replies address: 360dialog is pointed at the site with this same secret.')
+        elif hook.get('url'):
+            print('2. Replies address: 360dialog has an address saved, but NOT the one this secret makes. Run "webhook" again.')
+        else:
+            print('2. Replies address: nothing saved at 360dialog yet. Run "webhook".')
+        have = existing()
+        counts = {}
+        for t in SPEC:
+            st = (have.get(t['name']) or {}).get('status', 'NOT SUBMITTED')
+            counts[st] = counts.get(st, 0) + 1
+        print('3. Messages with Meta: ' + ', '.join(f'{n} {st}' for st, n in sorted(counts.items())))
+        for t in SPEC:
+            h = have.get(t['name']) or {}
+            if h.get('status', 'NOT SUBMITTED').lower() not in ('approved', 'pending', 'submitted'):
+                print(f"      {t['name']:28} {h.get('status', 'NOT SUBMITTED')} {h.get('rejected_reason') or ''}")
+        if match:
+            subprocess.run(['pbcopy'], input=('https://alevelaccelerators.com/api/zoom-booking/?token=' + token).encode(), check=False)
+            print('4. Zoom: the bookings address is now on your clipboard (not shown here). Paste it into Zoom with Cmd+V.')
+        else:
+            print('4. Zoom: nothing copied, because the secret has to match first.')
         return
     if cmd == 'webhook':
         # Tells 360dialog where to send replies, so a "yes" or a STOP reaches
