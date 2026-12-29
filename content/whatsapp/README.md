@@ -8,7 +8,7 @@ Automated WhatsApp messages from Waleed's business number, sent by the site's ow
 - **Delays:** Upstash **QStash** calls `api/wa-task.js` back at the scheduled time. A job due more than 6 days ahead is parked as a `defer` job that re-schedules itself; with no `QSTASH_URL` set, a refused publish is retried against the EU address.
 - **State:** Upstash **Redis**, one record per phone (`wa:<digits>`): role, child, lead time, booking, call status, replied/STOP flags.
 - **Code:** `api/_wa.js` (helpers), `api/_wa-flows.js` (who gets what when, and the send-time checks), endpoints `api/zoom-booking.js`, `api/wa-task.js`, `api/wa-outcome.js`, `api/wa-inbound.js`, and the opener hook in `api/lead-alert.js`.
-- **Off switch:** nothing sends unless the Vercel env var `WA_ENABLED` is `yes`.
+- **Off switch:** nothing sends unless the Vercel env var `WA_ENABLED` is `yes`, except to numbers listed in `WA_TEST_NUMBERS` (test mode, 29 December 2026).
 
 ## The journeys
 
@@ -49,7 +49,10 @@ A reply from them, or a message Waleed types himself in the app (coexistence ech
 5. **Templates:** `python3 scripts/whatsapp/templates.py submit` (it asks for the 360dialog key, hidden as it is pasted), then `status` until all APPROVED. **Done 29 December 2026: all 27 submitted, pending.** If a submit is refused with no reason, `python3 scripts/whatsapp/templates.py diagnose` prints 360dialog's raw answers and the account health without ever printing the key.
 6. **Inbound webhook** (360dialog): `python3 scripts/whatsapp/templates.py webhook`, which asks for the 360dialog key and `WA_SECRET` and registers `https://alevelaccelerators.com/api/wa-inbound/?token=<WA_SECRET>`.
 7. **Zoom:** a Marketplace app with Scheduler event subscriptions (created, canceled) to `https://alevelaccelerators.com/api/zoom-booking/?token=<WA_SECRET>`; booking page questions: phone (required), parent or student, student's first name. The parser searches the payload for these fields; check `zoom-booking raw` in the Vercel logs after the first real booking and tighten `parseBooking()` if anything is missed.
-8. **Test, then switch on:** the code is already on main. Make a test booking with Waleed's own number (with `WA_ENABLED` unset the Vercel logs show `[wa disabled] would send ...` for each message), then set `WA_ENABLED=yes`, redeploy, and run a test diagnostic.
+8. **Test, then switch on** (three stages, each safer than the next):
+   - **Dry run, WhatsApp off:** make a test booking. His phone gets a "Call booked" push saying WhatsApp is switched off; that push proves Zoom, Redis and QStash all work. A failure arrives as a "WhatsApp automation problem" push with the reason.
+   - **His number only:** add `WA_TEST_NUMBERS` in Vercel (his own mobile, comma-separated if more than one), redeploy, then make a test booking and a test diagnostic with that number. Only listed numbers are messaged; real leads and bookers still get nothing. Needs the templates approved.
+   - **Live:** set `WA_ENABLED=yes` and redeploy. The test list no longer matters.
 
 ## Rules
 

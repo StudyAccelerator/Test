@@ -131,6 +131,6 @@ module.exports = async function handler(req, res) {
         const b = parseBooking(body.payload || {})
         await F.cancelBooking(b.eventId)
       }
-    })().catch((e) => console.error('zoom-booking FAILED', event, e))
+    })().catch((e) => W.problem(`Zoom booking (${event})`, e))
   )
 }

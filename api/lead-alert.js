@@ -174,8 +174,8 @@ module.exports = async function handler(req, res) {
 
   /* The WhatsApp opener: diagnostic joins only (a callback request is the
      same person a second time), and only once the automation is switched on. */
-  if (WA.enabled() && f.phone && DIAGNOSTIC_GROUPS.includes(String(group && group.id))) {
-    waitUntil(WAFlows.startLead(f, email).catch((err) => console.error(`WhatsApp opener FAILED for ${email}:`, err)))
+  if (WA.canSend(f.phone) && f.phone && DIAGNOSTIC_GROUPS.includes(String(group && group.id))) {
+    waitUntil(WAFlows.startLead(f, email).catch((err) => WA.problem(`WhatsApp opener for ${email}`, err)))
   }
 
   /* The push goes FIRST and never blocks the email: speed is its whole job. */

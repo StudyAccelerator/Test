@@ -45,6 +45,13 @@ const LANG = 'en_GB'
 const env = (k, d = '') => (process.env[k] || d).trim()
 const enabled = () => env('WA_ENABLED') === 'yes'
 
+/* Test mode (29 December 2026). WA_TEST_NUMBERS is a comma-separated list of
+   phone numbers that receive messages even while WA_ENABLED is absent, so
+   Waleed can run the whole journey on his own phone before any real lead
+   gets a message. Once WA_ENABLED is yes the list no longer matters. */
+const testNumbers = () => env('WA_TEST_NUMBERS').split(',').map(normalisePhone).filter(Boolean)
+const canSend = (phone) => enabled() || (!!normalisePhone(phone) && testNumbers().includes(normalisePhone(phone)))
+
 /* ---------- small utilities ---------- */
 
 function firstName(full) {
@@ -240,7 +247,7 @@ async function schedule(job, at) {
 /* params: array of strings for the body {{1}}, {{2}}, ... in order.
    Buttons are static in the approved templates, so nothing to fill. */
 async function sendTemplate(phone, template, params = []) {
-  if (!enabled()) {
+  if (!canSend(phone)) {
     console.log(`[wa disabled] would send ${template} to ${phone}`, params)
     return { skipped: 'disabled' }
   }
@@ -269,7 +276,7 @@ async function sendTemplate(phone, template, params = []) {
    person's own last message (the "service window"); outside it the API
    refuses, and the caller falls back to a template. */
 async function sendText(phone, body) {
-  if (!enabled()) {
+  if (!canSend(phone)) {
     console.log(`[wa disabled] would text ${phone}: ${body.slice(0, 60)}`)
     return { skipped: 'disabled' }
   }
@@ -289,6 +296,13 @@ async function push(title, body, actions) {
   const headers = { Title: title, Priority: 'high', Tags: 'speech_balloon' }
   if (actions && actions.length) headers.Actions = actions.join('; ')
   await fetch(`https://ntfy.sh/${NTFY_TOPIC}`, { method: 'POST', headers, body }).catch((e) => console.error('ntfy failed', e))
+}
+
+/* A failure Waleed should know about (a refused send, a booking that could
+   not be recorded): logged, and pushed to his phone with the reason. */
+async function problem(where, e) {
+  console.error(`${where} FAILED`, e)
+  await push('WhatsApp automation problem', `${where}: ${String((e && e.message) || e).slice(0, 400)}`)
 }
 
 function outcomeUrl(phone, eventId, outcome) {
@@ -311,6 +325,8 @@ module.exports = {
   MEMBERS_GROUP,
   env,
   enabled,
+  canSend,
+  problem,
   firstName,
   normalisePhone,
   ukWhen,

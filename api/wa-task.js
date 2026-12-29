@@ -20,6 +20,9 @@ module.exports = async function handler(req, res) {
   } catch (e) {
     /* A 500 makes QStash retry (twice), which is what we want for a send failure. */
     console.error('wa-task FAILED', job, e)
+    /* Tell Waleed only once QStash has used up its retries, so a blip that
+       the retry fixes never reaches his phone. */
+    if (Number(req.headers['upstash-retried'] || 0) >= 2) await W.problem(`Scheduled message ${job.kind} to +${job.phone}`, e)
     return res.status(500).json({ error: String(e.message || e) })
   }
 }

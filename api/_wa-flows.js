@@ -171,7 +171,7 @@ async function startBooking(b) {
   /* Only the student version asks for a parent or guardian on the call. The
      "who's booking" question on the Zoom form is optional (Waleed's call), so
      an unknown booker gets the student version, to be safe. */
-  await W.sendTemplate(phone, role === 'parent' ? 'call_booked_parent' : 'call_booked_student', [person.name, when, link])
+  const confirmation = await W.sendTemplate(phone, role === 'parent' ? 'call_booked_parent' : 'call_booked_student', [person.name, when, link])
 
   const start = Date.parse(b.start)
   if (start - DAY > Date.now() + HOUR) await W.schedule({ kind: 'call_reminder_day', phone, event: b.eventId }, start - DAY)
@@ -181,7 +181,9 @@ async function startBooking(b) {
 
   await W.push(
     `Call booked: ${person.name}${role !== 'unknown' ? ` (${role})` : ''}`,
-    `${when}\nWhatsApp confirmation sent to +${phone}. Reminders are set for the day before, 1 hour before and 15 minutes before.`
+    confirmation.skipped
+      ? `${when}\nWhatsApp is switched off, so nothing was sent to +${phone}: no confirmation and no reminders. The booking itself was recorded.`
+      : `${when}\nWhatsApp confirmation sent to +${phone}. Reminders are set for the day before, 1 hour before and 15 minutes before.`
   )
   return { booked: b.eventId }
 }
@@ -293,6 +295,9 @@ async function runJob(job) {
 
     case 'outcome_prompt':
       if (!bookingCurrent()) return { skipped: 'booking changed' }
+      /* The buttons only exist to start WhatsApp follow-ups, so there is
+         nothing to ask while this person cannot be messaged. */
+      if (!W.canSend(phone)) return { skipped: 'whatsapp switched off' }
       await W.push(
         `How did the call with ${p.name} go?`,
         `${W.ukWhen(p.call_at)}${p.role !== 'unknown' ? `, ${p.role}` : ''}${p.child ? `, child ${p.child}` : ''}. Tap one. No-show sends them the "sorry we missed each other" message; Held and Joined just record it, and you message them yourself.`,
