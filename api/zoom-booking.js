@@ -15,10 +15,10 @@
  * WhatsApp reminders"), "Who is booking: parent or student?", and "Student's
  * first name".
  *
- * Zoom's published payload examples do not match live payloads exactly, so
- * the fields are found by searching the payload rather than by fixed paths,
- * and every raw payload is logged until the first real bookings confirm the
- * shape (Vercel > Logs, search "zoom-booking raw").
+ * The fields are read from Zoom's documented paths first and found by search
+ * second (see parseBooking). A payload that will not parse pushes its key
+ * names, never its values, to Waleed's phone, and every raw payload is logged
+ * (Vercel > Logs, search "zoom-booking raw").
  */
 
 const crypto = require('crypto')
@@ -54,24 +54,57 @@ function answers(obj) {
   return out
 }
 
-function parseBooking(payload) {
-  const obj = payload.object || payload
-  const qa = answers(obj)
-  const ans = (re) => (qa.find((x) => re.test(x.q)) || {}).a || ''
-  const invitee = find(obj, (k, v) => /^invitees?$/i.test(k) && v && typeof v === 'object') || obj
-  const one = Array.isArray(invitee) ? invitee[0] || {} : invitee
-  const str = (v) => (typeof v === 'string' ? v : '')
+/* Key names only, never values: safe to put in an alert when a payload does
+   not parse, so the shape can be fixed without opening the logs. */
+function shape(payload) {
+  const obj = (payload && payload.object) || payload || {}
+  const keys = (o) => (o && typeof o === 'object' && !Array.isArray(o) ? Object.keys(o).join(',') : '')
+  return `object{${keys(obj)}} scheduled_event{${keys(obj.scheduled_event)}}`.slice(0, 300)
+}
 
-  const roleAnswer = ans(/parent|student|who.*book/)
+/* Zoom's live shape (first real booking, 29 December 2026, matching the
+   Scheduler webhook reference): everything sits in payload.object, with the
+   slot in object.scheduled_event (start_date_time, event_id,
+   external_location.meeting_join_url), the booker in invitee_first_name,
+   invitee_last_name and invitee_email, and the form answers in
+   questions_and_answers[] where each answer is a list. Those paths are read
+   first; the searches behind them are a net for any change on Zoom's side. */
+function parseBooking(payload) {
+  const obj = (payload && payload.object) || payload || {}
+  const ev = obj.scheduled_event && typeof obj.scheduled_event === 'object' ? obj.scheduled_event : {}
+  const loc = ev.external_location && typeof ev.external_location === 'object' ? ev.external_location : {}
+  const str = (v) => (typeof v === 'string' ? v.trim() : typeof v === 'number' ? String(v) : '')
+  const isDate = (v) => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}/.test(v) && !Number.isNaN(Date.parse(v))
+  const hasDigits = (v) => typeof v === 'string' && v.replace(/\D/g, '').length >= 7
+  const qa = answers(obj).filter((x) => x.a.trim())
+  const ans = (re) => (qa.find((x) => re.test(x.q)) || {}).a || ''
+
+  const invitee = find(obj, (k, v) => /^invitees?$/i.test(k) && v && typeof v === 'object') || {}
+  const one = Array.isArray(invitee) ? invitee[0] || {} : invitee
+
+  const start = isDate(ev.start_date_time) ? ev.start_date_time : str(find(obj, (k, v) => /^start/i.test(k) && isDate(v)))
+  const email = (str(obj.invitee_email) || str(one.email) || str(find(obj, (k, v) => /^(invitee_)?email$/i.test(k) && typeof v === 'string' && v.includes('@')))).toLowerCase()
+  const name =
+    [str(obj.invitee_first_name), str(obj.invitee_last_name)].filter(Boolean).join(' ') ||
+    str(one.name) ||
+    [str(one.first_name), str(one.last_name)].filter(Boolean).join(' ') ||
+    str(find(obj, (k, v) => /^(invitee_)?name$/i.test(k) && typeof v === 'string'))
+  /* The form's own required question wins; Zoom's optional text-reminder
+     box is the fallback. */
+  const phoneAnswer = ans(/phone|whatsapp|mobile/)
+  const phone = hasDigits(phoneAnswer) ? phoneAnswer : str(obj.text_phone_number) || str(find(obj, (k, v) => /phone/i.test(k) && hasDigits(v)))
+  const roleAnswer = ans(/who.*book|parent or student/) || ans(/parent|guardian/)
+
   return {
-    eventId: String(str(find(obj, (k, v) => /^(scheduled_)?event_id$|^id$|^uuid$/i.test(k) && (typeof v === 'string' || typeof v === 'number'))) || find(obj, (k) => /^id$/i.test(k)) || ''),
-    start: str(find(obj, (k, v) => /^start(_time)?$/i.test(k) && typeof v === 'string')),
-    name: str(one.name) || [str(one.first_name), str(one.last_name)].filter(Boolean).join(' ') || str(find(obj, (k, v) => /^(invitee_)?name$/i.test(k) && typeof v === 'string')),
-    email: str(one.email) || str(find(obj, (k, v) => /email$/i.test(k) && typeof v === 'string' && v.includes('@'))),
-    phone: str(find(obj, (k, v) => /phone/i.test(k) && typeof v === 'string' && /\d{6,}/.test(v))) || ans(/phone|whatsapp|mobile/),
-    joinUrl: str(find(obj, (k, v) => typeof v === 'string' && /zoom\.us\/(j|my)\//.test(v))),
+    /* Without an id of Zoom's, the booker and slot identify the booking. */
+    eventId: str(ev.event_id) || str(find(obj, (k, v) => /^(scheduled_)?event_id$|^uuid$/i.test(k) && (typeof v === 'string' || typeof v === 'number'))) || (start ? `${email}|${start}` : ''),
+    start,
+    name,
+    email,
+    phone,
+    joinUrl: str(loc.meeting_join_url) || str(find(obj, (k, v) => typeof v === 'string' && /zoom\.us\/(j|my)\//.test(v))),
     role: /parent|mum|dad|mother|father|guardian/i.test(roleAnswer) ? 'parent' : /student/i.test(roleAnswer) ? 'student' : '',
-    child: W.firstName(ans(/student.*name|child.*name|son|daughter/)),
+    child: W.firstName(ans(/student.*name|child.*name|\bson\b|\bdaughter\b/)),
   }
 }
 
@@ -124,13 +157,17 @@ module.exports = async function handler(req, res) {
     (async () => {
       if (/scheduled_event_created|scheduled_event_rescheduled/.test(event)) {
         const b = parseBooking(body.payload || {})
-        if (!b.start) throw new Error('booking without a start time')
+        if (!b.start) throw new Error(`booking without a start time. Payload keys: ${shape(body.payload)}`)
         console.log('zoom-booking parsed', { ...b, phone: b.phone ? 'present' : 'missing' })
         await F.startBooking(b)
       } else if (/scheduled_event_cancel/.test(event)) {
         const b = parseBooking(body.payload || {})
+        if (!b.eventId) throw new Error(`cancellation without a booking id. Payload keys: ${shape(body.payload)}`)
         await F.cancelBooking(b.eventId)
       }
     })().catch((e) => W.problem(`Zoom booking (${event})`, e))
   )
 }
+
+module.exports.parseBooking = parseBooking
+module.exports.shape = shape
