@@ -595,6 +595,27 @@
       ]
     },
     {
+      "name": "call_booked_intro_parent",
+      "category": "UTILITY",
+      "language": "en_GB",
+      "when": "C1 (first message). Instantly, when a parent books, and it is the first WhatsApp they have had from Waleed",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. You're booked in! Your free strategy call is on {{2}} (UK time).\n\nYour Zoom link: {{3}}\n\nTo get the most out of the strategy call, have the latest test results and target grades to hand.\n\nPlease reply YES to confirm you can make it.",
+          "example": {
+            "body_text": [
+              [
+                "Sarah",
+                "Monday 4 January at 7pm",
+                "https://us06web.zoom.us/j/123456789"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
       "name": "call_booked_student",
       "category": "UTILITY",
       "language": "en_GB",
@@ -603,6 +624,27 @@
         {
           "type": "BODY",
           "text": "Hi {{1}}, you're booked in! Your free strategy call is on {{2}} (UK time).\n\nYour Zoom link: {{3}}\n\nTo get the most out of the strategy call, have your latest test results and target grades to hand. Please also make sure a parent or guardian is free then, as it's a requirement for one to join the call.\n\nPlease reply YES to confirm you can make it.",
+          "example": {
+            "body_text": [
+              [
+                "Tom",
+                "Monday 4 January at 7pm",
+                "https://us06web.zoom.us/j/123456789"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "call_booked_intro_student",
+      "category": "UTILITY",
+      "language": "en_GB",
+      "when": "C1 (first message). Instantly, when a student books (also used when we cannot tell who booked), and it is the first WhatsApp they have had from Waleed",
+      "components": [
+        {
+          "type": "BODY",
+          "text": "Hi {{1}}, it's Dr Waleed from A-Level Accelerators. You're booked in! Your free strategy call is on {{2}} (UK time).\n\nYour Zoom link: {{3}}\n\nTo get the most out of the strategy call, have your latest test results and target grades to hand. Please also make sure a parent or guardian is free then, as it's a requirement for one to join the call.\n\nPlease reply YES to confirm you can make it.",
           "example": {
             "body_text": [
               [

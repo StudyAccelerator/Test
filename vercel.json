@@ -79,6 +79,9 @@
     },
     "api/zoom-booking.js": {
       "includeFiles": "lib/mailerlite.ts"
+    },
+    "api/wa-templates.js": {
+      "includeFiles": "content/whatsapp/templates.json"
     }
   }
 }

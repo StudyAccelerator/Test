@@ -250,6 +250,18 @@ async function schedule(job, at) {
 
 /* ---------- sending a template ---------- */
 
+/* Stamp the person the moment a real message has gone to them (30 December
+   2026). A lead captured while WhatsApp was off has no stamp, so the booking
+   confirmation knows it would be their first message and introduces Waleed.
+   Never lets a storage hiccup undo a message that has already been sent. */
+async function markSent(phone) {
+  try {
+    await savePerson(phone, { wa_sent_at: new Date().toISOString() })
+  } catch (e) {
+    console.error('wa markSent failed', e)
+  }
+}
+
 /* params: array of strings for the body {{1}}, {{2}}, ... in order.
    Buttons are static in the approved templates, so nothing to fill. */
 async function sendTemplate(phone, template, params = []) {
@@ -275,6 +287,7 @@ async function sendTemplate(phone, template, params = []) {
   const body = await r.text()
   if (!r.ok) throw new Error(`WhatsApp send ${template} to ${phone} failed ${r.status}: ${body}`)
   console.log(`WhatsApp ${template} sent to ${phone}`)
+  await markSent(phone)
   return { sent: template }
 }
 
@@ -293,6 +306,7 @@ async function sendText(phone, body) {
   const r = await fetch(url, { method: 'POST', headers: { ...headers, 'Content-Type': 'application/json' }, body: JSON.stringify(message) })
   if (!r.ok) throw new Error(`WhatsApp text to ${phone} failed ${r.status}: ${await r.text()}`)
   console.log(`WhatsApp text sent to ${phone}`)
+  await markSent(phone)
   return { sent: 'text' }
 }
 

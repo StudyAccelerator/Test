@@ -69,6 +69,12 @@ const YES = /^\s*(yes|yep|yeah|yup|sure|ok(ay)?|please|definitely|absolutely|sou
 const SLOTS_LINE =
   "I release my slots a few days ahead around my hospital rota, so if nothing fits, message me with the date or time that works best, and I'll see if I can fit you in :)"
 
+/* C1b: the thank-you after they reply YES to the booking confirmation. */
+function confirmedText(p) {
+  const thanks = p.name && p.name !== 'there' ? `Perfect, thank you ${p.name}!` : 'Perfect, thank you!'
+  return `${thanks} I'm looking forward to speaking with you on ${W.ukWhen(p.call_at)}. If anything changes before then, just let me know :)`
+}
+
 /* B1: the booking link, sent as free text the moment they say yes. */
 function bookingText(p) {
   const parent = p.role === 'parent'
@@ -162,6 +168,8 @@ async function startBooking(b) {
     event: b.eventId,
     call_at: b.start,
     call_status: 'booked',
+    booked_at: new Date().toISOString(),
+    confirmed_at: '',
     join_url: b.joinUrl || '',
   })
   await W.linkBooking(b.eventId, phone)
@@ -172,7 +180,27 @@ async function startBooking(b) {
      "who's booking" question on the Zoom form is compulsory since 29 December
      2026; a booker with no answer on record still gets the student version,
      to be safe. */
-  const confirmation = await W.sendTemplate(phone, role === 'parent' ? 'call_booked_parent' : 'call_booked_student', [person.name, when, link])
+  const template = role === 'parent' ? 'call_booked_parent' : 'call_booked_student'
+  const params = [person.name, when, link]
+  /* Waleed's ruling, 30 December 2026: if this is the first WhatsApp they
+     have ever had from him (they booked straight from an email, the site or
+     an ad), the confirmation opens "it's Dr Waleed from A-Level
+     Accelerators". Anyone he has already messaged, or who has messaged him,
+     gets the plain version. If Meta refuses the introduction version (not
+     approved yet, or paused), the plain one goes instead, so a booking never
+     goes unconfirmed. Only a refusal falls back: a network failure does not,
+     because the first message may have gone. */
+  const known = prior.wa_sent_at || prior.replied_at || prior.manual_at
+  let confirmation
+  if (known) confirmation = await W.sendTemplate(phone, template, params)
+  else {
+    try {
+      confirmation = await W.sendTemplate(phone, template.replace('call_booked_', 'call_booked_intro_'), params)
+    } catch (e) {
+      if (!/failed 4\d\d/.test(String(e && e.message))) throw e
+      confirmation = await W.sendTemplate(phone, template, params)
+    }
+  }
 
   const start = Date.parse(b.start)
   if (start - DAY > Date.now() + HOUR) await W.schedule({ kind: 'call_reminder_day', phone, event: b.eventId }, start - DAY)
@@ -368,6 +396,23 @@ async function recordInbound(phoneRaw, fromThem, text) {
     await W.sendText(phone, bookingText(p))
     await W.schedule({ kind: 'link_followup', phone, since: now }, W.socialTime(Date.now() + 20 * HOUR))
     await W.push(`${p.name} said yes`, `${family}The booking link went to them on WhatsApp. No need to call unless they don't book.`)
+    return
+  }
+
+  /* YES to the booking confirmation gets a short thank-you back, once per
+     booking (Waleed, 30 December 2026: silence after "please reply YES" felt
+     broken). Free text, which WhatsApp allows because they have just
+     messaged. Skipped once the call has started, and whenever Waleed has
+     typed to them himself since they booked, because then the yes is an
+     answer to him. */
+  const talkingToHim = Date.parse(p.manual_at || 0) > Date.parse(p.booked_at || 0)
+  if (saidYes && p.call_status === 'booked' && !p.confirmed_at && Date.parse(p.call_at) > Date.now() && !talkingToHim) {
+    await W.savePerson(phone, { confirmed_at: now })
+    try {
+      await W.sendText(phone, confirmedText(p))
+    } catch (e) {
+      await W.problem('reply to a booking YES', e)
+    }
     return
   }
 
