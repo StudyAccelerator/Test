@@ -112,6 +112,13 @@ async function startLead(fields, email) {
   const existing = await W.getPerson(phone)
   if (existing && existing.opted_out) return { skipped: 'replied STOP' }
   if (existing && existing.lead_at && Date.now() - Date.parse(existing.lead_at) < DAY) return { skipped: 'already messaged today' }
+  /* 30 December 2026: the opener asks "would you be free for a call?", so it
+     never goes to someone whose call is already in the diary, nor to a family
+     that has already joined. Their diagnostic still reaches Waleed's phone
+     through the lead alert. */
+  if (existing && existing.call_status === 'booked' && Date.parse(existing.call_at) > Date.now()) return { skipped: 'call already booked' }
+  if (existing && existing.call_status === 'joined') return { skipped: 'already joined' }
+  if (email && (await W.isMember(email).catch(() => false))) return { skipped: 'already a member' }
 
   const role = String(fields.diag_taker) === 'parent' ? 'parent' : 'student'
   const name = W.firstName(fields.name) || 'there'
@@ -133,6 +140,9 @@ async function startLead(fields, email) {
     lead_sent: -1,
     lead_queued: -1,
     link_sent_at: '',
+    /* A call that was cancelled, missed or held earlier no longer blocks the
+       follow-ups or the yes-then-link step for this new diagnostic. */
+    call_status: '',
   })
 
   const variant = haveGrades ? (strong ? '_strong' : '') : strong ? '_plain' : '_nogrades'
@@ -423,8 +433,11 @@ async function recordInbound(phoneRaw, fromThem, text) {
     return
   }
 
-  /* "YES" to a booking confirmation needs no push; any other reply does. */
-  if (!saidYes) await W.push(`WhatsApp reply: ${p.name}`, String(text || '(media message)').slice(0, 300))
+  /* A repeat YES to a booking they have already confirmed needs no push. Any
+     other reply does, including a yes that nothing above answered, so no
+     reply is ever dropped in silence. */
+  const repeatYes = saidYes && p.call_status === 'booked' && p.confirmed_at
+  if (!repeatYes) await W.push(`WhatsApp reply: ${p.name}`, String(text || '(media message)').slice(0, 300))
 }
 
 module.exports = { startLead, startBooking, cancelBooking, recordOutcome, runJob, recordInbound, LEAD_STEPS, AUTO }

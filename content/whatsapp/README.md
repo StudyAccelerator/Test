@@ -16,7 +16,7 @@ Wording and timings approved by Waleed on 28 December 2026. The messages as he r
 
 | Code | When | Template | Condition at send time |
 |---|---|---|---|
-| A1 | Diagnostic submitted | `lead_open_parent` / `lead_open_student`, with `_nogrades` (grades missing), `_strong` (profile is The Optimiser) and `_plain` (both) versions. Yes please button | not messaged in the last day, not STOP |
+| A1 | Diagnostic submitted | `lead_open_parent` / `lead_open_student`, with `_nogrades` (grades missing), `_strong` (profile is The Optimiser) and `_plain` (both) versions. Yes please button | not messaged in the last day, not STOP, no call already in the diary, not joined, not a member (the last three since 30 December 2026: the opener asks whether they would like a call). A new diagnostic clears an old cancelled, missed or held call so the follow-ups and the yes-then-link step work again |
 | A2 | +4 hours | `lead_check_*`, Yes please button | no reply, no yes, no booking, not a member |
 | A3 | Day 1 | `lead_day1_*`, booking button | same |
 | A4 | Day 2 | `lead_question_*`: reply 1, 2 or 3. The reply pings Waleed with the option picked; he answers by hand | same |
@@ -37,7 +37,7 @@ Wording and timings approved by Waleed on 28 December 2026. The messages as he r
 
 A2 to A7 are a chain: each one queues the next when it runs, so the chain simply ends when someone replies, says yes, books or joins. All of them land between 9am and 8pm UK; one that falls overnight waits until 9:30 the next morning. Call reminders always send at their set time.
 
-A reply from them, or a message Waleed types himself in the app (coexistence echo), stops the nudges for that stage and pushes the reply to his phone. "STOP" switches every automated message off for that person permanently.
+A reply from them, or a message Waleed types himself in the app (coexistence echo), stops the nudges for that stage and pushes the reply to his phone. No reply is dropped in silence: the only reply that does not reach his phone is a YES the site has answered itself (the booking link, or the booking thank-you) or a repeat YES to a booking already confirmed. "STOP" switches every automated message off for that person permanently.
 
 **Switched off (Waleed, 28 December 2026):** the after-call thank you, check-in and session invitation, the Trustpilot review request and the Top 1% welcome. He sends those by hand. Their templates are kept, unsubmitted, under `parked` in `templates.json`; the `AUTO` flags at the top of `api/_wa-flows.js` bring them back once the templates are submitted and approved.
 
