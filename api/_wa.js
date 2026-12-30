@@ -58,7 +58,13 @@ function firstName(full) {
   const s = String(full || '').trim()
   if (!s) return ''
   const first = s.split(/\s+/)[0]
-  return first.charAt(0).toUpperCase() + first.slice(1)
+  /* A name typed all in capitals or all in lower case ("WALEED", "mary-ann")
+     is tidied to "Waleed", "Mary-Ann". Mixed case ("McKenzie") and two-letter
+     initials ("AJ") are left exactly as typed. */
+  const shouting = first.length > 2 && first === first.toUpperCase()
+  if (shouting || first === first.toLowerCase())
+    return first.toLowerCase().replace(/(^|[-'])(\p{L})/gu, (m, sep, ch) => sep + ch.toUpperCase())
+  return first
 }
 
 /* Digits only, international, no plus: what the Cloud API wants in "to" and
