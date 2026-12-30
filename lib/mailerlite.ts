@@ -1,14 +1,19 @@
 /*
- * MailerLite client-side integration for the Revision Diagnostic and the
- * Sunday Session newsletter signup. Same direct-API approach as the revision
- * tracker and parents form. The diag_* custom fields and both groups already
+ * The site's sign-up calls for the Revision Diagnostic, the Sunday Session
+ * and the free workshop. They go through the site's own function (see
+ * SUBSCRIBE_URL below), never straight to MailerLite. The diag_* custom fields and both groups already
  * exist in the account.
  */
 
-/* Exported for api/lead-alert.ts (the webhook receiver), so the key lives in
-   exactly one place. */
-export const ML_API_KEY =
-  'eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiI0IiwianRpIjoiYjUzMWQ4MTgyNzM5NmM3MTViZDVjN2ZhZDY5ZTYxMjNiYzZjMTViNjM1Y2Q3YjkwODI4YWY1YjlmMzgwYjE4Yjg5MmQ0N2FmM2M3YTM0ZWYiLCJpYXQiOjE3Nzg1MTIzODEuMjUwMjI2LCJuYmYiOjE3Nzg1MTIzODEuMjUwMjI5LCJleHAiOjQ5MzQxODU5ODEuMjQ2MjY1LCJzdWIiOiIyMTMxNzg2Iiwic2NvcGVzIjpbXX0.QQkqYoMhCzwoGI4g3LfZWhiGWZ_dWxGfQOrNfebTqL4R7OKHgpaEduW-J9AAdhWo2_bsRpKvi6NnVJA_rdeTPQUBnCmmXcvzahU4bVx7_Ulff0Ld_8_8a5boETdU3UrKTWMCjdXQkmpJ-1TiM5_Mi4iLOpB0vvPvG_U3Cya_ORnGsTSyDv5qQ7MQHqjytbaZ0R_aRWDA1-emMFymr2dXOv-iOW1Dly1dflxrIo6Yb0BPA-v6Chs4TjlHdEvwFvSRgzZAATN9dDSjGENQbhQIFmuUGQ00HiP1xsmS6qKaCU__iARC8z91GZyrbcf0m9ryHNhkScckYMoGu1sYIC9Hm2Wj_BKpI970L0-CAT5dDpolTbTd8absVHR3UOxuiWZSEHVcumvtPsZ6K5GP0zQ_ccFlMaqLrPs7o80wy9DWt97fDZ8_KuScHY20zKSG-beSojlzuUXXj4rpH33-9PeJ4puXIMirOWzsKJIaEEckRDumvyhawrliPhHMwelKhgpCxMZlA_Bc3-nwZMDiEZf_CtXgXOkzUSkJohkboZBELdeLOrv83EPRhpHXahEyZkOhURucBLtb5Fs0lFIkLKeI-RXAz_7TPByqlHkcxZV8xObgZpqtCGVd1q8oI2pwrD7D85H4i5wP70q-Lsv8BZl_G8RTosjdYckZn0nXlOTjehM'
+/* 30 December 2026: the forms no longer talk to MailerLite themselves. They
+   POST the same {email, fields, groups} body to the site's own function,
+   api/ml-subscribe.js, which holds the MailerLite key privately in Vercel.
+   NEVER put a MailerLite key in this file, or anywhere under app/, components/
+   or lib/: everything here ships to every visitor's browser, which is how the
+   old key was lifted and revoked on 30 December 2026. A form that adds people
+   to a new group needs that group's id added to ALLOWED_GROUPS in
+   api/ml-subscribe.js. The trailing slash matters (the bare path redirects). */
+export const SUBSCRIBE_URL = '/api/ml-subscribe/'
 
 /* "Revision Diagnostic" group, created 11 July 2026 */
 const DIAG_GROUP_ID = '192687508025247162'
@@ -108,9 +113,9 @@ const CALLBACK_GROUP_ID = '196438369449805734'
    never disturbs the groups and fields the diagnostic already stored. */
 export async function requestCallback(req: { email: string; callTime: string }): Promise<boolean> {
   try {
-    const res = await fetch('https://connect.mailerlite.com/api/subscribers', {
+    const res = await fetch(SUBSCRIBE_URL, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${ML_API_KEY}` },
+      headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         email: req.email,
         fields: { diag_no_contact: 'no', diag_call_time: req.callTime },
@@ -151,11 +156,10 @@ export async function subscribeDiagnostic(sub: DiagnosticSubscriber): Promise<Su
         ? [PARENT_GROUP_ID, parentRouteGroupId(sub.route)]
         : [DIAG_GROUP_ID, routeGroupId(sub.route)]
 
-    const res = await fetch('https://connect.mailerlite.com/api/subscribers', {
+    const res = await fetch(SUBSCRIBE_URL, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        Authorization: `Bearer ${ML_API_KEY}`,
       },
       body: JSON.stringify({
         email: sub.email,
@@ -200,11 +204,10 @@ const NEWSLETTER_GROUP_ID = '192801700892903405'
 
 export async function subscribeNewsletter(email: string, name: string): Promise<SubscribeResult> {
   try {
-    const res = await fetch('https://connect.mailerlite.com/api/subscribers', {
+    const res = await fetch(SUBSCRIBE_URL, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        Authorization: `Bearer ${ML_API_KEY}`,
       },
       body: JSON.stringify({
         email,
@@ -253,11 +256,10 @@ export async function subscribeWorkshop(sub: WorkshopSubscriber): Promise<Subscr
       workshop_whatsapp: sub.whatsapp,
     }
     if (sub.phone) fields.phone = sub.phone
-    const res = await fetch('https://connect.mailerlite.com/api/subscribers', {
+    const res = await fetch(SUBSCRIBE_URL, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        Authorization: `Bearer ${ML_API_KEY}`,
       },
       body: JSON.stringify({ email: sub.email, fields, groups: [sub.groupId] }),
     })

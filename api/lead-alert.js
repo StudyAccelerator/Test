@@ -64,16 +64,11 @@ const NTFY_TOPIC = 'ala-leads-8f4c2e91b7d3a650'
 
 
 function mailerliteKey() {
-  const candidates = [join(process.cwd(), 'lib', 'mailerlite.ts'), '/var/task/lib/mailerlite.ts']
-  for (const path of candidates) {
-    try {
-      const m = readFileSync(path, 'utf8').match(/ML_API_KEY =\s*'([^']+)'/)
-      if (m) return m[1]
-    } catch {
-      /* try the next location */
-    }
-  }
-  throw new Error('ML_API_KEY not found: lib/mailerlite.ts missing from the function bundle')
+  /* 30 December 2026: the key lives ONLY in Vercel (ML_API_KEY). It used to be
+     read from lib/mailerlite.ts, which shipped it to every visitor's browser. */
+  const key = (process.env.ML_API_KEY || '').trim()
+  if (key) return key
+  throw new Error('ML_API_KEY is not saved in Vercel (Settings, Environment Variables)')
 }
 
 /* Which ad the lead came from (3 October 2026, Waleed's ask). The site stores

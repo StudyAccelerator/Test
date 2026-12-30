@@ -36,10 +36,11 @@ The content write uses PUT /api/automations/{aid}/emails/{eid}/content
 tracking, unlike writing the `content` field directly). Subject, from_name
 and plain_text go through PUT /api/automations/{aid}/emails/{eid}.
 
-The API key is read from lib/mailerlite.ts so it stays single-sourced.
+The API key is read from the environment or dashboard/.env (ML_API_KEY), never from the code.
 """
 import html
 import json
+import os
 import pathlib
 import re
 import sys
@@ -94,11 +95,26 @@ SIG_PLAIN = ('Dr Waleed Ahmad\nFounder of A-Level Accelerators\n'
 
 
 def api_key():
-    src = (ROOT / 'lib' / 'mailerlite.ts').read_text()
-    m = re.search(r"eyJ[A-Za-z0-9._-]+", src)
-    if not m:
-        sys.exit('could not find the MailerLite key in lib/mailerlite.ts')
-    return m.group(0)
+    """The MailerLite key, from the environment or the gitignored dashboard/.env.
+
+    Since 30 December 2026 the key is NOT in the repository (it used to sit in
+    lib/mailerlite.ts, which shipped it to every visitor). Locally it lives in
+    dashboard/.env as ML_API_KEY=..., the same line the HQ dashboard reads.
+    """
+    key = os.environ.get('ML_API_KEY', '').strip()
+    if key:
+        return key
+    places = [ROOT / 'dashboard' / '.env']
+    if '.claude' in ROOT.parts:  # running from a worktree: the real file is in the main checkout
+        places.append(pathlib.Path(*ROOT.parts[:ROOT.parts.index('.claude')]) / 'dashboard' / '.env')
+    for env_file in places:
+        if env_file.exists():
+            for line in env_file.read_text().splitlines():
+                if line.strip().startswith('ML_API_KEY='):
+                    key = line.split('=', 1)[1].strip().strip('"\'')
+                    if key:
+                        return key
+    sys.exit('No MailerLite key found. Add a line ML_API_KEY=<key> to dashboard/.env (never to the code).')
 
 
 def api(path, method='GET', body=None, key=None):

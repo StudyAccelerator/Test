@@ -20,11 +20,13 @@ import {
 } from '@/lib/tracker/form'
 import { RATINGS, type Rating } from '@/lib/tracker/techniques'
 import { trackLead } from '@/lib/analytics'
+import { SUBSCRIBE_URL } from '@/lib/mailerlite'
 import PlanView from './plan-view'
 
-/* MailerLite direct integration: do not change the endpoint, key, group or
-   fields. The revision tracker email automation hangs off this exact group. */
-const ML_API_KEY = 'eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiI0IiwianRpIjoiYjUzMWQ4MTgyNzM5NmM3MTViZDVjN2ZhZDY5ZTYxMjNiYzZjMTViNjM1Y2Q3YjkwODI4YWY1YjlmMzgwYjE4Yjg5MmQ0N2FmM2M3YTM0ZWYiLCJpYXQiOjE3Nzg1MTIzODEuMjUwMjI2LCJuYmYiOjE3Nzg1MTIzODEuMjUwMjI5LCJleHAiOjQ5MzQxODU5ODEuMjQ2MjY1LCJzdWIiOiIyMTMxNzg2Iiwic2NvcGVzIjpbXX0.QQkqYoMhCzwoGI4g3LfZWhiGWZ_dWxGfQOrNfebTqL4R7OKHgpaEduW-J9AAdhWo2_bsRpKvi6NnVJA_rdeTPQUBnCmmXcvzahU4bVx7_Ulff0Ld_8_8a5boETdU3UrKTWMCjdXQkmpJ-1TiM5_Mi4iLOpB0vvPvG_U3Cya_ORnGsTSyDv5qQ7MQHqjytbaZ0R_aRWDA1-emMFymr2dXOv-iOW1Dly1dflxrIo6Yb0BPA-v6Chs4TjlHdEvwFvSRgzZAATN9dDSjGENQbhQIFmuUGQ00HiP1xsmS6qKaCU__iARC8z91GZyrbcf0m9ryHNhkScckYMoGu1sYIC9Hm2Wj_BKpI970L0-CAT5dDpolTbTd8absVHR3UOxuiWZSEHVcumvtPsZ6K5GP0zQ_ccFlMaqLrPs7o80wy9DWt97fDZ8_KuScHY20zKSG-beSojlzuUXXj4rpH33-9PeJ4puXIMirOWzsKJIaEEckRDumvyhawrliPhHMwelKhgpCxMZlA_Bc3-nwZMDiEZf_CtXgXOkzUSkJohkboZBELdeLOrv83EPRhpHXahEyZkOhURucBLtb5Fs0lFIkLKeI-RXAz_7TPByqlHkcxZV8xObgZpqtCGVd1q8oI2pwrD7D85H4i5wP70q-Lsv8BZl_G8RTosjdYckZn0nXlOTjehM'
+/* Do not change the group or fields: the revision tracker email automation
+   hangs off this exact group. The sign-up goes through the site's own
+   function, which holds the MailerLite key privately (30 December 2026).
+   Never put a key in this file. */
 const ML_GROUP_ID = '187183128836573106'
 
 const CARD =
@@ -229,9 +231,9 @@ export default function TrackerApp() {
     }
 
     /* Fire and forget MailerLite subscription: the plan shows regardless of outcome */
-    fetch('https://connect.mailerlite.com/api/subscribers', {
+    fetch(SUBSCRIBE_URL, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + ML_API_KEY },
+      headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         email: form.email.trim(),
         fields: { name: form.name.trim(), year_group: form.yearGroup },

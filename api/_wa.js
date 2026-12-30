@@ -113,18 +113,14 @@ function socialTime(when) {
   return probe
 }
 
-/* ---------- MailerLite (key single-sourced in lib/mailerlite.ts) ---------- */
+/* ---------- MailerLite (key in Vercel as ML_API_KEY, never in the code) ---------- */
 
 function mailerliteKey() {
-  for (const path of [join(process.cwd(), 'lib', 'mailerlite.ts'), '/var/task/lib/mailerlite.ts']) {
-    try {
-      const m = readFileSync(path, 'utf8').match(/ML_API_KEY =\s*'([^']+)'/)
-      if (m) return m[1]
-    } catch {
-      /* next */
-    }
-  }
-  throw new Error('ML_API_KEY not found: lib/mailerlite.ts missing from the function bundle')
+  /* 30 December 2026: the key lives ONLY in Vercel (ML_API_KEY). It used to be
+     read from lib/mailerlite.ts, which shipped it to every visitor's browser. */
+  const key = (process.env.ML_API_KEY || '').trim()
+  if (key) return key
+  throw new Error('ML_API_KEY is not saved in Vercel (Settings, Environment Variables)')
 }
 
 async function ml(path, init = {}) {
@@ -355,6 +351,7 @@ module.exports = {
   mlSubscriber,
   isMember,
   markCallBooked,
+  redis,
   getPerson,
   savePerson,
   linkBooking,
