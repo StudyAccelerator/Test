@@ -14,9 +14,9 @@
  * (FUNCTION_INVOCATION_FAILED, 13 August 2026). A .js file with require()
  * involves no compiler and no ambiguity. Do not convert it back to .ts.
  *
- * The MailerLite key stays single-sourced in lib/mailerlite.ts and is read
- * from that file at runtime; vercel.json's functions.includeFiles ships it
- * with this function.
+ * The MailerLite key is read from the Vercel environment variable ML_API_KEY
+ * (since 30 December 2026). It used to be read from lib/mailerlite.ts, which
+ * shipped it to every visitor's browser; never put it back in the code.
  *
  * ACTIVATION (done 13 August 2026; kept for the record). The URL keeps its
  * trailing slash: the bare path 308-redirects (trailingSlash site) and
