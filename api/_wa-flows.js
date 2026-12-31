@@ -154,6 +154,50 @@ async function startLead(fields, email) {
   return sent
 }
 
+/* ---------------- 1b. Catch-up opener (31 December 2026) ---------------- */
+
+/* Waleed's instruction on going live: anyone who took the diagnostic in the
+   last week or so and has not booked a call or started a conversation gets
+   the opener too. This says whether one MailerLite subscriber qualifies,
+   and if not, why. `known` carries what only the caller can look up:
+   { booked: Set of emails in "Call booked", members: Set of member emails,
+     diaryEmails: Set, diaryPhones: [digits] } (the diary lists come from his
+   calendar, because bookings made before 29 December never reached the site). */
+async function catchUpStatus(sub, known = {}) {
+  const f = (sub && sub.fields) || {}
+  const email = String((sub && sub.email) || '').toLowerCase()
+  const phone = W.normalisePhone(f.phone)
+  if (!phone) return { send: false, why: 'no usable phone number' }
+  if (/waleedahmad042|@alevelaccelerators\.com$/.test(email)) return { send: false, why: "Waleed's own test address" }
+  if (known.booked && known.booked.has(email)) return { send: false, why: 'booked a call' }
+  if (known.diaryEmails && known.diaryEmails.has(email)) return { send: false, why: 'has a call in the diary' }
+  if ((known.diaryPhones || []).some((d) => d && d.slice(-9) === phone.slice(-9))) return { send: false, why: 'has a call in the diary' }
+  if (known.members && known.members.has(email)) return { send: false, why: 'already a member' }
+  const p = await W.getPerson(phone)
+  if (p) {
+    if (p.opted_out) return { send: false, why: 'replied STOP' }
+    if (p.call_status) return { send: false, why: 'booked a call' }
+    if (p.replied_at || p.manual_at) return { send: false, why: 'already in a WhatsApp conversation' }
+    if (p.wa_sent_at || Number(p.lead_sent ?? -1) >= 0) return { send: false, why: 'already messaged' }
+  }
+  return { send: true, phone }
+}
+
+/* One queued catch-up opener, run by QStash at its time. Everything is checked
+   again at that moment, so someone who books or messages overnight is left alone. */
+async function runCatchUp(job) {
+  const sub = await W.mlSubscriber(job.email)
+  if (!sub) return { skipped: 'no longer on the list' }
+  const groups = (sub.groups || []).map((g) => String(g.id))
+  const email = String(sub.email || '').toLowerCase()
+  const status = await catchUpStatus(sub, {
+    booked: new Set(groups.includes(W.CALL_BOOKED_GROUP) ? [email] : []),
+    members: new Set(groups.includes(W.MEMBERS_GROUP) ? [email] : []),
+  })
+  if (!status.send) return { skipped: status.why }
+  return startLead(sub.fields || {}, email)
+}
+
 /* ---------------- 2. Call booked ---------------- */
 
 /* booking = { eventId, start (ISO), name, email, phone (raw), joinUrl, role, child } */
@@ -275,6 +319,10 @@ async function runJob(job) {
   /* A job due further ahead than QStash will hold was parked as a "defer":
      pass it on towards its real time (see schedule() in api/_wa.js). */
   if (job.kind === 'defer') return (await W.schedule(job.job, job.at)) && { deferred: job.job && job.job.kind }
+
+  /* A catch-up opener is for someone the WhatsApp side has never seen, so it
+     is handled before the "unknown person" check below. */
+  if (job.kind === 'lead_catchup') return runCatchUp(job)
 
   const phone = job.phone
   const p = await W.getPerson(phone)
@@ -440,4 +488,4 @@ async function recordInbound(phoneRaw, fromThem, text) {
   if (!repeatYes) await W.push(`WhatsApp reply: ${p.name}`, String(text || '(media message)').slice(0, 300))
 }
 
-module.exports = { startLead, startBooking, cancelBooking, recordOutcome, runJob, recordInbound, LEAD_STEPS, AUTO }
+module.exports = { catchUpStatus, runCatchUp, startLead, startBooking, cancelBooking, recordOutcome, runJob, recordInbound, LEAD_STEPS, AUTO }

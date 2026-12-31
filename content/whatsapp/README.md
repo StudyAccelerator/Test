@@ -35,6 +35,8 @@ Wording and timings approved by Waleed on 28 December 2026. The messages as he r
 | D2 | +2 days after D1 | `call_missed_followup` | not rebooked, no reply |
 | | Held or Joined tapped | nothing sends: the outcome is recorded and Waleed messages them himself | |
 
+**Catch-up opener (31 December 2026, one-off):** on going live Waleed asked for everyone who took the diagnostic in the last week or so, and who had not booked a call or started a conversation, to get A1 as well, because leads captured while sending was off never had one. `api/wa-backfill.js` lists who qualifies, sends to named people at once and queues the rest for a set time as `lead_catchup` jobs, which re-check everything when they run. It needs a single-use code that is not in the repository and refuses everything after 2 January 2027; delete the file once the catch-up has run.
+
 A2 to A7 are a chain: each one queues the next when it runs, so the chain simply ends when someone replies, says yes, books or joins. All of them land between 9am and 8pm UK; one that falls overnight waits until 9:30 the next morning. Call reminders always send at their set time.
 
 A reply from them, or a message Waleed types himself in the app (coexistence echo), stops the nudges for that stage and pushes the reply to his phone. No reply is dropped in silence: the only reply that does not reach his phone is a YES the site has answered itself (the booking link, or the booking thank-you) or a repeat YES to a booking already confirmed. "STOP" switches every automated message off for that person permanently.

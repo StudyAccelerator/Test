@@ -339,6 +339,7 @@ module.exports = {
   OFFER_URL,
   TRUSTPILOT_URL,
   MEMBERS_GROUP,
+  CALL_BOOKED_GROUP,
   env,
   enabled,
   canSend,
