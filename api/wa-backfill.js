@@ -14,7 +14,7 @@
  *     WhatsApp side has already messaged, heard from or booked is left out.
  * Delete this file once the catch-up has run.
  *
- * POST JSON: { code, days, dry, only: [subscriber ids], at: ISO time,
+ * POST JSON: { code, days, dry, only: [subscriber ids], hold: [subscriber ids], at: ISO time,
  *              diaryEmails: [...], diaryPhones: [digits] }
  */
 
@@ -53,6 +53,9 @@ module.exports = async function handler(req, res) {
     const since = Date.now() - days * 86400000
     const dry = body.dry !== false
     const only = Array.isArray(body.only) ? new Set(body.only.map(String)) : null
+    /* hold: subscriber ids to pull out of a queue that has already been set.
+       A queued job re-checks the person when it runs, and skips anyone marked. */
+    const hold = Array.isArray(body.hold) ? new Set(body.hold.map(String)) : new Set()
     const at = body.at ? Date.parse(body.at) : 0
     if (body.at && !(at > Date.now())) return res.status(400).json({ error: 'the time given is not in the future' })
 
@@ -91,6 +94,15 @@ module.exports = async function handler(req, res) {
         joined: new Date(r.joined).toISOString().slice(0, 16).replace('T', ' '),
         phone: r.phone ? `...${r.phone.slice(-4)}` : '',
         status: r.send ? 'qualifies' : `left out: ${r.why}`,
+      }
+      if (hold.has(row.id)) {
+        const ph = W.normalisePhone(f.phone)
+        if (ph) {
+          await W.savePerson(ph, { no_catchup: new Date().toISOString(), name: W.firstName(f.name) || 'there', email: String(r.sub.email).toLowerCase() })
+          row.status = 'HELD BACK: their queued opener will not send'
+        }
+        report.push(row)
+        continue
       }
       const chosen = r.send && (!only || only.has(row.id))
       if (!dry && chosen) {

@@ -176,6 +176,7 @@ async function catchUpStatus(sub, known = {}) {
   const p = await W.getPerson(phone)
   if (p) {
     if (p.opted_out) return { send: false, why: 'replied STOP' }
+    if (p.no_catchup) return { send: false, why: 'held back by Waleed' }
     if (p.call_status) return { send: false, why: 'booked a call' }
     if (p.replied_at || p.manual_at) return { send: false, why: 'already in a WhatsApp conversation' }
     if (p.wa_sent_at || Number(p.lead_sent ?? -1) >= 0) return { send: false, why: 'already messaged' }
