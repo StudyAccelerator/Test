@@ -63,6 +63,17 @@ const OWN_ADDRESSES = ['waleedahmad042.319@gmail.com', 'waleed@alevelaccelerator
 const NTFY_TOPIC = 'ala-leads-8f4c2e91b7d3a650'
 
 
+/* Why the WhatsApp opener was held back, in words for the phone push. A
+   reason not listed here (sending switched off) stays quiet. */
+const OPENER_SKIPS = {
+  'call already booked': 'They already have a call in the diary, so they were not asked whether they would like one.',
+  'already joined': 'They have already joined, so they were not sent the opener.',
+  'already a member': 'They are already a member, so they were not sent the opener.',
+  'replied STOP': 'They replied STOP to WhatsApp before, so no automated message goes to them.',
+  'already messaged today': 'They already had the opener in the last 24 hours, so it was not sent twice.',
+  'no usable phone': 'Their phone number could not be used for WhatsApp.',
+}
+
 function mailerliteKey() {
   /* 30 December 2026: the key lives ONLY in Vercel (ML_API_KEY). It used to be
      read from lib/mailerlite.ts, which shipped it to every visitor's browser. */
@@ -170,7 +181,17 @@ module.exports = async function handler(req, res) {
   /* The WhatsApp opener: diagnostic joins only (a callback request is the
      same person a second time), and only once the automation is switched on. */
   if (WA.canSend(f.phone) && f.phone && DIAGNOSTIC_GROUPS.includes(String(group && group.id))) {
-    waitUntil(WAFlows.startLead(f, email).catch((err) => WA.problem(`WhatsApp opener for ${email}`, err)))
+    waitUntil(
+      WAFlows.startLead(f, email)
+        .then((r) => {
+          /* An opener that is deliberately held back says so on his phone
+             (31 December 2026: his own test sent nothing because a test call
+             was still in the diary, and nothing told him why). */
+          const why = r && r.skipped && OPENER_SKIPS[r.skipped]
+          if (why) return WA.push(`No WhatsApp opener: ${String(name).split(' ')[0] || email}`, `${why} Nothing is wrong, and their lead alert and emails are unaffected.`)
+        })
+        .catch((err) => WA.problem(`WhatsApp opener for ${email}`, err))
+    )
   }
 
   /* The push goes FIRST and never blocks the email: speed is its whole job. */
