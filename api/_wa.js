@@ -42,12 +42,13 @@ const TRUSTPILOT_URL = 'https://www.trustpilot.com/evaluate/alevelaccelerators.c
      leads: every sign-up, callback request and any sign-up that failed to save
      ops:   bookings, cancellations, WhatsApp replies and automation problems
    The topic names are the only secret, so keep them long and random. While
-   NTFY_SPLIT is false everything still lands on the leads topic; flip it once
-   he has added the second channel in the ntfy app, and not before, or the
+   NTFY_SPLIT is false everything lands on the leads topic. It went true on
+   1 January 2027, the evening he confirmed he had added the second channel in
+   the ntfy app; set it back to false if he ever drops that channel, or the
    booking and problem alerts go somewhere he is not looking. */
 const NTFY_LEADS = 'ala-leads-8f4c2e91b7d3a650'
 const NTFY_OPS = 'ala-ops-434c871e5ff2b120e2fd25e8'
-const NTFY_SPLIT = false
+const NTFY_SPLIT = true
 const MEMBERS_GROUP = '202397742297777684' // "Top 1% Academy members"
 const CALL_BOOKED_GROUP = '196991165925426849' // "Call booked"
 const LANG = 'en_GB'
@@ -299,16 +300,27 @@ async function postMessage(message, label) {
     await pause(1500)
     r = await send()
   }
-  await logSend(message.type === 'template' ? message.template.name : 'free text', r.status)
+  const what = message.type === 'template' ? message.template.name : 'free text'
+  let id = ''
+  if (r.ok) {
+    try {
+      const out = await r.json()
+      id = String((out && out.messages && out.messages[0] && out.messages[0].id) || '')
+    } catch (e) {
+      /* accepted, but no id to follow: the send still counts */
+    }
+  }
+  await logSend(what, r.status, id)
   if (!r.ok) throw new Error(`${label} failed ${r.status}: ${await r.text()}`)
+  if (id) await rememberMessage(id, what, message.to)
 }
 
 /* A line per send attempt: which message and the provider's answer, never who
    it went to. It is what lets the status page answer "is it actually
    sending?" with numbers (1 January 2027). Never fails a send. */
-async function logSend(what, status) {
+async function logSend(what, status, id) {
   try {
-    await redis(['LPUSH', 'wa:sendlog', JSON.stringify({ t: Date.now(), what, status })])
+    await redis(['LPUSH', 'wa:sendlog', JSON.stringify({ t: Date.now(), what, status, id: id || undefined })])
     await redis(['LTRIM', 'wa:sendlog', '0', '499'])
   } catch (e) {
     console.error('send log failed', e)
@@ -331,6 +343,156 @@ async function sendHealth() {
     }
   } catch (e) {
     return { error: 'could not read the send log' }
+  }
+}
+
+/* ---------- delivery receipts (1 January 2027) ----------
+
+   The provider answering 200 only means it ACCEPTED a message. Whether it
+   reached the phone comes back later, as a "status" on the inbound webhook:
+   sent, delivered, read, or failed with Meta's reason. Until this date the
+   site threw those away, so a message Meta declined to deliver, or a number
+   that is not on WhatsApp, looked exactly like a success. Meta's own
+   dashboard showed a few of each in the first two days.
+
+   Each accepted message gets a small hash (wa:msg:<id>) holding what it was
+   and who it went to; each receipt is written into that hash with HSETNX, so
+   two receipts landing together cannot overwrite each other and a repeated
+   one is counted once. Nothing here touches the person's own record: the
+   receipts arrive in the same second as the flow is saving it. */
+
+const MSG_TTL = String(30 * 24 * 3600)
+const RECEIPTS = ['sent', 'delivered', 'read', 'failed']
+
+async function rememberMessage(id, what, phone) {
+  try {
+    await redis(['HSET', `wa:msg:${id}`, 'what', what, 'phone', String(phone || ''), 't', String(Date.now())])
+    await redis(['EXPIRE', `wa:msg:${id}`, MSG_TTL])
+  } catch (e) {
+    console.error('message log failed', e)
+  }
+}
+
+/* Meta's reasons, in words Waleed can act on. */
+const WHY_NOT = {
+  131026: { why: 'WhatsApp could not deliver to this number. Usually the number is not on WhatsApp, was typed wrong, or their app is badly out of date.', then: 'Text or ring them instead.' },
+  131049: { why: 'Meta chose not to deliver it. It caps how many marketing messages one person gets across all businesses; nothing is wrong with the number.', then: 'The next follow-up will still try. Text or ring them if you want to reach them today.' },
+  130472: { why: 'Meta held it back as part of its own marketing experiment; nothing is wrong with the number.', then: 'The next follow-up will still try. Text or ring them if you want to reach them today.' },
+  131047: { why: 'More than 24 hours have passed since their last message, so WhatsApp refused a free-text reply.', then: 'Message them yourself from the app.' },
+  131048: { why: 'Meta is limiting how fast this business number can send, for spam-protection reasons.', then: 'Nothing to do now; tell Claude if it repeats.' },
+  131056: { why: 'Too many messages went to this one person in a short time.', then: 'Nothing to do; the next one will go as normal.' },
+}
+
+const plainMessage = (what) =>
+  /^lead_open/.test(what)
+    ? 'opening message'
+    : /^lead_/.test(what)
+      ? 'follow-up message'
+      : /^call_booked/.test(what)
+        ? 'booking confirmation'
+        : /^call_remind/.test(what)
+          ? 'call reminder'
+          : /^call_missed/.test(what)
+            ? 'missed-call message'
+            : 'message'
+
+/* One receipt from the webhook. Never throws. Returns what it did, for tests. */
+async function recordStatus(s) {
+  try {
+    const id = String((s && s.id) || '')
+    const status = String((s && s.status) || '')
+    if (!id || !RECEIPTS.includes(status)) return { skipped: 'not a receipt' }
+    const key = `wa:msg:${id}`
+    let [what, phone] = (await redis(['HMGET', key, 'what', 'phone'])) || []
+    if (!what) {
+      /* A receipt can beat our own note of the send by a moment. */
+      await pause(1500)
+      ;[what, phone] = (await redis(['HMGET', key, 'what', 'phone'])) || []
+    }
+    /* Messages Waleed typed in the app, or sent before this existed, are not
+       ours to count; a failure is still worth telling him about. */
+    if (!what && status !== 'failed') return { skipped: 'not one of ours' }
+    const err = (s.errors && s.errors[0]) || {}
+    const code = Number(err.code) || 0
+    const value = status === 'failed' ? JSON.stringify({ t: Date.now(), code, title: String(err.title || err.message || '').slice(0, 120) }) : String(Date.now())
+    const first = await redis(['HSETNX', key, status, value])
+    if (!what) await redis(['EXPIRE', key, MSG_TTL])
+    if (!first) return { skipped: 'already recorded' }
+    await redis(['LPUSH', 'wa:statuslog', JSON.stringify({ t: Date.now(), what: what || 'unknown', status, code: code || undefined })])
+    await redis(['LTRIM', 'wa:statuslog', '0', '999'])
+    if (status !== 'failed') return { recorded: status }
+
+    phone = phone || normalisePhone(s.recipient_id)
+    const family = /^lead_/.test(what || '') ? 'lead' : /^call_/.test(what || '') ? 'call' : 'other'
+    /* One alert per person, reason and kind of message a week: a number that
+       is not on WhatsApp fails every follow-up, and he only needs telling once. */
+    const fresh = await redis(['SET', `wa:undeliv:${phone}:${code}:${family}`, '1', 'NX', 'EX', String(7 * 24 * 3600)])
+    if (!fresh) return { recorded: 'failed', alerted: false }
+    const p = phone ? await getPerson(phone).catch(() => null) : null
+    const who = p && p.name ? `${p.name}${p.role && p.role !== 'unknown' ? ` (${p.role}${p.child ? `, child ${p.child}` : ''})` : ''}` : 'someone'
+    const known = WHY_NOT[code] || { why: `Meta's reason: ${String(err.title || err.message || 'not given').slice(0, 160)} (code ${code || 'none'}).`, then: 'Text or ring them if it matters today.' }
+    await notify('ops', {
+      title: `NOT DELIVERED: ${who}`,
+      priority: family === 'call' ? 'urgent' : 'high',
+      tags: ['warning'],
+      body: `The ${plainMessage(what || '')} did not reach them${phone ? ` on +${phone}` : ''}. ${known.why} ${known.then}`,
+    })
+    return { recorded: 'failed', alerted: true }
+  } catch (e) {
+    console.error('wa receipt failed', e)
+    return { error: true }
+  }
+}
+
+/* Upstash answers HGETALL as a flat [field, value, field, value] list. */
+const pairs = (flat) => {
+  const o = {}
+  for (let i = 0; i + 1 < (flat || []).length; i += 2) o[flat[i]] = flat[i + 1]
+  return o
+}
+
+/* For the status page: what reached phones in the last 24 hours, and the
+   latest sends one by one with how each ended. Message names and times only:
+   no name, no number, no message id. */
+async function deliveryHealth() {
+  try {
+    const rows = ((await redis(['LRANGE', 'wa:statuslog', '0', '999'])) || []).map((x) => JSON.parse(x))
+    const day = rows.filter((x) => x.t > Date.now() - 24 * 3600 * 1000)
+    const count = (st) => day.filter((x) => x.status === st).length
+    const reasons = {}
+    for (const x of day.filter((y) => y.status === 'failed')) {
+      const label = x.code === 131026 ? 'number cannot receive WhatsApp' : x.code === 131049 || x.code === 130472 ? 'Meta chose not to deliver (marketing cap)' : `code ${x.code || 'unknown'}`
+      reasons[label] = (reasons[label] || 0) + 1
+    }
+    const sends = ((await redis(['LRANGE', 'wa:sendlog', '0', '14'])) || []).map((x) => JSON.parse(x))
+    const uk = (t) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Europe/London' }).format(new Date(t))
+    const recent = await Promise.all(
+      sends.map(async (x) => {
+        const row = { time: uk(x.t), message: x.what }
+        if (!(x.status >= 200 && x.status < 300)) return { ...row, result: `refused by the provider (${x.status})` }
+        if (!x.id) return { ...row, result: 'accepted; sent before delivery tracking began' }
+        const h = pairs(await redis(['HGETALL', `wa:msg:${x.id}`]))
+        let failed = null
+        try {
+          failed = h.failed ? JSON.parse(h.failed) : null
+        } catch (e) {
+          failed = {}
+        }
+        const result = failed
+          ? `NOT DELIVERED (${failed.code === 131026 ? 'number cannot receive WhatsApp' : failed.code === 131049 || failed.code === 130472 ? 'Meta chose not to deliver' : `code ${failed.code || 'unknown'}`})`
+          : h.read
+            ? 'delivered and read'
+            : h.delivered
+              ? 'delivered'
+              : h.sent
+                ? 'sent, not yet on their phone'
+                : 'accepted, no receipt yet'
+        return { ...row, result }
+      })
+    )
+    return { delivered_last_24_hours: count('delivered'), read_last_24_hours: count('read'), not_delivered_last_24_hours: count('failed'), not_delivered_reasons: reasons, latest_sends: recent }
+  } catch (e) {
+    return { error: 'could not read the delivery log' }
   }
 }
 
@@ -498,6 +660,8 @@ module.exports = {
   notify,
   alertHealth,
   sendHealth,
+  recordStatus,
+  deliveryHealth,
   NTFY_SPLIT,
   push,
   outcomeUrl,

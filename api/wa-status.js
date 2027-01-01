@@ -14,6 +14,10 @@
  * sent and refused in the same period by message name ("whatsapp"), with no
  * names or numbers in either.
  *
+ * The same day it gained "delivery": how many of those messages Meta says
+ * reached the phone, were read, or were not delivered and why, plus the
+ * latest fifteen sends one by one (time and message name only).
+ *
  * It needs no token because it gives away nothing private: no key, no phone
  * number, no lead. The answer is cached for a minute at Vercel's edge, so
  * repeated visits cannot hammer 360dialog.
@@ -45,11 +49,12 @@ module.exports = async function handler(req, res) {
   const mailerlite = await mailerliteHealth()
   const phone_alerts = await W.alertHealth()
   const whatsapp = await W.sendHealth()
-  if (!key) return res.status(200).json({ sending, mailerlite, whatsapp, phone_alerts, error: 'no WhatsApp key saved on the site' })
+  const delivery = await W.deliveryHealth()
+  if (!key) return res.status(200).json({ sending, mailerlite, whatsapp, delivery, phone_alerts, error: 'no WhatsApp key saved on the site' })
 
   try {
     const r = await fetch('https://waba-v2.360dialog.io/v1/configs/templates?limit=200', { headers: { 'D360-API-KEY': key } })
-    if (!r.ok) return res.status(200).json({ sending, mailerlite, whatsapp, phone_alerts, error: `360dialog answered ${r.status}` })
+    if (!r.ok) return res.status(200).json({ sending, mailerlite, whatsapp, delivery, phone_alerts, error: `360dialog answered ${r.status}` })
     const items = (await r.json()).waba_templates || []
     const counts = {}
     const waiting = []
@@ -58,8 +63,8 @@ module.exports = async function handler(req, res) {
       counts[status] = (counts[status] || 0) + 1
       if (status !== 'approved') waiting.push({ name: t.name, status, reason: t.rejected_reason && t.rejected_reason !== 'NONE' ? String(t.rejected_reason) : undefined })
     }
-    return res.status(200).json({ sending, mailerlite, whatsapp, phone_alerts, total: items.length, counts, not_approved: waiting, checked: new Date().toISOString() })
+    return res.status(200).json({ sending, mailerlite, whatsapp, delivery, phone_alerts, total: items.length, counts, not_approved: waiting, checked: new Date().toISOString() })
   } catch (e) {
-    return res.status(200).json({ sending, mailerlite, whatsapp, phone_alerts, error: String((e && e.message) || e).slice(0, 200) })
+    return res.status(200).json({ sending, mailerlite, whatsapp, delivery, phone_alerts, error: String((e && e.message) || e).slice(0, 200) })
   }
 }

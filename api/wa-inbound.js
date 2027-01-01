@@ -1,7 +1,9 @@
 /*
  * WhatsApp automation: incoming messages (17 December 2026).
  * 360dialog (or Meta, if the number ever moves to Meta direct) POSTs every
- * WhatsApp event here in the Cloud API shape. We only care about two:
+ * WhatsApp event here in the Cloud API shape. We care about three (the third,
+ * delivery receipts for our own sends, was added 1 January 2027; see
+ * recordStatus in api/_wa.js). The first two:
  *   - a message FROM a lead: they replied, so the automated nudges stop and
  *     Waleed gets a push with what they said;
  *   - a coexistence echo: Waleed typed to them himself in the WhatsApp
@@ -35,6 +37,9 @@ module.exports = async function handler(req, res) {
         jobs.push(F.recordInbound(m.from, true, text))
       }
       for (const m of v.message_echoes || []) jobs.push(F.recordInbound(m.to, false, ''))
+      /* Delivery receipts for what the site sent: delivered, read, or failed
+         with Meta's reason (1 January 2027). */
+      for (const s of v.statuses || []) jobs.push(W.recordStatus(s))
     }
   }
   waitUntil(Promise.all(jobs).catch((e) => console.error('wa-inbound FAILED', e)))
