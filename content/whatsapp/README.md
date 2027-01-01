@@ -64,3 +64,32 @@ A reply from them, or a message Waleed types himself in the app (coexistence ech
 - Consent: the diagnostic gate's fine print and the privacy page say leads get WhatsApp messages from Dr Waleed and can reply STOP. Any new capture point that triggers WhatsApp needs the same line.
 - Templates follow the email-writer voice rules (Dr Waleed here on first contact, one smiley at most, no dashes) and Waleed's 28 December WhatsApp rulings, recorded in CLAUDE.md: first person always, "Amazing!", never "this is my last message", a parent or guardian is a requirement said only to students. Approved templates cannot be edited in place: rename to `_v2` and update `_wa-flows.js`.
 - Marketing templates cost about £0.05 each in the UK from 1 October 2026, utility about £0.02 (third-party figures; Meta's rate card is the authority). Replies he types in the app cost nothing.
+
+## When a send is refused (1 January 2027)
+
+The provider sometimes answers 429 ("too many requests") or a 5xx. These pass, so the message is not dropped:
+
+- one 429 is retried on the spot inside the send;
+- a scheduled message that is still refused is queued again by `api/wa-task.js`: a call reminder after 1 to 30 minutes, an opener after 5, 15 and 45 minutes, a follow-up nudge after 10, 30, 90 and 240 minutes (nudges stay inside 9am to 8pm);
+- Waleed hears once, "Gave up on ...", only when every try has failed;
+- a refusal that is about the message itself (a 4xx about the template or the number) is not retried and goes straight to his phone.
+
+Messages moved to the morning land between 9:30 and 10:00, at a fixed point per person, so they no longer all fire in the same second.
+
+## Checking that it is working
+
+Open `https://alevelaccelerators.com/api/wa-status/`. It needs no key and shows no names or numbers:
+
+- `sending`: on for everyone, test numbers only, or off;
+- `whatsapp`: messages sent and refused in the last 24 hours, by message name, and the last refusal;
+- `phone_alerts`: alerts sent to his phone in the last 24 hours, how many ntfy did not accept, and whether the alerts are on one channel or two;
+- `mailerlite`: whether the site's key still works;
+- template approvals.
+
+## His phone alerts
+
+Two channels in the ntfy app, switched by `NTFY_SPLIT` in `api/_wa.js` (false until he has added the second one):
+
+- leads: every sign-up, callback request, and any sign-up that failed to save;
+- bookings and messages: call booked or cancelled, WhatsApp replies, payments, the Held / No-show / Joined prompt, and automation problems.
+

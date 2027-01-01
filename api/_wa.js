@@ -299,7 +299,39 @@ async function postMessage(message, label) {
     await pause(1500)
     r = await send()
   }
+  await logSend(message.type === 'template' ? message.template.name : 'free text', r.status)
   if (!r.ok) throw new Error(`${label} failed ${r.status}: ${await r.text()}`)
+}
+
+/* A line per send attempt: which message and the provider's answer, never who
+   it went to. It is what lets the status page answer "is it actually
+   sending?" with numbers (1 January 2027). Never fails a send. */
+async function logSend(what, status) {
+  try {
+    await redis(['LPUSH', 'wa:sendlog', JSON.stringify({ t: Date.now(), what, status })])
+    await redis(['LTRIM', 'wa:sendlog', '0', '499'])
+  } catch (e) {
+    console.error('send log failed', e)
+  }
+}
+
+async function sendHealth() {
+  try {
+    const rows = ((await redis(['LRANGE', 'wa:sendlog', '0', '499'])) || []).map((x) => JSON.parse(x))
+    const day = rows.filter((x) => x.t > Date.now() - 24 * 3600 * 1000)
+    const sent = day.filter((x) => x.status >= 200 && x.status < 300)
+    const refused = day.filter((x) => !(x.status >= 200 && x.status < 300))
+    const by = {}
+    for (const x of sent) by[x.what] = (by[x.what] || 0) + 1
+    return {
+      sent_last_24_hours: sent.length,
+      refused_last_24_hours: refused.length,
+      last_refusal: refused[0] ? `${new Date(refused[0].t).toISOString().slice(0, 16).replace('T', ' ')} UTC, ${refused[0].what}, provider answered ${refused[0].status}` : 'none',
+      sent_by_message: by,
+    }
+  } catch (e) {
+    return { error: 'could not read the send log' }
+  }
 }
 
 /* params: array of strings for the body {{1}}, {{2}}, ... in order.
@@ -465,6 +497,7 @@ module.exports = {
   transient,
   notify,
   alertHealth,
+  sendHealth,
   NTFY_SPLIT,
   push,
   outcomeUrl,
