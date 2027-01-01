@@ -426,7 +426,10 @@ function contactActions(rawPhone, opts = {}) {
   if (!digits) return []
   const out = []
   if (opts.ring !== false) out.push({ view: true, label: 'Ring them', url: `tel:+${digits}` })
-  out.push({ view: true, label: 'WhatsApp them', url: `https://wa.me/${digits}` })
+  /* whatsapp-smb:// is the WhatsApp Business app's own link. The usual
+     wa.me link opened his personal WhatsApp instead (he tested both on his
+     iPhone, 1 January 2027), and the leads belong in the business app. */
+  out.push({ view: true, label: 'WhatsApp them', url: `whatsapp-smb://send?phone=${digits}` })
   return out
 }
 
