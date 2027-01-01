@@ -94,7 +94,7 @@ function leadTemplate(p, tpl) {
 }
 
 function scheduleLeadStep(phone, since, n) {
-  return W.schedule({ kind: 'lead_followup', phone, since, step: n }, W.socialTime(Date.parse(since) + LEAD_STEPS[n].after))
+  return W.schedule({ kind: 'lead_followup', phone, since, step: n }, W.socialTime(Date.parse(since) + LEAD_STEPS[n].after, phone))
 }
 
 /* True when they (or Waleed, by hand) have messaged since `sinceIso`. */
@@ -111,7 +111,9 @@ async function startLead(fields, email) {
 
   const existing = await W.getPerson(phone)
   if (existing && existing.opted_out) return { skipped: 'replied STOP' }
-  if (existing && existing.lead_at && Date.now() - Date.parse(existing.lead_at) < DAY) return { skipped: 'already messaged today' }
+  /* A second diagnostic inside a day does not send a second opener, unless
+     the first one never went (opener_failed, set below). */
+  if (existing && existing.lead_at && Date.now() - Date.parse(existing.lead_at) < DAY && !existing.opener_failed) return { skipped: 'already messaged today' }
   /* 30 December 2026: the opener asks "would you be free for a call?", so it
      never goes to someone whose call is already in the diary, nor to a family
      that has already joined. Their diagnostic still reaches Waleed's phone
@@ -147,11 +149,38 @@ async function startLead(fields, email) {
 
   const variant = haveGrades ? (strong ? '_strong' : '') : strong ? '_plain' : '_nogrades'
   const who = role === 'parent' ? [name, child || 'your child'] : [name]
-  const sent = await W.sendTemplate(phone, `lead_open_${role}${variant}`, haveGrades ? [...who, current, subject, target] : who)
+  let sent
+  try {
+    sent = await W.sendTemplate(phone, `lead_open_${role}${variant}`, haveGrades ? [...who, current, subject, target] : who)
+  } catch (e) {
+    /* Marked so a retry is allowed to send it (see retryOpener below). */
+    await W.savePerson(phone, { opener_failed: new Date().toISOString() }).catch(() => {})
+    throw e
+  }
 
   await scheduleLeadStep(phone, person.lead_at, 0)
-  await W.savePerson(phone, { lead_queued: 0 })
+  await W.savePerson(phone, { lead_queued: 0, opener_failed: '' })
   return sent
+}
+
+/* The opener was refused for a reason that passes (the provider was busy or
+   rate-limiting). Queue another go in a few minutes instead of giving up and
+   telling Waleed; api/wa-task.js keeps trying on a lengthening gap and only
+   alerts him if every try fails. Returns false when it is not that kind of
+   failure, so the caller reports it straight away. */
+async function retryOpener(fields, email, err) {
+  const phone = W.normalisePhone(fields && fields.phone)
+  if (!phone || !W.transient(err)) return false
+  await W.schedule({ kind: 'lead_open_retry', phone, email: String(email || '').toLowerCase(), attempt: 1 }, Date.now() + 3 * MIN)
+  return true
+}
+
+async function runOpenerRetry(job) {
+  const p = await W.getPerson(job.phone)
+  if (!p || !p.opener_failed) return { skipped: 'the opener has gone since' }
+  const sub = await W.mlSubscriber(job.email)
+  if (!sub) return { skipped: 'no longer on the list' }
+  return startLead(sub.fields || {}, String(sub.email || job.email).toLowerCase())
 }
 
 /* ---------------- 1b. Catch-up opener (31 December 2026) ---------------- */
@@ -294,7 +323,7 @@ async function recordOutcome(phone, eventId, outcome) {
   if (outcome === 'noshow') {
     await W.savePerson(phone, { call_status: 'no_show', outcome_at: now, outcome_for: person.event })
     await W.sendTemplate(phone, 'call_missed', [person.name])
-    await W.schedule({ kind: 'missed_followup', phone, since: now }, W.socialTime(Date.now() + 2 * DAY))
+    await W.schedule({ kind: 'missed_followup', phone, since: now }, W.socialTime(Date.now() + 2 * DAY, phone))
     return { recorded: 'no_show' }
   }
 
@@ -304,11 +333,11 @@ async function recordOutcome(phone, eventId, outcome) {
       if (AUTO.welcome) await W.sendTemplate(phone, 'member_welcome', [person.name])
     } else if (AUTO.postCall) {
       /* An hour's gap so Waleed's own plan recap, if he sends one, lands first. */
-      await W.schedule({ kind: 'post_call_thanks', phone, since: now }, W.socialTime(Date.now() + HOUR))
-      await W.schedule({ kind: 'post_call_checkin', phone, since: now }, W.socialTime(Date.now() + 2 * DAY))
-      await W.schedule({ kind: 'post_call_session', phone, since: now }, W.socialTime(Date.now() + 5 * DAY))
+      await W.schedule({ kind: 'post_call_thanks', phone, since: now }, W.socialTime(Date.now() + HOUR, phone))
+      await W.schedule({ kind: 'post_call_checkin', phone, since: now }, W.socialTime(Date.now() + 2 * DAY, phone))
+      await W.schedule({ kind: 'post_call_session', phone, since: now }, W.socialTime(Date.now() + 5 * DAY, phone))
     }
-    if (AUTO.review && person.role === 'parent') await W.schedule({ kind: 'review_request', phone }, W.socialTime(Date.now() + DAY))
+    if (AUTO.review && person.role === 'parent') await W.schedule({ kind: 'review_request', phone }, W.socialTime(Date.now() + DAY, phone))
     return { recorded: outcome }
   }
   return { skipped: `unknown outcome ${outcome}` }
@@ -324,6 +353,7 @@ async function runJob(job) {
   /* A catch-up opener is for someone the WhatsApp side has never seen, so it
      is handled before the "unknown person" check below. */
   if (job.kind === 'lead_catchup') return runCatchUp(job)
+  if (job.kind === 'lead_open_retry') return runOpenerRetry(job)
 
   const phone = job.phone
   const p = await W.getPerson(phone)
@@ -390,9 +420,9 @@ async function runJob(job) {
         `How did the call with ${p.name} go?`,
         `${W.ukWhen(p.call_at)}${p.role !== 'unknown' ? `, ${p.role}` : ''}${p.child ? `, child ${p.child}` : ''}. Tap one. No-show sends them the "sorry we missed each other" message; Held and Joined just record it, and you message them yourself.`,
         [
-          `http, Held, ${W.outcomeUrl(phone, job.event, 'held')}, method=POST, clear=true`,
-          `http, No-show, ${W.outcomeUrl(phone, job.event, 'noshow')}, method=POST, clear=true`,
-          `http, Joined, ${W.outcomeUrl(phone, job.event, 'joined')}, method=POST, clear=true`,
+          { label: 'Held', url: W.outcomeUrl(phone, job.event, 'held') },
+          { label: 'No-show', url: W.outcomeUrl(phone, job.event, 'noshow') },
+          { label: 'Joined', url: W.outcomeUrl(phone, job.event, 'joined') },
         ]
       )
       return { prompted: true }
@@ -453,7 +483,7 @@ async function recordInbound(phoneRaw, fromThem, text) {
   if (saidYes && p.lead_at && !p.call_status && !p.link_sent_at) {
     await W.savePerson(phone, { link_sent_at: now })
     await W.sendText(phone, bookingText(p))
-    await W.schedule({ kind: 'link_followup', phone, since: now }, W.socialTime(Date.now() + 20 * HOUR))
+    await W.schedule({ kind: 'link_followup', phone, since: now }, W.socialTime(Date.now() + 20 * HOUR, phone))
     await W.push(`${p.name} said yes`, `${family}The booking link went to them on WhatsApp. No need to call unless they don't book.`)
     return
   }
@@ -489,4 +519,4 @@ async function recordInbound(phoneRaw, fromThem, text) {
   if (!repeatYes) await W.push(`WhatsApp reply: ${p.name}`, String(text || '(media message)').slice(0, 300))
 }
 
-module.exports = { catchUpStatus, runCatchUp, startLead, startBooking, cancelBooking, recordOutcome, runJob, recordInbound, LEAD_STEPS, AUTO }
+module.exports = { catchUpStatus, runCatchUp, retryOpener, startLead, startBooking, cancelBooking, recordOutcome, runJob, recordInbound, LEAD_STEPS, AUTO }

@@ -16,6 +16,13 @@
  *
  * POST JSON: { code, days, dry, only: [subscriber ids], hold: [subscriber ids], at: ISO time,
  *              diaryEmails: [...], diaryPhones: [digits] }
+ *
+ * Two housekeeping actions added 1 January 2027, same code, same expiry:
+ *   stop: [subscriber ids]   Waleed has already spoken to them (Fathom showed
+ *                            calls the diary check missed): marks the
+ *                            conversation as his, which ends their follow-ups.
+ *   redo: [{ id, step }]     re-queues one follow-up that was lost to a
+ *                            provider rate limit. step counts from 0 (A2).
  */
 
 const crypto = require('crypto')
@@ -56,6 +63,8 @@ module.exports = async function handler(req, res) {
     /* hold: subscriber ids to pull out of a queue that has already been set.
        A queued job re-checks the person when it runs, and skips anyone marked. */
     const hold = Array.isArray(body.hold) ? new Set(body.hold.map(String)) : new Set()
+    const stop = new Set(Array.isArray(body.stop) ? body.stop.map(String) : [])
+    const redo = new Map((Array.isArray(body.redo) ? body.redo : []).map((x) => [String(x.id), Number(x.step)]))
     const at = body.at ? Date.parse(body.at) : 0
     if (body.at && !(at > Date.now())) return res.status(400).json({ error: 'the time given is not in the future' })
 
@@ -94,6 +103,27 @@ module.exports = async function handler(req, res) {
         joined: new Date(r.joined).toISOString().slice(0, 16).replace('T', ' '),
         phone: r.phone ? `...${r.phone.slice(-4)}` : '',
         status: r.send ? 'qualifies' : `left out: ${r.why}`,
+      }
+      if (stop.has(row.id)) {
+        const ph = W.normalisePhone(f.phone)
+        const p = ph && (await W.getPerson(ph))
+        if (p) {
+          await W.savePerson(ph, { manual_at: new Date().toISOString(), stopped_note: 'already spoken to (Fathom), 1 January 2027' })
+          row.status = 'STOPPED: no more automated follow-ups'
+        } else row.status = 'nothing to stop: no WhatsApp record'
+        report.push(row)
+        continue
+      }
+      if (redo.has(row.id)) {
+        const ph = W.normalisePhone(f.phone)
+        const p = ph && (await W.getPerson(ph))
+        const step = redo.get(row.id)
+        if (p && p.lead_at && Number(p.lead_sent ?? -1) < step) {
+          await W.schedule({ kind: 'lead_followup', phone: ph, since: p.lead_at, step }, W.socialTime(Date.now() + 60000, ph))
+          row.status = `RE-QUEUED follow-up ${step + 1}`
+        } else row.status = `not re-queued: ${p ? `already at follow-up ${Number(p.lead_sent ?? -1) + 1}` : 'no WhatsApp record'}`
+        report.push(row)
+        continue
       }
       if (hold.has(row.id)) {
         const ph = W.normalisePhone(f.phone)

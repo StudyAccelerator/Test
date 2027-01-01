@@ -110,9 +110,11 @@ module.exports = async function handler(req, res) {
 
   /* What Waleed needs on his phone if this sign-up cannot be saved. */
   const lost = (why) =>
-    W.push(
-      'Website sign-up NOT saved',
-      [
+    W.notify('leads', {
+      title: 'Website sign-up NOT saved',
+      priority: 'urgent',
+      tags: ['warning'],
+      body: [
         why,
         `${fields.name || '(no name)'}${fields.diag_taker ? ` (${fields.diag_taker})` : ''}`,
         email,
@@ -123,8 +125,8 @@ module.exports = async function handler(req, res) {
         'They are NOT in MailerLite, so no emails will reach them. Add them by hand once it is fixed.',
       ]
         .filter(Boolean)
-        .join('\n')
-    )
+        .join('\n'),
+    })
 
   const key = (process.env.ML_API_KEY || '').trim()
   if (!key) {

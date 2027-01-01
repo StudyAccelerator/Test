@@ -31,7 +31,7 @@ const { waitUntil } = require('@vercel/functions')
 
 const TOKEN = 'ala-academy-paid-7c3e19b0d4f2'
 const MEMBERS_GROUP = '202397742297777684' // "Top 1% Academy members"
-const NTFY_TOPIC = 'ala-leads-8f4c2e91b7d3a650' // Waleed's phone, same topic as the lead alerts
+const W = require('./_wa') // phone alerts: notify()
 
 function mailerliteKey() {
   /* 30 December 2026: the key lives ONLY in Vercel (ML_API_KEY). It used to be
@@ -77,15 +77,11 @@ async function addMember(session) {
   const text = await r.text()
   if (!r.ok) console.error('academy-paid: MailerLite refused', r.status, text.slice(0, 300))
 
-  try {
-    await fetch(`https://ntfy.sh/${NTFY_TOPIC}`, {
-      method: 'POST',
-      headers: { Title: 'ACADEMY: new member paid', Priority: '4', Tags: 'moneybag' },
-      body: `${details.name || email} paid ${amount} for the Top 1% Academy. Approve them in Skool (same email: ${email}) and record the enrolment in the HQ.${custom ? ' ' + custom : ''}`,
-    })
-  } catch (e) {
-    console.error('academy-paid: ntfy failed', e)
-  }
+  await W.notify('ops', {
+    title: 'ACADEMY: new member paid',
+    tags: ['moneybag'],
+    body: `${details.name || email} paid ${amount} for the Top 1% Academy. Approve them in Skool (same email: ${email}) and record the enrolment in the HQ.${custom ? ' ' + custom : ''}`,
+  })
 }
 
 module.exports = async function handler(req, res) {

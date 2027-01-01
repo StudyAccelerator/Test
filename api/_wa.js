@@ -37,7 +37,17 @@ const SITE = 'https://alevelaccelerators.com'
 const BOOKING_URL = 'https://scheduler.zoom.us/dr-waleed-ahmad/academic-strategy-call'
 const OFFER_URL = `${SITE}/academy`
 const TRUSTPILOT_URL = 'https://www.trustpilot.com/evaluate/alevelaccelerators.com'
-const NTFY_TOPIC = 'ala-leads-8f4c2e91b7d3a650' // Waleed's phone, same topic as the lead alerts
+/* Waleed's phone alerts (ntfy.sh). Two channels since 1 January 2027, on his
+   ask, because sign-ups were getting buried under booking and message notes:
+     leads: every sign-up, callback request and any sign-up that failed to save
+     ops:   bookings, cancellations, WhatsApp replies and automation problems
+   The topic names are the only secret, so keep them long and random. While
+   NTFY_SPLIT is false everything still lands on the leads topic; flip it once
+   he has added the second channel in the ntfy app, and not before, or the
+   booking and problem alerts go somewhere he is not looking. */
+const NTFY_LEADS = 'ala-leads-8f4c2e91b7d3a650'
+const NTFY_OPS = 'ala-ops-434c871e5ff2b120e2fd25e8'
+const NTFY_SPLIT = false
 const MEMBERS_GROUP = '202397742297777684' // "Top 1% Academy members"
 const CALL_BOOKED_GROUP = '196991165925426849' // "Call booked"
 const LANG = 'en_GB'
@@ -99,8 +109,19 @@ function ukHour(d) {
 }
 
 /* Automated nudges only land between 9am and 8pm UK. Anything outside is
-   moved to 9:30am the next morning (or the same morning if it is before 9). */
-function socialTime(when) {
+   moved to the next morning (or the same morning if it is before 9).
+
+   With a `key` (the person's phone) a moved message lands somewhere in the
+   half hour from 9:30 to 10:00, at a fixed point per person, instead of all of
+   them firing in the same second at 9:30. Added 1 January 2027 after two
+   overnight follow-ups went out together at 9:30:00 and the provider refused
+   one with "too many requests". */
+function spreadMs(key) {
+  const digits = String(key || '').replace(/\D/g, '')
+  return digits ? (Number(digits.slice(-7)) % 1800) * 1000 : 0
+}
+
+function socialTime(when, key) {
   const d = new Date(when)
   const h = ukHour(d)
   if (h >= 9 && h < 20) return d
@@ -110,7 +131,7 @@ function socialTime(when) {
   const probe = new Date(Date.UTC(next.getUTCFullYear(), next.getUTCMonth(), next.getUTCDate(), 9, 30))
   const offset = ukHour(probe) - 9
   probe.setUTCHours(9 - offset, 30, 0, 0)
-  return probe
+  return new Date(probe.getTime() + spreadMs(key))
 }
 
 /* ---------- MailerLite (key in Vercel as ML_API_KEY, never in the code) ---------- */
@@ -258,6 +279,29 @@ async function markSent(phone) {
   }
 }
 
+/* A refusal that is about timing, not about the message: the provider is
+   busy or rate-limiting (429) or having a wobble (5xx). These are worth trying
+   again later; a 4xx about the template or the number is not. */
+const transient = (e) => / failed (429|500|502|503|504):/.test(String((e && e.message) || e))
+
+const pause = (ms) => new Promise((r) => setTimeout(r, ms))
+
+/* One POST to the provider's messages endpoint. A 429 gets one more go after
+   a short wait before it counts as a failure; anything slower than that is
+   handled by the caller re-queueing the whole job (api/wa-task.js). */
+async function postMessage(message, label) {
+  const provider = env('WA_PROVIDER', '360dialog')
+  const url = provider === 'meta' ? `https://graph.facebook.com/v21.0/${env('WA_PHONE_ID')}/messages` : 'https://waba-v2.360dialog.io/messages'
+  const headers = provider === 'meta' ? { Authorization: `Bearer ${env('WA_API_KEY')}` } : { 'D360-API-KEY': env('WA_API_KEY') }
+  const send = () => fetch(url, { method: 'POST', headers: { ...headers, 'Content-Type': 'application/json' }, body: JSON.stringify(message) })
+  let r = await send()
+  if (r.status === 429) {
+    await pause(1500)
+    r = await send()
+  }
+  if (!r.ok) throw new Error(`${label} failed ${r.status}: ${await r.text()}`)
+}
+
 /* params: array of strings for the body {{1}}, {{2}}, ... in order.
    Buttons are static in the approved templates, so nothing to fill. */
 async function sendTemplate(phone, template, params = []) {
@@ -276,12 +320,7 @@ async function sendTemplate(phone, template, params = []) {
       components: params.length ? [{ type: 'body', parameters: params.map((t) => ({ type: 'text', text: String(t) })) }] : [],
     },
   }
-  const provider = env('WA_PROVIDER', '360dialog')
-  const url = provider === 'meta' ? `https://graph.facebook.com/v21.0/${env('WA_PHONE_ID')}/messages` : 'https://waba-v2.360dialog.io/messages'
-  const headers = provider === 'meta' ? { Authorization: `Bearer ${env('WA_API_KEY')}` } : { 'D360-API-KEY': env('WA_API_KEY') }
-  const r = await fetch(url, { method: 'POST', headers: { ...headers, 'Content-Type': 'application/json' }, body: JSON.stringify(message) })
-  const body = await r.text()
-  if (!r.ok) throw new Error(`WhatsApp send ${template} to ${phone} failed ${r.status}: ${body}`)
+  await postMessage(message, `WhatsApp send ${template} to ${phone}`)
   console.log(`WhatsApp ${template} sent to ${phone}`)
   await markSent(phone)
   return { sent: template }
@@ -296,29 +335,92 @@ async function sendText(phone, body) {
     return { skipped: 'disabled' }
   }
   const message = { messaging_product: 'whatsapp', recipient_type: 'individual', to: phone, type: 'text', text: { preview_url: true, body } }
-  const provider = env('WA_PROVIDER', '360dialog')
-  const url = provider === 'meta' ? `https://graph.facebook.com/v21.0/${env('WA_PHONE_ID')}/messages` : 'https://waba-v2.360dialog.io/messages'
-  const headers = provider === 'meta' ? { Authorization: `Bearer ${env('WA_API_KEY')}` } : { 'D360-API-KEY': env('WA_API_KEY') }
-  const r = await fetch(url, { method: 'POST', headers: { ...headers, 'Content-Type': 'application/json' }, body: JSON.stringify(message) })
-  if (!r.ok) throw new Error(`WhatsApp text to ${phone} failed ${r.status}: ${await r.text()}`)
+  await postMessage(message, `WhatsApp text to ${phone}`)
   console.log(`WhatsApp text sent to ${phone}`)
   await markSent(phone)
   return { sent: 'text' }
 }
 
-/* ---------- ntfy push to Waleed, optionally with action buttons ---------- */
+/* ---------- phone alerts to Waleed (ntfy.sh) ---------- */
 
-async function push(title, body, actions) {
-  const headers = { Title: title, Priority: 'high', Tags: 'speech_balloon' }
-  if (actions && actions.length) headers.Actions = actions.join('; ')
-  await fetch(`https://ntfy.sh/${NTFY_TOPIC}`, { method: 'POST', headers, body }).catch((e) => console.error('ntfy failed', e))
+const PRIORITY = { default: 3, high: 4, urgent: 5 }
+
+/* One alert. channel is 'leads' or 'ops' (see NTFY_SPLIT above).
+   alert = { title, body, priority: 'high' | 'urgent', tags: [..], actions: [{ label, url }] }
+
+   Rebuilt 1 January 2027 after a sign-up's email alert and WhatsApp opener
+   both went but the phone alert never showed, with nothing to say why:
+   - it is published as JSON, so a name with characters a header cannot carry
+     no longer makes the request throw before it leaves;
+   - the answer is checked, and a refusal (ntfy limits by sender address, and
+     a Vercel function shares its address with other sites) is tried three
+     times before giving up;
+   - every attempt leaves a line in Redis, so "did the alert go?" can be
+     answered later: ntfy itself forgets after about 12 hours. The status page
+     shows the counts, never the content.
+   Returns true when ntfy accepted it. Never throws. */
+async function notify(channel, alert) {
+  const topic = channel === 'leads' || !NTFY_SPLIT ? NTFY_LEADS : NTFY_OPS
+  const payload = {
+    topic,
+    title: String(alert.title || '').slice(0, 200),
+    message: String(alert.body || ''),
+    priority: PRIORITY[alert.priority] || PRIORITY.high,
+    tags: alert.tags && alert.tags.length ? alert.tags : ['speech_balloon'],
+  }
+  if (alert.actions && alert.actions.length)
+    payload.actions = alert.actions.map((a) => ({ action: 'http', label: a.label, url: a.url, method: 'POST', clear: true }))
+  let status = 0
+  for (const wait of [0, 800, 2500]) {
+    if (wait) await pause(wait)
+    try {
+      const r = await fetch('https://ntfy.sh/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+      status = r.status
+      if (r.ok) break
+      console.error(`ntfy refused "${payload.title}": ${r.status}`)
+      if (r.status < 500 && r.status !== 429) break
+    } catch (e) {
+      status = 0
+      console.error(`ntfy unreachable for "${payload.title}"`, e)
+    }
+  }
+  const ok = status >= 200 && status < 300
+  try {
+    await redis(['LPUSH', 'wa:alertlog', JSON.stringify({ t: Date.now(), ch: channel, ok, status, title: payload.title.slice(0, 60) })])
+    await redis(['LTRIM', 'wa:alertlog', '0', '299'])
+  } catch (e) {
+    console.error('alert log failed', e)
+  }
+  return ok
+}
+
+/* The everyday alert from the automation: bookings, replies, notes. */
+function push(title, body, actions) {
+  return notify('ops', { title, body, actions })
+}
+
+/* How the alerts have fared lately, for the status page: counts only. */
+async function alertHealth() {
+  try {
+    const rows = ((await redis(['LRANGE', 'wa:alertlog', '0', '299'])) || []).map((x) => JSON.parse(x))
+    const day = rows.filter((x) => x.t > Date.now() - 24 * 3600 * 1000)
+    const failed = day.filter((x) => !x.ok)
+    return {
+      last_24_hours: day.length,
+      not_delivered: failed.length,
+      last_failure: failed[0] ? `${new Date(failed[0].t).toISOString().slice(0, 16).replace('T', ' ')} UTC, ntfy answered ${failed[0].status || 'nothing'}` : 'none',
+      channels: NTFY_SPLIT ? 'two (leads, bookings and messages)' : 'one',
+    }
+  } catch (e) {
+    return { error: 'could not read the alert log' }
+  }
 }
 
 /* A failure Waleed should know about (a refused send, a booking that could
    not be recorded): logged, and pushed to his phone with the reason. */
 async function problem(where, e) {
   console.error(`${where} FAILED`, e)
-  await push('WhatsApp automation problem', `${where}: ${String((e && e.message) || e).slice(0, 400)}`)
+  await notify('ops', { title: 'WhatsApp automation problem', body: `${where}: ${String((e && e.message) || e).slice(0, 400)}`, tags: ['warning'] })
 }
 
 function outcomeUrl(phone, eventId, outcome) {
@@ -360,6 +462,10 @@ module.exports = {
   schedule,
   sendTemplate,
   sendText,
+  transient,
+  notify,
+  alertHealth,
+  NTFY_SPLIT,
   push,
   outcomeUrl,
   tokenOk,

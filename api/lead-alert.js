@@ -57,11 +57,9 @@ const OWN_ADDRESSES = ['waleedahmad042.319@gmail.com', 'waleed@alevelaccelerator
 /* Instant phone push via ntfy.sh, added 15 August 2026 on Waleed's instruction:
    the email alert rides MailerLite's campaign pipeline (about 2 minutes door to
    door), which is too slow for his call-while-they-read-the-report play. ntfy
-   delivers to his phone in about a second. He subscribes to this topic in the
-   free ntfy app; the topic name is the only secret, so keep it long and random
-   and rotate it here if it ever leaks. The email alert stays as the full record. */
-const NTFY_TOPIC = 'ala-leads-8f4c2e91b7d3a650'
-
+   delivers to his phone in about a second. The sending, the topic names and
+   the retry live in api/_wa.js notify(); sign-ups go to the 'leads' channel.
+   The email alert stays as the full record. */
 
 /* Why the WhatsApp opener was held back, in words for the phone push. A
    reason not listed here (sending switched off) stays quiet. */
@@ -190,7 +188,12 @@ module.exports = async function handler(req, res) {
           const why = r && r.skipped && OPENER_SKIPS[r.skipped]
           if (why) return WA.push(`No WhatsApp opener: ${String(name).split(' ')[0] || email}`, `${why} Nothing is wrong, and their lead alert and emails are unaffected.`)
         })
-        .catch((err) => WA.problem(`WhatsApp opener for ${email}`, err))
+        .catch(async (err) => {
+          /* Busy or rate-limited: try again in a few minutes, quietly. Only a
+             failure that a retry cannot fix goes straight to his phone. */
+          const queued = await WAFlows.retryOpener(f, email, err).catch(() => false)
+          if (!queued) return WA.problem(`WhatsApp opener for ${email}`, err)
+        })
     )
   }
 
@@ -206,13 +209,10 @@ module.exports = async function handler(req, res) {
         ? `OK TO CALL ${f.phone}${f.diag_call_time ? ` (best: ${f.diag_call_time})` : ''}`
         : 'no phone left'
   waitUntil(
-    fetch(`https://ntfy.sh/${NTFY_TOPIC}`, {
-      method: 'POST',
-      headers: {
-        Title: `${isCallback ? 'CALLBACK REQUESTED: ' : callNow ? 'CALL NOW: ' : 'New lead: '}${firstName}${f.diag_taker ? ` (${f.diag_taker})` : ''}`,
-        Priority: callNow ? 'urgent' : 'high',
-        Tags: callNow ? 'rotating_light,telephone' : 'telephone',
-      },
+    WA.notify('leads', {
+      title: `${isCallback ? 'CALLBACK REQUESTED: ' : callNow ? 'CALL NOW: ' : 'New lead: '}${firstName}${f.diag_taker ? ` (${f.diag_taker})` : ''}`,
+      priority: callNow ? 'urgent' : 'high',
+      tags: callNow ? ['rotating_light', 'telephone'] : ['telephone'],
       body: [
         callLine,
         f.diag_child_name ? `Child: ${f.diag_child_name}` : '',
@@ -238,7 +238,9 @@ module.exports = async function handler(req, res) {
       ]
         .filter(Boolean)
         .join('\n'),
-    }).catch((err) => console.error(`ntfy push FAILED for ${email}:`, err))
+    }).then((ok) => {
+      if (!ok) console.error(`phone alert NOT delivered for ${email}`)
+    })
   )
 
   waitUntil(
