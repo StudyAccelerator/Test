@@ -375,9 +375,11 @@ async function rememberMessage(id, what, phone) {
 
 /* Meta's reasons, in words Waleed can act on. */
 const WHY_NOT = {
-  131026: { why: 'WhatsApp could not deliver to this number. Usually the number is not on WhatsApp, was typed wrong, or their app is badly out of date.', then: 'Text or ring them instead.' },
+  131026: { why: 'WhatsApp could not deliver to this number. Meta lists three causes: the number is not on WhatsApp (or was typed wrong), they have not accepted WhatsApp\'s latest terms, or their app is badly out of date.', then: 'Text or ring them instead.' },
   131049: { why: 'Meta chose not to deliver it. It caps how many marketing messages one person gets across all businesses; nothing is wrong with the number.', then: 'The next follow-up will still try. Text or ring them if you want to reach them today.' },
   130472: { why: 'Meta held it back as part of its own marketing experiment; nothing is wrong with the number.', then: 'The next follow-up will still try. Text or ring them if you want to reach them today.' },
+  131050: { why: 'They have switched off marketing messages from this business inside WhatsApp, so the follow-ups will not reach them. Booking confirmations and reminders still will.', then: 'Text or ring them if you want to reach them.' },
+  131066: { why: 'Meta did not deliver it because of the quality rating or price of this message template.', then: 'Tell Claude, so the template can be looked at.' },
   131047: { why: 'More than 24 hours have passed since their last message, so WhatsApp refused a free-text reply.', then: 'Message them yourself from the app.' },
   131048: { why: 'Meta is limiting how fast this business number can send, for spam-protection reasons.', then: 'Nothing to do now; tell Claude if it repeats.' },
   131056: { why: 'Too many messages went to this one person in a short time.', then: 'Nothing to do; the next one will go as normal.' },
@@ -461,7 +463,7 @@ async function deliveryHealth() {
     const count = (st) => day.filter((x) => x.status === st).length
     const reasons = {}
     for (const x of day.filter((y) => y.status === 'failed')) {
-      const label = x.code === 131026 ? 'number cannot receive WhatsApp' : x.code === 131049 || x.code === 130472 ? 'Meta chose not to deliver (marketing cap)' : `code ${x.code || 'unknown'}`
+      const label = x.code === 131026 ? 'number cannot receive WhatsApp' : x.code === 131049 || x.code === 130472 ? 'Meta chose not to deliver (marketing cap)' : x.code === 131050 ? 'they switched off marketing messages' : `code ${x.code || 'unknown'}`
       reasons[label] = (reasons[label] || 0) + 1
     }
     const sends = ((await redis(['LRANGE', 'wa:sendlog', '0', '14'])) || []).map((x) => JSON.parse(x))
@@ -479,7 +481,7 @@ async function deliveryHealth() {
           failed = {}
         }
         const result = failed
-          ? `NOT DELIVERED (${failed.code === 131026 ? 'number cannot receive WhatsApp' : failed.code === 131049 || failed.code === 130472 ? 'Meta chose not to deliver' : `code ${failed.code || 'unknown'}`})`
+          ? `NOT DELIVERED (${failed.code === 131026 ? 'number cannot receive WhatsApp' : failed.code === 131049 || failed.code === 130472 ? 'Meta chose not to deliver' : failed.code === 131050 ? 'they switched off marketing messages' : `code ${failed.code || 'unknown'}`})`
           : h.read
             ? 'delivered and read'
             : h.delivered
