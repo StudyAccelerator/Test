@@ -56,7 +56,7 @@ module.exports = async function handler(req, res) {
   if (Date.now() > EXPIRES) return res.status(410).json({ error: 'this one-off tool has expired' })
 
   try {
-    const days = Math.min(Math.max(Number(body.days) || 8, 1), 10)
+    const days = Math.min(Math.max(Number(body.days) || 8, 1), 12)
     const since = Date.now() - days * 86400000
     const dry = body.dry !== false
     const only = Array.isArray(body.only) ? new Set(body.only.map(String)) : null
