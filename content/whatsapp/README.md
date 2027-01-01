@@ -101,6 +101,18 @@ Two facts from Meta's own dashboard that day, worth knowing before anyone reads 
 - every lead message (the opener and all the follow-ups) is a MARKETING template, and Meta reports them under "Marketing Messages API for WhatsApp". The booking confirmation and reminders are UTILITY;
 - **his WhatsApp Business app is not a list of who was messaged.** On 1 January it showed him about nine conversations while Meta's figures showed 21 openers delivered in the same week. The chats he can see match the people who replied or booked. The place to count deliveries is WhatsApp Manager (business.facebook.com, WhatsApp Manager, Message templates: delivered and read per template, and each template's insights page by day, with an "Error messages" chart), or the site's status page from 1 January onward.
 
+### What happens when a message does not arrive (1 January 2027, late)
+
+Waleed's rule: nobody is left with nothing. Three layers, in the order they exist:
+
+- **Email already covers every lead.** The diagnostic's instant report email, the 6 hour follow-up and the daily sequence all carry the booking link, and they go out whether or not WhatsApp works. Zoom emails the confirmation and joining link when a call is booked.
+- **The NOT DELIVERED alert carries two buttons.** "Text them" opens his phone's own Messages app with a text already written to their number; "Ring them" calls them. Nothing is sent until he presses send. The wording is `rescueText` in `api/_wa.js`: a lead gets the approved opener shortened, with "I tried to message you on WhatsApp but it didn't go through" and the booking link; a call still ahead gets the time and the joining link; a call already over gets the ring button only.
+- **Not built, his decision:** an automatic email ("I tried to WhatsApp you") or an automatic text. An automatic text needs an SMS provider account that only he can open; an automatic email needs his approval of the wording.
+
+The button links are `sms:` and `tel:` links inside an ntfy "view" action. ntfy's documentation does not list those two link types, so they were sent to his phone as a test alert that night; if either ever stops opening, put the text in the alert body for him to copy instead.
+
+**Why a chat is missing from his chat list.** A conversation that holds only a marketing template does not move to the top of the WhatsApp Business app's chat list; it only surfaces when the person replies (other providers document the same behaviour, Meta does not). The chat is there and opens by searching the name or number. Utility messages (booking confirmation, reminders) and replies do move a chat up, which is why his list shows the people who booked or answered.
+
 ## His phone alerts
 
 Two channels in the ntfy app, switched by `NTFY_SPLIT` in `api/_wa.js` (true since 1 January 2027, when he confirmed he had added the second one):
