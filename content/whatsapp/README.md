@@ -81,14 +81,29 @@ Messages moved to the morning land between 9:30 and 10:00, at a fixed point per 
 Open `https://alevelaccelerators.com/api/wa-status/`. It needs no key and shows no names or numbers:
 
 - `sending`: on for everyone, test numbers only, or off;
-- `whatsapp`: messages sent and refused in the last 24 hours, by message name, and the last refusal;
+- `whatsapp`: messages the provider accepted and refused in the last 24 hours, by message name, and the last refusal;
+- `delivery`: what Meta says happened next: delivered, read and not delivered in the last 24 hours, the reasons for anything not delivered, and the latest fifteen sends one by one (time, message name, how it ended);
 - `phone_alerts`: alerts sent to his phone in the last 24 hours, how many ntfy did not accept, and whether the alerts are on one channel or two;
 - `mailerlite`: whether the site's key still works;
 - template approvals.
 
+## Accepted is not delivered (1 January 2027)
+
+The provider answering "accepted" only means the message is in Meta's queue. Whether it reached the phone comes back a moment later as a delivery receipt on the inbound webhook (`statuses`: sent, delivered, read, or failed with Meta's reason). The site ignored those until the evening of 1 January 2027, when Waleed asked why two new sign-ups were not in his WhatsApp Business app. Now:
+
+- every accepted message is remembered by its id (`wa:msg:<id>`, 30 days), and each receipt is recorded once (`recordStatus` in `api/_wa.js`);
+- a failed delivery pushes "NOT DELIVERED: name" to his bookings and messages channel, with which message, their number, Meta's reason in plain words and what to do. One alert per person, reason and kind of message a week, so a number that is not on WhatsApp does not alert on every follow-up. A failed call reminder is urgent;
+- the two reasons seen so far: the number cannot receive WhatsApp (code 131026: not on WhatsApp, typed wrong, or a very old app), and Meta chose not to deliver (code 131049: its cap on marketing messages per person, nothing wrong with the number);
+- the follow-ups carry on regardless. A failed send costs nothing, and a message Meta held back today may go through tomorrow.
+
+Two facts from Meta's own dashboard that day, worth knowing before anyone reads his app as the record:
+
+- every lead message (the opener and all the follow-ups) is a MARKETING template, and Meta reports them under "Marketing Messages API for WhatsApp". The booking confirmation and reminders are UTILITY;
+- **his WhatsApp Business app is not a list of who was messaged.** On 1 January it showed him about nine conversations while Meta's figures showed 21 openers delivered in the same week. The chats he can see match the people who replied or booked. The place to count deliveries is WhatsApp Manager (business.facebook.com, WhatsApp Manager, Message templates: delivered and read per template, and each template's insights page by day, with an "Error messages" chart), or the site's status page from 1 January onward.
+
 ## His phone alerts
 
-Two channels in the ntfy app, switched by `NTFY_SPLIT` in `api/_wa.js` (false until he has added the second one):
+Two channels in the ntfy app, switched by `NTFY_SPLIT` in `api/_wa.js` (true since 1 January 2027, when he confirmed he had added the second one):
 
 - leads: every sign-up, callback request, and any sign-up that failed to save;
 - bookings and messages: call booked or cancelled, WhatsApp replies, payments, the Held / No-show / Joined prompt, and automation problems.
