@@ -115,6 +115,8 @@ The button links are `sms:` and `tel:` links inside an ntfy "view" action. ntfy'
 
 ## His phone alerts
 
+**Every lead alert has two buttons (1 January 2027).** "Ring them" dials the number and "WhatsApp them" opens the chat with it, so he never copies a number out of an alert (`contactActions` in `api/_wa.js`, used by `api/lead-alert.js` and the "sign-up NOT saved" alert). A lead who opted out of calls gets the WhatsApp button only; a lead with no number gets none. On an iPhone the buttons show when he presses and holds the alert, or opens it in the ntfy app. A message he types to a lead in the WhatsApp Business app is seen by the automation, which then treats the conversation as his and stops the automatic follow-ups to that person.
+
 Two channels in the ntfy app, switched by `NTFY_SPLIT` in `api/_wa.js` (true since 1 January 2027, when he confirmed he had added the second one):
 
 - leads: every sign-up, callback request, and any sign-up that failed to save;

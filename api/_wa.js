@@ -417,6 +417,19 @@ function rescueText(p, family) {
   return `${hello} Thank you for completing the revision diagnostic! ${tried} I'd love to ${plan}. You can book a 30 minute Zoom call with me here: ${BOOKING_URL}`
 }
 
+/* Every alert about a lead carries the ways to reach them (Waleed, 1 January
+   2027: he had been screenshotting alerts to copy the number out). "Ring them"
+   dials; "WhatsApp them" opens the chat with that number. Anyone who opted
+   out of calls gets the WhatsApp button only. */
+function contactActions(rawPhone, opts = {}) {
+  const digits = normalisePhone(rawPhone)
+  if (!digits) return []
+  const out = []
+  if (opts.ring !== false) out.push({ view: true, label: 'Ring them', url: `tel:+${digits}` })
+  out.push({ view: true, label: 'WhatsApp them', url: `https://wa.me/${digits}` })
+  return out
+}
+
 function rescueActions(p, phone, family) {
   const text = rescueText(p, family)
   const out = []
@@ -696,6 +709,7 @@ module.exports = {
   sendHealth,
   recordStatus,
   rescueText,
+  contactActions,
   deliveryHealth,
   NTFY_SPLIT,
   push,

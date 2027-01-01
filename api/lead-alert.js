@@ -238,6 +238,8 @@ module.exports = async function handler(req, res) {
       ]
         .filter(Boolean)
         .join('\n'),
+      /* Ring them and WhatsApp them, so he never copies a number by hand. */
+      actions: WA.contactActions(f.phone, { ring: String(f.diag_no_contact) !== 'yes' }),
     }).then((ok) => {
       if (!ok) console.error(`phone alert NOT delivered for ${email}`)
     })

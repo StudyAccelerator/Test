@@ -126,6 +126,7 @@ module.exports = async function handler(req, res) {
       ]
         .filter(Boolean)
         .join('\n'),
+      actions: W.contactActions(fields.phone),
     })
 
   const key = (process.env.ML_API_KEY || '').trim()
