@@ -399,6 +399,32 @@ const plainMessage = (what) =>
             : 'message'
 
 /* One receipt from the webhook. Never throws. Returns what it did, for tests. */
+/* Nobody is left with nothing (Waleed, 1 January 2027): when WhatsApp cannot
+   reach someone, the alert carries two buttons. One opens his phone's own
+   Messages app with a text already written, the other rings them. Nothing is
+   sent until he presses send himself. The wording follows the approved opener
+   and the call reminders. */
+function rescueText(p, family) {
+  const name = (p && p.name) || 'there'
+  const hello = `Hi ${name}, it's Dr Waleed from A-Level Accelerators.`
+  const tried = `I tried to message you on WhatsApp but it didn't go through.`
+  if (family === 'call') {
+    if (!(p && p.call_at && Date.parse(p.call_at) > Date.now())) return ''
+    return `${hello} ${tried} Your free strategy call is on ${ukWhen(p.call_at)}. ${p.join_url ? `Join here: ${p.join_url}` : 'The joining link is in your confirmation email from Zoom.'}`
+  }
+  if (family !== 'lead') return ''
+  const plan = p && p.role === 'parent' ? `build a completely free, custom strategy plan to help ${p.child || 'your child'} achieve top grades` : 'build you a completely free, custom strategy plan to help you achieve top grades'
+  return `${hello} Thank you for completing the revision diagnostic! ${tried} I'd love to ${plan}. You can book a 30 minute Zoom call with me here: ${BOOKING_URL}`
+}
+
+function rescueActions(p, phone, family) {
+  const text = rescueText(p, family)
+  const out = []
+  if (text) out.push({ view: true, label: 'Text them', url: `sms:+${phone}?&body=${encodeURIComponent(text)}` })
+  out.push({ view: true, label: 'Ring them', url: `tel:+${phone}` })
+  return out
+}
+
 async function recordStatus(s) {
   try {
     const id = String((s && s.id) || '')
@@ -428,16 +454,18 @@ async function recordStatus(s) {
     const family = /^lead_/.test(what || '') ? 'lead' : /^call_/.test(what || '') ? 'call' : 'other'
     /* One alert per person, reason and kind of message a week: a number that
        is not on WhatsApp fails every follow-up, and he only needs telling once. */
-    const fresh = await redis(['SET', `wa:undeliv:${phone}:${code}:${family}`, '1', 'NX', 'EX', String(7 * 24 * 3600)])
+    const fresh = await redis(['SET', `wa:undeliv:v2:${phone}:${code}:${family}`, '1', 'NX', 'EX', String(7 * 24 * 3600)])
     if (!fresh) return { recorded: 'failed', alerted: false }
     const p = phone ? await getPerson(phone).catch(() => null) : null
     const who = p && p.name ? `${p.name}${p.role && p.role !== 'unknown' ? ` (${p.role}${p.child ? `, child ${p.child}` : ''})` : ''}` : 'someone'
     const known = WHY_NOT[code] || { why: `Meta's reason: ${String(err.title || err.message || 'not given').slice(0, 160)} (code ${code || 'none'}).`, then: 'Text or ring them if it matters today.' }
+    const actions = phone ? rescueActions(p, phone, family) : []
     await notify('ops', {
       title: `NOT DELIVERED: ${who}`,
       priority: family === 'call' ? 'urgent' : 'high',
       tags: ['warning'],
-      body: `The ${plainMessage(what || '')} did not reach them${phone ? ` on +${phone}` : ''}. ${known.why} ${known.then}`,
+      body: `The ${plainMessage(what || '')} did not reach them${phone ? ` on +${phone}` : ''}. ${known.why} ${known.then}${actions.length ? ' The buttons on this alert open a ready-written text to them, or ring them.' : ''}`,
+      actions,
     })
     return { recorded: 'failed', alerted: true }
   } catch (e) {
@@ -565,7 +593,11 @@ async function notify(channel, alert) {
     tags: alert.tags && alert.tags.length ? alert.tags : ['speech_balloon'],
   }
   if (alert.actions && alert.actions.length)
-    payload.actions = alert.actions.map((a) => ({ action: 'http', label: a.label, url: a.url, method: 'POST', clear: true }))
+    payload.actions = alert.actions.map((a) =>
+      /* view: opens a link on his phone (a ready-written text, a phone call);
+         everything else is a button that reports back to the site. */
+      a.view ? { action: 'view', label: a.label, url: a.url, clear: false } : { action: 'http', label: a.label, url: a.url, method: 'POST', clear: true },
+    )
   let status = 0
   for (const wait of [0, 800, 2500]) {
     if (wait) await pause(wait)
@@ -663,6 +695,7 @@ module.exports = {
   alertHealth,
   sendHealth,
   recordStatus,
+  rescueText,
   deliveryHealth,
   NTFY_SPLIT,
   push,
